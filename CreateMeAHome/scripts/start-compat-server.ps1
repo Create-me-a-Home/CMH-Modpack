@@ -24,8 +24,13 @@ if (-not (Test-Path $ServerDir)) {
     throw "Serveur introuvable. Lance setup-compat-runtime.ps1 d'abord."
 }
 
-if (-not (Test-Path $JavaPath)) {
-    throw "Java introuvable: $JavaPath"
+# CMH_JAVA, sinon le Java du PATH, sinon JAVA_HOME. Test-Path "java" seul ne trouve jamais le Java du PATH.
+if (-not (Test-Path -LiteralPath $JavaPath -PathType Leaf)) {
+    $javaCommand = Get-Command $JavaPath -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+    $javaHome = if ($env:JAVA_HOME) { Join-Path $env:JAVA_HOME "bin\java.exe" } else { $null }
+    if ($javaCommand) { $JavaPath = $javaCommand.Source }
+    elseif ($javaHome -and (Test-Path -LiteralPath $javaHome)) { $JavaPath = $javaHome }
+    else { throw "Java introuvable: $JavaPath. Installe Java 17+ ou definis CMH_JAVA (chemin de java.exe)." }
 }
 
 & powershell -NoProfile -ExecutionPolicy Bypass -File $NativeGitSetup -PackDir $PackDir

@@ -53,7 +53,51 @@ SHOTS = {
     'cmh_pendulum':          (10, lambda t: (3 * math.sin(math.radians(55 * math.sin(t * math.tau))), 2.2, 3 * math.cos(math.radians(55 * math.sin(t * math.tau)))), lambda t: HEAD),
     'cmh_wide_establishing': (12, lambda t: lerp((-16, 12, 18), (-6, 10, 21), t), lambda t: (0, 1, 0)),
     'cmh_over_the_shoulder': (8, lambda t: lerp((-0.55, 1.95, -1.4), (-0.55, 2.0, -0.9), t), lambda t: (0, 1.5, 40)),
+    # Environment shots: slow, cinematic views of the surroundings that never frame the player (checked in
+    # build()); for outdoors.
+    'cmh_env_panorama':       (30, lambda t: (0, 3.5, -0.5), lambda t: horizon(-60 + 120 * t, 80, 6)),
+    'cmh_env_horizon_glide':  (24, lambda t: lerp((0, 6, 2), (0, 7.5, 20), t), lambda t: (0, 5, 140)),
+    'cmh_env_valley_drift':   (26, lambda t: lerp((-10, 10, 10), (10, 10, 10), t), lambda t: lerp((-7, 2, 60), (7, 2, 60), t)),
+    'cmh_env_sky_tilt':       (22, lambda t: (0.6, 2.4, -1.2), lambda t: lerp((0, 4, 60), (0, 55, 35), t)),
+    'cmh_env_ground_reveal':  (22, lambda t: lerp((1.2, 0.35, 2.5), (1.2, 1.3, 3.2), t), lambda t: lerp((2.5, 0, 10), (4, 7, 90), t)),
+    'cmh_env_lookout_rise':   (26, lambda t: lerp((0.6, 2.2, 0.6), (0.6, 18, 0.6), t), lambda t: horizon(-30 + 60 * t, 110, 12)),
+    'cmh_env_wide_circle':    (28, orbit(28, 12, 0, 40), lambda t: ahead_on_orbit(28, 10, 0, 40, t)),
+    'cmh_env_shoulder_reveal': (24, lambda t: lerp((-0.6, 2.1, -1.1), (-2, 9, -14), t), lambda t: (0, 4, 100)),
+    'cmh_env_behind_pan':     (22, lambda t: (0.7, 2.5, 1.2), lambda t: horizon(155 + 50 * t, 70, 5)),
+    'cmh_env_aerial_drift':   (28, lambda t: lerp((-14, 30, -14), (2, 25, 2), t), lambda t: lerp((40, 0, 70), (50, 6, 100), t)),
 }
+ENVIRONMENT_MIN_DISTANCE = 8   # blocks between the player and what an environment shot looks at
+ENVIRONMENT_MAX_SPEED = 1.5    # blocks per second, at the fastest point of the shot
+ENVIRONMENT_MAX_TURN = 8.0     # degrees per second of yaw or pitch, at the fastest point of the shot
+
+
+def horizon(deg, distance, height):
+    """A point on the horizon, `deg` degrees from straight ahead (+Z), turning toward +X."""
+    a = math.radians(deg)
+    return (distance * math.sin(a), height, distance * math.cos(a))
+
+
+def peak_speeds(seconds, cam, target, eased=True, samples=400):
+    """(fastest camera speed in blocks/s, fastest yaw or pitch change in degrees/s) along an eased shot."""
+    dt = seconds / samples
+    speed = turn = 0.0
+    prev = None
+    for i in range(samples + 1):
+        u = ease(i / samples) if eased else i / samples
+        c = cam(u)
+        yaw, pitch = look(c, target(u))
+        if prev:
+            pc, pyaw, ppitch = prev
+            speed = max(speed, math.dist(c, pc) / dt)
+            turn = max(turn, abs((yaw - pyaw + 180) % 360 - 180) / dt, abs(pitch - ppitch) / dt)
+        prev = (c, yaw, pitch)
+    return speed, turn
+
+
+def ahead_on_orbit(radius, height, start_deg, sweep_deg, t):
+    """The point 25 degrees further along an orbit: the camera looks where it is travelling."""
+    a = math.radians(start_deg + sweep_deg * t + 25)
+    return (radius * math.sin(a), height, radius * math.cos(a))
 
 
 def look(cam, target):
@@ -90,6 +134,13 @@ def keyframes(seconds, cam, target, eased=True):
 def build():
     anims = []
     for name, (seconds, cam, target) in SHOTS.items():
+        if name.startswith('cmh_env_'):
+            for i in range(101):
+                x, _, z = target(i / 100)
+                assert math.hypot(x, z) >= ENVIRONMENT_MIN_DISTANCE, f'{name} looks at the player'
+            speed, turn = peak_speeds(seconds, cam, target)
+            assert speed <= ENVIRONMENT_MAX_SPEED, f'{name} moves too fast: {speed:.2f} blocks/s'
+            assert turn <= ENVIRONMENT_MAX_TURN, f'{name} turns too fast: {turn:.1f} deg/s'
         eased = name not in ('cmh_slow_orbit', 'cmh_pendulum')  # constant-speed motions
         anims.append({'name': name, 'loop': 'once', 'length': seconds,
                       'animators': {'cmh-camera': {'name': 'camera', 'type': 'bone', 'keyframes': keyframes(seconds, cam, target, eased)}}})
@@ -100,5 +151,5 @@ def build():
 if __name__ == '__main__':
     data = build()
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(data, indent=1) + '\n', encoding='utf-8')
+    OUT.write_text(json.dumps(data, indent=1) + '\n', encoding='utf-8', newline='\n')  # LF like the repo (.gitattributes)
     print(len(data['animations']), 'shots,', sum(len(a['animators']['cmh-camera']['keyframes']) for a in data['animations']) // 2, 'keyframes ->', OUT)

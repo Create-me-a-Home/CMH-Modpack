@@ -2,11 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CREDITS.md"
-hash = "36474a2a5d8c76ee47c1cea3fdc5f3f7e67558c23747b5b183170e110eabc016"
-
-[[files]]
-file = "Resource"
-hash = "b0d3d599c52000a75e44083de353f9ff4f5dbe6274f864771e639439e74ebb14"
+hash = "2d92c56bbba234fddcdc9d38a7ded9077ffdb251acb86674f5a313042b738519"
 
 [[files]]
 file = "config/accessories.json5"
@@ -67,6 +63,10 @@ hash = "d824c14c75ce7da4a7ef5b32139062a1b1e5b5291d5fe122e5e61cc180454cfd"
 [[files]]
 file = "config/endrem.json"
 hash = "169784b533a1811be223de5aa0715e323b400d5c39d2042b382cf43cc6d25ac9"
+
+[[files]]
+file = "config/enhancedcelestials2core/translations.json"
+hash = "24c34c89632454822eb2acc91d2b38b1a72fd370925c544c796396b2b174a205"
 
 [[files]]
 file = "config/enhancedgroups/enhancedgroups.properties"
@@ -2471,7 +2471,7 @@ hash = "ca050c431d285fd062fe8109fc9588d9dc13a0ac706acfa5df7603f050c11baf"
 
 [[files]]
 file = "kubejs/assets/cmh/cinematic_camera/cmh_cinematics.bbmodel"
-hash = "e4de5c0bbc8589c0692427118f5fbdd2b4bc2b567cf39df23eaf99de0c334950"
+hash = "224af6fa0f55325782f9c1910ecef170c8e906e74a6176404fd9c01c95c7636c"
 
 [[files]]
 file = "kubejs/assets/cmh/models/block/aerogel_wall_post.json"
@@ -9866,6 +9866,30 @@ hash = "a230c4c59396a89e5fb88bb25f85f69b9fdf71c0afe49f2a3838ec813cc2f1e2"
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/delightfulcreators/models/block/vegetable_soup_block.json"
 hash = "083e1b6cee80cfa457a3a872d448c3b49b656a70a21ca85870a35ccfcf935353"
+
+[[files]]
+file = "resourcepacks/Create Me a Home Overrides/assets/enhancedcelestials2core/lang/en_us.json"
+hash = "bfe84584059309574a7fb83a9c298b1aaae719370354e4b8687a2d6fb561805f"
+
+[[files]]
+file = "resourcepacks/Create Me a Home Overrides/assets/enhancedcelestials2core/lang/es_es.json"
+hash = "3612a70160d31033ba4933b3d3afeaca2eeb01f6beabf7420af961d2a91eeee2"
+
+[[files]]
+file = "resourcepacks/Create Me a Home Overrides/assets/enhancedcelestials2core/lang/fr_fr.json"
+hash = "14689ea1009e1cb298f45b06163e40263fa84fda3af54c17a0fce2fd0071e26b"
+
+[[files]]
+file = "resourcepacks/Create Me a Home Overrides/assets/enhancedcelestials2defaultlunarevents/lang/en_us.json"
+hash = "0d4087496bdfbec8510fb2e810b8f160f2ae3e789e847be9390c0cb493d6c291"
+
+[[files]]
+file = "resourcepacks/Create Me a Home Overrides/assets/enhancedcelestials2defaultlunarevents/lang/es_es.json"
+hash = "24c726319150b27f2d0a3d01a0d69b6009c73e1acbb2d7a25c35710c83bc6c7d"
+
+[[files]]
+file = "resourcepacks/Create Me a Home Overrides/assets/enhancedcelestials2defaultlunarevents/lang/fr_fr.json"
+hash = "1a280332454dce6da92a8b6a864cfdd80664a24b2d03ec4f0bd3d489089a90a8"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/farmersdelight/lang/en_us.json"
