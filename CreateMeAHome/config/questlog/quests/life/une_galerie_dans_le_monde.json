@@ -1,0 +1,49 @@
+{
+  "title": "cmh.quest.life.une_galerie_dans_le_monde.title",
+  "description": "cmh.quest.life.une_galerie_dans_le_monde.description",
+  "description_completed": "cmh.quest.life.une_galerie_dans_le_monde.description_completed",
+  "icon": {
+    "item": "minecraft:painting"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/une_image_dans_la_maison"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/waterframe_gallery",
+      "name": "cmh.quest.life.une_galerie_dans_le_monde.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "waterframes:frame",
+      "count": 1,
+      "name": "cmh.quest.life.une_galerie_dans_le_monde.objective.1",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 12
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:item_frame",
+      "count": 4
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

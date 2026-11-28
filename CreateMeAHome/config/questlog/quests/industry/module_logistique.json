@@ -1,0 +1,45 @@
+{
+  "title": "cmh.quest.industry.module_logistique.title",
+  "description": "cmh.quest.industry.module_logistique.description",
+  "description_completed": "cmh.quest.industry.module_logistique.description_completed",
+  "icon": {
+    "item": "create:brass_funnel"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/automatisation_responsable"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/logistics_module",
+      "name": "cmh.quest.industry.module_logistique.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:brass_funnel",
+      "count": 1,
+      "name": "cmh.quest.industry.module_logistique.objective.1",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:depot",
+      "count": 1,
+      "name": "cmh.quest.industry.module_logistique.objective.2",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

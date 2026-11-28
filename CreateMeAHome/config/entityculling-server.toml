@@ -1,0 +1,8 @@
+# Configuration for EntityCulling mod - Optimisé
+# Réduction de la distance de rendu des entités pour améliorer les performances
+
+# Distance maximale de rendu des entités (en blocks)
+max_distance = 48
+
+# Traitement asynchrone activé
+async = true

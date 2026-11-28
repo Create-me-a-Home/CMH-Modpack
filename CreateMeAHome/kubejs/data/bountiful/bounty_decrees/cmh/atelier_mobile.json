@@ -1,0 +1,9 @@
+{
+  "objectives": [
+    "atelier_mobile_objs",
+    "routes_objs"
+  ],
+  "rewards": [
+    "atelier_mobile_rews"
+  ]
+}

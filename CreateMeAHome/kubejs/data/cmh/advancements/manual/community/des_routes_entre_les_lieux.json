@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:manual/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:dirt_path"
+    },
+    "title": {
+      "translate": "cmh.advancement.manual.community.des_routes_entre_les_lieux.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.manual.community.des_routes_entre_les_lieux.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

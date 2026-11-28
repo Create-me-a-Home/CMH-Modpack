@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.voir_plus_grand.title",
+  "description": "cmh.quest.create.voir_plus_grand.description",
+  "description_completed": "cmh.quest.create.voir_plus_grand.description_completed",
+  "icon": {
+    "item": "create:large_cogwheel"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/les_dents_s_emboitent"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:large_cogwheel",
+      "required_amount": 1,
+      "name": "cmh.quest.create.voir_plus_grand.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

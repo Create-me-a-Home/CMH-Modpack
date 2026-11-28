@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:mastery/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "translate": "cmh.advancement.mastery.expansion.expansion_seconde_chance_2.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.mastery.expansion.expansion_seconde_chance_2.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:totem_of_undying"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_item"
+    ]
+  ]
+}

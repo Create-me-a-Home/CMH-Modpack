@@ -1,0 +1,17 @@
+name = "Chroma Lights"
+filename = "Chroma Lights v1.0 - 1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XgOc2WoQ/versions/oldvwOHj/Chroma%20Lights%20v1.0%20-%201.20.1.jar"
+hash-format = "sha512"
+hash = "43ea8b61dcf3770d482547e50d1b7be8196fb3a9f75be425d0e098b04eb479bf42210b4aa05a1935b2ae3f7a14d1cc05d4237e472d58f6a163704e56f9c53e9c"
+
+[update]
+[update.modrinth]
+mod-id = "XgOc2WoQ"
+version = "oldvwOHj"
+
+[update.curseforge]
+project-id = 914418
+file-id = 4757673

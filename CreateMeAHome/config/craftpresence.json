@@ -1,0 +1,434 @@
+{
+  "_schemaVersion": 7,
+  "_lastMCVersionId": 763,
+  "generalSettings": {
+    "detectATLauncherInstance": true,
+    "detectCurseManifest": false,
+    "detectMultiMCManifest": true,
+    "detectMCUpdaterInstance": false,
+    "detectTechnicPack": false,
+    "detectModrinthPack": true,
+    "detectBiomeData": true,
+    "detectDimensionData": true,
+    "detectWorldData": true,
+    "clientId": "450485984333660181",
+    "defaultIcon": "grass",
+    "enableJoinRequests": false,
+    "preferredClientLevel": 3,
+    "resetTimeOnInit": false,
+    "autoRegister": false
+  },
+  "biomeSettings": {
+    "fallbackBiomeIcon": "unknown",
+    "biomeData": {
+      "default": {
+        "textOverride": "Explore le biome {biome.name}",
+        "data": {
+          "enabled": true,
+          "useAsMain": false,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "",
+          "gameState": "",
+          "largeImageKey": "",
+          "largeImageText": "",
+          "smallImageKey": "",
+          "smallImageText": "",
+          "startTimestamp": "",
+          "endTimestamp": "",
+          "buttons": {}
+        }
+      }
+    }
+  },
+  "dimensionSettings": {
+    "fallbackDimensionIcon": "unknown",
+    "dimensionData": {
+      "default": {
+        "textOverride": "Dans la dimension {dimension.name}",
+        "data": {
+          "enabled": true,
+          "useAsMain": false,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "",
+          "gameState": "",
+          "largeImageKey": "",
+          "largeImageText": "",
+          "smallImageKey": "",
+          "smallImageText": "",
+          "startTimestamp": "",
+          "endTimestamp": "",
+          "buttons": {}
+        }
+      },
+      "overworld": {
+        "data": {
+          "enabled": false,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "{player.name} explore l'Overworld",
+          "gameState": "Dans l'Overworld",
+          "largeImageKey": "overworld",
+          "largeImageText": "Overworld",
+          "smallImageKey": "mclogo",
+          "smallImageText": "{custom.mods}",
+          "startTimestamp": "",
+          "endTimestamp": "",
+          "buttons": {}
+        }
+      },
+      "the_nether": {
+        "data": {
+          "enabled": false,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "{player.name} traverse le Nether",
+          "gameState": "Dans le Nether",
+          "largeImageKey": "nether",
+          "largeImageText": "Nether",
+          "smallImageKey": "mclogo",
+          "smallImageText": "{custom.mods}",
+          "startTimestamp": "",
+          "endTimestamp": "",
+          "buttons": {}
+        }
+      },
+      "the_end": {
+        "data": {
+          "enabled": false,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "{player.name} marche dans l'End",
+          "gameState": "Dans l'End",
+          "largeImageKey": "end",
+          "largeImageText": "End",
+          "smallImageKey": "mclogo",
+          "smallImageText": "{custom.mods}",
+          "startTimestamp": "",
+          "endTimestamp": "",
+          "buttons": {}
+        }
+      }
+    }
+  },
+  "serverSettings": {
+    "fallbackServerIcon": "default",
+    "fallbackServerName": "Serveur Minecraft",
+    "fallbackServerMotd": "Un serveur Minecraft",
+    "serverData": {
+      "default": {
+        "textOverride": "{server.message}",
+        "data": {
+          "enabled": true,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "Joue sur {server.name}",
+          "gameState": "{custom.players}",
+          "largeImageKey": "{server.icon}",
+          "largeImageText": "Create Me a Home {general.version}",
+          "smallImageKey": "mclogo",
+          "smallImageText": "{custom.mods}",
+          "startTimestamp": "",
+          "endTimestamp": "",
+          "buttons": {}
+        }
+      }
+    },
+    "pingRateInterval": 5,
+    "pingRateUnit": "minutes"
+  },
+  "statusMessages": {
+    "mainMenuData": {
+      "textOverride": "Dans le menu principal",
+      "data": {
+        "enabled": true,
+        "useAsMain": true,
+        "isInstance": false,
+        "activityType": 0,
+        "partyPrivacy": 1,
+        "details": "{player.name} prépare son retour au foyer",
+        "gameState": "Dans le menu principal",
+        "largeImageKey": "grass",
+        "largeImageText": "Create Me a Home {general.version}",
+        "smallImageKey": "mclogo",
+        "smallImageText": "{custom.mods}",
+        "startTimestamp": "",
+        "endTimestamp": "",
+        "buttons": {}
+      }
+    },
+    "loadingData": {
+      "textOverride": "Chargement...",
+      "data": {
+        "enabled": true,
+        "useAsMain": true,
+        "isInstance": false,
+        "activityType": 0,
+        "partyPrivacy": 1,
+        "details": "Create Me a Home se charge",
+        "gameState": "Démarrage du jeu...",
+        "largeImageKey": "grass",
+        "largeImageText": "Create Me a Home {general.version}",
+        "smallImageKey": "mclogo",
+        "smallImageText": "{custom.mods}",
+        "startTimestamp": "",
+        "endTimestamp": "",
+        "buttons": {}
+      }
+    },
+    "lanData": {
+      "textOverride": "Joue sur un serveur LAN",
+      "data": {
+        "enabled": true,
+        "useAsMain": false,
+        "isInstance": false,
+        "activityType": 0,
+        "partyPrivacy": 1,
+        "details": "",
+        "gameState": "",
+        "largeImageKey": "",
+        "largeImageText": "",
+        "smallImageKey": "",
+        "smallImageText": "",
+        "startTimestamp": "",
+        "endTimestamp": "",
+        "buttons": {}
+      }
+    },
+    "singleplayerData": {
+      "textOverride": "Joue en solo",
+      "data": {
+        "enabled": true,
+        "useAsMain": true,
+        "isInstance": false,
+        "activityType": 0,
+        "partyPrivacy": 1,
+        "details": "{player.name} construit son monde",
+        "gameState": "Aventure en solo",
+        "largeImageKey": "grass",
+        "largeImageText": "Create Me a Home {general.version}",
+        "smallImageKey": "mclogo",
+        "smallImageText": "{custom.mods}",
+        "startTimestamp": "",
+        "endTimestamp": "",
+        "buttons": {}
+      }
+    },
+    "realmData": {
+      "textOverride": "Joue sur {server.motd.raw}"
+    }
+  },
+  "advancedSettings": {
+    "enablePerGui": true,
+    "enablePerItem": false,
+    "enablePerEntity": false,
+    "formatWords": true,
+    "debugMode": false,
+    "verboseMode": false,
+    "refreshRate": 2,
+    "allowPlaceholderPreviews": false,
+    "guiSettings": {
+      "fallbackGuiIcon": "unknown",
+      "guiData": {
+        "default": {
+          "textOverride": "Dans l'écran {screen.name}",
+          "data": {
+            "enabled": true,
+            "useAsMain": false,
+            "isInstance": false,
+            "activityType": 0,
+            "partyPrivacy": 1,
+            "details": "",
+            "gameState": "",
+            "largeImageKey": "",
+            "largeImageText": "",
+            "smallImageKey": "",
+            "smallImageText": "",
+            "startTimestamp": "",
+            "endTimestamp": "",
+            "buttons": {}
+          }
+        },
+        "class_500": {
+          "data": {
+            "enabled": true,
+            "useAsMain": true,
+            "isInstance": false,
+            "activityType": 0,
+            "partyPrivacy": 1,
+            "details": "{player.name} parcourt la liste des serveurs",
+            "gameState": "Recherche un serveur",
+            "largeImageKey": "grass",
+            "largeImageText": "Create Me a Home {general.version}",
+            "smallImageKey": "mclogo",
+            "smallImageText": "{custom.mods}",
+            "startTimestamp": "",
+            "endTimestamp": "",
+            "buttons": {}
+          }
+        },
+        "class_434": {
+          "data": {
+            "enabled": true,
+            "useAsMain": true,
+            "isInstance": false,
+            "activityType": 0,
+            "partyPrivacy": 1,
+            "details": "{player.name} rejoint une partie",
+            "gameState": "Connexion en cours...",
+            "largeImageKey": "grass",
+            "largeImageText": "Create Me a Home {general.version}",
+            "smallImageKey": "mclogo",
+            "smallImageText": "{custom.mods}",
+            "startTimestamp": "",
+            "endTimestamp": "",
+            "buttons": {}
+          }
+        },
+        "class_3928": {
+          "data": {
+            "enabled": true,
+            "useAsMain": true,
+            "isInstance": false,
+            "activityType": 0,
+            "partyPrivacy": 1,
+            "details": "{player.name} rejoint une partie",
+            "gameState": "Connexion en cours...",
+            "largeImageKey": "grass",
+            "largeImageText": "Create Me a Home {general.version}",
+            "smallImageKey": "mclogo",
+            "smallImageText": "{custom.mods}",
+            "startTimestamp": "",
+            "endTimestamp": "",
+            "buttons": {}
+          }
+        },
+        "class_4905": {
+          "data": {
+            "enabled": true,
+            "useAsMain": true,
+            "isInstance": false,
+            "activityType": 0,
+            "partyPrivacy": 1,
+            "details": "{player.name} cherche un Realm",
+            "gameState": "Parcourt les Realms",
+            "largeImageKey": "grass",
+            "largeImageText": "Create Me a Home {general.version}",
+            "smallImageKey": "mclogo",
+            "smallImageText": "{custom.mods}",
+            "startTimestamp": "",
+            "endTimestamp": "",
+            "buttons": {}
+          }
+        }
+      }
+    },
+    "itemMessages": {
+      "default": "Tient {item.message.holding}"
+    },
+    "entitySettings": {
+      "fallbackEntityIcon": "unknown",
+      "targetData": {
+        "default": {
+          "textOverride": "Regarde {entity.target.name}",
+          "data": {
+            "enabled": true,
+            "useAsMain": false,
+            "isInstance": false,
+            "activityType": 0,
+            "partyPrivacy": 1,
+            "details": "",
+            "gameState": "",
+            "largeImageKey": "",
+            "largeImageText": "",
+            "smallImageKey": "",
+            "smallImageText": "",
+            "startTimestamp": "",
+            "endTimestamp": "",
+            "buttons": {}
+          }
+        }
+      },
+      "ridingData": {
+        "default": {
+          "textOverride": "Monte {entity.riding.name}",
+          "data": {
+            "enabled": true,
+            "useAsMain": false,
+            "isInstance": false,
+            "activityType": 0,
+            "partyPrivacy": 1,
+            "details": "",
+            "gameState": "",
+            "largeImageKey": "",
+            "largeImageText": "",
+            "smallImageKey": "",
+            "smallImageText": "",
+            "startTimestamp": "",
+            "endTimestamp": "",
+            "buttons": {}
+          }
+        }
+      }
+    },
+    "allowEndpointIcons": true,
+    "serverIconEndpoint": "https://api.mcsrvstat.us/icon/%1$s",
+    "playerSkinEndpoint": "https://crafatar.com/avatars/%1$s",
+    "allowDuplicatePackets": false,
+    "maxConnectionAttempts": 10,
+    "enableClassGraph": false
+  },
+  "accessibilitySettings": {
+    "languageId": "fr_fr",
+    "stripTranslationColors": false,
+    "stripTranslationFormatting": false,
+    "stripExtraGuiElements": false,
+    "configKeyCode": -1
+  },
+  "displaySettings": {
+    "presenceData": {
+      "enabled": true,
+      "useAsMain": true,
+      "isInstance": false,
+      "activityType": 0,
+      "partyPrivacy": 1,
+      "details": "Joue à Create Me a Home",
+      "gameState": "",
+      "largeImageKey": "grass",
+      "largeImageText": "Create Me a Home {general.version}",
+      "smallImageKey": "mclogo",
+      "smallImageText": "{custom.mods}",
+      "startTimestamp": "{data.general.time}",
+      "endTimestamp": "",
+      "buttons": {
+        "modrinth": {
+          "label": "Create Me a Home sur Modrinth",
+          "url": "https://modrinth.com/modpack/create-me-a-home"
+        }
+      }
+    },
+    "dynamicIcons": {},
+    "dynamicVariables": {
+      "mods": "{general.mods} mod(s) installés",
+      "player_info_coordinate": "Aux coordonnées {player.position.x}, {player.position.z}",
+      "players": "{server.players.current} / {server.players.max} joueur(s)",
+      "player_info_in": "({custom.player_info_health})",
+      "player_info_items": "Objets : {item.main_hand.message}",
+      "player_info_out": "Avec {player.name}",
+      "player_info_health": "Vie : {player.health.current}/{player.health.max}",
+      "world_info": "Dans {world.name}",
+      "pack": "{pack.name}"
+    }
+  }
+}

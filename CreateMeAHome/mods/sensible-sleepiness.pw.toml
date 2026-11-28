@@ -1,0 +1,13 @@
+name = "Sensible Sleepiness"
+filename = "sensible-sleepiness-0.0.3-1.20+.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/R0CH8YWl/versions/9coMF2sE/sensible-sleepiness-0.0.3-1.20%2B.jar"
+hash-format = "sha512"
+hash = "d836c46c16ee590be45b17b0f00a0290f470f7569913251d13fe50860911d6636bb3ab00f4b7728c0430779d1695834b6df8aa5076e916b8ea3bc3f345343c9f"
+
+[update]
+[update.modrinth]
+mod-id = "R0CH8YWl"
+version = "9coMF2sE"

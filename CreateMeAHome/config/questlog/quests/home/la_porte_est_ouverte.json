@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.home.la_porte_est_ouverte.title",
+  "description": "cmh.quest.home.la_porte_est_ouverte.description",
+  "description_completed": "cmh.quest.home.la_porte_est_ouverte.description_completed",
+  "icon": {
+    "item": "minecraft:oak_door"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/maison_habitee"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:home/host_player",
+      "name": "cmh.quest.home.la_porte_est_ouverte.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,54 @@
+{
+  "requires": [
+    "naturalist"
+  ],
+  "content": {
+    "naturaliste_obj_kelp": {
+      "type": "item",
+      "content": "minecraft:kelp",
+      "amount": {
+        "min": 16,
+        "max": 48
+      },
+      "unitWorth": 35
+    },
+    "naturaliste_obj_seagrass": {
+      "type": "item",
+      "content": "minecraft:seagrass",
+      "amount": {
+        "min": 6,
+        "max": 18
+      },
+      "unitWorth": 75
+    },
+    "naturaliste_obj_honeycomb": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "minecraft:honeycomb",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 220
+    },
+    "naturaliste_obj_flower_pot": {
+      "type": "item",
+      "content": "minecraft:flower_pot",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 160
+    },
+    "naturaliste_obj_spyglass": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "minecraft:spyglass",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 900
+    }
+  }
+}

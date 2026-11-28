@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:acacia_table",
+                   "clutter:stripped_acacia_table"
+               ]
+}

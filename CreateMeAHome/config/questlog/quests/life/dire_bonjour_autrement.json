@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.dire_bonjour_autrement.title",
+  "description": "cmh.quest.life.dire_bonjour_autrement.description",
+  "description_completed": "cmh.quest.life.dire_bonjour_autrement.description_completed",
+  "icon": {
+    "item": "minecraft:player_head"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/faire_vivre_le_quotidien"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/first_emote",
+      "name": "cmh.quest.life.dire_bonjour_autrement.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

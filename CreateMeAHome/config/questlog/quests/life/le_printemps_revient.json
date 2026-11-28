@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.le_printemps_revient.title",
+  "description": "cmh.quest.life.le_printemps_revient.description",
+  "description_completed": "cmh.quest.life.le_printemps_revient.description_completed",
+  "icon": {
+    "item": "minecraft:flowering_azalea"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/quelle_saison_sommes_nous"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/spring",
+      "name": "cmh.quest.life.le_printemps_revient.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

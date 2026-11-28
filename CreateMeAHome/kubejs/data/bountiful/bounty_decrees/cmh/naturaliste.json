@@ -1,0 +1,8 @@
+{
+  "objectives": [
+    "naturaliste_objs"
+  ],
+  "rewards": [
+    "naturaliste_rews"
+  ]
+}

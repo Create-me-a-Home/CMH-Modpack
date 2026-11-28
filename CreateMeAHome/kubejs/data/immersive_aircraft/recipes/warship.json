@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "NCM",
+    "HDH"
+  ],
+  "key": {
+    "S": {
+      "item": "create_ironworks:steel_ingot"
+    },
+    "A": {
+      "item": "aether:ambrosium_shard"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "C": {
+      "item": "immersive_aircraft:cargo_airship"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "D": {
+      "item": "deeperdarker:reinforced_echo_shard"
+    }
+  },
+  "result": {
+    "item": "immersive_aircraft:warship"
+  }
+}

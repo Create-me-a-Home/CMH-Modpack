@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.home.un_feu_qui_dure.title",
+  "description": "cmh.quest.home.un_feu_qui_dure.description",
+  "description_completed": "cmh.quest.home.un_feu_qui_dure.description_completed",
+  "icon": {
+    "item": "minecraft:furnace"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/sous_la_pierre"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "minecraft:furnace",
+      "required_amount": 1,
+      "name": "cmh.quest.home.un_feu_qui_dure.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

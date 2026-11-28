@@ -1,0 +1,17 @@
+{
+  "_comment": "Client-side settings for Simple Voice Distance (voice_hud)",
+  "_comment_hudOffsetX": "Horizontal offset of the voice HUD icon (pixels)",
+  "hudOffsetX": -50,
+  "_comment_hudOffsetY": "Vertical offset of the voice HUD icon (pixels)",
+  "hudOffsetY": -3,
+  "_comment_modeTagOffsetX": "Horizontal offset of the voice mode tag (pixels)",
+  "modeTagOffsetX": 0,
+  "_comment_modeTagOffsetY": "Vertical offset of the voice mode tag (pixels)",
+  "modeTagOffsetY": -20,
+  "_comment_showVoiceModeTag": "Show voice mode tag (e.g. [WHISPER], [NORMAL], [CALL], [SHOUT]) next to player names",
+  "showVoiceModeTag": false,
+  "_comment_showWelcomeMessage": "Show welcome message on client login",
+  "showWelcomeMessage": false,
+  "_comment_showChatPrefix": "Show current voice range in chat message suffix",
+  "showChatPrefix": false
+}

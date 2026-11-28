@@ -1,0 +1,16 @@
+name = "SeasonHud-Fabric"
+filename = "seasonhud-fabric-1.20.1-2.0.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iDiIfZLX/versions/TyzlwPNx/seasonhud-fabric-1.20.1-2.0.12.jar"
+hash-format = "sha512"
+hash = "e9031f48c7e774adc67ff4c27181201bf5395d3c1e8ab8c4c3ce325c26f11c01cde4b221e23c41d24c67da4367c60700ee40c92998b8b8432b58c8d305ce5d14"
+
+[update]
+[update.curseforge]
+file-id = 9594562
+project-id = 848022
+[update.modrinth]
+mod-id = "iDiIfZLX"
+version = "TyzlwPNx"

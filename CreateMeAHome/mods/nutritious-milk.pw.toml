@@ -1,0 +1,16 @@
+name = "Nutritious Milk"
+filename = "nutritiousmilk-1.20.1-3.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/V4iy0Bhx/versions/V58jvUe9/nutritiousmilk-1.20.1-3.6.jar"
+hash-format = "sha512"
+hash = "58db10646de0e0cef4953459b280e9cd529a6ca297cdbab7435484856c0742d28124911e0e77af9c7c8b30c9d623331a7087206dfc418f81d76105b59384dbcc"
+
+[update]
+[update.curseforge]
+file-id = 9033471
+project-id = 345184
+[update.modrinth]
+mod-id = "V4iy0Bhx"
+version = "V58jvUe9"

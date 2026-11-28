@@ -1,0 +1,11 @@
+{
+  "title": {
+    "translate": "cmh_tips.title",
+    "color": "gold",
+    "bold": true
+  },
+  "tip": {
+    "translate": "cmh_tips.tip.053"
+  },
+  "cycleTime": 12000
+}

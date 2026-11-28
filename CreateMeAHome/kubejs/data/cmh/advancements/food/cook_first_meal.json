@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:food/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:bowl"
+    },
+    "title": {
+      "translate": "cmh.advancement.food.cook_first_meal.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.food.cook_first_meal.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

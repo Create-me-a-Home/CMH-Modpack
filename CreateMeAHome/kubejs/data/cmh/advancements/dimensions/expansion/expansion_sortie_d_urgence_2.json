@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:dimensions/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:ender_pearl"
+    },
+    "title": {
+      "translate": "cmh.advancement.dimensions.expansion.expansion_sortie_d_urgence_2.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.dimensions.expansion.expansion_sortie_d_urgence_2.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:ender_pearl"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_item"
+    ]
+  ]
+}

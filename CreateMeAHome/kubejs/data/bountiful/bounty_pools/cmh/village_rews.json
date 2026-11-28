@@ -1,0 +1,36 @@
+{
+  "requires": [
+    "numismatic-overhaul"
+  ],
+  "content": {
+    "village_rew_bronze": {
+      "type": "item",
+      "content": "numismatic-overhaul:bronze_coin",
+      "amount": {
+        "min": 10,
+        "max": 28
+      },
+      "unitWorth": 100,
+      "weightMult": 0.75
+    },
+    "village_rew_service_coin": {
+      "type": "item",
+      "content": "numismatic-overhaul:bronze_coin",
+      "amount": {
+        "min": 8,
+        "max": 18
+      },
+      "unitWorth": 120
+    },
+    "village_rew_experience": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "minecraft:experience_bottle",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 360
+    }
+  }
+}

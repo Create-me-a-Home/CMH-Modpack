@@ -1,0 +1,304 @@
+{
+ "name": "Thinking",
+ "author": "Create Me a Home",
+ "description": "Hand on the chin, thinking it over",
+ "uuid": "ce80f636-933f-5df9-b21f-91cfb6eca752",
+ "emote": {
+  "beginTick": 10,
+  "endTick": 70,
+  "stopTick": 80,
+  "degrees": true,
+  "moves": [
+   {
+    "tick": 0,
+    "easing": "EASEINOUTQUAD",
+    "head": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 0,
+    "easing": "EASEINOUTQUAD",
+    "torso": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 0,
+    "easing": "EASEINOUTQUAD",
+    "rightArm": {
+     "x": -5,
+     "y": 2,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 0,
+    "easing": "EASEINOUTQUAD",
+    "leftArm": {
+     "x": 5,
+     "y": 2,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 0,
+    "easing": "EASEINOUTQUAD",
+    "rightLeg": {
+     "x": -1.9,
+     "y": 12,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 0,
+    "easing": "EASEINOUTQUAD",
+    "leftLeg": {
+     "x": 1.9,
+     "y": 12,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 10,
+    "easing": "EASEINOUTQUAD",
+    "head": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": 10,
+     "yaw": 0,
+     "roll": 8
+    }
+   },
+   {
+    "tick": 10,
+    "easing": "EASEINOUTQUAD",
+    "torso": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 10,
+    "easing": "EASEINOUTQUAD",
+    "rightArm": {
+     "x": -5,
+     "y": 2,
+     "z": 0,
+     "pitch": -95,
+     "yaw": -50,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 10,
+    "easing": "EASEINOUTQUAD",
+    "leftArm": {
+     "x": 5,
+     "y": 2,
+     "z": 0,
+     "pitch": -45,
+     "yaw": 45,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 10,
+    "easing": "EASEINOUTQUAD",
+    "rightLeg": {
+     "x": -1.9,
+     "y": 12,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 10,
+    "easing": "EASEINOUTQUAD",
+    "leftLeg": {
+     "x": 1.9,
+     "y": 12,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 40,
+    "easing": "EASEINOUTQUAD",
+    "head": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": 5,
+     "yaw": 12,
+     "roll": 5
+    }
+   },
+   {
+    "tick": 40,
+    "easing": "EASEINOUTQUAD",
+    "torso": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 40,
+    "easing": "EASEINOUTQUAD",
+    "rightArm": {
+     "x": -5,
+     "y": 2,
+     "z": 0,
+     "pitch": -92,
+     "yaw": -50,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 40,
+    "easing": "EASEINOUTQUAD",
+    "leftArm": {
+     "x": 5,
+     "y": 2,
+     "z": 0,
+     "pitch": -45,
+     "yaw": 45,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 40,
+    "easing": "EASEINOUTQUAD",
+    "rightLeg": {
+     "x": -1.9,
+     "y": 12,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 40,
+    "easing": "EASEINOUTQUAD",
+    "leftLeg": {
+     "x": 1.9,
+     "y": 12,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 70,
+    "easing": "EASEINOUTQUAD",
+    "head": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": 10,
+     "yaw": 0,
+     "roll": 8
+    }
+   },
+   {
+    "tick": 70,
+    "easing": "EASEINOUTQUAD",
+    "torso": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 70,
+    "easing": "EASEINOUTQUAD",
+    "rightArm": {
+     "x": -5,
+     "y": 2,
+     "z": 0,
+     "pitch": -95,
+     "yaw": -50,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 70,
+    "easing": "EASEINOUTQUAD",
+    "leftArm": {
+     "x": 5,
+     "y": 2,
+     "z": 0,
+     "pitch": -45,
+     "yaw": 45,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 70,
+    "easing": "EASEINOUTQUAD",
+    "rightLeg": {
+     "x": -1.9,
+     "y": 12,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 70,
+    "easing": "EASEINOUTQUAD",
+    "leftLeg": {
+     "x": 1.9,
+     "y": 12,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   }
+  ],
+  "isLoop": "true",
+  "returnTick": 10
+ }
+}

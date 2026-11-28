@@ -1,0 +1,10 @@
+{
+  "name": "cmh.chapter.community",
+  "translatable": true,
+  "icon": {
+    "item": "minecraft:bell"
+  },
+  "order": 90,
+  "default_chapter": false,
+  "hidden": false
+}

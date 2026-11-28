@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.un_metal_inattendu.title",
+  "description": "cmh.quest.create.un_metal_inattendu.description",
+  "description_completed": "cmh.quest.create.un_metal_inattendu.description_completed",
+  "icon": {
+    "item": "create:zinc_ore"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/sous_la_pierre"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_mine",
+      "block": "create:zinc_ore",
+      "required_amount": 1,
+      "name": "cmh.quest.create.un_metal_inattendu.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

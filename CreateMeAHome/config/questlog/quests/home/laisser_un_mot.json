@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.home.laisser_un_mot.title",
+  "description": "cmh.quest.home.laisser_un_mot.description",
+  "description_completed": "cmh.quest.home.laisser_un_mot.description_completed",
+  "icon": {
+    "item": "minecraft:oak_sign"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/habiter_le_foyer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_use",
+      "item": "#minecraft:signs",
+      "required_amount": 1,
+      "name": "cmh.quest.home.laisser_un_mot.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

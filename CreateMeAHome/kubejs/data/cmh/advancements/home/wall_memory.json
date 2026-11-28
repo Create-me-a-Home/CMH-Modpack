@@ -1,0 +1,42 @@
+{
+  "parent": "cmh:home/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:item_frame"
+    },
+    "title": {
+      "translate": "cmh.advancement.home.wall_memory.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.home.wall_memory.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "explicit_criterion": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": [
+                "minecraft:painting",
+                "minecraft:item_frame",
+                "minecraft:glow_item_frame"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "explicit_criterion"
+    ]
+  ]
+}

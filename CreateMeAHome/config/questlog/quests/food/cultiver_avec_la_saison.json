@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.food.cultiver_avec_la_saison.title",
+  "description": "cmh.quest.food.cultiver_avec_la_saison.description",
+  "description_completed": "cmh.quest.food.cultiver_avec_la_saison.description_completed",
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/un_vrai_champ"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:food/seasonal_crop",
+      "name": "cmh.quest.food.cultiver_avec_la_saison.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

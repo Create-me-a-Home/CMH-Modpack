@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.food.premiere_recolte.title",
+  "description": "cmh.quest.food.premiere_recolte.description",
+  "description_completed": "cmh.quest.food.premiere_recolte.description_completed",
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/planter_soi_meme"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:wheat",
+      "required_amount": 3,
+      "name": "cmh.quest.food.premiere_recolte.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,39 @@
+{
+  "title": "cmh.quest.exploration.un_endroit_ou_accoster.title",
+  "description": "cmh.quest.exploration.un_endroit_ou_accoster.description",
+  "description_completed": "cmh.quest.exploration.un_endroit_ou_accoster.description_completed",
+  "icon": {
+    "item": "minecraft:barrel"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/suivre_la_riviere"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "block": "minecraft:barrel",
+      "required_amount": 1,
+      "name": "cmh.quest.exploration.un_endroit_ou_accoster.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "minecraft:lantern",
+      "required_amount": 1,
+      "name": "cmh.quest.exploration.un_endroit_ou_accoster.objective.1",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

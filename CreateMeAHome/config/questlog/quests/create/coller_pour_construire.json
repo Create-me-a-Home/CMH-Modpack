@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.coller_pour_construire.title",
+  "description": "cmh.quest.create.coller_pour_construire.description",
+  "description_completed": "cmh.quest.create.coller_pour_construire.description_completed",
+  "icon": {
+    "item": "create:sticker"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/la_machine_devient_un_objet"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:sticker",
+      "required_amount": 1,
+      "name": "cmh.quest.create.coller_pour_construire.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

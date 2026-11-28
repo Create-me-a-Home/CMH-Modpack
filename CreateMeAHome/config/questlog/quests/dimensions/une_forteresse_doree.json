@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.dimensions.une_forteresse_doree.title",
+  "description": "cmh.quest.dimensions.une_forteresse_doree.description",
+  "description_completed": "cmh.quest.dimensions.une_forteresse_doree.description_completed",
+  "icon": {
+    "item": "minecraft:gilded_blackstone"
+  },
+  "chapter": "questlog:dimensions",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/de_l_autre_cote"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:visit_structure",
+      "structure": "minecraft:bastion_remnant",
+      "required_amount": 1,
+      "name": "cmh.quest.dimensions.une_forteresse_doree.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:manual/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:map"
+    },
+    "title": {
+      "translate": "cmh.advancement.manual.community.des_lieux_pas_seulement_des_bases.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.manual.community.des_lieux_pas_seulement_des_bases.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

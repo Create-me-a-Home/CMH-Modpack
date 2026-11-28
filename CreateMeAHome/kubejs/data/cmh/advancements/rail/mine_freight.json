@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:rail/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:raw_iron"
+    },
+    "title": {
+      "translate": "cmh.advancement.rail.mine_freight.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.rail.mine_freight.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

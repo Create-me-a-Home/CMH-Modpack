@@ -1,0 +1,16 @@
+name = "Random Village Names"
+filename = "randomvillagenames-1.20.1-5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/N0ytbukx/versions/fB19osWT/randomvillagenames-1.20.1-5.0.jar"
+hash-format = "sha512"
+hash = "ec3d3ae86ccb845721dec6acaaa2c23f71db349c9ef29b4d2cc402efbf790ae4ef2599988a271e266cf63e5f380c50e0448f7dac46512e0c8391e718b4bcfeb6"
+
+[update]
+[update.curseforge]
+file-id = 9276312
+project-id = 452299
+[update.modrinth]
+mod-id = "N0ytbukx"
+version = "fB19osWT"

@@ -1,0 +1,17 @@
+name = "Puddles & Floods"
+filename = "puddleflood-1.1.6+1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xeRVd78z/versions/TfEd3UcF/puddleflood-1.1.6%2B1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "5cbdc9eebf8df19f2b97b54e434ad22a28ecad8bd724992610f5dbc3f65d7bdf35bbdb56906271a2d2350a0a9640de9d9f1f7fa1d04af0d1f6008a10af9b5f33"
+
+[update]
+[update.modrinth]
+mod-id = "xeRVd78z"
+version = "TfEd3UcF"
+
+[update.curseforge]
+project-id = 1450615
+file-id = 9013534

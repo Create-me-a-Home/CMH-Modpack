@@ -1,0 +1,13 @@
+name = "Server Portals"
+filename = "server-portals-1.1.42+1.20.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/CzksbjpU/versions/EOML5VIx/server-portals-1.1.42%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "8a354829beeb51fab4ea5594d995afee2f1bef6f52feeb6c25302c615eca6df53221dc5532456c91fe9a4e40db5b6e6e30012db48947eb086f802a686397dc1b"
+
+[update]
+[update.modrinth]
+mod-id = "CzksbjpU"
+version = "EOML5VIx"

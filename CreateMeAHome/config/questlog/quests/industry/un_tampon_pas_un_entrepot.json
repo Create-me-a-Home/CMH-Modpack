@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.industry.un_tampon_pas_un_entrepot.title",
+  "description": "cmh.quest.industry.un_tampon_pas_un_entrepot.description",
+  "description_completed": "cmh.quest.industry.un_tampon_pas_un_entrepot.description_completed",
+  "icon": {
+    "item": "minecraft:chest"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/le_trop_plein_n_est_pas_un_systeme"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/buffer_sizing",
+      "name": "cmh.quest.industry.un_tampon_pas_un_entrepot.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

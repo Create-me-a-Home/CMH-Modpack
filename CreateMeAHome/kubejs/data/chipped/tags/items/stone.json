@@ -1,0 +1,11 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:stone_brick_chimney",
+                   "hearth_and_home:stone_brick_chimney",
+                   "hearth_and_home:stone_column",
+                   "supplementaries:stone_lamp",
+                   "supplementaries:stone_tile",
+                   "twigs:stone_column"
+               ]
+}

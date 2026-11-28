@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:life/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:painting"
+    },
+    "title": {
+      "translate": "cmh.advancement.life.expansion.expansion_memoire_murale_1.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.life.expansion.expansion_memoire_murale_1.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:painting"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_item"
+    ]
+  ]
+}

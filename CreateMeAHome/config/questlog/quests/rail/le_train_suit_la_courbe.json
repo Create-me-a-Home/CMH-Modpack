@@ -1,0 +1,38 @@
+{
+  "title": "cmh.quest.rail.le_train_suit_la_courbe.title",
+  "description": "cmh.quest.rail.le_train_suit_la_courbe.description",
+  "description_completed": "cmh.quest.rail.le_train_suit_la_courbe.description_completed",
+  "icon": {
+    "item": "create:track"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/tracer_une_ligne"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:rail/track_curve",
+      "name": "cmh.quest.rail.le_train_suit_la_courbe.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:track",
+      "count": 1,
+      "name": "cmh.quest.rail.le_train_suit_la_courbe.objective.1",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

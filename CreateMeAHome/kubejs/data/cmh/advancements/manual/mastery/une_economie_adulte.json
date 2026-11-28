@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:manual/root",
+  "display": {
+    "icon": {
+      "item": "numismatic-overhaul:silver_coin"
+    },
+    "title": {
+      "translate": "cmh.advancement.manual.mastery.une_economie_adulte.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.manual.mastery.une_economie_adulte.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

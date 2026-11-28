@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.kiss_a_friend.title",
+  "description": "cmh.quest.life.kiss_a_friend.description",
+  "description_completed": "cmh.quest.life.kiss_a_friend.description_completed",
+  "icon": {
+    "item": "minecraft:poppy"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/dire_bonjour_autrement"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/kiss_friend",
+      "name": "cmh.quest.life.kiss_a_friend.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

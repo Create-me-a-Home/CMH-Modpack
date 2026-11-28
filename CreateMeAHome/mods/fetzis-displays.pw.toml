@@ -1,0 +1,17 @@
+name = "Fetzi's Displays"
+filename = "fetzisdisplays-fabric-1.1.1-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NeiloyHm/versions/KHNSk96X/fetzisdisplays-fabric-1.1.1-1.20.1.jar"
+hash-format = "sha512"
+hash = "2fcfb5ee824ac3714ab295f72f2683915d40f033a2a1343a199598e02807b586c381cd15daa677fdb96d6f12a98281b9e3e4281aa4fd572920db5cb9b75b6b8d"
+
+[update]
+[update.modrinth]
+mod-id = "NeiloyHm"
+version = "KHNSk96X"
+
+[update.curseforge]
+project-id = 1257994
+file-id = 8654358

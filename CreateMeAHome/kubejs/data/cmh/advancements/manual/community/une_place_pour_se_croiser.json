@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:manual/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:bell"
+    },
+    "title": {
+      "translate": "cmh.advancement.manual.community.une_place_pour_se_croiser.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.manual.community.une_place_pour_se_croiser.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

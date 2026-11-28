@@ -1,0 +1,17 @@
+name = "Immersive Panoramas"
+filename = "immersivepanoramas-fabric-1.1-1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/U4f1Udr7/versions/RjvgWJHM/immersivepanoramas-fabric-1.1-1.20.1.jar"
+hash-format = "sha512"
+hash = "6bd7359d53b9d1ab3d8acb6b9d6c7b93e3cf80761030472115d8e90281d4dfa94af5160bb6a39f01f8d3b57c1691bcbde95fca365a76219c6ed5451c2900d4f2"
+
+[update]
+[update.modrinth]
+mod-id = "U4f1Udr7"
+version = "RjvgWJHM"
+
+[update.curseforge]
+file-id = 9708291
+project-id = 1811308

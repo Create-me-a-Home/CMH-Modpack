@@ -1,0 +1,16 @@
+name = "Inventory Totem"
+filename = "inventorytotem-1.20.1-3.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yQj7xqEM/versions/rp4op1bH/inventorytotem-1.20.1-3.6.jar"
+hash-format = "sha512"
+hash = "3a06f4ace01d790235ecfb80183f1628197677bab2b6c0cedd36a4f6a7e837cb0998114e347565c872bf4e821911586af5d50c9ec96e6b9516808c2865e0dde5"
+
+[update]
+[update.curseforge]
+file-id = 9279616
+project-id = 349071
+[update.modrinth]
+mod-id = "yQj7xqEM"
+version = "rp4op1bH"

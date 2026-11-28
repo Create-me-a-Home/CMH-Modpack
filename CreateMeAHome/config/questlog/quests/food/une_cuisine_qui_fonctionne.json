@@ -1,0 +1,39 @@
+{
+  "title": "cmh.quest.food.une_cuisine_qui_fonctionne.title",
+  "description": "cmh.quest.food.une_cuisine_qui_fonctionne.description",
+  "description_completed": "cmh.quest.food.une_cuisine_qui_fonctionne.description_completed",
+  "icon": {
+    "item": "farmersdelight:cooking_pot"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/decouper_proprement"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/manger_correctement"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/le_garde_manger"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:food/complete_kitchen",
+      "name": "cmh.quest.food.une_cuisine_qui_fonctionne.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

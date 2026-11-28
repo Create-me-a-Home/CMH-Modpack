@@ -1,0 +1,17 @@
+name = "Numismatic Bounties (Numismatic Overhaul)"
+filename = "Numismatic-Bounties-universal.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lpAhb7VK/versions/4khTvLGP/Numismatic-Bounties-universal.jar"
+hash-format = "sha512"
+hash = "61097e449f0939f77aed3dab2372a61311217b95a2206bcefad56936405a3ed22210c1f4f6bc79709de3dadf731bdd6b17c24ca3431123413bb7ff7ca41bf4ee"
+
+[update]
+[update.modrinth]
+mod-id = "lpAhb7VK"
+version = "4khTvLGP"
+
+[update.curseforge]
+project-id = 1253059
+file-id = 6586611

@@ -1,0 +1,60 @@
+{
+  "title": "cmh.quest.rail.reseau_regional.title",
+  "description": "cmh.quest.rail.reseau_regional.description",
+  "description_completed": "cmh.quest.rail.reseau_regional.description_completed",
+  "icon": {
+    "item": "minecraft:filled_map"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/trois_arrets_un_reseau"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/des_gens_et_des_caisses"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/le_depot"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:rail/regional_network",
+      "name": "cmh.quest.rail.reseau_regional.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:track_station",
+      "count": 1,
+      "name": "cmh.quest.rail.reseau_regional.objective.1",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:track_signal",
+      "count": 1,
+      "name": "cmh.quest.rail.reseau_regional.objective.2",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:display_board",
+      "count": 1,
+      "name": "cmh.quest.rail.reseau_regional.objective.3",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

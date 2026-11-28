@@ -1,0 +1,17 @@
+name = "Planned"
+filename = "plan_15_fabric_1.20-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zau765PF/versions/hhUOEmNd/plan_15_fabric_1.20-1.20.1.jar"
+hash-format = "sha512"
+hash = "e0085fac454ef27add948fe4cb532351646c604812bc700bb3fbeaedb0e65c0c9b16038f01308e91f65ad6791e3debceecf6a605aa9b90b60edbe96bfb9ec5d8"
+
+[update]
+[update.modrinth]
+mod-id = "zau765PF"
+version = "hhUOEmNd"
+
+[update.curseforge]
+project-id = 1570598
+file-id = 9218768

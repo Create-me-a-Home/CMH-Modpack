@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.food.un_compagnon_fidele.title",
+  "description": "cmh.quest.food.un_compagnon_fidele.description",
+  "description_completed": "cmh.quest.food.un_compagnon_fidele.description_completed",
+  "icon": {
+    "item": "minecraft:bone"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/la_vie_se_multiplie"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:entity_tame",
+      "entity": "minecraft:wolf",
+      "required_amount": 1,
+      "name": "cmh.quest.food.un_compagnon_fidele.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

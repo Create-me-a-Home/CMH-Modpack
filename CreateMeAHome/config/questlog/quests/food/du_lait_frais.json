@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.food.du_lait_frais.title",
+  "description": "cmh.quest.food.du_lait_frais.description",
+  "description_completed": "cmh.quest.food.du_lait_frais.description_completed",
+  "icon": {
+    "item": "minecraft:milk_bucket"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/la_vie_se_multiplie"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:milk_bucket",
+      "required_amount": 1,
+      "name": "cmh.quest.food.du_lait_frais.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

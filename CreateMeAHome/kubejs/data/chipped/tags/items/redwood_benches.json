@@ -1,0 +1,8 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:redwood_bench",
+                   "clutter:redwood_short_bench",
+                   "clutter:stripped_redwood_bench"
+               ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.l_electronique_a_l_ancienne.title",
+  "description": "cmh.quest.create.l_electronique_a_l_ancienne.description",
+  "description_completed": "cmh.quest.create.l_electronique_a_l_ancienne.description_completed",
+  "icon": {
+    "item": "create:electron_tube"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/l_age_du_laiton"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:electron_tube",
+      "required_amount": 1,
+      "name": "cmh.quest.create.l_electronique_a_l_ancienne.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

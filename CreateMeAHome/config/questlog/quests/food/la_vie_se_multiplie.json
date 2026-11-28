@@ -1,0 +1,33 @@
+{
+  "title": "cmh.quest.food.la_vie_se_multiplie.title",
+  "description": "cmh.quest.food.la_vie_se_multiplie.description",
+  "description_completed": "cmh.quest.food.la_vie_se_multiplie.description_completed",
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/un_vrai_champ"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:animals_bred",
+      "required_amount": 1,
+      "retroactive": true,
+      "name": "cmh.quest.food.la_vie_se_multiplie.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

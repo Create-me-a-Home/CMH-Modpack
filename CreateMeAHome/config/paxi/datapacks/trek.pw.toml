@@ -1,0 +1,17 @@
+name = "Trek"
+filename = "Trek 1.19-1.20.6 B0.6.2.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/h2jngREY/versions/ZoqThLO3/Trek%201.19-1.20.6%20B0.6.2.zip"
+hash-format = "sha512"
+hash = "b07f9a845a9254d563fd8ff43ee568d6f50b6e74d14792ab9521d5b01938f0d6036a5f76556bf785fd2ba83133bd90d451cbfbebe50b0d38f0f0fc966f7006be"
+
+[update]
+[update.modrinth]
+mod-id = "h2jngREY"
+version = "ZoqThLO3"
+
+[update.curseforge]
+project-id = 1233784
+file-id = 8296262

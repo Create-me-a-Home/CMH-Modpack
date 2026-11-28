@@ -1,0 +1,16 @@
+name = "Chef's Delight - Farmer's Delight Villagers"
+filename = "chefs-delight-1.0.6-fa-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pvcsfne4/versions/xOOKkvQN/chefs-delight-1.0.6-fa-1.20.1.jar"
+hash-format = "sha512"
+hash = "21ad8ffbee0dfc05d80c2bcd5456e897ea4749506b0632b8d5ac77f04fab48aa191608a53fca05b081045bfaadf34f9ee82431ee7b8b6490bb5bef48ea7279f8"
+
+[update]
+[update.curseforge]
+file-id = 9521585
+project-id = 736986
+[update.modrinth]
+mod-id = "pvcsfne4"
+version = "xOOKkvQN"

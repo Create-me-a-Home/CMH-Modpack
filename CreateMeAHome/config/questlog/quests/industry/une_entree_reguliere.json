@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.industry.une_entree_reguliere.title",
+  "description": "cmh.quest.industry.une_entree_reguliere.description",
+  "description_completed": "cmh.quest.industry.une_entree_reguliere.description_completed",
+  "icon": {
+    "item": "create:andesite_funnel"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/la_chaine_avance"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/laisser_tomber_au_bon_endroit"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/automatic_input",
+      "name": "cmh.quest.industry.une_entree_reguliere.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

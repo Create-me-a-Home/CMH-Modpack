@@ -1,0 +1,23 @@
+{
+  "parent": "cmh:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:bell"
+    },
+    "title": {
+      "translate": "cmh.advancement.community.root.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.community.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

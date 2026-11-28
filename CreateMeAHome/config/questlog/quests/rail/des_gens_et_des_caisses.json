@@ -1,0 +1,49 @@
+{
+  "title": "cmh.quest.rail.des_gens_et_des_caisses.title",
+  "description": "cmh.quest.rail.des_gens_et_des_caisses.description",
+  "description_completed": "cmh.quest.rail.des_gens_et_des_caisses.description_completed",
+  "icon": {
+    "item": "minecraft:chest_minecart"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/la_chaine_traverse_le_monde"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/une_vraie_ligne_publique"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:rail/mixed_service",
+      "name": "cmh.quest.rail.des_gens_et_des_caisses.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:track_station",
+      "count": 1,
+      "name": "cmh.quest.rail.des_gens_et_des_caisses.objective.1",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:item_vault",
+      "count": 1,
+      "name": "cmh.quest.rail.des_gens_et_des_caisses.objective.2",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

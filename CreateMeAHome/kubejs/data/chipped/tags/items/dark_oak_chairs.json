@@ -1,0 +1,8 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:dark_oak_chair",
+                   "clutter:stripped_dark_oak_chair",
+                   "dustydecorations:dark_oak_chair"
+               ]
+}

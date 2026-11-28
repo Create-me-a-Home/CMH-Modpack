@@ -1,0 +1,39 @@
+{
+  "title": "cmh.quest.dimensions.habitue_au_ciel.title",
+  "description": "cmh.quest.dimensions.habitue_au_ciel.description",
+  "description_completed": "cmh.quest.dimensions.habitue_au_ciel.description_completed",
+  "icon": {
+    "item": "minecraft:glowstone"
+  },
+  "chapter": "questlog:dimensions",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/le_premier_gardien"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/ramener_quelque_chose_du_ciel"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/un_refuge_au_dessus_du_vide"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:dimensions/aether_mastery",
+      "name": "cmh.quest.dimensions.habitue_au_ciel.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

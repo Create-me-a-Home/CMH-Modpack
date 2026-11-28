@@ -1,0 +1,17 @@
+name = "Sit"
+filename = "sit-1.20.1-27.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VKXzIykF/versions/48GA44kI/sit-1.20.1-27.jar"
+hash-format = "sha512"
+hash = "672d85dcf27e2f4cf6ba24fe39d0cd770fea013fdb73426d959816b4b61741cadb384d0add383005337adb24cce8fe292397cef0c3a074958736c13cc70cfaa1"
+
+[update]
+[update.modrinth]
+mod-id = "VKXzIykF"
+version = "48GA44kI"
+
+[update.curseforge]
+project-id = 328163
+file-id = 5378501

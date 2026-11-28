@@ -1,0 +1,35 @@
+{
+  "parent": "cmh:exploration/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_boat"
+    },
+    "title": {
+      "translate": "cmh.advancement.exploration.expansion.expansion_depart_par_l_eau_2.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.exploration.expansion.expansion_depart_par_l_eau_2.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "ride_boat": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "minecraft:boat"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ride_boat"
+    ]
+  ]
+}

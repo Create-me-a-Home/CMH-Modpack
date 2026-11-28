@@ -1,0 +1,9 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:cyan_kitchen_curtains",
+                   "clutter:long_cyan_kitchen_curtains",
+                   "clutter:tall_cyan_curtains",
+                   "dustydecorations:cyan_wool_awning"
+               ]
+}

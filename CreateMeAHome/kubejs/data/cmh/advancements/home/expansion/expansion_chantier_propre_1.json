@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:home/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:scaffolding"
+    },
+    "title": {
+      "translate": "cmh.advancement.home.expansion.expansion_chantier_propre_1.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.home.expansion.expansion_chantier_propre_1.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:scaffolding"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_item"
+    ]
+  ]
+}

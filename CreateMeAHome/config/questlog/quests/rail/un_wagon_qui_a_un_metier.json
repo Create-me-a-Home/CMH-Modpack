@@ -1,0 +1,49 @@
+{
+  "title": "cmh.quest.rail.un_wagon_qui_a_un_metier.title",
+  "description": "cmh.quest.rail.un_wagon_qui_a_un_metier.description",
+  "description_completed": "cmh.quest.rail.un_wagon_qui_a_un_metier.description_completed",
+  "icon": {
+    "item": "minecraft:chest_minecart"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/le_stockage_vient_au_train"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/un_coffre_a_l_echelle_industrielle"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:rail/freight_car",
+      "name": "cmh.quest.rail.un_wagon_qui_a_un_metier.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:item_vault",
+      "count": 1,
+      "name": "cmh.quest.rail.un_wagon_qui_a_un_metier.objective.1",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:portable_storage_interface",
+      "count": 1,
+      "name": "cmh.quest.rail.un_wagon_qui_a_un_metier.objective.2",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

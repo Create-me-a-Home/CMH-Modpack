@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.habiller_la_mecanique.title",
+  "description": "cmh.quest.create.habiller_la_mecanique.description",
+  "description_completed": "cmh.quest.create.habiller_la_mecanique.description_completed",
+  "icon": {
+    "item": "create:andesite_casing"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/premier_alliage"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:andesite_casing",
+      "required_amount": 1,
+      "name": "cmh.quest.create.habiller_la_mecanique.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

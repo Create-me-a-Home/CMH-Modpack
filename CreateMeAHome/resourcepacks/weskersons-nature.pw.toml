@@ -1,0 +1,13 @@
+name = "Weskerson's Nature"
+filename = "Weskerson's Nature.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/UVgG00wM/versions/KBOjf1Yi/Weskerson%27s%20Nature.zip"
+hash-format = "sha512"
+hash = "fdf5c93ce4766d959dc8d1abeabc398dc2397f3376b16c663f40b1e9ee7158dd229ac3df932a2d9d1753d8e781946ea80a843b85981e22244fffa61b7e65a284"
+
+[update]
+[update.modrinth]
+mod-id = "UVgG00wM"
+version = "KBOjf1Yi"

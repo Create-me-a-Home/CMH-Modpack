@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.la_cle_de_l_ingenieur.title",
+  "description": "cmh.quest.create.la_cle_de_l_ingenieur.description",
+  "description_completed": "cmh.quest.create.la_cle_de_l_ingenieur.description_completed",
+  "icon": {
+    "item": "create:wrench"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/premier_alliage"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:wrench",
+      "required_amount": 1,
+      "name": "cmh.quest.create.la_cle_de_l_ingenieur.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,8 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:spruce_bench",
+                   "clutter:spruce_short_bench",
+                   "clutter:stripped_spruce_bench"
+               ]
+}

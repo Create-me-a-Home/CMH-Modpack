@@ -1,0 +1,17 @@
+name = "Knight Quest"
+filename = "knightquest-fabric-1.20.1-1.9.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VEOQ4Jz4/versions/VhweONqK/knightquest-fabric-1.20.1-1.9.7.jar"
+hash-format = "sha512"
+hash = "4773b3aba2d26085f5452474b5ed583c9732842deac846b66fbc216911719909e8ed767f91ce4c997c13437916cf40aa0485e300cd8c7782433706279675e4fa"
+
+[update]
+[update.modrinth]
+mod-id = "VEOQ4Jz4"
+version = "VhweONqK"
+
+[update.curseforge]
+project-id = 1016595
+file-id = 9490139

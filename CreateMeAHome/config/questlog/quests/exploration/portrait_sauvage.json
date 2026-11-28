@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.exploration.portrait_sauvage.title",
+  "description": "cmh.quest.exploration.portrait_sauvage.description",
+  "description_completed": "cmh.quest.exploration.portrait_sauvage.description_completed",
+  "icon": {
+    "item": "minecraft:rabbit_hide"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/premier_cliche"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:exploration/photo_mob",
+      "name": "cmh.quest.exploration.portrait_sauvage.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

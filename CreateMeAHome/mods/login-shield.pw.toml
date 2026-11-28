@@ -1,0 +1,13 @@
+name = "Loading Protection"
+filename = "loadingprotection-1.0.2-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e3311982f1f6a650beac12278715a2e5661c073c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+project-id = 1422545
+file-id = 7477317

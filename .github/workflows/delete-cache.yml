@@ -1,0 +1,21 @@
+name: Delete Action Cache
+
+# Vide le cache des builds (telechargements Packwiz/Modrinth/CurseForge) depuis l'onglet Actions.
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "Branche dont vider le cache (vide = branche du lancement)"
+        required: false
+        default: ""
+
+permissions:
+  actions: write
+
+jobs:
+  delete-cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: toshimaru/delete-action-cache@v1.0.1
+        with:
+          branch: ${{ inputs.branch || github.ref_name }}

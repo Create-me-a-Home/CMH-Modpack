@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.food.quelque_chose_de_sucre.title",
+  "description": "cmh.quest.food.quelque_chose_de_sucre.description",
+  "description_completed": "cmh.quest.food.quelque_chose_de_sucre.description_completed",
+  "icon": {
+    "item": "minecraft:cookie"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/un_vrai_plat"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:food/dessert",
+      "name": "cmh.quest.food.quelque_chose_de_sucre.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

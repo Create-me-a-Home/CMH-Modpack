@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.un_message_qui_reste.title",
+  "description": "cmh.quest.life.un_message_qui_reste.description",
+  "description_completed": "cmh.quest.life.un_message_qui_reste.description_completed",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/le_chat_a_du_style"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/world_message",
+      "name": "cmh.quest.life.un_message_qui_reste.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.exploration.ramener_un_souvenir.title",
+  "description": "cmh.quest.exploration.ramener_un_souvenir.description",
+  "description_completed": "cmh.quest.exploration.ramener_un_souvenir.description_completed",
+  "icon": {
+    "item": "minecraft:item_frame"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/ouvrir_sur_le_monde"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:exploration/structure_souvenir",
+      "name": "cmh.quest.exploration.ramener_un_souvenir.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

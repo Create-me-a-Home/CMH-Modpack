@@ -1,0 +1,28 @@
+{
+  "requires": [
+    "numismatic-overhaul"
+  ],
+  "content": {
+    "all_rew_primary_currency": {
+      "type": "item",
+      "content": "numismatic-overhaul:bronze_coin",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 100,
+      "weightMult": 0.9
+    },
+    "all_rew_primary_currency_rare_bargain": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "numismatic-overhaul:bronze_coin",
+      "amount": {
+        "min": 18,
+        "max": 32
+      },
+      "unitWorth": 100,
+      "weightMult": 0.18
+    }
+  }
+}

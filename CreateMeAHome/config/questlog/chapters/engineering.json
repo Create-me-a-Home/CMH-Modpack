@@ -1,0 +1,10 @@
+{
+  "name": "cmh.chapter.engineering",
+  "translatable": true,
+  "icon": {
+    "item": "create:cogwheel"
+  },
+  "order": 30,
+  "default_chapter": false,
+  "hidden": false
+}

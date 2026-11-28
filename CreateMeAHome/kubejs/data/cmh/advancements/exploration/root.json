@@ -1,0 +1,23 @@
+{
+  "parent": "cmh:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:filled_map"
+    },
+    "title": {
+      "translate": "cmh.advancement.exploration.root.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.exploration.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

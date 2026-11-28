@@ -1,0 +1,40 @@
+{
+  "parent": "cmh:food/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:wheat_seeds"
+    },
+    "title": {
+      "translate": "cmh.advancement.food.plant_crop.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.food.plant_crop.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "explicit_criterion": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "tag": "minecraft:crops"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "explicit_criterion"
+    ]
+  ]
+}

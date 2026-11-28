@@ -1,0 +1,17 @@
+name = "Fokuso"
+filename = "fokuso-1.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/pGcSUE66/versions/OViuKDL7/fokuso-1.2.0.jar"
+hash-format = "sha512"
+hash = "8efce234ca374e3ee8b031d7441d4b1bc602719f62208e9895f7fa2a4f1476f337b64db1eacfb79867548b57bcb745846a778599eccf52720aaa6e692483a1aa"
+
+[update]
+[update.modrinth]
+mod-id = "pGcSUE66"
+version = "OViuKDL7"
+
+[update.curseforge]
+project-id = 645955
+file-id = 4680587

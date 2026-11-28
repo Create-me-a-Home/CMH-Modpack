@@ -1,0 +1,20 @@
+{
+  "advanced": {
+    "useEntityCulling": true,
+    "useFogOcclusion": true,
+    "useCompactVertexFormat": true,
+    "reduceColorBanding": false
+  },
+  "graphics": {
+    "renderDistance": 12,
+    "GraphicsMode": "FAST",
+    "EntityDistance": 50,
+    "EntityShadows": false
+  },
+  "quality": {
+    "biomeBlendRadius": 1,
+    "animateWater": true,
+    "animateLava": true,
+    "vignette": "OFF"
+  }
+}

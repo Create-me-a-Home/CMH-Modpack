@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.create.le_coin_mecanique.title",
+  "description": "cmh.quest.create.le_coin_mecanique.description",
+  "description_completed": "cmh.quest.create.le_coin_mecanique.description_completed",
+  "icon": {
+    "item": "create:andesite_casing"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/habiller_la_mecanique"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/la_cle_de_l_ingenieur"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:create/first_workshop",
+      "name": "cmh.quest.create.le_coin_mecanique.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

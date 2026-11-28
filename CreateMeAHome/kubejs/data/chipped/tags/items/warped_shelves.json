@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:warped_shelf",
+                   "dustydecorations:warped_shelf"
+               ]
+}

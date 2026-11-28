@@ -1,0 +1,17 @@
+name = "Fzzy Config"
+filename = "fzzy_config-0.7.7+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hYykXjDp/versions/JHYH0fYB/fzzy_config-0.7.7%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "1e2aa73a64385b5696b177f846ba26abb5b1f2e7"
+
+[update]
+[update.modrinth]
+mod-id = "hYykXjDp"
+version = "JHYH0fYB"
+
+[update.curseforge]
+project-id = 1005914
+file-id = 8883561

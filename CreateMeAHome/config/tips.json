@@ -1,0 +1,14 @@
+{
+  "defaultCycleTime": 12000,
+  "ignoredNamespaces": [
+    "tipsmod"
+  ],
+  "ignoredTips": [],
+  "hideUnlocalizedTips": false,
+  "tipRenderWidthPercent": 0.42,
+  "defaultTitle": {
+    "translate": "cmh_tips.title",
+    "bold": true,
+    "color": "gold"
+  }
+}

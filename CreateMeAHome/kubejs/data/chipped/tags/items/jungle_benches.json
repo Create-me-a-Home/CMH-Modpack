@@ -1,0 +1,8 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:jungle_bench",
+                   "clutter:jungle_short_bench",
+                   "clutter:stripped_jungle_bench"
+               ]
+}

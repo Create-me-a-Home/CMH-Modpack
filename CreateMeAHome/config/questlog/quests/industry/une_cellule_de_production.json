@@ -1,0 +1,39 @@
+{
+  "title": "cmh.quest.industry.une_cellule_de_production.title",
+  "description": "cmh.quest.industry.une_cellule_de_production.description",
+  "description_completed": "cmh.quest.industry.une_cellule_de_production.description_completed",
+  "icon": {
+    "item": "create:andesite_casing"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/le_moulin_travaille_seul"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/presser_en_serie"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/une_sortie_reguliere"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/production_cell",
+      "name": "cmh.quest.industry.une_cellule_de_production.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

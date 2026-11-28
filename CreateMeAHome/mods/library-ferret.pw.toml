@@ -1,0 +1,17 @@
+name = "Library Ferret"
+filename = "libraryferret-fabric-1.20.1-4.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DOB2l4oJ/versions/4vBB6GCj/libraryferret-fabric-1.20.1-4.0.0.jar"
+hash-format = "sha512"
+hash = "255a391342ff7a9ed9c8526949f69fee3e4fcc1ccf339b9ef889f0eb9e30dc01510d3ba1895177416f7e404dc557248095d47ce4b98ee6ddf3b0669894792a62"
+
+[update]
+[update.modrinth]
+mod-id = "DOB2l4oJ"
+version = "4vBB6GCj"
+
+[update.curseforge]
+project-id = 532730
+file-id = 4601231

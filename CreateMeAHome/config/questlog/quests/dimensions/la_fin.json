@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.dimensions.la_fin.title",
+  "description": "cmh.quest.dimensions.la_fin.description",
+  "description_completed": "cmh.quest.dimensions.la_fin.description_completed",
+  "icon": {
+    "item": "minecraft:end_stone"
+  },
+  "chapter": "questlog:dimensions",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/le_cercle_est_complet"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:visit_dimension",
+      "dimension": "minecraft:the_end",
+      "required_amount": 1,
+      "name": "cmh.quest.dimensions.la_fin.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

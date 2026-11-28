@@ -1,0 +1,17 @@
+name = "[Let's Do Addon] EMI Compat"
+filename = "emi-letsdo-compat-1.8.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/k6hi4lMv/versions/MmMTCEB5/emi-letsdo-compat-1.8.2.jar"
+hash-format = "sha512"
+hash = "9cdae88b092b8cb2f23fe1dad5481d3e0c0af6e461ff3fd519700225868009b74de1cfd4cacf09eb8cd1c171a5d0dee936d75536da210f6b4f6abd9e7de01919"
+
+[update]
+[update.modrinth]
+mod-id = "k6hi4lMv"
+version = "MmMTCEB5"
+
+[update.curseforge]
+project-id = 1063821
+file-id = 8512984

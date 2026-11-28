@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.create.laver_plutot_que_fondre.title",
+  "description": "cmh.quest.create.laver_plutot_que_fondre.description",
+  "description_completed": "cmh.quest.create.laver_plutot_que_fondre.description_completed",
+  "icon": {
+    "item": "minecraft:water_bucket"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/l_air_comme_outil"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:create/fan_wash",
+      "name": "cmh.quest.create.laver_plutot_que_fondre.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

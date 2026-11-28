@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:mossy_stone_brick_chimney",
+                   "hearth_and_home:mossy_stone_brick_chimney"
+               ]
+}

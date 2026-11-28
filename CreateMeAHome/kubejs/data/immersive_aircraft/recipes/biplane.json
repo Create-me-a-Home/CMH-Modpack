@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " H ",
+    "BEP",
+    " R "
+  ],
+  "key": {
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "B": {
+      "item": "create:brass_ingot"
+    },
+    "E": {
+      "item": "immersive_aircraft:engine"
+    },
+    "P": {
+      "item": "immersive_aircraft:propeller"
+    },
+    "R": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "item": "immersive_aircraft:biplane"
+  }
+}

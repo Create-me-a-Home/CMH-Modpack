@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "CHC",
+    "HAE"
+  ],
+  "key": {
+    "S": {
+      "item": "immersive_aircraft:sail"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "E": {
+      "item": "immersive_aircraft:engine"
+    }
+  },
+  "result": {
+    "item": "immersive_aircraft:airship"
+  }
+}

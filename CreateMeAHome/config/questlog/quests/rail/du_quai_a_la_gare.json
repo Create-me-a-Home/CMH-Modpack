@@ -1,0 +1,42 @@
+{
+  "title": "cmh.quest.rail.du_quai_a_la_gare.title",
+  "description": "cmh.quest.rail.du_quai_a_la_gare.description",
+  "description_completed": "cmh.quest.rail.du_quai_a_la_gare.description_completed",
+  "icon": {
+    "item": "create:portable_storage_interface"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/le_fleuve_devient_une_place"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/un_lieu_ou_s_arreter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:portable_storage_interface",
+      "required_amount": 1,
+      "name": "cmh.quest.rail.du_quai_a_la_gare.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:map",
+      "count": 1
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

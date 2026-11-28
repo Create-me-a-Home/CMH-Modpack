@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:manual/root",
+  "display": {
+    "icon": {
+      "item": "create:track"
+    },
+    "title": {
+      "translate": "cmh.advancement.manual.community.age_des_reseaux.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.manual.community.age_des_reseaux.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

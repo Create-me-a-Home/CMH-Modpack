@@ -1,0 +1,17 @@
+name = "Create Style Interface"
+filename = "Create Style Interface 1.20.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LkwIaJEE/versions/tJaYNjYw/Create%20Style%20Interface%201.20.zip"
+hash-format = "sha512"
+hash = "a38d0242d8ca98474d8c2758988916a3ac54cb2531cd10853f8bd3755b9aee046fbffbde7439c8b5819222686d9624a506c3ae94ecc82998c8684c7a0a90c6fe"
+
+[update]
+[update.modrinth]
+mod-id = "LkwIaJEE"
+version = "tJaYNjYw"
+
+[update.curseforge]
+project-id = 1239346
+file-id = 6990835

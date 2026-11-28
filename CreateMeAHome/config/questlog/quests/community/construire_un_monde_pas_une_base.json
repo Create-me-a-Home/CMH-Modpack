@@ -1,0 +1,39 @@
+{
+  "title": "cmh.quest.community.construire_un_monde_pas_une_base.title",
+  "description": "cmh.quest.community.construire_un_monde_pas_une_base.description",
+  "description_completed": "cmh.quest.community.construire_un_monde_pas_une_base.description_completed",
+  "icon": {
+    "item": "minecraft:map"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/relier_plutot_que_rapprocher"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/pas_24_7_pour_rien"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/trois_zones_trois_raisons_d_exister"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:manual/community/construire_un_monde_pas_une_base",
+      "name": "cmh.quest.community.construire_un_monde_pas_une_base.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

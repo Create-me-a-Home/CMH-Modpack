@@ -1,0 +1,9 @@
+{
+  "objectives": [
+    "souvenirs_objs",
+    "village_objs"
+  ],
+  "rewards": [
+    "souvenirs_rews"
+  ]
+}

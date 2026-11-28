@@ -1,0 +1,25 @@
+{
+  "title": "cmh.quest.home.le_monde_est_grand.title",
+  "description": "cmh.quest.home.le_monde_est_grand.description",
+  "description_completed": "cmh.quest.home.le_monde_est_grand.description_completed",
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": true,
+  "requirements": [],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "cmh.quest.home.le_monde_est_grand.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

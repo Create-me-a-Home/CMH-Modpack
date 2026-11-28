@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:exploration/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:crossbow"
+    },
+    "title": {
+      "translate": "cmh.advancement.exploration.find_outpost.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.exploration.find_outpost.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_icon_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:crossbow"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_icon_item"
+    ]
+  ]
+}

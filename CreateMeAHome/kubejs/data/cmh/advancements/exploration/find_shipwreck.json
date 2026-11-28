@@ -1,0 +1,38 @@
+{
+  "parent": "cmh:exploration/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_boat"
+    },
+    "title": {
+      "translate": "cmh.advancement.exploration.find_shipwreck.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.exploration.find_shipwreck.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "visit_shipwreck": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "structure": "minecraft:shipwreck"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "visit_shipwreck"
+    ]
+  ]
+}

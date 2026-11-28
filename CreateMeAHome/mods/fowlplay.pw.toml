@@ -1,0 +1,16 @@
+name = "Fowl Play"
+filename = "fowlplay-1.2.4+1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WpXfePbg/versions/jz0l1dXa/fowlplay-1.2.4%2B1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "a7786218527c05aebb8b652e1e26a3879960682593757a7e8d321442cf40a61ba278f3a32ba5b08c4ba5420132785d169d709741734e0ce25f3c619c92ca55b9"
+
+[update]
+[update.curseforge]
+file-id = 9797284
+project-id = 1246320
+[update.modrinth]
+mod-id = "WpXfePbg"
+version = "jz0l1dXa"

@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.combien_cela_coute.title",
+  "description": "cmh.quest.create.combien_cela_coute.description",
+  "description_completed": "cmh.quest.create.combien_cela_coute.description_completed",
+  "icon": {
+    "item": "create:stressometer"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/et_pourtant_elle_tourne"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:stressometer",
+      "required_amount": 1,
+      "name": "cmh.quest.create.combien_cela_coute.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

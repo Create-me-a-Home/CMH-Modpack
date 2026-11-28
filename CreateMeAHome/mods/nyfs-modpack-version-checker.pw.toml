@@ -1,0 +1,17 @@
+name = "Nyf's Modpack Version Check"
+filename = "nmpvc-fabric-1.20.1-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PqP9d81Z/versions/xHrvzKp5/nmpvc-fabric-1.20.1-1.0.2.jar"
+hash-format = "sha512"
+hash = "dacb6df8393c9292ed21098e86cceef14b41147b276e25ebc5c8175478ab414de84012fe1429d478bc22d2893ffcab576a4436bc289de9a61ac11ab92c3120de"
+
+[update]
+[update.modrinth]
+mod-id = "PqP9d81Z"
+version = "xHrvzKp5"
+
+[update.curseforge]
+project-id = 912097
+file-id = 4909028

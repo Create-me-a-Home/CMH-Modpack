@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.community.les_services_ont_une_adresse.title",
+  "description": "cmh.quest.community.les_services_ont_une_adresse.description",
+  "description_completed": "cmh.quest.community.les_services_ont_une_adresse.description_completed",
+  "icon": {
+    "item": "minecraft:enchanting_table"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/le_premier_batiment_public"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:manual/community/les_services_ont_une_adresse",
+      "name": "cmh.quest.community.les_services_ont_une_adresse.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

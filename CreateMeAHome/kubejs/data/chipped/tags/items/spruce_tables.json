@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:spruce_table",
+                   "clutter:stripped_spruce_table"
+               ]
+}

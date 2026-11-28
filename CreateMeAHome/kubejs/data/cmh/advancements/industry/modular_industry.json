@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:industry/root",
+  "display": {
+    "icon": {
+      "item": "create:brass_casing"
+    },
+    "title": {
+      "translate": "cmh.advancement.industry.modular_industry.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.industry.modular_industry.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

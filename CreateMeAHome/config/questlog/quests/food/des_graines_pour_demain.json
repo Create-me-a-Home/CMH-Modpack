@@ -1,0 +1,33 @@
+{
+  "title": "cmh.quest.food.des_graines_pour_demain.title",
+  "description": "cmh.quest.food.des_graines_pour_demain.description",
+  "description_completed": "cmh.quest.food.des_graines_pour_demain.description_completed",
+  "icon": {
+    "item": "minecraft:wheat_seeds"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": true,
+  "requirements": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:wheat_seeds",
+      "required_amount": 1,
+      "name": "cmh.quest.food.des_graines_pour_demain.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 2
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

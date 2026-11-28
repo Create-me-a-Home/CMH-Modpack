@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.food.des_ingredients_a_portee.title",
+  "description": "cmh.quest.food.des_ingredients_a_portee.description",
+  "description_completed": "cmh.quest.food.des_ingredients_a_portee.description_completed",
+  "icon": {
+    "item": "minecraft:barrel"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/un_vrai_plat"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:food/kitchen_storage",
+      "name": "cmh.quest.food.des_ingredients_a_portee.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

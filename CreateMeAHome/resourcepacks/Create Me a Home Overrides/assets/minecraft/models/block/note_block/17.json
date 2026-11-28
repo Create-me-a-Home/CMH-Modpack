@@ -1,0 +1,7 @@
+{
+	"credit": "Mady by shureee",
+	"parent": "block/note_block/note",
+	"textures": {
+		"side": "block/note_block/17"
+	}
+}

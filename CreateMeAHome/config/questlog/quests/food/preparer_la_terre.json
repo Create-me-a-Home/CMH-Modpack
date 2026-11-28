@@ -1,0 +1,48 @@
+{
+  "title": "cmh.quest.food.preparer_la_terre.title",
+  "description": "cmh.quest.food.preparer_la_terre.description",
+  "description_completed": "cmh.quest.food.preparer_la_terre.description_completed",
+  "icon": {
+    "item": "minecraft:wooden_hoe"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/des_graines_pour_demain"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:food/till_soil",
+      "criterion": {
+        "trigger": "minecraft:item_used_on_block",
+        "conditions": {
+          "location": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "minecraft:farmland"
+            },
+            {
+              "condition": "minecraft:match_tool",
+              "predicate": {
+                "tag": "minecraft:hoes"
+              }
+            }
+          ]
+        }
+      },
+      "name": "cmh.quest.food.preparer_la_terre.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,9 @@
+{
+  "General": {
+    "overrideServerConfig": false,
+    "clientUseMultimedia": true,
+    "clientKeepsRendering": true,
+    "clientShaderMode": false,
+    "forceDevMode": false
+  }
+}

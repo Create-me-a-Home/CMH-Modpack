@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.dimensions.pas_cette_fois.title",
+  "description": "cmh.quest.dimensions.pas_cette_fois.description",
+  "description_completed": "cmh.quest.dimensions.pas_cette_fois.description_completed",
+  "icon": {
+    "item": "minecraft:fire_charge"
+  },
+  "chapter": "questlog:dimensions",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/quel_etait_ce_bruit"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:dimensions/dodge_ghast_fireball",
+      "name": "cmh.quest.dimensions.pas_cette_fois.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

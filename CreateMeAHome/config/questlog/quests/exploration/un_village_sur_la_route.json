@@ -1,0 +1,620 @@
+{
+  "title": "cmh.quest.exploration.un_village_sur_la_route.title",
+  "description": "cmh.quest.exploration.un_village_sur_la_route.description",
+  "description_completed": "cmh.quest.exploration.un_village_sur_la_route.description_completed",
+  "icon": {
+    "item": "minecraft:bell"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/ouvrir_sur_le_monde"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:exploration/find_village",
+      "criterion": [
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "minecraft:village_plains"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "minecraft:village_desert"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "minecraft:village_savanna"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "minecraft:village_snowy"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "minecraft:village_taiga"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_badlands"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_beach"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_birch_forest"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_flower_forest"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_forest"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_grove"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_jungle"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_meadow"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_mushroom_fields"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_ocean"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_old_growth_taiga"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_savanna_plateau"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_snowy_slopes"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_snowy_taiga"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_sparse_jungle"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_sunflower_plains"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_swamp"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "towns_and_towers:village_wooded_badlands"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_badlands"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_bamboo"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_birch"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_cherry"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_dark_forest"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_giant_taiga"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_jungle"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_mountains"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_mushroom"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_oak"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_ocean"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "repurposed_structures:village_swamp"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structure": "joshie:village_ocean"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "name": "cmh.quest.exploration.un_village_sur_la_route.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 10
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:lead",
+      "count": 2
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

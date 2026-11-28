@@ -1,0 +1,9 @@
+{
+  "objectives": [
+    "routes_objs",
+    "village_objs"
+  ],
+  "rewards": [
+    "routes_rews"
+  ]
+}

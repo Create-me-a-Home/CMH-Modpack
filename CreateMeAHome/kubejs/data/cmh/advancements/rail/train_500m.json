@@ -1,0 +1,35 @@
+{
+  "parent": "cmh:rail/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": {
+      "translate": "cmh.advancement.rail.train_500m.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.rail.train_500m.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "distance": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "minecraft:minecart"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "distance"
+    ]
+  ]
+}

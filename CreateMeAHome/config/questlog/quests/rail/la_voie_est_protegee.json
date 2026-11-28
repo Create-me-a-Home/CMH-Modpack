@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.rail.la_voie_est_protegee.title",
+  "description": "cmh.quest.rail.la_voie_est_protegee.description",
+  "description_completed": "cmh.quest.rail.la_voie_est_protegee.description_completed",
+  "icon": {
+    "item": "create:track_signal"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/un_signal_vaut_mieux_qu_un_accident"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "block": "create:track_signal",
+      "required_amount": 1,
+      "name": "cmh.quest.rail.la_voie_est_protegee.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

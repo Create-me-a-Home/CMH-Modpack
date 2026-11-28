@@ -1,0 +1,44 @@
+{
+  "title": "cmh.quest.exploration.suivre_la_riviere.title",
+  "description": "cmh.quest.exploration.suivre_la_riviere.description",
+  "description_completed": "cmh.quest.exploration.suivre_la_riviere.description_completed",
+  "icon": {
+    "item": "minecraft:oak_boat"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/la_route_se_mesure"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:boat_one_cm",
+      "required_amount": 100000,
+      "retroactive": true,
+      "name": "cmh.quest.exploration.suivre_la_riviere.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:map",
+      "count": 1
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

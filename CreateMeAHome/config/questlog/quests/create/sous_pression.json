@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.create.sous_pression.title",
+  "description": "cmh.quest.create.sous_pression.description",
+  "description_completed": "cmh.quest.create.sous_pression.description_completed",
+  "icon": {
+    "item": "create:mechanical_press"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/presser_le_monde"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:create/press_first_item",
+      "name": "cmh.quest.create.sous_pression.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,16 @@
+name = "Questlog"
+filename = "questlog-fabric-1.20.1-3.5.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ufQYCY6N/versions/A1OTURxG/questlog-fabric-1.20.1-3.5.5.jar"
+hash-format = "sha512"
+hash = "dae11529c53853e255624a49a6bb6e005e04a0e3a5e08351b584f0ca02f9d26ba8d6ddd08a47925c5dd4ea5bad4e6476f0fe59d2da299ff81cf36d4a2fce6036"
+
+[update]
+[update.curseforge]
+file-id = 9785850
+project-id = 1202066
+[update.modrinth]
+mod-id = "ufQYCY6N"
+version = "A1OTURxG"

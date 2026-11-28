@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "farm_and_charm:corn_crop",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:oat_crop",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:tomato_crop",
+      "required": false
+    },
+    {
+      "id": "herbalbrews:coffee_plant",
+      "required": false
+    },
+    {
+      "id": "vinery:jungle_grape_bush_red",
+      "required": false
+    },
+    {
+      "id": "vinery:jungle_grape_bush_white",
+      "required": false
+    },
+    {
+      "id": "vinery:savanna_grape_bush_red",
+      "required": false
+    },
+    {
+      "id": "vinery:savanna_grape_bush_white",
+      "required": false
+    }
+  ]
+}

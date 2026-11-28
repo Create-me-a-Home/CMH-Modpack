@@ -1,0 +1,35 @@
+{
+  "requires": [
+    "sereneseasons"
+  ],
+  "content": {
+    "saisons_rew_wheat_seeds": {
+      "type": "item",
+      "content": "minecraft:wheat_seeds",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 35
+    },
+    "saisons_rew_sweet_berries": {
+      "type": "item",
+      "content": "minecraft:sweet_berries",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 50
+    },
+    "saisons_rew_glass": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "minecraft:glass",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 80
+    }
+  }
+}

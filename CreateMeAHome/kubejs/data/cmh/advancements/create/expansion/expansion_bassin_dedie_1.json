@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:create/root",
+  "display": {
+    "icon": {
+      "item": "create:basin"
+    },
+    "title": {
+      "translate": "cmh.advancement.create.expansion.expansion_bassin_dedie_1.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.create.expansion.expansion_bassin_dedie_1.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create:basin"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_item"
+    ]
+  ]
+}

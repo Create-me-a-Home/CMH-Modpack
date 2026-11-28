@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:redwood_table",
+                   "clutter:stripped_redwood_table"
+               ]
+}

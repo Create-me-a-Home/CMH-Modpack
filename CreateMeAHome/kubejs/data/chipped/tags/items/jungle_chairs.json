@@ -1,0 +1,8 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:jungle_chair",
+                   "clutter:stripped_jungle_chair",
+                   "dustydecorations:jungle_chair"
+               ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.community.un_chemin_plutot_qu_une_tranchee.title",
+  "description": "cmh.quest.community.un_chemin_plutot_qu_une_tranchee.description",
+  "description_completed": "cmh.quest.community.un_chemin_plutot_qu_une_tranchee.description_completed",
+  "icon": {
+    "item": "minecraft:dirt_path"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/le_premier_batiment_public"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:manual/community/un_chemin_plutot_qu_une_tranchee",
+      "name": "cmh.quest.community.un_chemin_plutot_qu_une_tranchee.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

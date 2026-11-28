@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.community.la_gare_centrale_n_est_pas_une_usine.title",
+  "description": "cmh.quest.community.la_gare_centrale_n_est_pas_une_usine.description",
+  "description_completed": "cmh.quest.community.la_gare_centrale_n_est_pas_une_usine.description_completed",
+  "icon": {
+    "item": "create:track_station"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/la_premiere_ligne_publique"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:manual/community/la_gare_centrale_n_est_pas_une_usine",
+      "name": "cmh.quest.community.la_gare_centrale_n_est_pas_une_usine.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

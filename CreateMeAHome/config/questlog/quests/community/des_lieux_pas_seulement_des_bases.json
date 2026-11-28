@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.community.des_lieux_pas_seulement_des_bases.title",
+  "description": "cmh.quest.community.des_lieux_pas_seulement_des_bases.description",
+  "description_completed": "cmh.quest.community.des_lieux_pas_seulement_des_bases.description_completed",
+  "icon": {
+    "item": "minecraft:map"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/des_raisons_de_voyager"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/donner_un_nom_au_monde"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:manual/community/des_lieux_pas_seulement_des_bases",
+      "name": "cmh.quest.community.des_lieux_pas_seulement_des_bases.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

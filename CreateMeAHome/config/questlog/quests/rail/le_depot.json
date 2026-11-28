@@ -1,0 +1,45 @@
+{
+  "title": "cmh.quest.rail.le_depot.title",
+  "description": "cmh.quest.rail.le_depot.description",
+  "description_completed": "cmh.quest.rail.le_depot.description_completed",
+  "icon": {
+    "item": "create:track_station"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/une_vraie_ligne_publique"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:rail/maintenance_depot",
+      "name": "cmh.quest.rail.le_depot.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:track_station",
+      "count": 1,
+      "name": "cmh.quest.rail.le_depot.objective.1",
+      "translatable": true
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:controls",
+      "count": 1,
+      "name": "cmh.quest.rail.le_depot.objective.2",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

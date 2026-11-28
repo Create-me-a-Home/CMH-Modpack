@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.industry.grandir_sans_tout_casser.title",
+  "description": "cmh.quest.industry.grandir_sans_tout_casser.description",
+  "description_completed": "cmh.quest.industry.grandir_sans_tout_casser.description_completed",
+  "icon": {
+    "item": "create:gearbox"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/reconstruire_moins"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/scalable_line",
+      "name": "cmh.quest.industry.grandir_sans_tout_casser.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

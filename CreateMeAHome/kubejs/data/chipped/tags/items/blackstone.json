@@ -1,0 +1,9 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:blackstone_chimney",
+                   "hearth_and_home:blackstone_chimney",
+                   "supplementaries:blackstone_tile",
+                   "twigs:blackstone_column"
+               ]
+}

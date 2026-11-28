@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.food.le_monde_change.title",
+  "description": "cmh.quest.food.le_monde_change.description",
+  "description_completed": "cmh.quest.food.le_monde_change.description_completed",
+  "icon": {
+    "item": "minecraft:clock"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/un_vrai_champ"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:food/season_change",
+      "name": "cmh.quest.food.le_monde_change.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

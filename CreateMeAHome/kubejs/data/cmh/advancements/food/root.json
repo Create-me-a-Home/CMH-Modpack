@@ -1,0 +1,23 @@
+{
+  "parent": "cmh:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:bread"
+    },
+    "title": {
+      "translate": "cmh.advancement.food.root.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.food.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

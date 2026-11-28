@@ -1,0 +1,9 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:lime_kitchen_curtains",
+                   "clutter:long_lime_kitchen_curtains",
+                   "clutter:tall_lime_curtains",
+                   "dustydecorations:lime_wool_awning"
+               ]
+}

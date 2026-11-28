@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.le_chat_a_du_style.title",
+  "description": "cmh.quest.life.le_chat_a_du_style.description",
+  "description_completed": "cmh.quest.life.le_chat_a_du_style.description_completed",
+  "icon": {
+    "item": "minecraft:paper"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/faire_vivre_le_quotidien"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/styled_chat",
+      "name": "cmh.quest.life.le_chat_a_du_style.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

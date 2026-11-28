@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:jungle_shelf",
+                   "dustydecorations:jungle_shelf"
+               ]
+}

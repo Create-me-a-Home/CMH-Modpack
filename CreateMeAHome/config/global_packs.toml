@@ -1,0 +1,57 @@
+# Managed by the modpack: Packwiz installs resource packs; Global Packs activates and orders them.
+config_version = 4
+enable_system_global_packs = false
+log_pack_ids = false
+
+[resourcepacks]
+required = [
+    "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
+    "resourcepacks/FA+All_Extensions-v1.10.1.zip",
+    "resourcepacks/FA+Player-v1.1.zip",
+    "resourcepacks/Freshly Modded 3.0.5.zip",
+    "resourcepacks/FreshCompats_v1.6.zip",
+    "resourcepacks/Fresh Food.zip",
+    "resourcepacks/Weskerson's Nature.zip",
+    "resourcepacks/Better_Dogs_V0.41.zip",
+    "resourcepacks/Better_Cats_V0.09.zip",
+    "resourcepacks/Fresh Better Cats v1.0 1.21.zip",
+    "resourcepacks/Icon Fresh 1.2.zip",
+    "resourcepacks/Icon Xaero's 1.22.zip",
+    "resourcepacks/Xaeros Naturalist Icons - 1.20.1.zip",
+    "resourcepacks/cmh-minimap-icons-1.0.0.zip",
+    "resourcepacks/PS Shielded - Xaero Frame 1.0.0.zip",
+    "resourcepacks/Os' Colorful Grasses (Short).zip",
+    "resourcepacks/Connected-Rocks 1.20-1.20.1 v3.1.1.zip",
+    "resourcepacks/cubic-sun-moon-v1.8.5.zip",
+    "resourcepacks/§a§lVocal Villagers §r§71.5.zip",
+    "resourcepacks/Cozy_Beds-v1.4-pre1.21.4.zip",
+    "resourcepacks/Fluffy Carpets v1.1.zip",
+    "resourcepacks/Better+Lanterns+v1.2(mc-1.20.1).zip",
+    "resourcepacks/§fTrue§r §6§nDoors§r§k§0§k.zip",
+    "resourcepacks/Blockier Goat Horn v1.2.zip",
+    "resourcepacks/Cube-ish Buckets (1.1.1).zip",
+    "resourcepacks/Cube-ish Buckets Compats.zip",
+    "resourcepacks/Lively Turtle Helmet x Joyful Motions.zip",
+    "resourcepacks/enchant icons 1.20 v1.3.zip",
+    "resourcepacks/better-low-fire-0.1.17+mc1.20-26.3.zip",
+    "resourcepacks/Comforts Modernized - V1.1.zip",
+    "resourcepacks/[Let's Do] Seashells 1.1.zip",
+    "resourcepacks/Create Utility.zip",
+    "resourcepacks/CreatEnhanceDisplay.zip",
+    "resourcepacks/Create Style Interface 1.20.zip",
+    "resourcepacks/CreateSophBackpacks.zip",
+    "resourcepacks/CreateSophStorage.zip",
+    "resourcepacks/Create+Simple+Storage+Solid+GUI 1.1.zip",
+    "resourcepacks/Create LootR Chest.zip",
+    "resourcepacks/Create-Horse-Armor-1.0.0.zip",
+    "resourcepacks/Create Immersive Aircrafts Resource Pack 1.20.1 - 3.0.zip",
+    "resourcepacks/Better-Goggles_v1.0.2.zip",
+    "resourcepacks/Create Me a Home Overrides"
+]
+# Vanilla Backport: Fresh Animations models for its warm/cold farm animals. The non-legacy pack expects
+# Fresh Animations' 1.21.5 overlay, which Minecraft 1.20.1 does not load.
+enable_builtin = ["vanillabackport:freshly_animated_legacy"]
+
+[datapacks]
+required = []
+optional = []

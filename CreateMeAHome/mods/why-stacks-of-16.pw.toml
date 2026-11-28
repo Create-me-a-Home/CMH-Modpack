@@ -1,0 +1,17 @@
+name = "Why stacks of 16?"
+filename = "wso16-fabric-1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gv3VVf1s/versions/pa75Rqaw/wso16-fabric-1.2.jar"
+hash-format = "sha512"
+hash = "83e0e10da271ab3449aa356dd0203584418f03082ab07b8b760610ca49c2fe538741b6807463c44172fd97b406de2a57670ae163a887edda8e8df3b8bda9d9bb"
+
+[update]
+[update.modrinth]
+mod-id = "Gv3VVf1s"
+version = "pa75Rqaw"
+
+[update.curseforge]
+project-id = 664298
+file-id = 4160272

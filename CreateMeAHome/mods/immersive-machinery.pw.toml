@@ -1,0 +1,17 @@
+name = "Immersive Machinery"
+filename = "immersive_machinery-0.2.1+1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kGP3J2TW/versions/MZgtiDpV/immersive_machinery-0.2.1%2B1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "3076a8d0db058ebab38b5188f90de1ea1749e11bd9972ee794193c8c19fdcedd598881e1c1434b7fadbb55ecc7e11e99f71ab8ad3b35c120c20f645d5f7ebbc9"
+
+[update]
+[update.modrinth]
+mod-id = "kGP3J2TW"
+version = "MZgtiDpV"
+
+[update.curseforge]
+project-id = 1068736
+file-id = 8846273

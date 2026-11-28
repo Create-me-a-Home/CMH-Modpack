@@ -1,0 +1,16 @@
+name = "Realistic Bees"
+filename = "realisticbees-1.20.1-5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tG6HkcWx/versions/yBBeXRzA/realisticbees-1.20.1-5.0.jar"
+hash-format = "sha512"
+hash = "f1a3fb3ce14b7c80e40dee8468ceb92fd8d35a09d1438238a68a50a8cc409163c5747bdd94193ca6ab6c7547d2e09650a20bef2b5c38413598a6f3467d6b9def"
+
+[update]
+[update.curseforge]
+file-id = 9383195
+project-id = 410743
+[update.modrinth]
+mod-id = "tG6HkcWx"
+version = "yBBeXRzA"

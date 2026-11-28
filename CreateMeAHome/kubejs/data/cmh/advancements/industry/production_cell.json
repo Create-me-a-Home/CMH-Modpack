@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:industry/root",
+  "display": {
+    "icon": {
+      "item": "create:andesite_casing"
+    },
+    "title": {
+      "translate": "cmh.advancement.industry.production_cell.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.industry.production_cell.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

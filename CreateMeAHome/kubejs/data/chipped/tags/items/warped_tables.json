@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:stripped_warped_table",
+                   "clutter:warped_table"
+               ]
+}

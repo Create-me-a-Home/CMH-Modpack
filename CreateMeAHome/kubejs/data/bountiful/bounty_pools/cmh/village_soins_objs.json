@@ -1,0 +1,36 @@
+{
+  "requires": [
+    "villagersplus",
+    "villagehealthcare"
+  ],
+  "content": {
+    "village_soins_obj_bread": {
+      "type": "item",
+      "content": "minecraft:bread",
+      "amount": {
+        "min": 16,
+        "max": 48
+      },
+      "unitWorth": 90
+    },
+    "village_soins_obj_paper": {
+      "type": "item",
+      "content": "minecraft:paper",
+      "amount": {
+        "min": 16,
+        "max": 48
+      },
+      "unitWorth": 45
+    },
+    "village_soins_obj_golden_apple": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "minecraft:golden_apple",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1200
+    }
+  }
+}

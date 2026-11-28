@@ -1,0 +1,38 @@
+{
+  "requires": [
+    "numismatic-overhaul",
+    "create"
+  ],
+  "content": {
+    "atelier_mobile_rew_silver": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "numismatic-overhaul:bronze_coin",
+      "amount": {
+        "min": 14,
+        "max": 28
+      },
+      "unitWorth": 100,
+      "weightMult": 0.25
+    },
+    "atelier_mobile_rew_zinc": {
+      "type": "item",
+      "content": "create:zinc_ingot",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 170
+    },
+    "atelier_mobile_rew_fuel": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "minecraft:charcoal",
+      "amount": {
+        "min": 8,
+        "max": 20
+      },
+      "unitWorth": 80
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "title": "cmh.quest.dimensions.un_oeil_d_ingenieur.title",
+  "description": "cmh.quest.dimensions.un_oeil_d_ingenieur.description",
+  "description_completed": "cmh.quest.dimensions.un_oeil_d_ingenieur.description_completed",
+  "icon": {
+    "item": "create:precision_mechanism"
+  },
+  "chapter": "questlog:dimensions",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/des_yeux_qui_ne_se_ressemblent_pas"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/la_precision_demande_du_temps"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "endrem:witch_eye",
+      "required_amount": 1,
+      "name": "cmh.quest.dimensions.un_oeil_d_ingenieur.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

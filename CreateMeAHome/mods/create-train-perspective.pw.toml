@@ -1,0 +1,17 @@
+name = "Create: Train Perspective"
+filename = "create-train-perspective-1.1.1+mc1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/MAuPqvf1/versions/gbJLq1HB/create-train-perspective-1.1.1%2Bmc1.20.1.jar"
+hash-format = "sha512"
+hash = "17770820e0400ab65b8c9e8b16d162688823962b943800cca69ae7ecb7a9c590ae8fcc9521e924cdbce796e2adcae5256695b064418e00492cda7ff1a0a8c975"
+
+[update]
+[update.modrinth]
+mod-id = "MAuPqvf1"
+version = "gbJLq1HB"
+
+[update.curseforge]
+project-id = 1234548
+file-id = 8214375

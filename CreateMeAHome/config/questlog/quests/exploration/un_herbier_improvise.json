@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.exploration.un_herbier_improvise.title",
+  "description": "cmh.quest.exploration.un_herbier_improvise.description",
+  "description_completed": "cmh.quest.exploration.un_herbier_improvise.description_completed",
+  "icon": {
+    "item": "minecraft:oxeye_daisy"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/quitter_la_plaine"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:exploration/flower_collection",
+      "name": "cmh.quest.exploration.un_herbier_improvise.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

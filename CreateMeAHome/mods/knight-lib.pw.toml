@@ -1,0 +1,16 @@
+name = "Knight Lib"
+filename = "knightlib-fabric-1.20.1-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hAnl9nbm/versions/8L4IIpZU/knightlib-fabric-1.20.1-2.1.0.jar"
+hash-format = "sha512"
+hash = "7ed4d6194a3650338927fdd5db6844ed17fcdc406eb5004fe9d5324665cf20c2bf95dec0d38a9f55e66e0da9101a161d0cbf4d3e01cb8b2e2c49cdfc3271f467"
+
+[update]
+[update.curseforge]
+file-id = 9760838
+project-id = 1105855
+[update.modrinth]
+mod-id = "hAnl9nbm"
+version = "8L4IIpZU"

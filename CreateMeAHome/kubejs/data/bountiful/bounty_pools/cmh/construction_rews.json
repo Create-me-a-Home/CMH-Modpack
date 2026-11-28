@@ -1,0 +1,23 @@
+{
+  "requires": ["create"],
+  "content": {
+    "construction_rew_zinc_ingot": {
+      "type": "item",
+      "content": "create:zinc_ingot",
+      "amount": { "min": 4, "max": 12 },
+      "unitWorth": 170
+    },
+    "construction_rew_lead": {
+      "type": "item",
+      "content": "minecraft:lead",
+      "amount": { "min": 1, "max": 3 },
+      "unitWorth": 260
+    },
+    "construction_rew_book": {
+      "type": "item",
+      "content": "minecraft:book",
+      "amount": { "min": 2, "max": 6 },
+      "unitWorth": 180
+    }
+  }
+}

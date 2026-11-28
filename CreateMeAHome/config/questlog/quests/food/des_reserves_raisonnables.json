@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.food.des_reserves_raisonnables.title",
+  "description": "cmh.quest.food.des_reserves_raisonnables.description",
+  "description_completed": "cmh.quest.food.des_reserves_raisonnables.description_completed",
+  "icon": {
+    "item": "minecraft:barrel"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/le_garde_manger"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:food/reasonable_food_stock",
+      "name": "cmh.quest.food.des_reserves_raisonnables.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

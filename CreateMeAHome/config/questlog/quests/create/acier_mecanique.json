@@ -1,0 +1,36 @@
+{
+  "title": "cmh.quest.create.acier_mecanique.title",
+  "description": "cmh.quest.create.acier_mecanique.description",
+  "description_completed": "cmh.quest.create.acier_mecanique.description_completed",
+  "icon": {
+    "item": "create_ironworks:steel_ingot"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/une_chaleur_captive"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/la_precision_demande_du_temps"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create_ironworks:steel_ingot",
+      "required_amount": 1,
+      "name": "cmh.quest.create.acier_mecanique.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

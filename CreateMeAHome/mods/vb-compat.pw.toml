@@ -1,0 +1,16 @@
+name = "Vanilla Backport Compat"
+filename = "vb-compat-2.3-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jcYHXHwz/versions/38V72LsY/vb-compat-2.3-1.20.1.jar"
+hash-format = "sha512"
+hash = "d11c95dab1f24cc599a73f3e750cc90faca0003df180d80432299be2256f966dff63c33848e8f01bf2db45ef7ed60b0f34a33abce03eb4cc89f978b22d784e60"
+
+[update]
+[update.curseforge]
+file-id = 9258487
+project-id = 1388531
+[update.modrinth]
+mod-id = "jcYHXHwz"
+version = "38V72LsY"

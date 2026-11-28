@@ -1,0 +1,23 @@
+{
+  "requires": [],
+  "content": {
+    "cuisine_obj_bread": {
+      "type": "item",
+      "content": "minecraft:bread",
+      "amount": { "min": 8, "max": 32 },
+      "unitWorth": 90
+    },
+    "cuisine_obj_kelp": {
+      "type": "item",
+      "content": "minecraft:kelp",
+      "amount": { "min": 16, "max": 48 },
+      "unitWorth": 35
+    },
+    "cuisine_obj_honeycomb": {
+      "type": "item",
+      "content": "minecraft:honeycomb",
+      "amount": { "min": 2, "max": 8 },
+      "unitWorth": 220
+    }
+  }
+}

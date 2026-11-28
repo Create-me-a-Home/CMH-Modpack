@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.dimensions.quelque_chose_ecoute.title",
+  "description": "cmh.quest.dimensions.quelque_chose_ecoute.description",
+  "description_completed": "cmh.quest.dimensions.quelque_chose_ecoute.description_completed",
+  "icon": {
+    "item": "minecraft:sculk_sensor"
+  },
+  "chapter": "questlog:dimensions",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/sous_le_silence"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:dimensions/sculk_sensor",
+      "name": "cmh.quest.dimensions.quelque_chose_ecoute.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

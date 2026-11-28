@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:mastery/root",
+  "display": {
+    "icon": {
+      "item": "farmersdelight:cooking_pot"
+    },
+    "title": {
+      "translate": "cmh.advancement.mastery.chef.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.mastery.chef.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:exploration/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:water_bucket"
+    },
+    "title": {
+      "translate": "cmh.advancement.exploration.environment_effect.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.exploration.environment_effect.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

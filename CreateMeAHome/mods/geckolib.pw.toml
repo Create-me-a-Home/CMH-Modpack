@@ -1,0 +1,16 @@
+name = "Geckolib"
+filename = "geckolib-fabric-1.20.1-4.8.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/d5K9fJ88/geckolib-fabric-1.20.1-4.8.5.jar"
+hash-format = "sha512"
+hash = "84550488d0eceb8a58c35362b39662deaceb6bce2a783cd1c89283e5998df2d3acc3d79e933865b7181340a8b838fdb285278be676ae2d00d92f07397e51bfd1"
+
+[update]
+[update.curseforge]
+file-id = 9730438
+project-id = 388172
+[update.modrinth]
+mod-id = "8BmcQJ2H"
+version = "d5K9fJ88"

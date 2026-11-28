@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.exploration.quelque_chose_sous_la_terre.title",
+  "description": "cmh.quest.exploration.quelque_chose_sous_la_terre.description",
+  "description_completed": "cmh.quest.exploration.quelque_chose_sous_la_terre.description_completed",
+  "icon": {
+    "item": "minecraft:map"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/ouvrir_sur_le_monde"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:exploration/find_modded_structure",
+      "name": "cmh.quest.exploration.quelque_chose_sous_la_terre.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

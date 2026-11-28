@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.un_memorial.title",
+  "description": "cmh.quest.life.un_memorial.description",
+  "description_completed": "cmh.quest.life.un_memorial.description_completed",
+  "icon": {
+    "item": "minecraft:candle"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/un_lieu_a_une_memoire"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/memorial",
+      "name": "cmh.quest.life.un_memorial.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

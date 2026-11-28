@@ -1,0 +1,8 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:giant_lily_pad",
+                   "clutter:small_lily_pads",
+                   "fetzisasiandeco:flower_lily_pad"
+               ]
+}

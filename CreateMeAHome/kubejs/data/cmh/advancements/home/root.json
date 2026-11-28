@@ -1,0 +1,23 @@
+{
+  "parent": "cmh:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:campfire"
+    },
+    "title": {
+      "translate": "cmh.advancement.home.root.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.home.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

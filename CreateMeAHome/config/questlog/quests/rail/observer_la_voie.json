@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.rail.observer_la_voie.title",
+  "description": "cmh.quest.rail.observer_la_voie.description",
+  "description_completed": "cmh.quest.rail.observer_la_voie.description_completed",
+  "icon": {
+    "item": "create:track_observer"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/une_destination_de_plus"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:track_observer",
+      "required_amount": 1,
+      "name": "cmh.quest.rail.observer_la_voie.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.exploration.architecture_remarquable.title",
+  "description": "cmh.quest.exploration.architecture_remarquable.description",
+  "description_completed": "cmh.quest.exploration.architecture_remarquable.description_completed",
+  "icon": {
+    "item": "minecraft:map"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/premier_cliche"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/des_rails_sous_terre"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:exploration/photo_landmark",
+      "name": "cmh.quest.exploration.architecture_remarquable.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.home.sous_la_pierre.title",
+  "description": "cmh.quest.home.sous_la_pierre.description",
+  "description_completed": "cmh.quest.home.sous_la_pierre.description_completed",
+  "icon": {
+    "item": "minecraft:cobblestone"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/une_table_pour_commencer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_mine",
+      "block": "minecraft:stone",
+      "required_amount": 8,
+      "name": "cmh.quest.home.sous_la_pierre.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

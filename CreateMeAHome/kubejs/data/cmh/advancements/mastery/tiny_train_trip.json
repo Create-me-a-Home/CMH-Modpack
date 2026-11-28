@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:mastery/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:minecart"
+    },
+    "title": {
+      "translate": "cmh.advancement.mastery.tiny_train_trip.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.mastery.tiny_train_trip.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_icon_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:minecart"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_icon_item"
+    ]
+  ]
+}

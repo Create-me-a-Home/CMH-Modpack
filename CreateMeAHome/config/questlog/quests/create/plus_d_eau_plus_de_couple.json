@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.plus_d_eau_plus_de_couple.title",
+  "description": "cmh.quest.create.plus_d_eau_plus_de_couple.description",
+  "description_completed": "cmh.quest.create.plus_d_eau_plus_de_couple.description_completed",
+  "icon": {
+    "item": "create:large_water_wheel"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/et_pourtant_elle_tourne"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:large_water_wheel",
+      "required_amount": 1,
+      "name": "cmh.quest.create.plus_d_eau_plus_de_couple.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,9 @@
+# CMH alpha performance pass.
+# Keep this file limited to optimizations intended to preserve vanilla behavior.
+# More invasive ServerCore features remain disabled until Spark A/B profiling.
+
+reduce-sync-loads: true
+cache-ticking-chunks: true
+optimize-command-blocks: true
+fast-biome-lookups: false
+cancel-duplicate-fluid-ticks: false

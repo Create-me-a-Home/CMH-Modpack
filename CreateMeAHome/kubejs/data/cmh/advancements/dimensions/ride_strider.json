@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:dimensions/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:warped_fungus_on_a_stick"
+    },
+    "title": {
+      "translate": "cmh.advancement.dimensions.ride_strider.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.dimensions.ride_strider.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

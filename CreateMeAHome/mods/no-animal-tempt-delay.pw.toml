@@ -1,0 +1,17 @@
+name = "No Animal Tempt Delay"
+filename = "noanimaltemptdelay-1.20.1-1.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/7YM5AXYm/versions/gdsiPjte/noanimaltemptdelay-1.20.1-1.3.jar"
+hash-format = "sha512"
+hash = "0bdf8c076f1723622eadd5be3a966ca383f429fee9510e9f23691c43f910df8ae0a25c511f24c849a1759b85f91eda39bf6556e16369ad404f2353af8bdcab20"
+
+[update]
+[update.modrinth]
+mod-id = "7YM5AXYm"
+version = "gdsiPjte"
+
+[update.curseforge]
+project-id = 952356
+file-id = 9033499

@@ -1,0 +1,23 @@
+{
+  "parent": "cmh:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:blast_furnace"
+    },
+    "title": {
+      "translate": "cmh.advancement.industry.root.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.industry.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

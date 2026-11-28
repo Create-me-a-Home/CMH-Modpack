@@ -1,0 +1,17 @@
+name = "Peaceful Hunger | UPDATED"
+filename = "peaceful_hunger-fabric-1.20.1-2.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NGEcCZ3C/versions/3HJWKNWf/peaceful_hunger-fabric-1.20.1-2.2.0.jar"
+hash-format = "sha512"
+hash = "ba91917dc400c62ffa5665be75f3d4d302688e49dd50eb4f2319aeae3ca2101ffd5d0b2b2a08dba66f166dcae958e94be084020f953f8f2704a6f5f557319fdf"
+
+[update]
+[update.modrinth]
+mod-id = "NGEcCZ3C"
+version = "3HJWKNWf"
+
+[update.curseforge]
+project-id = 1034453
+file-id = 7108486

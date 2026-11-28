@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:mastery/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:purpur_block"
+    },
+    "title": {
+      "translate": "cmh.advancement.mastery.end_resource_home.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.mastery.end_resource_home.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_icon_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:purpur_block"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_icon_item"
+    ]
+  ]
+}

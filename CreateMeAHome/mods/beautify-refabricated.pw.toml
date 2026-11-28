@@ -1,0 +1,17 @@
+name = "Beautify: Refabricated"
+filename = "beautify-2.0.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DhSSvaxs/versions/Ci4PSyvK/beautify-2.0.0%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "9a2e58f81b64e36f759f966f2df37fafc987ef024fca951ae7627068b80fd11ba80f340bfcb98453cbbd81bf6c5f00363420591329a0db617c714d0c715e1005"
+
+[update]
+[update.modrinth]
+mod-id = "DhSSvaxs"
+version = "Ci4PSyvK"
+
+[update.curseforge]
+project-id = 809311
+file-id = 7554172

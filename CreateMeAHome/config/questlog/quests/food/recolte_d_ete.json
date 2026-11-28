@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.food.recolte_d_ete.title",
+  "description": "cmh.quest.food.recolte_d_ete.description",
+  "description_completed": "cmh.quest.food.recolte_d_ete.description_completed",
+  "icon": {
+    "item": "minecraft:sunflower"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/le_monde_change"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:food/summer_harvest",
+      "name": "cmh.quest.food.recolte_d_ete.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

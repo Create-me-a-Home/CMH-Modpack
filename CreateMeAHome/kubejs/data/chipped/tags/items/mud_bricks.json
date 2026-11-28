@@ -1,0 +1,21 @@
+{
+    "replace":  false,
+    "values":  [
+                   "fetzisasiandeco:black_mud_bricks",
+                   "fetzisasiandeco:blue_mud_bricks",
+                   "fetzisasiandeco:brown_mud_bricks",
+                   "fetzisasiandeco:cyan_mud_bricks",
+                   "fetzisasiandeco:gray_mud_bricks",
+                   "fetzisasiandeco:green_mud_bricks",
+                   "fetzisasiandeco:light_blue_mud_bricks",
+                   "fetzisasiandeco:light_gray_mud_bricks",
+                   "fetzisasiandeco:lime_mud_bricks",
+                   "fetzisasiandeco:magenta_mud_bricks",
+                   "fetzisasiandeco:orange_mud_bricks",
+                   "fetzisasiandeco:pink_mud_bricks",
+                   "fetzisasiandeco:purple_mud_bricks",
+                   "fetzisasiandeco:red_mud_bricks",
+                   "fetzisasiandeco:white_mud_bricks",
+                   "fetzisasiandeco:yellow_mud_bricks"
+               ]
+}

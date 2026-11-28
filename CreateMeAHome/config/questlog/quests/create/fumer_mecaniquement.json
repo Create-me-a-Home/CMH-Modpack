@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.create.fumer_mecaniquement.title",
+  "description": "cmh.quest.create.fumer_mecaniquement.description",
+  "description_completed": "cmh.quest.create.fumer_mecaniquement.description_completed",
+  "icon": {
+    "item": "minecraft:campfire"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/l_air_comme_outil"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:create/fan_smoke",
+      "name": "cmh.quest.create.fumer_mecaniquement.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

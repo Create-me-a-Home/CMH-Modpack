@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZSZ",
+    "HPH",
+    "BMB"
+  ],
+  "key": {
+    "Z": {
+      "item": "aether:zanite_gemstone"
+    },
+    "S": {
+      "item": "immersive_aircraft:sail"
+    },
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "P": {
+      "item": "immersive_aircraft:propeller"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "result": {
+    "item": "immersive_aircraft:gyrodyne"
+  }
+}

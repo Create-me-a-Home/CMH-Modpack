@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.habiller_le_laiton.title",
+  "description": "cmh.quest.create.habiller_le_laiton.description",
+  "description_completed": "cmh.quest.create.habiller_le_laiton.description_completed",
+  "icon": {
+    "item": "create:brass_casing"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/l_age_du_laiton"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:brass_casing",
+      "required_amount": 1,
+      "name": "cmh.quest.create.habiller_le_laiton.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,16 @@
+name = "AzureLib"
+filename = "azurelib-fabric-1.20.1-3.2.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7zlUOZvb/versions/EwMd7piz/azurelib-fabric-1.20.1-3.2.9.jar"
+hash-format = "sha512"
+hash = "3a49c2b2af3ba79c3279313b512d533c0e60201000456aa2263c8c636219401008d5624b3d97a055dcfa52de8b3e877df430e2337256404a1c3a1b5580d72a88"
+
+[update]
+[update.curseforge]
+file-id = 9604871
+project-id = 817423
+[update.modrinth]
+mod-id = "7zlUOZvb"
+version = "EwMd7piz"

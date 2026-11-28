@@ -1,0 +1,17 @@
+{
+  "requires": [
+    "smallships"
+  ],
+  "content": {
+    "logistique_regionale_obj_sails": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "smallships:sail",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 520
+    }
+  }
+}

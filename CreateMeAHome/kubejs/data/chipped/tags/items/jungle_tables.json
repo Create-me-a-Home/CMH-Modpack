@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:jungle_table",
+                   "clutter:stripped_jungle_table"
+               ]
+}

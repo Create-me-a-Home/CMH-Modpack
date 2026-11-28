@@ -1,0 +1,8 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:oak_bench",
+                   "clutter:oak_short_bench",
+                   "clutter:stripped_oak_bench"
+               ]
+}

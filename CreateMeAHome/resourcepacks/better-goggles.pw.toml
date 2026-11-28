@@ -1,0 +1,17 @@
+name = "Create: Better Goggles"
+filename = "Better-Goggles_v1.0.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5oaiYXWG/versions/Gggc0ICU/Better-Goggles_v1.0.2.zip"
+hash-format = "sha512"
+hash = "fe08f3c87f5b83986044ddd2377077146fc694d6170dfd7bd7c2ea5f02f3a00aa3704c73c2029e5a8667cb67bded4218fb6f55a287c9d2874a1cf143cdd37e17"
+
+[update]
+[update.modrinth]
+mod-id = "5oaiYXWG"
+version = "Gggc0ICU"
+
+[update.curseforge]
+project-id = 1253699
+file-id = 8220251

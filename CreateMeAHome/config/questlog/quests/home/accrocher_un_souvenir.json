@@ -1,0 +1,48 @@
+{
+  "title": "cmh.quest.home.accrocher_un_souvenir.title",
+  "description": "cmh.quest.home.accrocher_un_souvenir.description",
+  "description_completed": "cmh.quest.home.accrocher_un_souvenir.description_completed",
+  "icon": {
+    "item": "minecraft:item_frame"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/habiter_le_foyer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:home/wall_memory",
+      "criterion": {
+        "trigger": "minecraft:item_used_on_block",
+        "conditions": {
+          "location": [
+            {
+              "condition": "minecraft:match_tool",
+              "predicate": {
+                "items": [
+                  "minecraft:painting",
+                  "minecraft:item_frame",
+                  "minecraft:glow_item_frame"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "name": "cmh.quest.home.accrocher_un_souvenir.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

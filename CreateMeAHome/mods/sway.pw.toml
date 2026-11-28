@@ -1,0 +1,17 @@
+name = "SWAY API"
+filename = "sway-2.4.5-fabric+1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gj6Yce3v/versions/R6OUI5w2/sway-2.4.5-fabric%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "a0b9a25c8801d7967c78763219dbda28cfc50c602201888c9685abad8ae69c68f40976bdb08d48b94b6cd6bd2b09671c99d9393ce75d53a469870b6278fb2f96"
+
+[update]
+[update.modrinth]
+mod-id = "Gj6Yce3v"
+version = "R6OUI5w2"
+
+[update.curseforge]
+project-id = 1568089
+file-id = 8937213

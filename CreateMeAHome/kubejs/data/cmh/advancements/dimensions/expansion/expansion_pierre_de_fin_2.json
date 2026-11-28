@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:dimensions/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:end_stone"
+    },
+    "title": {
+      "translate": "cmh.advancement.dimensions.expansion.expansion_pierre_de_fin_2.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.dimensions.expansion.expansion_pierre_de_fin_2.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:end_stone"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_item"
+    ]
+  ]
+}

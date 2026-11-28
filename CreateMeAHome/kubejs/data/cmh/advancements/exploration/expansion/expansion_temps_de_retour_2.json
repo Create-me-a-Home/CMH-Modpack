@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:exploration/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:clock"
+    },
+    "title": {
+      "translate": "cmh.advancement.exploration.expansion.expansion_temps_de_retour_2.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.exploration.expansion.expansion_temps_de_retour_2.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

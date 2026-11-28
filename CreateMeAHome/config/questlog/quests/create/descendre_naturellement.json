@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.descendre_naturellement.title",
+  "description": "cmh.quest.create.descendre_naturellement.description",
+  "description_completed": "cmh.quest.create.descendre_naturellement.description_completed",
+  "icon": {
+    "item": "create:chute"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/la_chaine_avance"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:chute",
+      "required_amount": 1,
+      "name": "cmh.quest.create.descendre_naturellement.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

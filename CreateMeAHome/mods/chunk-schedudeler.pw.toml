@@ -1,0 +1,17 @@
+name = "Chunk Schedudeler"
+filename = "chunkschedudeler-fabric-1.20.1-0.9.1-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EXpdNSkw/versions/NFsPiZLM/chunkschedudeler-fabric-1.20.1-0.9.1-beta.jar"
+hash-format = "sha512"
+hash = "3252959f886905a7a01245f958d4d4d08daab09b1d175a9d221a78325be25404d218b0e45286dd7ba6f647d6c2fa680662b35c432482c2858ae4beef7b1b280e"
+
+[update]
+[update.modrinth]
+mod-id = "EXpdNSkw"
+version = "NFsPiZLM"
+
+[update.curseforge]
+project-id = 1097362
+file-id = 5998292

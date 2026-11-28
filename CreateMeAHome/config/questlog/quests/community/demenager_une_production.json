@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.community.demenager_une_production.title",
+  "description": "cmh.quest.community.demenager_une_production.description",
+  "description_completed": "cmh.quest.community.demenager_une_production.description_completed",
+  "icon": {
+    "item": "create:mechanical_piston"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/le_coeur_est_trop_plein"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:manual/community/demenager_une_production",
+      "name": "cmh.quest.community.demenager_une_production.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

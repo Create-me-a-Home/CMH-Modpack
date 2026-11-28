@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.des_traces_dans_la_neige.title",
+  "description": "cmh.quest.life.des_traces_dans_la_neige.description",
+  "description_completed": "cmh.quest.life.des_traces_dans_la_neige.description_completed",
+  "icon": {
+    "item": "minecraft:snowball"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/le_premier_hiver"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/snow_activity",
+      "name": "cmh.quest.life.des_traces_dans_la_neige.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

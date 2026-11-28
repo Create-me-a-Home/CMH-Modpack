@@ -1,0 +1,35 @@
+{
+  "parent": "cmh:life/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_boat"
+    },
+    "title": {
+      "translate": "cmh.advancement.life.boat_wake.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.life.boat_wake.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "ride_boat": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "minecraft:boat"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ride_boat"
+    ]
+  ]
+}

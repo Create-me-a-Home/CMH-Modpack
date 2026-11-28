@@ -1,0 +1,14 @@
+# Create Me a Home client override.
+# Keep Kiwi's item tag/NBT tooltips, but suppress the one-time instructional chat notice.
+contributorCosmetic: ''
+cosmeticScreenKeybind: true
+globalTooltip: false
+noMicrosoftTelemetry: true
+debug:
+  tagsTooltip: true
+  debugTooltipMsg: false
+  tagsTooltipAppendKeybindHint: true
+  tagsPerPage: 6
+  NBTTooltip: true
+  F3CopyInInventory: true
+suppressExperimentalSettingsWarning: false

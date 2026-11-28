@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.home.une_table_pour_commencer.title",
+  "description": "cmh.quest.home.une_table_pour_commencer.description",
+  "description_completed": "cmh.quest.home.une_table_pour_commencer.description_completed",
+  "icon": {
+    "item": "minecraft:crafting_table"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/du_bois_entre_les_mains"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "minecraft:crafting_table",
+      "required_amount": 1,
+      "name": "cmh.quest.home.une_table_pour_commencer.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

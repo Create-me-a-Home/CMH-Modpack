@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.home.le_foyer_grandit_avec_nous.title",
+  "description": "cmh.quest.home.le_foyer_grandit_avec_nous.description",
+  "description_completed": "cmh.quest.home.le_foyer_grandit_avec_nous.description_completed",
+  "icon": {
+    "item": "minecraft:bricks"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/maison_habitee"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/le_retour"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:home/home_upgrade",
+      "name": "cmh.quest.home.le_foyer_grandit_avec_nous.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,13 @@
+name = "Create Horse Armor"
+filename = "Create-Horse-Armor-1.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/lzk7CdJs/versions/nAGaWPYp/Create-Horse-Armor-1.0.0.zip"
+hash-format = "sha512"
+hash = "c3245e6d29f2dd229f8dc613b5b7a134c40e34afac08b5447d848b208116559710a58558f8b57ef0401d928ec343addba3aff8db0e06ac4fdd694593cabeb428"
+
+[update]
+[update.modrinth]
+mod-id = "lzk7CdJs"
+version = "nAGaWPYp"

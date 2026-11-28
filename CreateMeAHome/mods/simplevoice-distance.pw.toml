@@ -1,0 +1,17 @@
+name = "Simple Voice Distance"
+filename = "simplevoicedistance-1.6.1-fabric1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cabRLxLT/versions/ocAtWeUD/simplevoicedistance-1.6.1-fabric1.20.1.jar"
+hash-format = "sha512"
+hash = "5b4dd7c6cb9012731bb171734d8dee877686323c3dc2b81e4a7095bcd2359fbebb1a2de02f1cf546d3167e8d4e4fe947958aee80f6300c375b006cc59ef1c984"
+
+[update]
+[update.modrinth]
+mod-id = "cabRLxLT"
+version = "ocAtWeUD"
+
+[update.curseforge]
+project-id = 1285917
+file-id = 8043461

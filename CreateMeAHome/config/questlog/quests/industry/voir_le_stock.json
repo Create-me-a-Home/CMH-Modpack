@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.industry.voir_le_stock.title",
+  "description": "cmh.quest.industry.voir_le_stock.description",
+  "description_completed": "cmh.quest.industry.voir_le_stock.description_completed",
+  "icon": {
+    "item": "create:stockpile_switch"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/l_age_du_laiton"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:stockpile_switch",
+      "required_amount": 1,
+      "name": "cmh.quest.industry.voir_le_stock.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

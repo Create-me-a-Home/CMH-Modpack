@@ -1,0 +1,4 @@
+{
+  "objectives": ["construction_objs"],
+  "rewards": ["construction_rews"]
+}

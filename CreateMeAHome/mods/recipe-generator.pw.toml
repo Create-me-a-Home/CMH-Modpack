@@ -1,0 +1,17 @@
+name = "Recipe Generator"
+filename = "recipe_generator-0.2.7_release-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uQorKjjW/versions/iZzKWfUC/recipe_generator-0.2.7_release-fabric-1.20.1.jar"
+hash-format = "sha512"
+hash = "230fe079dc2d0a40cc680c40453f8ddbcac806468811007615f0a524f0e97c9fa98ab46f5473fa992de7b5e91d5a29867849600d8d83823bd102d180e8d87f37"
+
+[update]
+[update.modrinth]
+mod-id = "uQorKjjW"
+version = "iZzKWfUC"
+
+[update.curseforge]
+project-id = 899032
+file-id = 6279677

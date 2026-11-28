@@ -1,0 +1,8 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:crimson_bench",
+                   "clutter:crimson_short_bench",
+                   "clutter:stripped_crimson_bench"
+               ]
+}

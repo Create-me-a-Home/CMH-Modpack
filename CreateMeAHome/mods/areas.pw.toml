@@ -1,0 +1,17 @@
+name = "Areas"
+filename = "areas-1.20.1-6.6.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/NWvsqJ2Z/versions/Uoet9KCc/areas-1.20.1-6.6.jar"
+hash-format = "sha512"
+hash = "1b9ffec9ffdb3e1e7a3e0b2770047d6cee1015aea64b333e6a8a14097cd542606a7c6f4265f032ea16b0931ee2f93d7c2181b1afe676e6e5f42c39cbdcc00d96"
+
+[update]
+[update.modrinth]
+mod-id = "NWvsqJ2Z"
+version = "Uoet9KCc"
+
+[update.curseforge]
+project-id = 391701
+file-id = 9227781

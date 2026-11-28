@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PAP",
+    "HEH",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "immersive_aircraft:propeller"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "E": {
+      "item": "immersive_aircraft:engine"
+    },
+    "C": {
+      "item": "minecraft:copper_block"
+    }
+  },
+  "result": {
+    "item": "immersive_aircraft:quadrocopter"
+  }
+}

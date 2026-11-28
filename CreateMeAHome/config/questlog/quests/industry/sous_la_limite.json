@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.industry.sous_la_limite.title",
+  "description": "cmh.quest.industry.sous_la_limite.description",
+  "description_completed": "cmh.quest.industry.sous_la_limite.description_completed",
+  "icon": {
+    "item": "create:stressometer"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/la_limite_du_reseau"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/une_cellule_de_production"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/stress_margin",
+      "name": "cmh.quest.industry.sous_la_limite.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

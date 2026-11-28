@@ -1,0 +1,36 @@
+{
+  "requires": [
+    "numismatic-overhaul"
+  ],
+  "content": {
+    "souvenirs_rew_bronze": {
+      "type": "item",
+      "content": "numismatic-overhaul:bronze_coin",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 100,
+      "weightMult": 0.75
+    },
+    "souvenirs_rew_glow_ink": {
+      "type": "item",
+      "content": "minecraft:glow_ink_sac",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 240
+    },
+    "souvenirs_rew_book": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "minecraft:book",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 180
+    }
+  }
+}

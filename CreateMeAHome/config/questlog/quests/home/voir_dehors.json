@@ -1,0 +1,65 @@
+{
+  "title": "cmh.quest.home.voir_dehors.title",
+  "description": "cmh.quest.home.voir_dehors.description",
+  "description_completed": "cmh.quest.home.voir_dehors.description_completed",
+  "icon": {
+    "item": "minecraft:glass_pane"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/habiter_le_foyer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:home/window_or_balcony",
+      "criterion": {
+        "trigger": "minecraft:placed_block",
+        "conditions": {
+          "location": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": [
+                    "minecraft:glass",
+                    "minecraft:glass_pane",
+                    "minecraft:white_stained_glass_pane",
+                    "minecraft:orange_stained_glass_pane",
+                    "minecraft:magenta_stained_glass_pane",
+                    "minecraft:light_blue_stained_glass_pane",
+                    "minecraft:yellow_stained_glass_pane",
+                    "minecraft:lime_stained_glass_pane",
+                    "minecraft:pink_stained_glass_pane",
+                    "minecraft:gray_stained_glass_pane",
+                    "minecraft:light_gray_stained_glass_pane",
+                    "minecraft:cyan_stained_glass_pane",
+                    "minecraft:purple_stained_glass_pane",
+                    "minecraft:blue_stained_glass_pane",
+                    "minecraft:brown_stained_glass_pane",
+                    "minecraft:green_stained_glass_pane",
+                    "minecraft:red_stained_glass_pane",
+                    "minecraft:black_stained_glass_pane"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      "name": "cmh.quest.home.voir_dehors.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

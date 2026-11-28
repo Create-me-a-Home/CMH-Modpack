@@ -1,0 +1,41 @@
+{
+  "title": "cmh.quest.community.le_fleuve_devient_une_place.title",
+  "description": "cmh.quest.community.le_fleuve_devient_une_place.description",
+  "description_completed": "cmh.quest.community.le_fleuve_devient_une_place.description_completed",
+  "icon": {
+    "item": "minecraft:bell"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/une_route_commerciale"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/des_routes_entre_les_lieux"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/relier_le_quai",
+      "name": "cmh.quest.community.le_fleuve_devient_une_place.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/une_route_commerciale",
+      "name": "cmh.quest.community.le_fleuve_devient_une_place.objective.1",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

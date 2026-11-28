@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.exploration.les_petales_dans_le_vent.title",
+  "description": "cmh.quest.exploration.les_petales_dans_le_vent.description",
+  "description_completed": "cmh.quest.exploration.les_petales_dans_le_vent.description_completed",
+  "icon": {
+    "item": "minecraft:cherry_sapling"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/ouvrir_sur_le_monde"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:visit_biome",
+      "biome": "minecraft:cherry_grove",
+      "required_amount": 1,
+      "name": "cmh.quest.exploration.les_petales_dans_le_vent.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.exploration.une_structure_a_photographier.title",
+  "description": "cmh.quest.exploration.une_structure_a_photographier.description",
+  "description_completed": "cmh.quest.exploration.une_structure_a_photographier.description_completed",
+  "icon": {
+    "item": "minecraft:spyglass"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/ouvrir_sur_le_monde"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:exploration/photo_structure",
+      "name": "cmh.quest.exploration.une_structure_a_photographier.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

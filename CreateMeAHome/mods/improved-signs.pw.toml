@@ -1,0 +1,17 @@
+name = "Improved Signs"
+filename = "improvedsigns-1.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tEcCNQe7/versions/cxi4KUXk/improvedsigns-1.3.1.jar"
+hash-format = "sha512"
+hash = "21ffa812caaa9a7c26d40b573cdd00a9599b1abe84c4043cb88edaab86cc644e4e2468b8316feaeb639e93f2fca962fa942f4625b116b090febaaa5bcc3e4659"
+
+[update]
+[update.modrinth]
+mod-id = "tEcCNQe7"
+version = "cxi4KUXk"
+
+[update.curseforge]
+project-id = 384963
+file-id = 4609658

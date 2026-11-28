@@ -1,0 +1,16 @@
+name = "True Doors"
+filename = "§fTrue§r §6§nDoors§r§k§0§k.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Bnhvl7ge/versions/RNMX5581/%C2%A7fTrue%C2%A7r%20%C2%A76%C2%A7nDoors%C2%A7r%C2%A7k%C2%A70%C2%A7k.zip"
+hash-format = "sha512"
+hash = "4ba667277265708daaa5a63f9878b500090f2593344b852e819df8472d921e49fd2c78ef8c238ccbfaacff15b8d9d56aafc06df2a5ff5ae4efbbf22a95d5d500"
+
+[update]
+[update.curseforge]
+file-id = 9316216
+project-id = 1335171
+[update.modrinth]
+mod-id = "Bnhvl7ge"
+version = "RNMX5581"

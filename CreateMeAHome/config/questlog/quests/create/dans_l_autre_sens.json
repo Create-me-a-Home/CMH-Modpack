@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.create.dans_l_autre_sens.title",
+  "description": "cmh.quest.create.dans_l_autre_sens.description",
+  "description_completed": "cmh.quest.create.dans_l_autre_sens.description_completed",
+  "icon": {
+    "item": "create:gearshift"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/inverser_a_la_demande"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:create/reverse_rotation",
+      "name": "cmh.quest.create.dans_l_autre_sens.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

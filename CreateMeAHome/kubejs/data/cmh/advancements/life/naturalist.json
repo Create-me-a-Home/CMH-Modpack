@@ -1,0 +1,42 @@
+{
+  "parent": "cmh:life/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:spyglass"
+    },
+    "title": {
+      "translate": "cmh.advancement.life.naturalist.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.life.naturalist.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "observe_deer": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "naturalist:deer"
+        }
+      }
+    },
+    "observe_gull": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "fowlplay:gull"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "observe_deer",
+      "observe_gull"
+    ]
+  ]
+}

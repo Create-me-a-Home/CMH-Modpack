@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.exploration.des_pierres_dans_la_jungle.title",
+  "description": "cmh.quest.exploration.des_pierres_dans_la_jungle.description",
+  "description_completed": "cmh.quest.exploration.des_pierres_dans_la_jungle.description_completed",
+  "icon": {
+    "item": "minecraft:mossy_cobblestone"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/ouvrir_sur_le_monde"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:visit_structure",
+      "structure": "minecraft:jungle_pyramid",
+      "required_amount": 1,
+      "name": "cmh.quest.exploration.des_pierres_dans_la_jungle.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,42 @@
+{
+  "title": "cmh.quest.life.un_petit_aquarium.title",
+  "description": "cmh.quest.life.un_petit_aquarium.description",
+  "description_completed": "cmh.quest.life.un_petit_aquarium.description_completed",
+  "icon": {
+    "item": "minecraft:glass"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/un_monde_sous_la_surface"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/aquarium",
+      "name": "cmh.quest.life.un_petit_aquarium.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 6
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:kelp",
+      "count": 16
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

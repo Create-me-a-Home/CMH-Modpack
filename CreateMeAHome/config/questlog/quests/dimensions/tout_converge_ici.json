@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.dimensions.tout_converge_ici.title",
+  "description": "cmh.quest.dimensions.tout_converge_ici.description",
+  "description_completed": "cmh.quest.dimensions.tout_converge_ici.description_completed",
+  "icon": {
+    "item": "minecraft:dragon_egg"
+  },
+  "chapter": "questlog:dimensions",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/le_dragon"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:dimensions/convergence",
+      "name": "cmh.quest.dimensions.tout_converge_ici.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

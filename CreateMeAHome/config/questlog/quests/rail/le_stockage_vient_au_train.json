@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.rail.le_stockage_vient_au_train.title",
+  "description": "cmh.quest.rail.le_stockage_vient_au_train.description",
+  "description_completed": "cmh.quest.rail.le_stockage_vient_au_train.description_completed",
+  "icon": {
+    "item": "create:portable_storage_interface"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/tous_a_bord"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:portable_storage_interface",
+      "required_amount": 1,
+      "name": "cmh.quest.rail.le_stockage_vient_au_train.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

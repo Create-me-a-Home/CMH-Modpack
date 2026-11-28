@@ -1,0 +1,16 @@
+name = "The Roads More Travelled [TRMT]"
+filename = "trmt-0.6-1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/74oZhrEe/versions/Im3UA5ab/trmt-0.6-1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "63e8e7236fa4d5f7fdcab71ba42f36e48c94bcfec16942e61e6977572128a9b5a48308040eb71900436ab2496619fefd48046f2312419df4747083f2573ab8d2"
+
+[update]
+[update.curseforge]
+file-id = 9781532
+project-id = 1512955
+[update.modrinth]
+mod-id = "74oZhrEe"
+version = "Im3UA5ab"

@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:mastery/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:cod"
+    },
+    "title": {
+      "translate": "cmh.advancement.mastery.pet_adventure.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.mastery.pet_adventure.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_icon_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:cod"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_icon_item"
+    ]
+  ]
+}

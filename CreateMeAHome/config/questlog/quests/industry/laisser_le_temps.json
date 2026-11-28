@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.industry.laisser_le_temps.title",
+  "description": "cmh.quest.industry.laisser_le_temps.description",
+  "description_completed": "cmh.quest.industry.laisser_le_temps.description_completed",
+  "icon": {
+    "item": "create:pulse_extender"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/une_impulsion_suffit"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:pulse_extender",
+      "required_amount": 1,
+      "name": "cmh.quest.industry.laisser_le_temps.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

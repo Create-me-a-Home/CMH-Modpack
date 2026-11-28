@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:dimensions/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:end_portal_frame"
+    },
+    "title": {
+      "translate": "cmh.advancement.dimensions.activate_end_portal.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.dimensions.activate_end_portal.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

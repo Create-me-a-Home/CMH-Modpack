@@ -1,0 +1,42 @@
+{
+  "parent": "cmh:food/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:wooden_hoe"
+    },
+    "title": {
+      "translate": "cmh.advancement.food.till_soil.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.food.till_soil.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "explicit_criterion": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "minecraft:farmland"
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "tag": "minecraft:hoes"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "explicit_criterion"
+    ]
+  ]
+}

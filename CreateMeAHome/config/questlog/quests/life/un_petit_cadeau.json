@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.un_petit_cadeau.title",
+  "description": "cmh.quest.life.un_petit_cadeau.description",
+  "description_completed": "cmh.quest.life.un_petit_cadeau.description_completed",
+  "icon": {
+    "item": "minecraft:chest"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/dire_bonjour_autrement"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/give_gift",
+      "name": "cmh.quest.life.un_petit_cadeau.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

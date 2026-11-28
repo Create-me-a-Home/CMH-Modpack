@@ -1,0 +1,40 @@
+{
+  "title": "cmh.quest.life.un_monde_sous_la_surface.title",
+  "description": "cmh.quest.life.un_monde_sous_la_surface.description",
+  "description_completed": "cmh.quest.life.un_monde_sous_la_surface.description_completed",
+  "icon": {
+    "item": "minecraft:pufferfish"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": true,
+  "requirements": [],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/aquatic_variety",
+      "criterion": {
+        "trigger": "minecraft:fishing_rod_hooked",
+        "conditions": {
+          "item": {
+            "tag": "minecraft:fishes"
+          }
+        }
+      },
+      "name": "cmh.quest.life.un_monde_sous_la_surface.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 2
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

@@ -1,0 +1,16 @@
+name = "Pet Names"
+filename = "petnames-1.20.1-3.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tOoh2eQm/versions/k9lec3mj/petnames-1.20.1-3.6.jar"
+hash-format = "sha512"
+hash = "493485fc5308a8fa32071b6b8be07616124d038fd66a5b05de40977708d3002e8c4aadac1fb7d35d307a6fccb0effdbc52606a0f8756a44f3a428a97a4d319d2"
+
+[update]
+[update.curseforge]
+file-id = 9033301
+project-id = 344884
+[update.modrinth]
+mod-id = "tOoh2eQm"
+version = "k9lec3mj"

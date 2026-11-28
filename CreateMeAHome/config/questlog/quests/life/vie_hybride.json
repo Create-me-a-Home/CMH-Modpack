@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.vie_hybride.title",
+  "description": "cmh.quest.life.vie_hybride.description",
+  "description_completed": "cmh.quest.life.vie_hybride.description_completed",
+  "icon": {
+    "item": "minecraft:nautilus_shell"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/un_monde_sous_la_surface"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/hybrid_aquatic",
+      "name": "cmh.quest.life.vie_hybride.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

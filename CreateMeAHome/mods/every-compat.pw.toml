@@ -1,0 +1,16 @@
+name = "Every Compat (Wood Good)"
+filename = "everycomp-1.20-2.9.30-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eiktJyw1/versions/cJIcnKuC/everycomp-1.20-2.9.30-fabric.jar"
+hash-format = "sha512"
+hash = "26bbe3b24e4a6d9c5fdda1b7e5a59e6b28c7cebb3652aa463a1c20ac3fdc59d275050e7f6a7e379d9fa600a0ce477cfbb8e7e1b341ca6498243ddfe195ed3359"
+
+[update]
+[update.curseforge]
+file-id = 9704762
+project-id = 628539
+[update.modrinth]
+mod-id = "eiktJyw1"
+version = "cJIcnKuC"

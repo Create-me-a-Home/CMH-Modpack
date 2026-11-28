@@ -1,0 +1,16 @@
+name = "DragonLib"
+filename = "dragonlib-3.1.0-beta.1+mc1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sbIsGaOV/versions/A3N4mPWX/dragonlib-3.1.0-beta.1%2Bmc1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "441b257e19f2e088af97c1779a38d57f1c3f057ba4ca2706e4b01037f334af32863b2b13cf5241cc4304818bcfb9310db06eb054a72dd78c8b6210f69f03d747"
+
+[update]
+[update.curseforge]
+file-id = 9739889
+project-id = 946163
+[update.modrinth]
+mod-id = "sbIsGaOV"
+version = "A3N4mPWX"

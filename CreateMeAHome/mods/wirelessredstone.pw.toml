@@ -1,0 +1,17 @@
+name = "Wireless Redstone"
+filename = "wirelessredstone-fabric-1.3.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2mBYHHZ5/versions/z3TYENar/wirelessredstone-fabric-1.3.0%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "0cf62088f9f876e3b87c30d104660e3f9cc5129050dafb22c194ab96401ad5ccbd5a5aa8e7c33821ad1caff646151a54bed0a5efd4faa3c56a83dfdbd6c44e47"
+
+[update]
+[update.modrinth]
+mod-id = "2mBYHHZ5"
+version = "z3TYENar"
+
+[update.curseforge]
+project-id = 409660
+file-id = 9071896

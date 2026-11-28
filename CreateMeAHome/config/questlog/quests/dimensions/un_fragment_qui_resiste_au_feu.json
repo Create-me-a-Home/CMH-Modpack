@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.dimensions.un_fragment_qui_resiste_au_feu.title",
+  "description": "cmh.quest.dimensions.un_fragment_qui_resiste_au_feu.description",
+  "description_completed": "cmh.quest.dimensions.un_fragment_qui_resiste_au_feu.description_completed",
+  "icon": {
+    "item": "minecraft:netherite_scrap"
+  },
+  "chapter": "questlog:dimensions",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/plus_profond_que_le_diamant"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:netherite_scrap",
+      "required_amount": 1,
+      "name": "cmh.quest.dimensions.un_fragment_qui_resiste_au_feu.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

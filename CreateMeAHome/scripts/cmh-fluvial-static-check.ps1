@@ -1,0 +1,243 @@
+param(
+    [string]$PackDir = "."
+)
+
+$ErrorActionPreference = "Stop"
+$PackDir = (Resolve-Path $PackDir).Path
+$errors = New-Object System.Collections.Generic.List[string]
+
+function Add-Error([string]$Message) {
+    $script:errors.Add($Message) | Out-Null
+}
+
+function Read-Json($RelativePath) {
+    $path = Join-Path $PackDir $RelativePath
+    if (-not (Test-Path -LiteralPath $path)) {
+        Add-Error "Fichier manquant: $RelativePath"
+        return $null
+    }
+    return Get-Content -LiteralPath $path -Raw | ConvertFrom-Json
+}
+
+function As-Array($Value) {
+    if ($null -eq $Value) { return @() }
+    if ($Value -is [array]) { return $Value }
+    return @($Value)
+}
+
+function Has-Requirement($Quest, [string]$QuestId) {
+    foreach ($requirement in As-Array $Quest.requirements) {
+        if ($requirement.type -eq "questlog:quest_complete" -and $requirement.quest -eq $QuestId) {
+            return $true
+        }
+    }
+    return $false
+}
+
+function Has-Objective($Quest, [string]$Type, [string]$Key, [string]$Value, [int]$RequiredAmount = 0) {
+    foreach ($objective in As-Array $Quest.objectives) {
+        if ($objective.type -ne $Type) { continue }
+        if ($objective.$Key -ne $Value) { continue }
+        if (($RequiredAmount -gt 0) -and ([int]$objective.required_amount -ne $RequiredAmount)) { continue }
+        return $true
+    }
+    return $false
+}
+
+function Has-Reward($Quest, [string]$Item, [int]$Count) {
+    foreach ($reward in As-Array $Quest.rewards) {
+        if ($reward.type -eq "questlog:item" -and $reward.item -eq $Item -and [int]$reward.count -eq $Count) {
+            return $true
+        }
+    }
+    return $false
+}
+
+$followRiver = Read-Json "config\questlog\quests\exploration\suivre_la_riviere.json"
+$dock = Read-Json "config\questlog\quests\exploration\un_endroit_ou_accoster.json"
+$loadHold = Read-Json "config\questlog\quests\exploration\charger_la_cale.json"
+$smallShips = Read-Json "config\questlog\quests\exploration\un_navire_qui_ne_repartira_pas.json"
+$linkDock = Read-Json "config\questlog\quests\community\relier_le_quai.json"
+$tradeRoute = Read-Json "config\questlog\quests\community\une_route_commerciale.json"
+$riverPlace = Read-Json "config\questlog\quests\community\le_fleuve_devient_une_place.json"
+$dockToStation = Read-Json "config\questlog\quests\rail\du_quai_a_la_gare.json"
+
+if ($followRiver) {
+    if (-not (Has-Objective $followRiver "questlog:stat" "stat" "minecraft:boat_one_cm" 100000)) {
+        Add-Error "suivre_la_riviere doit demander 100000 cm en bateau."
+    }
+    if (-not (Has-Reward $followRiver "numismatic-overhaul:bronze_coin" 8)) {
+        Add-Error "suivre_la_riviere doit recompenser 8 bronze coins."
+    }
+    if (-not (Has-Reward $followRiver "minecraft:map" 1)) {
+        Add-Error "suivre_la_riviere doit recompenser 1 map."
+    }
+}
+
+if ($dock) {
+    if (-not (Has-Requirement $dock "questlog:exploration/suivre_la_riviere")) {
+        Add-Error "un_endroit_ou_accoster doit suivre suivre_la_riviere."
+    }
+    if (-not (Has-Objective $dock "questlog:block_place" "block" "minecraft:barrel" 1)) {
+        Add-Error "un_endroit_ou_accoster doit demander la pose d'un barrel."
+    }
+    if (-not (Has-Objective $dock "questlog:block_place" "block" "minecraft:lantern" 1)) {
+        Add-Error "un_endroit_ou_accoster doit demander la pose d'une lantern."
+    }
+}
+
+if ($loadHold) {
+    if (-not (Has-Requirement $loadHold "questlog:exploration/un_endroit_ou_accoster")) {
+        Add-Error "charger_la_cale doit suivre un_endroit_ou_accoster."
+    }
+    if (-not (Has-Objective $loadHold "questlog:item_craft" "item" "minecraft:oak_chest_boat" 1)) {
+        Add-Error "charger_la_cale doit demander le craft d'un oak chest boat."
+    }
+}
+
+if ($smallShips) {
+    if ($smallShips.include_in_main -ne $false) {
+        Add-Error "Une coque pour la riviere doit rester optionnelle hors main chain."
+    }
+    if (-not (Has-Requirement $smallShips "questlog:exploration/un_endroit_ou_accoster")) {
+        Add-Error "Une coque pour la riviere doit se deverrouiller apres le quai."
+    }
+    if (-not (Has-Objective $smallShips "questlog:item_craft" "item" "smallships:oak_cog" 1)) {
+        Add-Error "Une coque pour la riviere doit demander le craft du cog, pas sa possession."
+    }
+    if (-not (Has-Objective $smallShips "questlog:advancement" "advancement" "cmh:exploration/find_shipwreck")) {
+        Add-Error "Une coque pour la riviere doit demander l'avancement find_shipwreck."
+    }
+    if (-not (Has-Reward $smallShips "minecraft:lead" 2)) {
+        Add-Error "Une coque pour la riviere doit recompenser 2 leads."
+    }
+}
+
+if ($linkDock) {
+    if (-not (Has-Requirement $linkDock "questlog:exploration/charger_la_cale")) {
+        Add-Error "relier_le_quai doit suivre charger_la_cale."
+    }
+    if (-not (Has-Objective $linkDock "questlog:block_place" "block" "via_romana:warp_block" 1)) {
+        Add-Error "relier_le_quai doit demander la pose du warp block Via Romana."
+    }
+}
+
+if ($tradeRoute) {
+    if (-not (Has-Requirement $tradeRoute "questlog:community/relier_le_quai")) {
+        Add-Error "une_route_commerciale doit suivre relier_le_quai."
+    }
+    if (-not (Has-Objective $tradeRoute "questlog:advancement" "advancement" "cmh:community/first_bounty")) {
+        Add-Error "une_route_commerciale doit demander first_bounty."
+    }
+    if (-not (Has-Objective $tradeRoute "questlog:item_craft" "item" "niftycarts:oak_supply_cart" 1)) {
+        Add-Error "une_route_commerciale doit demander le craft du supply cart."
+    }
+}
+
+if ($riverPlace) {
+    if (-not (Has-Requirement $riverPlace "questlog:community/une_route_commerciale")) {
+        Add-Error "le_fleuve_devient_une_place doit suivre une_route_commerciale."
+    }
+    if (-not (Has-Requirement $riverPlace "questlog:community/des_routes_entre_les_lieux")) {
+        Add-Error "le_fleuve_devient_une_place doit rester lie au reseau Via Romana communautaire."
+    }
+}
+
+if ($dockToStation) {
+    if ($dockToStation.include_in_main -ne $false) {
+        Add-Error "du_quai_a_la_gare doit rester optionnel hors main chain."
+    }
+    if (-not (Has-Requirement $dockToStation "questlog:community/le_fleuve_devient_une_place")) {
+        Add-Error "du_quai_a_la_gare doit suivre le capstone fluvial."
+    }
+    if (-not (Has-Requirement $dockToStation "questlog:rail/un_lieu_ou_s_arreter")) {
+        Add-Error "du_quai_a_la_gare doit demander le prerequis rail station."
+    }
+    if (-not (Has-Objective $dockToStation "questlog:item_craft" "item" "create:portable_storage_interface" 1)) {
+        Add-Error "du_quai_a_la_gare doit demander le craft de portable_storage_interface."
+    }
+    if (-not (Has-Reward $dockToStation "minecraft:map" 1)) {
+        Add-Error "du_quai_a_la_gare doit recompenser 1 map."
+    }
+}
+
+$decree = Read-Json "kubejs\data\bountiful\bounty_decrees\cmh\logistique_regionale.json"
+if ($decree) {
+    $objectives = As-Array $decree.objectives
+    $rewards = As-Array $decree.rewards
+    foreach ($pool in @("logistique_regionale_objs", "logistique_regionale_smallships_objs", "routes_objs", "village_objs")) {
+        if ($pool -notin $objectives) { Add-Error "Decret logistique_regionale sans objectif $pool." }
+    }
+    if ("logistique_regionale_rews" -notin $rewards) {
+        Add-Error "Decret logistique_regionale sans rewards logistique_regionale_rews."
+    }
+}
+
+$objs = Read-Json "kubejs\data\bountiful\bounty_pools\cmh\logistique_regionale_objs.json"
+if ($objs) {
+    $contents = @()
+    foreach ($entry in $objs.content.PSObject.Properties) { $contents += $entry.Value.content }
+    foreach ($required in @("minecraft:barrel", "minecraft:lantern", "minecraft:chain", "minecraft:oak_chest_boat", "create:andesite_funnel", "create:belt_connector", "create:track", "create:track_station", "create:portable_storage_interface")) {
+        if ($required -notin $contents) { Add-Error "Objectif Bountiful logistique manquant: $required" }
+    }
+}
+
+$smallShipsObjs = Read-Json "kubejs\data\bountiful\bounty_pools\cmh\logistique_regionale_smallships_objs.json"
+if ($smallShipsObjs) {
+    $contents = @()
+    foreach ($entry in $smallShipsObjs.content.PSObject.Properties) { $contents += $entry.Value.content }
+    if ("smallships:sail" -notin $contents) {
+        Add-Error "Objectif Bountiful Small Ships doit rester limite a smallships:sail."
+    }
+}
+
+$rews = Read-Json "kubejs\data\bountiful\bounty_pools\cmh\logistique_regionale_rews.json"
+if ($rews) {
+    foreach ($entry in $rews.content.PSObject.Properties) {
+        $content = [string]$entry.Value.content
+        if ($content -match 'gold_coin|silver_coin') {
+            Add-Error "Recompense logistique_regionale interdite ou trop forte: $content"
+        }
+    }
+}
+
+foreach ($file in @(
+    "config\paxi\datapacks\trek.pw.toml"
+)) {
+    if (-not (Test-Path -LiteralPath (Join-Path $PackDir $file))) {
+        Add-Error "Datapack Paxi critique manquant: $file"
+    }
+}
+
+$streamsMeta = Join-Path $PackDir "mods\streams-reflowing.pw.toml"
+if (-not (Test-Path -LiteralPath $streamsMeta)) {
+    Add-Error "Streams Reflowing Packwiz metafile manquant."
+}
+else {
+    $streamsText = Get-Content -LiteralPath $streamsMeta -Raw
+    if ($streamsText -notmatch '(?m)^filename\s*=\s*"StreamsReflowing-1\.20\.1-fabric-2\.17\.5\.jar"') { Add-Error "Streams Reflowing doit etre la build Fabric 1.20.1 2.17.5." }
+    if ($streamsText -notmatch '(?m)^side\s*=\s*"both"') { Add-Error "Streams Reflowing doit etre side = both." }
+    if ($streamsText -notmatch '(?m)^url\s*=\s*"https://cdn\.modrinth\.com/data/oLS8HdJ1/versions/MR3WBO5j/') { Add-Error "URL Streams Reflowing inattendue ou non Fabric." }
+}
+
+if (Test-Path -LiteralPath (Join-Path $PackDir "config\paxi\datapacks\navigable-rivers.pw.toml")) {
+    Add-Error "Navigable Rivers doit etre retire de Paxi."
+}
+if ((Get-Content -LiteralPath (Join-Path $PackDir "index.toml") -Raw) -match 'navigable-rivers') {
+    Add-Error "Navigable Rivers ne doit plus etre reference dans index.toml."
+}
+$streamsConfig = Join-Path $PackDir "config\streamsreflowing.properties"
+if (-not (Test-Path -LiteralPath $streamsConfig)) {
+    Add-Error "Config officielle Streams Reflowing manquante: config/streamsreflowing/streamsreflowing.properties"
+}
+else {
+    $configText = Get-Content -LiteralPath $streamsConfig -Raw
+    if ($configText -notmatch '(?m)^allWaterBanks\s*=\s*0\s*$') { Add-Error "Streams Reflowing doit avoir allWaterBanks = 0 pour WWOO." }
+}
+
+if ($errors.Count -gt 0) {
+    $errors | ForEach-Object { Write-Error $_ }
+    exit 1
+}
+
+Write-Host "Fluvial static invariants OK."

@@ -1,0 +1,17 @@
+name = "YANDO's Villager Names"
+filename = "villagernames-1.20-4.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ip56ktP9/versions/DoPoiOTo/villagernames-1.20-4.5.1.jar"
+hash-format = "sha512"
+hash = "002f45eaa24836570a4a5aa5e809391079d9d8700c6cf56db552ad53c6a6e8b48b7af394f1edabe5b5988610a4c8cce539da8e7e5ae12982ca2c4d6ceb433fdf"
+
+[update]
+[update.modrinth]
+mod-id = "ip56ktP9"
+version = "DoPoiOTo"
+
+[update.curseforge]
+project-id = 416379
+file-id = 4577378

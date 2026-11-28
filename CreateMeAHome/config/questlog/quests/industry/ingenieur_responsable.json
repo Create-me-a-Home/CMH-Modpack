@@ -1,0 +1,43 @@
+{
+  "title": "cmh.quest.industry.ingenieur_responsable.title",
+  "description": "cmh.quest.industry.ingenieur_responsable.description",
+  "description_completed": "cmh.quest.industry.ingenieur_responsable.description_completed",
+  "icon": {
+    "item": "create:stockpile_switch"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/industrie_modulaire"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/produire_a_la_demande"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/rien_a_jeter"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/trois_lieux_trois_metiers"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/industry_mastery",
+      "name": "cmh.quest.industry.ingenieur_responsable.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

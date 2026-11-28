@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.create.faire_voyager_la_rotation.title",
+  "description": "cmh.quest.create.faire_voyager_la_rotation.description",
+  "description_completed": "cmh.quest.create.faire_voyager_la_rotation.description_completed",
+  "icon": {
+    "item": "create:shaft"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/et_pourtant_elle_tourne"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/un_simple_axe"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:create/shaft_line",
+      "name": "cmh.quest.create.faire_voyager_la_rotation.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

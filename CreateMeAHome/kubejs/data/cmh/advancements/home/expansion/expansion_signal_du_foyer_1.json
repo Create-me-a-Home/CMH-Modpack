@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:home/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:bell"
+    },
+    "title": {
+      "translate": "cmh.advancement.home.expansion.expansion_signal_du_foyer_1.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.home.expansion.expansion_signal_du_foyer_1.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:bell"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_item"
+    ]
+  ]
+}

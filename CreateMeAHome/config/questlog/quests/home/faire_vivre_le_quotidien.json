@@ -1,0 +1,62 @@
+{
+  "title": "cmh.quest.home.faire_vivre_le_quotidien.title",
+  "description": "cmh.quest.home.faire_vivre_le_quotidien.description",
+  "description_completed": "cmh.quest.home.faire_vivre_le_quotidien.description_completed",
+  "icon": {
+    "item": "minecraft:clock"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/le_monde_est_grand"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/day_counter",
+      "criterion": {
+        "trigger": "minecraft:tick",
+        "conditions": {
+          "player": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type_specific": {
+                  "type": "player",
+                  "stats": [
+                    {
+                      "type": "minecraft:custom",
+                      "stat": "minecraft:play_time",
+                      "value": {
+                        "min": 24000
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      "name": "cmh.quest.home.faire_vivre_le_quotidien.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 1
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

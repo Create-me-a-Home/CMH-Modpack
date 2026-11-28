@@ -1,0 +1,93 @@
+name: Publish Packs
+
+# Publie la version de pack.toml sur Modrinth et CurseForge quand une Release GitHub est publiee.
+# Secrets requis : MODRINTH_TOKEN (scope VERSION_CREATE + VERSION_READ), CURSEFORGE_TOKEN.
+# Variables requises : MODRINTH_PROJECT_ID, CURSEFORGE_PROJECT_ID.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag d'une Release GitHub existante (ex. 1.1.1)"
+        required: true
+
+jobs:
+  build:
+    uses: ./.github/workflows/build-packs.yml
+    permissions:
+      contents: write
+    with:
+      release_tag: ${{ github.event.release.tag_name || inputs.tag }}
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    # Environnement GitHub "release" : permet d'exiger une approbation manuelle avant l'envoi.
+    environment: release
+    env:
+      MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+      CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+      MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
+      CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      GH_TOKEN: ${{ github.token }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download exports from release
+        run: gh release download "$TAG" --pattern 'Create-Me-a-Home-*' --dir dist
+
+      - name: Prepare release metadata
+        run: |
+          set -euo pipefail
+          for v in MODRINTH_TOKEN CURSEFORGE_TOKEN MODRINTH_PROJECT_ID CURSEFORGE_PROJECT_ID; do
+            [ -n "${!v}" ] || { echo "::error::$v manquant"; exit 1; }
+          done
+          version=$(sed -n 's/^version *= *"\(.*\)"/\1/p' CreateMeAHome/pack.toml)
+          mc=$(sed -n 's/^minecraft *= *"\(.*\)"/\1/p' CreateMeAHome/pack.toml)
+          # Une Release dont le tag ne correspond pas a pack.toml publierait le mauvais pack.
+          if [ -n "$TAG" ] && [ "${TAG#v}" != "$version" ]; then
+            echo "::error::Tag $TAG different de la version pack.toml $version"; exit 1
+          fi
+          case "$version" in *alpha*) type=alpha ;; *beta*|*rc*) type=beta ;; *) type=release ;; esac
+          # Section "## <version>" du CHANGELOG, jusqu'a la section suivante.
+          awk -v v="## $version" '$0==v{f=1;next} /^## /{f=0} f' CHANGELOG.md > changelog.md
+          [ -s changelog.md ] || { echo "::error::Section ## $version absente de CHANGELOG.md"; exit 1; }
+          for f in client.mrpack server.zip curseforge.zip; do
+            [ -f "dist/Create-Me-a-Home-$version-$f" ] || { echo "::error::Export manquant: $f"; exit 1; }
+          done
+          { echo "VERSION=$version"; echo "MC=$mc"; echo "TYPE=$type"; } >> "$GITHUB_ENV"
+
+      - name: Upload to Modrinth
+        run: |
+          set -euo pipefail
+          api=https://api.modrinth.com/v2
+          # Relancer le workflow ne doit pas creer de doublon.
+          existing=$(curl -fsS -H "Authorization: $MODRINTH_TOKEN" "$api/project/$MODRINTH_PROJECT_ID/version" \
+            | jq --arg v "$VERSION" '[.[] | select(.version_number == $v)] | length')
+          if [ "$existing" != "0" ]; then echo "Modrinth: $VERSION existe deja, ignore."; exit 0; fi
+          data=$(jq -n --arg p "$MODRINTH_PROJECT_ID" --arg v "$VERSION" --arg mc "$MC" --arg t "$TYPE" \
+            --rawfile c changelog.md '{
+              project_id: $p, name: "Create Me a Home \($v)", version_number: $v, changelog: $c,
+              game_versions: [$mc], loaders: ["fabric"], version_type: $t, featured: true,
+              dependencies: [], file_parts: ["mrpack"], primary_file: "mrpack"}')
+          curl -fsS -X POST "$api/version" -H "Authorization: $MODRINTH_TOKEN" \
+            -F "data=$data;type=application/json" \
+            -F "mrpack=@dist/Create-Me-a-Home-$VERSION-client.mrpack;type=application/x-modrinth-modpack+zip" \
+            | jq '{id, version_number}'
+
+      - name: Upload to CurseForge
+        run: |
+          set -euo pipefail
+          api=https://minecraft.curseforge.com/api/projects/$CURSEFORGE_PROJECT_ID/upload-file
+          meta=$(jq -n --arg v "$VERSION" --arg mc "$MC" --arg t "$TYPE" --rawfile c changelog.md '{
+            displayName: "Create Me a Home \($v)", changelog: $c, changelogType: "markdown",
+            releaseType: $t, gameVersionNames: [$mc, "Fabric"]}')
+          main=$(curl -fsS -X POST "$api" -H "X-Api-Token: $CURSEFORGE_TOKEN" \
+            -F "metadata=$meta" -F "file=@dist/Create-Me-a-Home-$VERSION-curseforge.zip" | jq -r .id)
+          echo "CurseForge: fichier principal $main"
+          # Pas de pack serveur sur CurseForge : il contiendrait des jars dont les auteurs interdisent la
+          # redistribution (Balm, Serene Seasons, Sophisticated...). Le zip serveur reste sur la Release GitHub.

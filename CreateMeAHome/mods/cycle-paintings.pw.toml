@@ -1,0 +1,16 @@
+name = "Cycle Paintings"
+filename = "cyclepaintings-1.20.1-5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/c85whkNB/versions/PIytoeGv/cyclepaintings-1.20.1-5.0.jar"
+hash-format = "sha512"
+hash = "9de3ff55c89adc25d9f7c7f5bfc32b275922af04d8f9e4ab99c961f27c6df2e8fed8e1b8394fa9795743db16358aa459bc2b5afaee0ba5e3e406c8dad99ab241"
+
+[update]
+[update.curseforge]
+file-id = 9426898
+project-id = 345973
+[update.modrinth]
+mod-id = "c85whkNB"
+version = "PIytoeGv"

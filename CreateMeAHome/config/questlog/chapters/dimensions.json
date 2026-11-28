@@ -1,0 +1,10 @@
+{
+  "name": "cmh.chapter.dimensions",
+  "translatable": true,
+  "icon": {
+    "item": "minecraft:ender_eye"
+  },
+  "order": 70,
+  "default_chapter": false,
+  "hidden": false
+}

@@ -1,0 +1,10 @@
+# Create Me a Home
+# Removes repetitive startup/login messages from mods.
+# Do not filter normal player chat or important gameplay messages.
+#
+# Fetzi's optional Discord/Wiki notices are repetitive startup messages.
+Fetzi's Mod Collection Discord
+Be sure to check the Wiki.*Fetzi's (Asian Decoration|Displays)
+
+# Simple Voice Chat repeats this onboarding hint when the voice connection retries.
+^\[Simple Voice Chat\] Press V to set up$

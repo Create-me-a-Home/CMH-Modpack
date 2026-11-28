@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.rail.aller_retour_regulier.title",
+  "description": "cmh.quest.rail.aller_retour_regulier.description",
+  "description_completed": "cmh.quest.rail.aller_retour_regulier.description_completed",
+  "icon": {
+    "item": "create:schedule"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/le_train_sait_ou_aller"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/deux_lieux_deviennent_voisins"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:rail/round_trip",
+      "name": "cmh.quest.rail.aller_retour_regulier.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

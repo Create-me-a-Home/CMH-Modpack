@@ -1,0 +1,17 @@
+name = "Bottled Air"
+filename = "bottledair-1.20.1-2.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hvrrNux3/versions/v96bm660/bottledair-1.20.1-2.6.jar"
+hash-format = "sha512"
+hash = "c47a740782b79067f324c37eb3ad4d91549cbe95891a9941a794fdd1feeea4c77973c61698772b2172e31fc29d229a5fc35030597b9773762ae8d18edaae48fd"
+
+[update]
+[update.modrinth]
+mod-id = "hvrrNux3"
+version = "v96bm660"
+
+[update.curseforge]
+project-id = 514444
+file-id = 9034827

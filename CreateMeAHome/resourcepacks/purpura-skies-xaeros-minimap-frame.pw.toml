@@ -1,0 +1,17 @@
+name = "Purpura Skies: Xaero's Minimap Frame"
+filename = "PS Shielded - Xaero Frame 1.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hKfXoTiT/versions/qYGLAS12/PS%20Shielded%20-%20Xaero%20Frame%201.0.0.zip"
+hash-format = "sha512"
+hash = "b8d13267eb7bb0fc0e5e27dd428e15d6c83169dacd991c0e1f7375b6d63698e7fd0be0ff2e39b3c107ae86f293a741b51c361c016d16688fe4860e1bc9cb7e76"
+
+[update]
+[update.modrinth]
+mod-id = "hKfXoTiT"
+version = "qYGLAS12"
+
+[update.curseforge]
+project-id = 1076509
+file-id = 5591048

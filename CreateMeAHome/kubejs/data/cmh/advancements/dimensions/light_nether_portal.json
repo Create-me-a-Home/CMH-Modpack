@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:dimensions/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:flint_and_steel"
+    },
+    "title": {
+      "translate": "cmh.advancement.dimensions.light_nether_portal.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.dimensions.light_nether_portal.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

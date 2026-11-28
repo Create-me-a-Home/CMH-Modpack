@@ -1,0 +1,344 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/enchanted_book"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.001
+      },
+      "model": "cmh:item/enchanted_book/multiple"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.002
+      },
+      "model": "cmh:item/enchanted_book/aqua_affinity"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.003
+      },
+      "model": "cmh:item/enchanted_book/bane_of_arthropods"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.004
+      },
+      "model": "cmh:item/enchanted_book/binding_curse"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.005
+      },
+      "model": "cmh:item/enchanted_book/blast_protection"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.006
+      },
+      "model": "cmh:item/enchanted_book/channeling"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.007
+      },
+      "model": "cmh:item/enchanted_book/depth_strider"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.008
+      },
+      "model": "cmh:item/enchanted_book/efficiency"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.009
+      },
+      "model": "cmh:item/enchanted_book/feather_falling"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.01
+      },
+      "model": "cmh:item/enchanted_book/fire_aspect"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.011
+      },
+      "model": "cmh:item/enchanted_book/fire_protection"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.012
+      },
+      "model": "cmh:item/enchanted_book/flame"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.013
+      },
+      "model": "cmh:item/enchanted_book/fortune"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.014
+      },
+      "model": "cmh:item/enchanted_book/frost_walker"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.015
+      },
+      "model": "cmh:item/enchanted_book/impaling"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.016
+      },
+      "model": "cmh:item/enchanted_book/infinity"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.017
+      },
+      "model": "cmh:item/enchanted_book/knockback"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.018
+      },
+      "model": "cmh:item/enchanted_book/looting"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.019
+      },
+      "model": "cmh:item/enchanted_book/loyalty"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.02
+      },
+      "model": "cmh:item/enchanted_book/luck_of_the_sea"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.021
+      },
+      "model": "cmh:item/enchanted_book/lure"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.022
+      },
+      "model": "cmh:item/enchanted_book/mending"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.023
+      },
+      "model": "cmh:item/enchanted_book/multishot"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.024
+      },
+      "model": "cmh:item/enchanted_book/piercing"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.025
+      },
+      "model": "cmh:item/enchanted_book/power"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.026
+      },
+      "model": "cmh:item/enchanted_book/projectile_protection"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.027
+      },
+      "model": "cmh:item/enchanted_book/protection"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.028
+      },
+      "model": "cmh:item/enchanted_book/punch"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.029
+      },
+      "model": "cmh:item/enchanted_book/quick_charge"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.03
+      },
+      "model": "cmh:item/enchanted_book/respiration"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.031
+      },
+      "model": "cmh:item/enchanted_book/riptide"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.032
+      },
+      "model": "cmh:item/enchanted_book/sharpness"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.033
+      },
+      "model": "cmh:item/enchanted_book/silk_touch"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.034
+      },
+      "model": "cmh:item/enchanted_book/smite"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.035
+      },
+      "model": "cmh:item/enchanted_book/soul_speed"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.036
+      },
+      "model": "cmh:item/enchanted_book/sweeping"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.037
+      },
+      "model": "cmh:item/enchanted_book/swift_sneak"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.038
+      },
+      "model": "cmh:item/enchanted_book/thorns"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.039
+      },
+      "model": "cmh:item/enchanted_book/unbreaking"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.04
+      },
+      "model": "cmh:item/enchanted_book/vanishing_curse"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.041
+      },
+      "model": "cmh:item/enchanted_book/betterarcheology/penetrating_strike"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.042
+      },
+      "model": "cmh:item/enchanted_book/betterarcheology/soaring_winds"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.043
+      },
+      "model": "cmh:item/enchanted_book/betterarcheology/tunneling"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.044
+      },
+      "model": "cmh:item/enchanted_book/clutter/greed"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.045
+      },
+      "model": "cmh:item/enchanted_book/clutter/necrosis"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.046
+      },
+      "model": "cmh:item/enchanted_book/create/capacity"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.047
+      },
+      "model": "cmh:item/enchanted_book/create/potato_recovery"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.048
+      },
+      "model": "cmh:item/enchanted_book/deeperdarker/catalysis"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.049
+      },
+      "model": "cmh:item/enchanted_book/deeperdarker/sculk_smite"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.05
+      },
+      "model": "cmh:item/enchanted_book/farmersdelight/backstabbing"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.051
+      },
+      "model": "cmh:item/enchanted_book/lunge"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.052
+      },
+      "model": "cmh:item/enchanted_book/obscure_api/distance"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.053
+      },
+      "model": "cmh:item/enchanted_book/obscure_api/fast_spin"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.054
+      },
+      "model": "cmh:item/enchanted_book/obscure_api/mirror"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.055
+      },
+      "model": "cmh:item/enchanted_book/supplementaries/stasis"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.056
+      },
+      "model": "cmh:item/enchanted_book/things/retribution"
+    }
+  ]
+}

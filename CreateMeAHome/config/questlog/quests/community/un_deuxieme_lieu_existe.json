@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.community.un_deuxieme_lieu_existe.title",
+  "description": "cmh.quest.community.un_deuxieme_lieu_existe.description",
+  "description_completed": "cmh.quest.community.un_deuxieme_lieu_existe.description_completed",
+  "icon": {
+    "item": "minecraft:lodestone"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/un_chemin_plutot_qu_une_tranchee"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/nourrir_le_lieu"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:manual/community/un_deuxieme_lieu_existe",
+      "name": "cmh.quest.community.un_deuxieme_lieu_existe.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

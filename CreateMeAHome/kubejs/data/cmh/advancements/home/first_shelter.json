@@ -1,0 +1,40 @@
+{
+  "parent": "cmh:home/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_door"
+    },
+    "title": {
+      "translate": "cmh.advancement.home.first_shelter.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.home.first_shelter.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "explicit_criterion": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "tag": "minecraft:doors"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "explicit_criterion"
+    ]
+  ]
+}

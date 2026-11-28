@@ -1,0 +1,109 @@
+name: Build Packs
+
+on:
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      release_tag:
+        description: "Tag de la Release GitHub a laquelle attacher les exports"
+        type: string
+        default: ""
+  push:
+    branches:
+      - main
+    paths:
+      - "CreateMeAHome/**"
+      - ".github/workflows/build-packs.yml"
+  pull_request:
+    paths:
+      - "CreateMeAHome/**"
+      - ".github/workflows/build-packs.yml"
+
+jobs:
+  build:
+    name: Build mrpack, server zip and CurseForge zip
+    runs-on: windows-latest
+
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Go for Packwiz
+        uses: actions/setup-go@v5
+        with:
+          go-version: stable
+
+      - name: Install Packwiz
+        run: |
+          go install github.com/packwiz/packwiz@latest
+          "$env:USERPROFILE\go\bin" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+
+      # Les exports telechargent chaque fichier (Modrinth et forgecdn) pour verifier les hash.
+      - name: Cache downloads
+        uses: actions/cache@v4
+        with:
+          path: |
+            CreateMeAHome/.packwiz-cache
+            CreateMeAHome/dist/.download-cache
+          key: downloads-${{ hashFiles('CreateMeAHome/index.toml') }}
+          restore-keys: downloads-
+      - name: Build exports
+        working-directory: CreateMeAHome
+        run: |
+          $version = (Select-String -LiteralPath .\pack.toml -Pattern '^version\s*=\s*"([^"]+)"').Matches[0].Groups[1].Value
+          "PACK_VERSION=$version" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\cmh-build.ps1 -PackDir .
+          if ($LASTEXITCODE -ne 0) { throw "cmh-build a echoue." }
+
+      # Les Releases ne comptent pas dans le quota d'artefacts (zip serveur > 500 Mo).
+      - name: Attach exports to release
+        if: inputs.release_tag != ''
+        working-directory: CreateMeAHome
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+
+          gh release upload $env:RELEASE_TAG `
+            "dist/Create-Me-a-Home-$env:PACK_VERSION-client.mrpack" `
+            "dist/Create-Me-a-Home-$env:PACK_VERSION-server.zip" `
+            "dist/Create-Me-a-Home-$env:PACK_VERSION-curseforge.zip" `
+            --clobber
+          if ($LASTEXITCODE -ne 0) { throw "Envoi vers la Release $env:RELEASE_TAG echoue." }
+
+      # Hors release : seulement les petits exports, conserves 3 jours. Le zip serveur est verifie mais pas garde.
+      - name: Upload mrpack
+        if: inputs.release_tag == ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: Create-Me-a-Home-${{ env.PACK_VERSION }}-client
+          path: CreateMeAHome/dist/Create-Me-a-Home-${{ env.PACK_VERSION }}-client.mrpack
+          retention-days: 3
+          if-no-files-found: error
+
+      - name: Upload CurseForge zip
+        if: inputs.release_tag == ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: Create-Me-a-Home-${{ env.PACK_VERSION }}-curseforge
+          path: CreateMeAHome/dist/Create-Me-a-Home-${{ env.PACK_VERSION }}-curseforge.zip
+          retention-days: 3
+          if-no-files-found: error
+
+      - name: Upload CurseForge audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: curseforge-audit
+          path: CreateMeAHome/dist/curseforge-audit.csv
+          retention-days: 3
+          if-no-files-found: ignore

@@ -1,0 +1,36 @@
+{
+  "title": "cmh.quest.create.filtrer_une_descente.title",
+  "description": "cmh.quest.create.filtrer_une_descente.description",
+  "description_completed": "cmh.quest.create.filtrer_une_descente.description_completed",
+  "icon": {
+    "item": "create:smart_chute"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/l_age_du_laiton"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/descendre_naturellement"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:smart_chute",
+      "required_amount": 1,
+      "name": "cmh.quest.create.filtrer_une_descente.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

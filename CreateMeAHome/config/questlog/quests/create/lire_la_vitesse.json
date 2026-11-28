@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.lire_la_vitesse.title",
+  "description": "cmh.quest.create.lire_la_vitesse.description",
+  "description_completed": "cmh.quest.create.lire_la_vitesse.description_completed",
+  "icon": {
+    "item": "create:speedometer"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/changer_le_rythme"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:speedometer",
+      "required_amount": 1,
+      "name": "cmh.quest.create.lire_la_vitesse.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

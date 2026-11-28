@@ -1,0 +1,17 @@
+name = "Detail Armor Bar Compat"
+filename = "detailab_compat-fabric-0.1.2+1.19.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/idGcORfw/versions/O60p6T1o/detailab_compat-fabric-0.1.2%2B1.19.3.jar"
+hash-format = "sha512"
+hash = "3984f7b83ad68006d8692cb37b79793023925431bf31883861fbbe94d7d4dccebef8aa3c5cb8419f6dffa1eba9e7a7d006cdae8faeeb891acc786311bf09d6e8"
+
+[update]
+[update.modrinth]
+mod-id = "idGcORfw"
+version = "O60p6T1o"
+
+[update.curseforge]
+project-id = 1152394
+file-id = 6808833

@@ -1,0 +1,11 @@
+{
+  "objectives": [
+    "logistique_regionale_objs",
+    "logistique_regionale_smallships_objs",
+    "routes_objs",
+    "village_objs"
+  ],
+  "rewards": [
+    "logistique_regionale_rews"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.industry.un_site_peut_dormir.title",
+  "description": "cmh.quest.industry.un_site_peut_dormir.description",
+  "description_completed": "cmh.quest.industry.un_site_peut_dormir.description_completed",
+  "icon": {
+    "item": "create:clutch"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/on_coupe_en_partant"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/un_atelier_loin_de_l_atelier"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/sleeping_site",
+      "name": "cmh.quest.industry.un_site_peut_dormir.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

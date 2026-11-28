@@ -1,0 +1,8 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:andesite_chimney",
+                   "fetzisasiandeco:andesite_handrail",
+                   "hearth_and_home:andesite_chimney"
+               ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.industry.un_etat_qui_reste.title",
+  "description": "cmh.quest.industry.un_etat_qui_reste.description",
+  "description_completed": "cmh.quest.industry.un_etat_qui_reste.description_completed",
+  "icon": {
+    "item": "create:powered_toggle_latch"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/envoyer_un_signal_plus_loin"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:powered_toggle_latch",
+      "required_amount": 1,
+      "name": "cmh.quest.industry.un_etat_qui_reste.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,39 @@
+{
+  "title": "cmh.quest.home.maison_habitee.title",
+  "description": "cmh.quest.home.maison_habitee.description",
+  "description_completed": "cmh.quest.home.maison_habitee.description_completed",
+  "icon": {
+    "item": "minecraft:bell"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/chaque_chose_a_sa_place"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/une_piece_qui_raconte_quelque_chose"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/pas_seulement_quatre_murs"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:home/lived_in_home",
+      "name": "cmh.quest.home.maison_habitee.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

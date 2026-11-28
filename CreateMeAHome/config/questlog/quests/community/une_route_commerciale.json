@@ -1,0 +1,44 @@
+{
+  "title": "cmh.quest.community.une_route_commerciale.title",
+  "description": "cmh.quest.community.une_route_commerciale.description",
+  "description_completed": "cmh.quest.community.une_route_commerciale.description_completed",
+  "icon": {
+    "item": "niftycarts:oak_supply_cart"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/relier_le_quai"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:community/first_bounty",
+      "name": "cmh.quest.community.une_route_commerciale.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:item_craft",
+      "item": "niftycarts:oak_supply_cart",
+      "required_amount": 1,
+      "name": "cmh.quest.community.une_route_commerciale.objective.1",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 10
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

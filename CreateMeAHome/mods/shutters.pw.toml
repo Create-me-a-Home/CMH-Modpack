@@ -1,0 +1,17 @@
+name = "Shutters"
+filename = "shutter-2.1.4-fabric-1.20.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NjHNA0vG/versions/4YPsEHSK/shutter-2.1.4-fabric-1.20.jar"
+hash-format = "sha512"
+hash = "c9b6fb51097a6fc1c280b14a32cf6b20597ff65af00eda146c01b6a82c67dc726e8c7580c6c417b240f5de5d10c3d0257698048b170a0ba766438294ffeb2456"
+
+[update]
+[update.modrinth]
+mod-id = "NjHNA0vG"
+version = "4YPsEHSK"
+
+[update.curseforge]
+project-id = 714019
+file-id = 6701834

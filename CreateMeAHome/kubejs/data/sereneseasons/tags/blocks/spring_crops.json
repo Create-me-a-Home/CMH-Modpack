@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "farm_and_charm:lettuce_crop",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:onion_crop",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:strawberry_crop",
+      "required": false
+    },
+    {
+      "id": "herbalbrews:tea_plant",
+      "required": false
+    },
+    {
+      "id": "herbalbrews:yerba_mate_plant",
+      "required": false
+    },
+    {
+      "id": "vinery:red_grape_bush",
+      "required": false
+    },
+    {
+      "id": "vinery:white_grape_bush",
+      "required": false
+    }
+  ]
+}

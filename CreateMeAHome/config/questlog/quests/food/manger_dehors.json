@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.food.manger_dehors.title",
+  "description": "cmh.quest.food.manger_dehors.description",
+  "description_completed": "cmh.quest.food.manger_dehors.description_completed",
+  "icon": {
+    "item": "minecraft:campfire"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/manger_correctement"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:food/picnic",
+      "name": "cmh.quest.food.manger_dehors.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

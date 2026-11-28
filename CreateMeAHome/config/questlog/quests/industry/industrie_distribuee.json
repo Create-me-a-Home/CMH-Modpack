@@ -1,0 +1,47 @@
+{
+  "title": "cmh.quest.industry.industrie_distribuee.title",
+  "description": "cmh.quest.industry.industrie_distribuee.description",
+  "description_completed": "cmh.quest.industry.industrie_distribuee.description_completed",
+  "icon": {
+    "item": "create:track"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/la_specialisation_a_du_sens"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/traiter_pres_de_la_source"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/transporter_plutot_que_dupliquer"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/un_site_peut_dormir"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/pas_de_mega_usine_unique"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/distributed_industry",
+      "name": "cmh.quest.industry.industrie_distribuee.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

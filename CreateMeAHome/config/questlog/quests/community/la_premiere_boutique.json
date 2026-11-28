@@ -1,0 +1,48 @@
+{
+  "title": "cmh.quest.community.la_premiere_boutique.title",
+  "description": "cmh.quest.community.la_premiere_boutique.description",
+  "description_completed": "cmh.quest.community.la_premiere_boutique.description_completed",
+  "icon": {
+    "item": "spudaciousshops:crate_shop"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/la_premiere_piece"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/le_premier_batiment_public"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:manual/community/la_premiere_boutique",
+      "name": "cmh.quest.community.la_premiere_boutique.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:item_craft",
+      "item": "spudaciousshops:crate_shop",
+      "required_amount": 1,
+      "name": "cmh.quest.community.la_premiere_boutique.objective.1",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 24
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

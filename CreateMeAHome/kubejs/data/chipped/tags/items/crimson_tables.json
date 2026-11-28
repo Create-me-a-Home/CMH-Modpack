@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:crimson_table",
+                   "clutter:stripped_crimson_table"
+               ]
+}

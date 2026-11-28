@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.regler_au_tour_pres.title",
+  "description": "cmh.quest.create.regler_au_tour_pres.description",
+  "description_completed": "cmh.quest.create.regler_au_tour_pres.description_completed",
+  "icon": {
+    "item": "create:rotation_speed_controller"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/la_precision_demande_du_temps"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:rotation_speed_controller",
+      "required_amount": 1,
+      "name": "cmh.quest.create.regler_au_tour_pres.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

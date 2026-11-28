@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.la_riviere_travaille.title",
+  "description": "cmh.quest.create.la_riviere_travaille.description",
+  "description_completed": "cmh.quest.create.la_riviere_travaille.description_completed",
+  "icon": {
+    "item": "create:water_wheel"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/l_eau_comme_moteur"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "block": "create:water_wheel",
+      "required_amount": 1,
+      "name": "cmh.quest.create.la_riviere_travaille.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

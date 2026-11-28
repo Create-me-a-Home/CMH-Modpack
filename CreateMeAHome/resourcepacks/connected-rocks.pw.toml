@@ -1,0 +1,16 @@
+name = "Connected Rocks"
+filename = "Connected-Rocks 1.20-1.20.1 v3.1.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/IE9kFeq9/versions/I11127oj/Connected-Rocks%201.20-1.20.1%20v3.1.1.zip"
+hash-format = "sha512"
+hash = "3f3adb68e59bdaad3aa36bc45ef036c4899bd99511c47a910c77b8650ade93112ab6d4360af79b03c02464d8c2e9dab4af412109ee045cbce1188427c174ceb2"
+
+[update]
+[update.curseforge]
+file-id = 8914069
+project-id = 1412807
+[update.modrinth]
+mod-id = "IE9kFeq9"
+version = "I11127oj"

@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:end_stone_brick_chimney",
+                   "hearth_and_home:end_stone_brick_chimney"
+               ]
+}

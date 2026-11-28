@@ -1,0 +1,48 @@
+{
+  "title": "cmh.quest.community.navette_de_village.title",
+  "description": "cmh.quest.community.navette_de_village.description",
+  "description_completed": "cmh.quest.community.navette_de_village.description_completed",
+  "icon": {
+    "item": "niftycarts:oak_supply_cart"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/un_village_sur_la_route"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/des_routes_entre_les_lieux"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:manual/community/navette_de_village",
+      "name": "cmh.quest.community.navette_de_village.objective.0",
+      "translatable": true
+    },
+    {
+      "type": "questlog:item_craft",
+      "item": "niftycarts:oak_supply_cart",
+      "required_amount": 1,
+      "name": "cmh.quest.community.navette_de_village.objective.1",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 12
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

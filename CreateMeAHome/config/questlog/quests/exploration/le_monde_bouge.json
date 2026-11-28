@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.exploration.le_monde_bouge.title",
+  "description": "cmh.quest.exploration.le_monde_bouge.description",
+  "description_completed": "cmh.quest.exploration.le_monde_bouge.description_completed",
+  "icon": {
+    "item": "minecraft:water_bucket"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/le_paysage_merite_aussi_une_place"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:exploration/environment_effect",
+      "name": "cmh.quest.exploration.le_monde_bouge.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

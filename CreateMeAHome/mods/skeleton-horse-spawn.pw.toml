@@ -1,0 +1,16 @@
+name = "Skeleton Horse Spawn"
+filename = "skeletonhorsespawn-1.20.1-4.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZcqNoW8j/versions/C61zT2wC/skeletonhorsespawn-1.20.1-4.5.jar"
+hash-format = "sha512"
+hash = "2d69003280ce6787b8254eff21f195315a5e9a1d43647f74f03b687b151a965baaeabb88b38f7e24269fa4412a3c741a1e359e779d7010880d88582d516a0074"
+
+[update]
+[update.curseforge]
+file-id = 9265837
+project-id = 346219
+[update.modrinth]
+mod-id = "ZcqNoW8j"
+version = "C61zT2wC"

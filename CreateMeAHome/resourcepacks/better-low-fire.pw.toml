@@ -1,0 +1,13 @@
+name = "Better Low Fire"
+filename = "better-low-fire-0.1.17+mc1.20-26.3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/eg6QAL6s/versions/Je1f5efb/better-low-fire-0.1.17%2Bmc1.20-26.3.zip"
+hash-format = "sha512"
+hash = "62e1bf8e44240a292cf3cde36b43a9542f0eea38b1fbcab5d3990b4ee14e19820171166c6b2aae8cca5b9cc4fb3a991d67ad35bd0ead9ec62ce3223cee059f0b"
+
+[update]
+[update.modrinth]
+mod-id = "eg6QAL6s"
+version = "Je1f5efb"

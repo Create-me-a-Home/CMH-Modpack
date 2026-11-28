@@ -1,0 +1,33 @@
+{
+  "title": "cmh.quest.home.autour_du_feu.title",
+  "description": "cmh.quest.home.autour_du_feu.description",
+  "description_completed": "cmh.quest.home.autour_du_feu.description_completed",
+  "icon": {
+    "item": "minecraft:campfire"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/habiter_le_foyer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:interact_with_campfire",
+      "required_amount": 1,
+      "retroactive": true,
+      "name": "cmh.quest.home.autour_du_feu.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,65 @@
+{
+  "requires": [
+    "waterframes",
+    "xercapaint"
+  ],
+  "content": {
+    "souvenirs_obj_paper": {
+      "type": "item",
+      "content": "minecraft:paper",
+      "amount": {
+        "min": 12,
+        "max": 48
+      },
+      "unitWorth": 45
+    },
+    "souvenirs_obj_item_frame": {
+      "type": "item",
+      "content": "minecraft:item_frame",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 180
+    },
+    "souvenirs_obj_book": {
+      "type": "item",
+      "content": "minecraft:writable_book",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 360
+    },
+    "souvenirs_obj_painting": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "minecraft:painting",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 380
+    },
+    "souvenirs_obj_canvas": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "xercapaint:item_canvas",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 520
+    },
+    "souvenirs_obj_waterframe": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "waterframes:frame",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200
+    }
+  }
+}

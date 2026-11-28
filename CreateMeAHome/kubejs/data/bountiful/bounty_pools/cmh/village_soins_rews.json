@@ -1,0 +1,36 @@
+{
+  "requires": [
+    "villagersplus",
+    "villagehealthcare",
+    "numismatic-overhaul"
+  ],
+  "content": {
+    "village_soins_rew_golden_carrot": {
+      "type": "item",
+      "content": "minecraft:golden_carrot",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 220
+    },
+    "village_soins_rew_service_coin": {
+      "type": "item",
+      "content": "numismatic-overhaul:bronze_coin",
+      "amount": {
+        "min": 10,
+        "max": 22
+      },
+      "unitWorth": 120
+    },
+    "village_soins_rew_lantern": {
+      "type": "item",
+      "content": "minecraft:lantern",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 130
+    }
+  }
+}

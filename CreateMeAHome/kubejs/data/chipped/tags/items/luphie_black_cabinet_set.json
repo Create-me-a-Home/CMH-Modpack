@@ -1,0 +1,10 @@
+{
+    "replace":  false,
+    "values":  [
+                   "luphieclutteredmod:luphie_black_cabinet",
+                   "luphieclutteredmod:luphie_black_inner_corner_cabinet",
+                   "luphieclutteredmod:luphie_black_mini_cabinet",
+                   "luphieclutteredmod:luphie_black_outer_corner_cabinet",
+                   "luphieclutteredmod:luphie_black_shelf_cabinet"
+               ]
+}

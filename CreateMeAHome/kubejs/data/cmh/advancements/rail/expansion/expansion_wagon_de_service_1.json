@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:rail/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:minecart"
+    },
+    "title": {
+      "translate": "cmh.advancement.rail.expansion.expansion_wagon_de_service_1.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.rail.expansion.expansion_wagon_de_service_1.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:minecart"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_item"
+    ]
+  ]
+}

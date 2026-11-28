@@ -1,0 +1,36 @@
+{
+  "title": "cmh.quest.industry.logistique_de_precision.title",
+  "description": "cmh.quest.industry.logistique_de_precision.description",
+  "description_completed": "cmh.quest.industry.logistique_de_precision.description_completed",
+  "icon": {
+    "item": "sophisticatedstorage:advanced_pickup_upgrade"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/module_logistique"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/la_precision_demande_du_temps"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "sophisticatedstorage:advanced_pickup_upgrade",
+      "required_amount": 1,
+      "name": "cmh.quest.industry.logistique_de_precision.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

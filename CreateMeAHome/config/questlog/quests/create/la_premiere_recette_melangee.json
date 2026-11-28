@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.create.la_premiere_recette_melangee.title",
+  "description": "cmh.quest.create.la_premiere_recette_melangee.description",
+  "description_completed": "cmh.quest.create.la_premiere_recette_melangee.description_completed",
+  "icon": {
+    "item": "create:mechanical_mixer"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/melanger_mecaniquement"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/tout_dans_le_bassin"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:create/mix_first_recipe",
+      "name": "cmh.quest.create.la_premiere_recette_melangee.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

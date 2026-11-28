@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.home.chaque_chose_a_sa_place.title",
+  "description": "cmh.quest.home.chaque_chose_a_sa_place.description",
+  "description_completed": "cmh.quest.home.chaque_chose_a_sa_place.description_completed",
+  "icon": {
+    "item": "minecraft:barrel"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/ce_qui_nous_appartient"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/le_tonneau_du_coin"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:home/organized_storage",
+      "name": "cmh.quest.home.chaque_chose_a_sa_place.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

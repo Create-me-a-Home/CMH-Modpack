@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.rail.les_lieux_ont_des_noms.title",
+  "description": "cmh.quest.rail.les_lieux_ont_des_noms.description",
+  "description_completed": "cmh.quest.rail.les_lieux_ont_des_noms.description_completed",
+  "icon": {
+    "item": "minecraft:oak_sign"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/une_destination_de_plus"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:rail/named_stations",
+      "name": "cmh.quest.rail.les_lieux_ont_des_noms.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

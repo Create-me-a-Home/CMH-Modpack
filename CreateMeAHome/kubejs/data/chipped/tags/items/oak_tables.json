@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:oak_table",
+                   "clutter:stripped_oak_table"
+               ]
+}

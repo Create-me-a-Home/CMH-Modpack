@@ -1,0 +1,12 @@
+{
+    "replace":  false,
+    "values":  [
+                   "luphieclutteredmod:blue_puzzle_piece_table",
+                   "luphieclutteredmod:green_puzzle_piece_table",
+                   "luphieclutteredmod:pastel_blue_puzzle_piece_table",
+                   "luphieclutteredmod:pastel_pink_puzzle_piece_table",
+                   "luphieclutteredmod:pastel_purple_puzzle_piece_table",
+                   "luphieclutteredmod:red_puzzle_piece_table",
+                   "luphieclutteredmod:yellow_puzzle_piece_table"
+               ]
+}

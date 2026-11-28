@@ -1,0 +1,17 @@
+name = "Immersive Winds"
+filename = "immersive-winds-1.20.1-0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/smYLXoRt/versions/GBFiEULv/immersive-winds-1.20.1-0.9.jar"
+hash-format = "sha512"
+hash = "6b9b684456b5d30cf50a7abdfd33a94fe7a29920a8c9be28d2369b547f52822582765a730e0438b044ca131e6cd6626990d4739f8b4c1a1ad0053c0faa2f363d"
+
+[update]
+[update.modrinth]
+mod-id = "smYLXoRt"
+version = "GBFiEULv"
+
+[update.curseforge]
+project-id = 1391048
+file-id = 7406576

@@ -1,0 +1,17 @@
+name = "Better Cats x Fresh Animations"
+filename = "Fresh Better Cats v1.0 1.21.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tRnWk5eY/versions/if3Z2HKu/Fresh%20Better%20Cats%20v1.0%201.21.zip"
+hash-format = "sha512"
+hash = "cbc9fee8a42cad1be605b411ba2ec42fe5f5fd041c5e937e926d2d2c5a6b0381fdac9f8a6971c83ebf598f50fa7d18b5f245a075f88b70056d2a53e97f5691fe"
+
+[update]
+[update.modrinth]
+mod-id = "tRnWk5eY"
+version = "if3Z2HKu"
+
+[update.curseforge]
+project-id = 1089184
+file-id = 5654881

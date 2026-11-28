@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:mangrove_table",
+                   "clutter:stripped_mangrove_table"
+               ]
+}

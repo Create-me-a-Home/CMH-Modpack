@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.tout_dans_le_bassin.title",
+  "description": "cmh.quest.create.tout_dans_le_bassin.description",
+  "description_completed": "cmh.quest.create.tout_dans_le_bassin.description_completed",
+  "icon": {
+    "item": "create:basin"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/melanger_mecaniquement"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:basin",
+      "required_amount": 1,
+      "name": "cmh.quest.create.tout_dans_le_bassin.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

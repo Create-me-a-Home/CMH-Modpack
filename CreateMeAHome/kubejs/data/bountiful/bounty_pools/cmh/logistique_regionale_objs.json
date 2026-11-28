@@ -1,0 +1,143 @@
+{
+  "requires": [
+    "create",
+    "via_romana",
+    "villagersplus",
+    "villagehealthcare"
+  ],
+  "content": {
+    "logistique_regionale_obj_barrels": {
+      "type": "item",
+      "content": "minecraft:barrel",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 140
+    },
+    "logistique_regionale_obj_bread": {
+      "type": "item",
+      "content": "minecraft:bread",
+      "amount": {
+        "min": 12,
+        "max": 36
+      },
+      "unitWorth": 90
+    },
+    "logistique_regionale_obj_cooked_cod": {
+      "type": "item",
+      "content": "minecraft:cooked_cod",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 105
+    },
+    "logistique_regionale_obj_planks": {
+      "type": "item_tag",
+      "content": "minecraft:planks",
+      "amount": {
+        "min": 24,
+        "max": 64
+      },
+      "unitWorth": 25
+    },
+    "logistique_regionale_obj_logs": {
+      "type": "item_tag",
+      "content": "minecraft:logs",
+      "amount": {
+        "min": 12,
+        "max": 32
+      },
+      "unitWorth": 70
+    },
+    "logistique_regionale_obj_gravel": {
+      "type": "item",
+      "content": "minecraft:gravel",
+      "amount": {
+        "min": 24,
+        "max": 64
+      },
+      "unitWorth": 35
+    },
+    "logistique_regionale_obj_lanterns": {
+      "type": "item",
+      "content": "minecraft:lantern",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 130
+    },
+    "logistique_regionale_obj_chest_boats": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "minecraft:oak_chest_boat",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 360
+    },
+    "logistique_regionale_obj_anchors": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "minecraft:chain",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 95
+    },
+    "logistique_regionale_obj_andesite_funnels": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "create:andesite_funnel",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 360
+    },
+    "logistique_regionale_obj_belt_connectors": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "create:belt_connector",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 160
+    },
+    "logistique_regionale_obj_tracks": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "create:track",
+      "amount": {
+        "min": 12,
+        "max": 32
+      },
+      "unitWorth": 120
+    },
+    "logistique_regionale_obj_track_station": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "create:track_station",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1200
+    },
+    "logistique_regionale_obj_storage_interfaces": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "create:portable_storage_interface",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 980
+    }
+  }
+}

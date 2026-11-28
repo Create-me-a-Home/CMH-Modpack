@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.create.la_chaine_avance.title",
+  "description": "cmh.quest.create.la_chaine_avance.description",
+  "description_completed": "cmh.quest.create.la_chaine_avance.description_completed",
+  "icon": {
+    "item": "create:belt_connector"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/une_courroie_entre_les_postes"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:create/first_belt",
+      "name": "cmh.quest.create.la_chaine_avance.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

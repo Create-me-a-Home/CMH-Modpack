@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.ecouter_quelqu_un_jouer.title",
+  "description": "cmh.quest.life.ecouter_quelqu_un_jouer.description",
+  "description_completed": "cmh.quest.life.ecouter_quelqu_un_jouer.description_completed",
+  "icon": {
+    "item": "minecraft:jukebox"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/une_premiere_note"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/hear_instrument",
+      "name": "cmh.quest.life.ecouter_quelqu_un_jouer.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

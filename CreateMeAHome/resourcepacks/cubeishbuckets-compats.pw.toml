@@ -1,0 +1,17 @@
+name = "Cube-ish Buckets Compats"
+filename = "Cube-ish Buckets Compats.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yEDzuqsM/versions/g11VzRRT/Cube-ish%20Buckets%20Compats.zip"
+hash-format = "sha512"
+hash = "8de31e32fd248140f6d8a1aa1dc3baecad0da74f9f63fbd3911b7bdd85604c9d2c85e135876f6fcf3570c965c61491ecaad93b4b5050858c9f98853153d4936e"
+
+[update]
+[update.modrinth]
+mod-id = "yEDzuqsM"
+version = "g11VzRRT"
+
+[update.curseforge]
+project-id = 1577437
+file-id = 8529255

@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.community.relier_le_quai.title",
+  "description": "cmh.quest.community.relier_le_quai.description",
+  "description_completed": "cmh.quest.community.relier_le_quai.description_completed",
+  "icon": {
+    "item": "via_romana:warp_block"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/charger_la_cale"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "block": "via_romana:warp_block",
+      "required_amount": 1,
+      "name": "cmh.quest.community.relier_le_quai.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

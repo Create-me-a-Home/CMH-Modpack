@@ -1,0 +1,43 @@
+{
+  "title": "cmh.quest.industry.reconstruire_moins.title",
+  "description": "cmh.quest.industry.reconstruire_moins.description",
+  "description_completed": "cmh.quest.industry.reconstruire_moins.description_completed",
+  "icon": {
+    "item": "create:wrench"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/module_d_energie"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/module_de_traitement"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/module_logistique"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/module_de_controle"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/reusable_design",
+      "name": "cmh.quest.industry.reconstruire_moins.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

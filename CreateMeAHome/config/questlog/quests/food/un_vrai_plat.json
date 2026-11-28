@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.food.un_vrai_plat.title",
+  "description": "cmh.quest.food.un_vrai_plat.description",
+  "description_completed": "cmh.quest.food.un_vrai_plat.description_completed",
+  "icon": {
+    "item": "minecraft:bowl"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/la_cuisine_prend_forme"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:food/cook_first_meal",
+      "name": "cmh.quest.food.un_vrai_plat.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

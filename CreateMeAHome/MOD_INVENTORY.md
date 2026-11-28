@@ -1,0 +1,458 @@
+﻿# Create Me a Home - inventaire des mods
+
+- Mis a jour: 2026-11-24 21:05:16
+- Palier valide indique: non precise
+- Actifs: 445
+- Desactives: 0
+- CSV: `test-reports/mod-inventory.csv`
+
+## Actifs
+
+- `3dskinlayers` [client] 3D Skin Layers
+- `accelerated-decay` [server] Accelerated Decay
+- `accessories` [both] Accessories
+- `accessories-tc-layer` [both] [Deprecated] Trinkets Compat Layer for Accessories
+- `achievements-optimizer` [server] Achievements Optimizer
+- `advanced-netherite` [both] Advanced Netherite
+- `advancement-plaques` [client] Advancement Plaques
+- `aether` [both] The Aether
+- `afk-camera` [client] AFK Camera
+- `allthetrims` [both] All The Trims
+- `almanac` [both] Almanac
+- `alternate-current` [server] Alternate Current
+- `ambient-environment` [client] Ambient Environment
+- `ambientsounds` [client] AmbientSounds
+- `amendments` [both] Amendments
+- `animal_feeding_trough` [both] Animal Feeding Trough
+- `appleskin` [client] AppleSkin
+- `aquamirae` [both] Aquamirae
+- `architectury-api` [both] Architectury API
+- `areas` [server] Areas
+- `armor-statues` [both] Armor Statues
+- `armourers-workshop` [both] Armourer's Workshop
+- `athena-ctm` [both] Athena
+- `attributefix` [both] AttributeFix
+- `automaticmemories` [client] AutomaticMemories
+- `azurelib` [both] AzureLib
+- `badoptimizations` [client] BadOptimizations
+- `balm` [both] Balm
+- `beautify-refabricated` [both] Beautify: Refabricated
+- `better-archeology` [both] Better Archeology
+- `better-climbing` [both] Better Climbing
+- `better-compatibility-checker` [both] Better Compatibility Checker
+- `better-mount-hud` [client] Better Mount HUD
+- `better-than-mending` [both] Better Than Mending
+- `biolith` [both] Biolith
+- `biome_particle_weather` [both] Biome Particle Weather
+- `biome-spawn-point` [server] Biome Spawn Point
+- `bl4cks-sit` [both] Sit
+- `block-runner` [both] Block Runner
+- `boat-break-fix` [server] Boat Break Fix
+- `boat-item-view` [client] Boat Item View
+- `bobby` [client] Bobby
+- `boids` [both] Boids
+- `bookshelf-lib` [both] Bookshelf
+- `botarium` [both] Botarium
+- `bottled-air` [both] Bottled Air
+- `bountiful` [both] Bountiful
+- `bridging-mod` [both] Bridging Mod
+- `camerapture` [client] Camerapture
+- `carrasconlib` [both] #CarrasconLib
+- `carry-on` [both] Carry On
+- `celestial-config` [both] Sun and Moon Celestial Configuration
+- `chalk` [both] Chalk (Fabric)
+- `chalk-colorful-addon` [both] Chalk: Colorful Addon
+- `chat-heads` [client] Chat Heads
+- `chefs-delight` [both] Chef's Delight - Farmer's Delight Villagers
+- `cherished-worlds` [client] Cherished Worlds
+- `chipped` [both] Chipped
+- `chroma-lights` [both] Chroma Lights
+- `chunk-schedudeler` [both] Chunk Schedudeler
+- `chunky` [server] Chunky
+- `cicada` [both] CICADA
+- `cinematic-respawn` [client] Cinematic Respawn
+- `cloth-config` [both] Cloth Config API
+- `clutter` [both] Clutter
+- `cluttered` [both] Cluttered
+- `cobweb` [both] Cobweb
+- `collective` [both] Collective
+- `comforts` [both] Comforts
+- `companion` [both] Companion 🐕
+- `configurable` [both] Configurable
+- `connectiblechains` [both] Connectible Chains [Fabric]
+- `continuity` [client] Continuity
+- `coolrain` [both] Cool Rain
+- `copycats` [both] Create: Copycats+
+- `corgilib` [both] CorgiLib
+- `coroutil` [both] CoroUtil
+- `cosy-critters` [client] Cosy Critters & Creepy Crawlies
+- `craftpresence` [client] CraftPresence
+- `crash-assistant` [client] Crash Assistant
+- `crate-delight` [both] Crate Delight
+- `create_oxidized` [both] Create: Oxidized
+- `create-contraption-terminals` [both] Create Contraption Terminals
+- `create-deco` [both] Create Deco
+- `create-fabric` [both] Create Fabric
+- `create-ironworks` [both] Create: Ironworks
+- `create-railways-navigator` [both] Create Railways Navigator
+- `create-steam-n-rails` [both] Create: Steam 'n' Rails
+- `create-train-perspective` [client] Create: Train Perspective
+- `creativecore` [both] CreativeCore
+- `creeper-overhaul` [both] Creeper Overhaul
+- `cristel-lib` [both] Cristel Lib
+- `crops-love-rain` [server] Crops Love Rain
+- `cubes-without-borders` [client] Cubes Without Borders
+- `cut-through` [client] Cut Through
+- `cycle-paintings` [both] Cycle Paintings
+- `data-anchor` [both] Data Anchor
+- `debugify` [server] Debugify
+- `deeperdarker` [both] Deeper and Darker
+- `deltaboxlib` [both] Deltabox Lib
+- `despawning-eggs-hatch` [server] Despawning Eggs Hatch
+- `detailab-compat` [client] Detail Armor Bar Compat
+- `detail-armor-bar` [client] Detail Armor Bar
+- `diagonal-fences` [both] Diagonal Fences
+- `diagonal-walls` [both] Diagonal Walls
+- `diagonal-windows` [both] Diagonal Windows
+- `display-delight-fabric` [both] Display Delight Fabric
+- `do-a-barrel-roll` [client] Do a Barrel Roll
+- `do-api` [both] [Let's Do] API
+- `double-doors` [both] Double Doors
+- `dragonlib` [both] DragonLib
+- `dusty-decorations` [both] Dusty Decorations
+- `dynamiccrosshair` [client] Dynamic Crosshair
+- `dynamic-fps` [client] Dynamic FPS
+- `easy-magic` [both] Easy Magic
+- `eating-animation` [client] Eating Animation
+- `ebe` [both] Enhanced Block Entities
+- `emi` [client] EMI
+- `emi-create-schematics` [client] EMI: Create Schematics
+- `emi-enchanting` [client] EMI Enchanting
+- `emiffect` [client] EMIffect
+- `emi-loot` [client] EMI Loot
+- `emi-ores` [client] EMI Ores
+- `emitrades` [client] EMI Trades
+- `emojiful` [client] Emojiful
+- `emotecraft` [both] Emotecraft
+- `enchanter-fix` [server] Enchanter Fix
+- `enchantment-descriptions` [client] Enchantment Descriptions
+- `enders-delight` [both] Ender's Delight
+- `endrem` [both] End Remastered
+- `create-structures-arise` [both] Create: Structures Arise
+- `enhanced-celestials-2-core` [both] Enhanced Celestials 2: Core
+- `enhanced-celestials-2-default-lunar-events` [both] Enhanced Celestials 2: Default Lunar Events
+- `enhanced-celestials-2-shader-support` [client] Enhanced Celestials 2: Shader Support
+- `enhanced-groups` [server] Simple Voice Chat Enhanced Groups
+- `entityculling` [client] Entity Culling
+- `entity-model-features` [client] [EMF] Entity Model Features
+- `entitytexturefeatures` [client] [ETF] Entity Texture Features
+- `euphoria-patches` [client] Euphoria Patches
+- `evenmoreinstruments` [both] Even More Instruments!
+- `every-compat` [both] Every Compat (Wood Good)
+- `experienced_crops` [server] Experienced Crops
+- `extra-mod-integrations` [client] EMI Addon: Extra Mod Integrations
+- `extra-trinkets` [both] Extra Trinkets
+- `extreme_sound_muffler` [client] Extreme sound muffler
+- `fabric-api` [both] Fabric API
+- `fabric-language-kotlin` [both] Fabric Language Kotlin
+- `fabrishot` [client] Fabrishot
+- `fadeless` [both] Fadeless
+- `faewulfslib` [both] Faewulf's Lib
+- `farmers-delight-refabricated` [both] Farmer's Delight Refabricated
+- `farmers-knives` [both] Farmer's Knives
+- `fastback` [server] FastBack
+- `faster-random` [server] Faster Random
+- `fastquit` [client] FastQuit
+- `faux-custom-entity-data` [both] Faux Custom Entity Data
+- `ferrite-core` [both] FerriteCore
+- `fetzis-asian-decoration` [both] Fetzi's Asian Decoration
+- `fetzis-displays` [both] Fetzi's Displays
+- `fire-spread-tweaks` [server] Fire Spread Tweaks
+- `flower-tweaks` [server] Flower Tweaks
+- `fokuso` [client] Fokuso
+- `forge-config-api-port` [both] Forge Config API Port
+- `fowlplay` [both] Fowl Play
+- `fragmentum` [both] Fragmentum
+- `friends-and-foes` [both] Friends&Foes (Fabric/Quilt)
+- `frozenlib` [both] FrozenLib
+- `fzzy-config` [both] Fzzy Config
+- `geckolib` [both] Geckolib
+- `genshin-instruments` [both] Genshin Instruments
+- `gliders` [both] Gliders
+- `glitchcore` [both] GlitchCore
+- `globalpacks` [both] Global Packs
+- `golem-overhaul` [both] Golem Overhaul
+- `grind-enchantments` [both] Grind Enchantments
+- `gui-effect-timer` [client] GUI Effect Timer
+- `handcrafted` [both] Handcrafted
+- `hearth-and-home` [both] Hearth & Home
+- `hexalia` [both] Hexalia
+- `hoe-tweaks` [server] Hoe Tweaks
+- `hybrid-aquatic` [both] Hybrid Aquatic
+- `iceberg` [both] Iceberg
+- `icterine` [both] Icterine
+- `immediatelyfast` [client] ImmediatelyFast
+- `immersive-aircraft` [both] Immersive Aircraft
+- `immersive-machinery` [both] Immersive Machinery
+- `immersive-optimization` [server] Immersive Optimization
+- `immersive-panoramas` [client] Immersive Panoramas
+- `immersive-snow` [server] Immersive Snow
+- `immersive-ui` [client] Immersive UI
+- `immersive-winds` [both] Immersive Winds
+- `improved-pillager-outpost` [both] Improved Pillager Outpost
+- `improved-sign-editing` [both] Improved Sign Editing
+- `improved-signs` [both] Improved Signs
+- `incendium` [both] Incendium
+- `indium` [client] Indium
+- `inventory-totem` [both] Inventory Totem
+- `iris` [client] Iris Shaders
+- `ironchests` [both] Iron Chests: Restocked
+- `jade` [client] Jade 🔍
+- `jade-addons-fabric` [client] Jade Addons (Fabric)
+- `jamlib` [both] JamLib
+- `joy-of-painting` [both] Joy of Painting
+- `jump-over-fences` [both] Jump Over Fences
+- `justenoughbreeding` [client] Just Enough Breeding (JEBr)
+- `just-enough-effect-descriptions-jeed` [client] Just Enough Effect Descriptions (JEED)
+- `just-hammers` [both] Just Hammers
+- `just-outdoor-stuffs` [both] Just Outdoor Stuffs
+- `kambrik` [both] Kambrik
+- `kiss-a-friend` [both] Kiss a Friend!
+- `kiwi` [both] Kiwi 🥝
+- `knight-lib` [both] Knight Lib
+- `knight-quest` [both] Knight Quest
+- `konkrete` [both] Konkrete
+- `krypton` [server] Krypton
+- `kubejs` [both] KubeJS
+- `labels` [both] Storage Labels
+- `lambdynamiclights` [client] LambDynamicLights - Dynamic Lights
+- `language-reload` [client] Language Reload
+- `lavender` [both] Lavender
+- `lazydfu` [server] LazyDFU
+- `leaf-me-alone` [server] Leaf Me Alone
+- `legendary-tooltips` [client] Legendary Tooltips
+- `lets-do-addon-compat` [both] [Let's Do Addon] Compat
+- `lets-do-addon-fluids` [both] [Let's Do Addon] Fluids
+- `lets-do-addon-structures` [both] [Let's Do Addon] Structures
+- `lets-do-bakery-farmcharm-compat` [both] [Let's Do] Bakery - Farm&Charm Compat
+- `lets-do-beachparty` [both] [Let's Do] Beachparty
+- `lets-do-bloomingnature` [both] [Let's Do] BloomingNature
+- `lets-do-brewery-farmcharm-compat` [both] [Let's Do] Brewery - Farm&Charm Compat
+- `lets-do-candlelight-farmcharm-compat` [both] [Let's Do] Candlelight - Farm&Charm compat
+- `lets-do-emi-compat` [both] [Let's Do Addon] EMI Compat
+- `lets-do-farm-charm` [both] [Let's Do] Farm & Charm
+- `lets-do-herbalbrews` [both] [Let's Do] HerbalBrews
+- `lets-do-meadow` [both] [Let's Do] Meadow
+- `lets-do-vinery` [both] [Let's Do] Vinery
+- `library-ferret` [both] Library Ferret
+- `libz` [both] LibZ
+- `lithium` [both] Lithium
+- `lithostitched` [both] Lithostitched
+- `lmd` [both] Let Me Despawn
+- `login-shield` [both] Loading Protection
+- `loot-journal` [both] Loot Journal: Pickup Notifier
+- `lootr` [both] Lootr
+- `macaws-paintings` [both] Macaw's Paintings
+- `macaws-paths-and-pavings` [both] Macaw's Paths and Pavings
+- `make_bubbles_pop` [client] Make Bubbles Pop
+- `malilib` [both] MaLiLib
+- `manure` [both] Manure
+- `mavapi` [both] More Axolotl Variants API
+- `mavm` [both] More Axolotl Variants Mod
+- `mc2-interactive-foliage` [client] Interactive Foliage
+- `mcpitanlibarch` [both] MCPitanLib
+- `melody` [both] Melody
+- `midnightlib` [both] MidnightLib
+- `mixin-conflict-helper` [both] Mixin Conflict Helper
+- `mixintrace` [both] MixinTrace
+- `mmmmmmmmmmmm` [both] MmmMmmMmmMmm
+- `modelfix` [both] Model Gap Fix
+- `modernfix` [both] ModernFix
+- `modern-world-creation` [both] Modern World Creation
+- `modmenu` [both] Mod Menu
+- `modmenu-badges-lib` [both] ModMenu Badges Lib
+- `moonlight` [both] Moonlight Lib
+- `morechathistory` [client] More Chat History
+- `more-chiseled-bookshelf-variants` [both] More Chiseled Bookshelf Variants
+- `moreculling` [client] More Culling
+- `mouse-tweaks` [client] Mouse Tweaks
+- `mythic-upgrades` [both] Mythic Upgrades
+- `naturalist` [both] Naturalist
+- `naturally-charged-creepers` [both] Naturally Charged Creepers
+- `naturally-trimmed` [both] Naturally Trimmed
+- `natures-compass` [both] Nature's Compass
+- `natures-delight` [both] Nature's Delight
+- `natures-spirit` [both] Nature's Spirit
+- `necronomicon` [both] Necronomicon API
+- `neruina` [both] Neruina - Ticking Entity Fixer
+- `nethers-delight-refabricated` [both] Nethers Delight Refabricated
+- `niftycarts` [both] NiftyCarts
+- `no-animal-tempt-delay` [server] No Animal Tempt Delay
+- `no-chat-reports` [server] No Chat Reports
+- `noisium` [server] Noisium
+- `no-resource-pack-warnings` [client] No Resource Pack Warnings
+- `not-enough-animations` [client] Not Enough Animations
+- `notenoughcrashes` [client] Not Enough Crashes
+- `notenoughrecipebook` [both] Not Enough Recipe Book [NERB]
+- `nuit` [both] Nuit (formerly FabricSkyboxes)
+- `nuit-interop` [both] Nuit Interop (formerly FabricSkyBoxes Interop)
+- `numismatic-bounties` [both] Numismatic Bounties (Numismatic Overhaul)
+- `numismatic-overhaul` [both] Numismatic Overhaul
+- `nutritious-milk` [both] Nutritious Milk
+- `nyfs-modpack-version-checker` [both] Nyf's Modpack Version Check
+- `obscure-api` [both] Obscure API
+- `oceans-delight` [both] Ocean's Delight
+- `octo-lib` [both] ShatterLib | OctoLib
+- `oh-the-biomes-weve-gone` [both] Oh The Biomes We've Gone
+- `oh-the-trees-youll-grow` [both] Oh The Trees You'll Grow
+- `omnilib` [both] Omnilib
+- `open-loader` [server] Open Loader
+- `owo-lib` [both] oωo (owo-lib)
+- `packet-fixer` [both] Packet Fixer
+- `paginatedadvancements` [client] Paginated Advancements & Custom Frames
+- `pale-garden-backport` [both] Pale Garden Backport: The Garden Awakens
+- `pandalib` [both] PandaLib
+- `pandas-falling-trees` [both] Panda's Falling Trees
+- `particle-rain` [both] Particle Rain
+- `patchouli` [both] Patchouli
+- `paxi` [server] Paxi
+- `peaceful-hunger` [both] Peaceful Hunger | UPDATED
+- `perfect-plushies` [both] Perfect Plushies
+- `pet-names` [both] Pet Names
+- `piggyback` [both] Piggyback
+- `piglin-names` [both] Piglin Names
+- `planned` [both] Planned
+- `platform` [both] Platform
+- `polymorph` [server] Polymorph
+- `preloading-tricks` [server] Preloading Tricks
+- `presence-footsteps` [client] Presence Footsteps
+- `prism-lib` [both] Prism
+- `puddles-floods` [both] Puddles & Floods
+- `puzzle` [both] Puzzle
+- `puzzles-lib` [both] Puzzles Lib
+- `questlog` [both] Questlog
+- `radiant-gear` [both] Radiant Gear
+- `rain-be-gone-ritual` [both] Rain Be Gone Ritual
+- `random-village-names` [both] Random Village Names
+- `realistic-bees` [both] Realistic Bees
+- `rebind-narrator` [client] Rebind Narrator
+- `recipe-generator` [both] Recipe Generator
+- `reeses-sodium-options` [client] Reese's Sodium Options
+- `regions-unexplored` [both] Regions Unexplored
+- `repurposed-structures-fabric` [both] Repurposed Structures - Fabric
+- `resourceful-config` [both] Resourceful Config
+- `resourceful-lib` [both] Resourceful Lib
+- `rhino` [both] Rhino
+- `ribbits` [both] Ribbits
+- `rightclickharvest` [server] RightClickHarvest
+- `rrls` [client] Remove Reloading Screen
+- `screenshot-to-clipboard` [client] Screenshot to Clipboard
+- `screenshot-viewer` [client] Screenshot Viewer
+- `seamless` [client] Seamless
+- `seasonhud-fabric` [both] SeasonHud-Fabric
+- `secure-crops` [both] Secure Crops
+- `sensible-sleepiness` [server] Sensible Sleepiness
+- `serene-seasons` [both] Serene Seasons
+- `servercore` [server] ServerCore
+- `server-portals` [server] Server Portals
+- `show-me-what-you-got` [both] Show Me What You Got
+- `shutters` [both] Shutters
+- `simple-datapacks` [server] Simple Datapacks
+- `simple-voice-chat` [both] Simple Voice Chat
+- `simplevoice-distance` [both] Simple Voice Distance
+- `skeleton-horse-spawn` [both] Skeleton Horse Spawn
+- `slice-and-dice` [both] Create Slice & Dice
+- `small-ships` [both] Small Ships
+- `smartbrainlib` [both] SmartBrainLib
+- `smarter-farmers-farmers-replant` [both] Smarter Farmers (farmers replant)
+- `smooth-loading-screen` [client] Smooth Loading Screen
+- `sodium` [client] Sodium
+- `sodium-extra` [client] Sodium Extra
+- `sodium-options-api` [client] Sodium Options API
+- `sodium-options-mod-compat` [client] Sodium Options Mod Compat
+- `sophisticated-backpacks-(unoffical-fabric-port)` [both] Sophisticated Backpacks (Unoffical Fabric port)
+- `sophisticated-core-(unofficial-fabric-port)` [both] Sophisticated Core (Unofficial Fabric port)
+- `sophisticated-storage-(unofficial-fabric-port)` [both] Sophisticated Storage (Unofficial Fabric port)
+- `sound-physics-remastered` [client] Sound Physics Remastered
+- `spark` [server] spark
+- `sparsestructures` [both] Sparse Structures
+- `spawn-mod` [both] Spawn
+- `spuds-shops` [both] Spud's shops
+- `stackdeobf` [both] StackDeobfuscator
+- `stack-refill` [both] Stack Refill
+- `stellarity` [both] Stellarity
+- `stray-spawn` [both] Stray Spawn
+- `streams-reflowing` [both] Streams Reflowing
+- `structure-credits` [both] Structure Credits
+- `structure-layout-optimizer` [server] Structure Layout Optimizer
+- `styled-chat` [server] Styled Chat
+- `subtle-effects` [both] Subtle Effects
+- `superb-steeds` [both] Superb Steeds
+- `super-duper-grabber` [client] Super Duper Grabber
+- `supermartijn642s-config-lib` [both] SuperMartijn642's Config Lib
+- `supermartijn642s-core-lib` [both] SuperMartijn642's Core Lib
+- `supplementaries` [both] Supplementaries
+- `supplementaries-squared` [both] Supplementaries Squared
+- `sway` [client] SWAY API
+- `tectonic` [both] Tectonic
+- `terrablender` [both] TerraBlender
+- `the-roads-more-travelled` [both] The Roads More Travelled [TRMT]
+- `things` [both] Things
+- `tidal-towns` [both] Tidal Towns
+- `tips` [both] Tips
+- `toms-storage` [both] Tom's Simple Storage Mod
+- `tool-stats` [client] Tool Stats
+- `towns-and-towers` [both] Towns and Towers
+- `trash-cans` [both] Trash Cans
+- `trashslot` [both] TrashSlot
+- `travelers-titles` [client] Traveler's Titles
+- `trowel` [both] Trowel
+- `twigs` [both] Twigs
+- `two-players-one-horse` [both] Two Players One Horse
+- `txnilib` [client] TxniLib
+- `typewriter-daycounter` [both] Typewriter Day Counter
+- `unilib` [client] UniLib
+- `universal-bone-meal` [both] Universal Bone Meal
+- `universal-graves` [server] Universal Graves
+- `vanillabackport` [both] Vanilla Backport
+- `vb-compat` [both] Vanilla Backport Compat
+- `via-romana` [both] Via Romana: Infrastructure-Driven Fast Travel
+- `village-healthcare` [both] Village Healthcare
+- `villager-names` [both] YANDO's Villager Names
+- `villagersplus` [both] VillagersPlus
+- `visuality` [client] Visuality
+- `visual-workbench` [both] Visual Workbench
+- `voice-chat-interaction` [server] Voice Chat Interaction
+- `wakes` [client] Wakes
+- `waterframes` [both] WATERFrAMES: Multimedia Displays
+- `watermedia` [client] WATERMeDIA: Multimedia API
+- `watermedia-yt-plugin` [client] WATERMeDIA: Youtube Extension
+- `watervision` [client] WATERViSION: VideoPlayer
+- `wavify` [client] Wavify
+- `what-are-they-up-to` [both] What Are They Up To (Watut)
+- `why-stacks-of-16` [both] Why stacks of 16?
+- `wirelessredstone` [both] Wireless Redstone
+- `wiretap` [server] Wiretap
+- `wool-tweaks` [both] Wool Tweaks
+- `wwoo` [both] William Wythers' Overhauled Overworld
+- `xaeros-minimap` [client] Xaero's Minimap
+- `xaeros-world-map` [client] Xaero's World Map
+- `yacl` [both] YetAnotherConfigLib (YACL)
+- `yosbr` [server] Your Options Shall Be Respected (YOSBR)
+- `you-shall-not-spawn` [server] You Shall Not Spawn!
+- `yungs-api` [both] YUNG's API
+- `yungs-better-dungeons` [both] YUNG's Better Dungeons
+- `yungs-better-mineshafts` [both] YUNG's Better Mineshafts
+- `yungs-better-nether-fortresses` [both] YUNG's Better Nether Fortresses
+- `yungs-bridges` [both] YUNG's Bridges
+- `yungs-extras` [both] YUNG's Extras
+- `zipline` [both] Zipline
+- `zombie-villagers-from-spawner` [both] Zombie Villagers From Spawner
+- `zoomify` [client] Zoomify (Zoom)
+- `emi-chipped-1.0.0` [both] emi-chipped-1.0.0
+- `cmh-book-piles-1.0.0` [client] CMH Enchanted Book Piles (source: https://github.com/Create-me-a-Home/cmh-book-piles)
+- `cmh-tweaks-1.0.0` [client] CMH Tweaks (source: https://github.com/Create-me-a-Home/cmh-tweaks)
+- `cmh-dishes-1.0.0` [both] CMH Served Dishes (source: https://github.com/Create-me-a-Home/cmh-dishes)
+
+## Desactives
+

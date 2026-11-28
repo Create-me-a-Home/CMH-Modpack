@@ -1,0 +1,16 @@
+name = "Naturally Charged Creepers"
+filename = "naturallychargedcreepers-1.20.1-3.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/j5LquiGA/versions/3sHZviZh/naturallychargedcreepers-1.20.1-3.7.jar"
+hash-format = "sha512"
+hash = "e89074bf137bb09892d1be86df2065171a6526b480845e8bcbdbb3a0b9ed538a3fd66fd1d12f370d188bc6185b612def93c147b1f1dc8e955f0f4df39af8261a"
+
+[update]
+[update.curseforge]
+file-id = 9033528
+project-id = 324586
+[update.modrinth]
+mod-id = "j5LquiGA"
+version = "3sHZviZh"

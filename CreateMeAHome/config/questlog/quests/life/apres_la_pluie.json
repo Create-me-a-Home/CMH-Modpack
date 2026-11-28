@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.apres_la_pluie.title",
+  "description": "cmh.quest.life.apres_la_pluie.description",
+  "description_completed": "cmh.quest.life.apres_la_pluie.description_completed",
+  "icon": {
+    "item": "minecraft:water_bucket"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/la_meteo_compte"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/rain_effects",
+      "name": "cmh.quest.life.apres_la_pluie.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

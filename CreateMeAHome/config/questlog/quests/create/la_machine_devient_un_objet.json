@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.create.la_machine_devient_un_objet.title",
+  "description": "cmh.quest.create.la_machine_devient_un_objet.description",
+  "description_completed": "cmh.quest.create.la_machine_devient_un_objet.description_completed",
+  "icon": {
+    "item": "create:mechanical_bearing"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/faire_tourner_une_structure"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:create/bearing_contraption",
+      "name": "cmh.quest.create.la_machine_devient_un_objet.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

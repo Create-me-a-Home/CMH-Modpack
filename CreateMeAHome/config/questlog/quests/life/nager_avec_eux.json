@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.nager_avec_eux.title",
+  "description": "cmh.quest.life.nager_avec_eux.description",
+  "description_completed": "cmh.quest.life.nager_avec_eux.description_completed",
+  "icon": {
+    "item": "minecraft:cod"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/un_monde_sous_la_surface"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/swim_with_fish",
+      "name": "cmh.quest.life.nager_avec_eux.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

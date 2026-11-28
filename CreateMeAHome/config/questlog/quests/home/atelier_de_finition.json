@@ -1,0 +1,36 @@
+{
+  "title": "cmh.quest.home.atelier_de_finition.title",
+  "description": "cmh.quest.home.atelier_de_finition.description",
+  "description_completed": "cmh.quest.home.atelier_de_finition.description_completed",
+  "icon": {
+    "item": "chipped:carpenters_table"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/un_atelier_qui_vit"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/premier_alliage"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "chipped:carpenters_table",
+      "required_amount": 1,
+      "name": "cmh.quest.home.atelier_de_finition.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

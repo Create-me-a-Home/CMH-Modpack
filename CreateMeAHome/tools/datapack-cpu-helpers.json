@@ -1,0 +1,17 @@
+[
+  {
+    "target": "kubejs/data/cmh_cpu/functions/stellarity/eol/ethereal_lance_type_1.mcfunction",
+    "sha256": "b618fe4d4ddbc115f53b0f0ccf914f839a3c1803ad6c764ab7fd0d069ad4c2b5",
+    "validation": "ethereal_lance_type_branch"
+  },
+  {
+    "target": "kubejs/data/cmh_cpu/functions/stellarity/eol/ethereal_lance_type_2.mcfunction",
+    "sha256": "28d12ac8f9ae3eb4afaa4aa78207cf2683b5ad8560b0f17a92d7fb1d10d5cd50",
+    "validation": "ethereal_lance_type_branch"
+  },
+  {
+    "target": "kubejs/data/cmh_cpu/functions/stellarity/eol/ethereal_lance_type_3.mcfunction",
+    "sha256": "1e6bbed97797ccb33cb900a758502b1d2217d6c70015773de46c6484a80c2ca4",
+    "validation": "ethereal_lance_type_branch"
+  }
+]

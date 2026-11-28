@@ -1,0 +1,36 @@
+{
+  "title": "cmh.quest.food.cuisine_automatisee.title",
+  "description": "cmh.quest.food.cuisine_automatisee.description",
+  "description_completed": "cmh.quest.food.cuisine_automatisee.description_completed",
+  "icon": {
+    "item": "farmersdelight:cabbage_rolls"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/une_cuisine_qui_fonctionne"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/melanger_mecaniquement"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "farmersdelight:cabbage_rolls",
+      "required_amount": 1,
+      "name": "cmh.quest.food.cuisine_automatisee.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

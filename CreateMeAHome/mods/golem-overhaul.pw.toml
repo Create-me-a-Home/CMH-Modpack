@@ -1,0 +1,16 @@
+name = "Golem Overhaul"
+filename = "golemoverhaul-fabric-1.20.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qEYs2G9A/versions/XuHRmkJS/golemoverhaul-fabric-1.20.1-1.1.1.jar"
+hash-format = "sha512"
+hash = "308ea6077f0677f91c2a2c0b503775cf50e8b886f45b7b9475442cb2c11606c91520ea44fa3e261d479bf178cb1ef75bb0f19716e720556c42dea0024a45f1d9"
+
+[update]
+[update.curseforge]
+file-id = 8521969
+project-id = 618752
+[update.modrinth]
+mod-id = "qEYs2G9A"
+version = "XuHRmkJS"

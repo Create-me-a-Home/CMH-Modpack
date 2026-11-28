@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.food.un_chat_a_la_maison.title",
+  "description": "cmh.quest.food.un_chat_a_la_maison.description",
+  "description_completed": "cmh.quest.food.un_chat_a_la_maison.description_completed",
+  "icon": {
+    "item": "minecraft:cod"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/la_vie_se_multiplie"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:entity_tame",
+      "entity": "minecraft:cat",
+      "required_amount": 1,
+      "name": "cmh.quest.food.un_chat_a_la_maison.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,43 @@
+{
+  "title": "cmh.quest.dimensions.les_pieces_du_puzzle.title",
+  "description": "cmh.quest.dimensions.les_pieces_du_puzzle.description",
+  "description_completed": "cmh.quest.dimensions.les_pieces_du_puzzle.description_completed",
+  "icon": {
+    "item": "minecraft:ender_eye"
+  },
+  "chapter": "questlog:dimensions",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/des_yeux_qui_ne_se_ressemblent_pas"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/habitue_au_ciel"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/habitue_aux_profondeurs"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/le_nether_n_est_plus_inconnu"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:dimensions/eyes_ready",
+      "name": "cmh.quest.dimensions.les_pieces_du_puzzle.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

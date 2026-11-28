@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:community/root",
+  "display": {
+    "icon": {
+      "item": "numismatic-overhaul:bronze_coin"
+    },
+    "title": {
+      "translate": "cmh.advancement.community.expansion.expansion_petite_caisse_1.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.community.expansion.expansion_petite_caisse_1.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

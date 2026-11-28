@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.life.quelle_saison_sommes_nous.title",
+  "description": "cmh.quest.life.quelle_saison_sommes_nous.description",
+  "description_completed": "cmh.quest.life.quelle_saison_sommes_nous.description_completed",
+  "icon": {
+    "item": "minecraft:clock"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/faire_vivre_le_quotidien"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/season_hud",
+      "name": "cmh.quest.life.quelle_saison_sommes_nous.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

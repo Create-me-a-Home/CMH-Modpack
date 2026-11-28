@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.dimensions.un_ciel_qui_est_un_monde.title",
+  "description": "cmh.quest.dimensions.un_ciel_qui_est_un_monde.description",
+  "description_completed": "cmh.quest.dimensions.un_ciel_qui_est_un_monde.description_completed",
+  "icon": {
+    "item": "minecraft:white_wool"
+  },
+  "chapter": "questlog:dimensions",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:dimensions/tomber_vers_le_haut"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:dimensions/aether_biome",
+      "name": "cmh.quest.dimensions.un_ciel_qui_est_un_monde.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

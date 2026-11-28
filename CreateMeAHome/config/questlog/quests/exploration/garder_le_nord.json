@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.exploration.garder_le_nord.title",
+  "description": "cmh.quest.exploration.garder_le_nord.description",
+  "description_completed": "cmh.quest.exploration.garder_le_nord.description_completed",
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/la_route_se_mesure"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_use",
+      "item": "minecraft:compass",
+      "required_amount": 1,
+      "name": "cmh.quest.exploration.garder_le_nord.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,33 @@
+{
+  "title": "cmh.quest.home.reparer_plutot_que_jeter.title",
+  "description": "cmh.quest.home.reparer_plutot_que_jeter.description",
+  "description_completed": "cmh.quest.home.reparer_plutot_que_jeter.description_completed",
+  "icon": {
+    "item": "minecraft:anvil"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/un_atelier_qui_vit"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:interact_with_anvil",
+      "required_amount": 1,
+      "retroactive": true,
+      "name": "cmh.quest.home.reparer_plutot_que_jeter.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

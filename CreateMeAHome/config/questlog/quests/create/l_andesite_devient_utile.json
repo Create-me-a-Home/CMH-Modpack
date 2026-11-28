@@ -1,0 +1,33 @@
+{
+  "title": "cmh.quest.create.l_andesite_devient_utile.title",
+  "description": "cmh.quest.create.l_andesite_devient_utile.description",
+  "description_completed": "cmh.quest.create.l_andesite_devient_utile.description_completed",
+  "icon": {
+    "item": "minecraft:andesite"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": true,
+  "requirements": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:andesite",
+      "required_amount": 8,
+      "name": "cmh.quest.create.l_andesite_devient_utile.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 2
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

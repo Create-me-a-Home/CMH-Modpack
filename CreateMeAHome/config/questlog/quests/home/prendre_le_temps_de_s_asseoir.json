@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.home.prendre_le_temps_de_s_asseoir.title",
+  "description": "cmh.quest.home.prendre_le_temps_de_s_asseoir.description",
+  "description_completed": "cmh.quest.home.prendre_le_temps_de_s_asseoir.description_completed",
+  "icon": {
+    "item": "minecraft:oak_stairs"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/habiter_le_foyer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:home/sit_down",
+      "name": "cmh.quest.home.prendre_le_temps_de_s_asseoir.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

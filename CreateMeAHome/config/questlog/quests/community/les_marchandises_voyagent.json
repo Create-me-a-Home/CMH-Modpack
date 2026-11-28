@@ -1,0 +1,35 @@
+{
+  "title": "cmh.quest.community.les_marchandises_voyagent.title",
+  "description": "cmh.quest.community.les_marchandises_voyagent.description",
+  "description_completed": "cmh.quest.community.les_marchandises_voyagent.description_completed",
+  "icon": {
+    "item": "minecraft:chest_minecart"
+  },
+  "chapter": "questlog:community",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:community/relier_plutot_que_rapprocher"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/la_chaine_traverse_le_monde"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:manual/community/les_marchandises_voyagent",
+      "name": "cmh.quest.community.les_marchandises_voyagent.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

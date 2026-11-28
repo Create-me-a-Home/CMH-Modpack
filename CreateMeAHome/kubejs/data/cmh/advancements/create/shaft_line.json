@@ -1,0 +1,28 @@
+{
+  "parent": "cmh:create/root",
+  "display": {
+    "icon": {
+      "item": "create:shaft"
+    },
+    "title": {
+      "translate": "cmh.advancement.create.shaft_line.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.create.shaft_line.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "manual_validation": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "manual_validation"
+    ]
+  ]
+}

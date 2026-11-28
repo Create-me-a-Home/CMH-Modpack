@@ -1,0 +1,7 @@
+{
+	"credit": "Mady by shureee",
+	"parent": "block/note_block/instrument",
+	"textures": {
+		"up": "block/note_block/bell"
+	}
+}

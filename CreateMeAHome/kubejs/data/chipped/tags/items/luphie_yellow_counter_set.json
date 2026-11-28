@@ -1,0 +1,9 @@
+{
+    "replace":  false,
+    "values":  [
+                   "luphieclutteredmod:luphie_yellow_counter",
+                   "luphieclutteredmod:luphie_yellow_inner_corner_counter",
+                   "luphieclutteredmod:luphie_yellow_left_outer_corner_counter",
+                   "luphieclutteredmod:luphie_yellow_right_outer_corner_counter"
+               ]
+}

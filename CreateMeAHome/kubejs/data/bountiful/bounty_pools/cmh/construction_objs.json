@@ -1,0 +1,23 @@
+{
+  "requires": ["create"],
+  "content": {
+    "construction_obj_andesite_alloy": {
+      "type": "item",
+      "content": "create:andesite_alloy",
+      "amount": { "min": 8, "max": 24 },
+      "unitWorth": 120
+    },
+    "construction_obj_shaft": {
+      "type": "item",
+      "content": "create:shaft",
+      "amount": { "min": 12, "max": 32 },
+      "unitWorth": 55
+    },
+    "construction_obj_lantern": {
+      "type": "item",
+      "content": "minecraft:lantern",
+      "amount": { "min": 4, "max": 12 },
+      "unitWorth": 130
+    }
+  }
+}

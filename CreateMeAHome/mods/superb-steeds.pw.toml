@@ -1,0 +1,17 @@
+name = "Superb Steeds"
+filename = "superbsteeds-1.20-4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UIZkbR3j/versions/Lac9HjXE/superbsteeds-1.20-4.jar"
+hash-format = "sha512"
+hash = "bf13d5bc13d34c0934607695a36041ca82e8bbbefd2ed477e2b07f0af4534009cf33942b5227e012e98f46acc78cff695581d8bfec710986993a36b954facaed"
+
+[update]
+[update.modrinth]
+mod-id = "UIZkbR3j"
+version = "Lac9HjXE"
+
+[update.curseforge]
+project-id = 953254
+file-id = 5335952

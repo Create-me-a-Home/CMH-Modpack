@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.food.des_oeufs_frais.title",
+  "description": "cmh.quest.food.des_oeufs_frais.description",
+  "description_completed": "cmh.quest.food.des_oeufs_frais.description_completed",
+  "icon": {
+    "item": "minecraft:egg"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/la_vie_se_multiplie"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:egg",
+      "required_amount": 4,
+      "name": "cmh.quest.food.des_oeufs_frais.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

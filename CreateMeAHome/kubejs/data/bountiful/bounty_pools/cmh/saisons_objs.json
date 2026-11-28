@@ -1,0 +1,44 @@
+{
+  "requires": [
+    "sereneseasons"
+  ],
+  "content": {
+    "saisons_obj_wheat": {
+      "type": "item",
+      "content": "minecraft:wheat",
+      "amount": {
+        "min": 16,
+        "max": 48
+      },
+      "unitWorth": 35
+    },
+    "saisons_obj_pumpkin": {
+      "type": "item",
+      "content": "minecraft:pumpkin",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 100
+    },
+    "saisons_obj_sweet_berries": {
+      "type": "item",
+      "content": "minecraft:sweet_berries",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 50
+    },
+    "saisons_obj_snowball": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "minecraft:snowball",
+      "amount": {
+        "min": 16,
+        "max": 48
+      },
+      "unitWorth": 30
+    }
+  }
+}

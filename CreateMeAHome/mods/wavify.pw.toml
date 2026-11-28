@@ -1,0 +1,17 @@
+name = "Wavify"
+filename = "wavify-1.2.1-1.20.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yTjEgNSm/versions/OtAUPw4p/wavify-1.2.1-1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "c99f4ebdf8ac0660f99766e84392039f00b139026604a889fff1844dbf6df578b2ff73f2bc04901dfb541366c8e69c6cb2818b8813bf6f7dfa80706f0424ffd4"
+
+[update]
+[update.modrinth]
+mod-id = "yTjEgNSm"
+version = "OtAUPw4p"
+
+[update.curseforge]
+project-id = 1547083
+file-id = 9174092

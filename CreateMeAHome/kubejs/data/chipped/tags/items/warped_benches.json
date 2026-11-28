@@ -1,0 +1,8 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:stripped_warped_bench",
+                   "clutter:warped_bench",
+                   "clutter:warped_short_bench"
+               ]
+}

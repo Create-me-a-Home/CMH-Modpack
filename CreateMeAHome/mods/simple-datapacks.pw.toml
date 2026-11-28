@@ -1,0 +1,17 @@
+name = "Simple Datapacks"
+filename = "simple-datapacks-2.7-fabric+1.19.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/Re6xQ62Z/versions/Iy0YUYpL/simple-datapacks-2.7-fabric%2B1.19.3.jar"
+hash-format = "sha512"
+hash = "adeaa876e089b3a11051a8ea352517f3fd7c5602fbade203e3b87852e5d0e01c07990e34b2987ef27712f82f7923435d3163d717207f65532c2c77e3fcacc6d0"
+
+[update]
+[update.modrinth]
+mod-id = "Re6xQ62Z"
+version = "Iy0YUYpL"
+
+[update.curseforge]
+project-id = 1325828
+file-id = 8059078

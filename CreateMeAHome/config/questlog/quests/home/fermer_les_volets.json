@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.home.fermer_les_volets.title",
+  "description": "cmh.quest.home.fermer_les_volets.description",
+  "description_completed": "cmh.quest.home.fermer_les_volets.description_completed",
+  "icon": {
+    "item": "minecraft:oak_trapdoor"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/voir_dehors"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:home/use_shutters",
+      "name": "cmh.quest.home.fermer_les_volets.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

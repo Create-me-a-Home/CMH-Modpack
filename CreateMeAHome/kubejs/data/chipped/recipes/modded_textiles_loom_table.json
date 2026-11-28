@@ -1,0 +1,21 @@
+{
+    "type":  "chipped:loom_table",
+    "tags":  [
+                 "chipped:black_curtains",
+                 "chipped:blue_curtains",
+                 "chipped:brown_curtains",
+                 "chipped:cyan_curtains",
+                 "chipped:gray_curtains",
+                 "chipped:green_curtains",
+                 "chipped:light_blue_curtains",
+                 "chipped:light_gray_curtains",
+                 "chipped:lime_curtains",
+                 "chipped:magenta_curtains",
+                 "chipped:orange_curtains",
+                 "chipped:pink_curtains",
+                 "chipped:purple_curtains",
+                 "chipped:red_curtains",
+                 "chipped:white_curtains",
+                 "chipped:yellow_curtains"
+             ]
+}

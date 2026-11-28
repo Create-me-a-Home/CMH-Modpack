@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:industry/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:target"
+    },
+    "title": {
+      "translate": "cmh.advancement.industry.expansion.expansion_signal_propre_2.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.industry.expansion.expansion_signal_propre_2.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:target"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_item"
+    ]
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "cmh:food/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:beehive"
+    },
+    "title": {
+      "translate": "cmh.advancement.food.expansion.expansion_pollinisation_douce_2.title"
+    },
+    "description": {
+      "translate": "cmh.advancement.food.expansion.expansion_pollinisation_douce_2.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:beehive"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_item"
+    ]
+  ]
+}

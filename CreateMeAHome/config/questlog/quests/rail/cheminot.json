@@ -1,0 +1,39 @@
+{
+  "title": "cmh.quest.rail.cheminot.title",
+  "description": "cmh.quest.rail.cheminot.description",
+  "description_completed": "cmh.quest.rail.cheminot.description_completed",
+  "icon": {
+    "item": "create:track_station"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/un_reseau_lisible"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/la_chaine_traverse_le_monde"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/reseau_regional"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:rail/rail_mastery",
+      "name": "cmh.quest.rail.cheminot.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

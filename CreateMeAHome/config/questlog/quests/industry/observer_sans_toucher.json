@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.industry.observer_sans_toucher.title",
+  "description": "cmh.quest.industry.observer_sans_toucher.description",
+  "description_completed": "cmh.quest.industry.observer_sans_toucher.description_completed",
+  "icon": {
+    "item": "create:content_observer"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/l_age_du_laiton"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:content_observer",
+      "required_amount": 1,
+      "name": "cmh.quest.industry.observer_sans_toucher.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

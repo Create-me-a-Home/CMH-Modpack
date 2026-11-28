@@ -1,0 +1,154 @@
+[
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/items/main.mcfunction",
+    "target": "kubejs/data/stellarity/functions/items/main.mcfunction",
+    "source_sha256": "744eec750a41b70ee904c690c4132d6e9438094fd78b8a982806ccca8830a7b5",
+    "sha256": "b168986c3afda4991255cc58a67bc8c204c7359902e0180c6af20b36366734e6",
+    "validation": "selector_argument_reorder"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/mobs/main.mcfunction",
+    "target": "kubejs/data/stellarity/functions/mobs/main.mcfunction",
+    "sha256": "eabbb4a1e2d75486754cb2b10c120c53df82619c98fee6997abf2e5d0c83d5b8",
+    "source_sha256": "265069f88ab0c56d0bc41bbfa18aaada9f9e4d2ffaff991db0344498626c4bdc"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/utils/main.mcfunction",
+    "target": "kubejs/data/stellarity/functions/utils/main.mcfunction",
+    "sha256": "00a41f8b191fa657087bae2581240850fbc1578df47f01f57570502d227fbb3b",
+    "source_sha256": "e275d97a3671996e4890daae6b215e63435b2d5324f5d381d12aaa4d36b7d047"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/items/prismatic_punch/blast_loop.mcfunction",
+    "target": "kubejs/data/stellarity/functions/items/prismatic_punch/blast_loop.mcfunction",
+    "source_sha256": "1f33cee517f93baf9a6d965f9fb5ee0ba040234b819bc4adc7ac9d33123ebc9f",
+    "sha256": "6a0b7ab90b3f5fdd380e144f67a98b50e86b7e5c0383d5528ac46569df927fd9"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/items/spellbooks/natures_wrath/spirit/loop.mcfunction",
+    "target": "kubejs/data/stellarity/functions/items/spellbooks/natures_wrath/spirit/loop.mcfunction",
+    "source_sha256": "223f5c746ad612fd953eea5e15ea50546fdf129c1a76c81bbb55df006af8a981",
+    "sha256": "78374724577ea100812584bd2a831aa26f108b335c2ac349b2f098d13d5644b0"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/mobs/eol/attacks/code/ethereal_lance/spawn_sword.mcfunction",
+    "target": "kubejs/data/stellarity/functions/mobs/eol/attacks/code/ethereal_lance/spawn_sword.mcfunction",
+    "source_sha256": "6c15b63dfc33e16074cd0f7667bb131a95f0a279b63a0ea445fadd41c0ad8e4b",
+    "sha256": "2c82e6b0120830754cdae219a5d1a1fefbee2f5a79c62ef1f586e07b2d2f7da0"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/mobs/eol/attacks/code/ethereal_lance/spawn_sword_no_rotate.mcfunction",
+    "target": "kubejs/data/stellarity/functions/mobs/eol/attacks/code/ethereal_lance/spawn_sword_no_rotate.mcfunction",
+    "source_sha256": "ff688f5034782cd6dd5fa322763876ce9cd067e5c0ca26cdae98d5363f1097b1",
+    "sha256": "4f96ab41e3d5304882e76758304e0351a8a3ed8af6dfc2011e546b15c567986b"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/mobs/eol/attacks/code/prismatic_bolts/post_spawn.mcfunction",
+    "target": "kubejs/data/stellarity/functions/mobs/eol/attacks/code/prismatic_bolts/post_spawn.mcfunction",
+    "source_sha256": "f895c936c7fd9e11b03cc2acc414edad8b95f263a2305c054c73ec8d6d8feff7",
+    "sha256": "90545317ec6c5d09db76aa7ccba6aa4c5d2343f85c30adcd5a8285837307d7d4"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/mobs/eol/attacks/code/prismatic_bolts_2/post_spawn.mcfunction",
+    "target": "kubejs/data/stellarity/functions/mobs/eol/attacks/code/prismatic_bolts_2/post_spawn.mcfunction",
+    "source_sha256": "f895c936c7fd9e11b03cc2acc414edad8b95f263a2305c054c73ec8d6d8feff7",
+    "sha256": "90545317ec6c5d09db76aa7ccba6aa4c5d2343f85c30adcd5a8285837307d7d4"
+  },
+  {
+    "jar": "Incendium_1.20.x_v5.3.5.jar",
+    "entry": "data/incendium/functions/entity/baby_ghast/main.mcfunction",
+    "target": "kubejs/data/incendium/functions/entity/baby_ghast/main.mcfunction",
+    "source_sha256": "442b6b952ab8f28f71819627bbba1a3daa7038dd545372577aa126fb34c0a229",
+    "sha256": "043d15e299b5ea926b076f3a6443854e95bd3fd6f8e03265a45bf7035f456dc5",
+    "validation": "boolean_existence_no_sort"
+  },
+  {
+    "jar": "Incendium_1.20.x_v5.3.5.jar",
+    "entry": "data/incendium/functions/entity/baby_ghast/take.mcfunction",
+    "target": "kubejs/data/incendium/functions/entity/baby_ghast/take.mcfunction",
+    "source_sha256": "fa83b47069c29f027a553a5c2c43b0222d84abc1919605faaab59f6e1690bf88",
+    "sha256": "5c3b916202483693c5ae3f61d59efecaf47bccbbe41adc3ca465ed62b5845a26",
+    "validation": "boolean_existence_no_sort"
+  },
+  {
+    "jar": "Incendium_1.20.x_v5.3.5.jar",
+    "entry": "data/incendium/functions/castle/alchemist/main.mcfunction",
+    "target": "kubejs/data/incendium/functions/castle/alchemist/main.mcfunction",
+    "source_sha256": "f3ac5bf528d6765426326a9ac027d50a3a6d62c276de082be38b3fc71f191368",
+    "sha256": "1de74f1bdc5755a4df078b8daa2a6b2fdb0b6b09c180d2e9e9305243f5fa7ad4",
+    "validation": "selector_argument_reorder"
+  },
+  {
+    "jar": "Incendium_1.20.x_v5.3.5.jar",
+    "entry": "data/incendium/functions/castle/pyro/main.mcfunction",
+    "target": "kubejs/data/incendium/functions/castle/pyro/main.mcfunction",
+    "source_sha256": "0848cfc7dddf827118a482c27eb982c475e1d8ee4f60fea4a080bb585aa0f8a6",
+    "sha256": "2e57167de95e60c9dcde8d8551137238ede7bfc5ea64e6d6c04c9fd38e6e0469",
+    "validation": "selector_argument_reorder"
+  },
+  {
+    "jar": "Incendium_1.20.x_v5.3.5.jar",
+    "entry": "data/incendium/functions/castle/knight/main.mcfunction",
+    "target": "kubejs/data/incendium/functions/castle/knight/main.mcfunction",
+    "source_sha256": "4e591bcc73054a7b04d5aef7ad4dc806baa36409b1650ec215e3c29ad6096d11",
+    "sha256": "54777137a830649076ecff8a67bbb24c0ed5e7e9c146f0e76ec0d4180250e4f5",
+    "validation": "selector_argument_reorder"
+  },
+  {
+    "jar": "Incendium_1.20.x_v5.3.5.jar",
+    "entry": "data/incendium/functions/castle/blacksmith/main.mcfunction",
+    "target": "kubejs/data/incendium/functions/castle/blacksmith/main.mcfunction",
+    "source_sha256": "6cd5ccd38a8b9b2036802a23d49d43391a47fb09e4bfffb65d1fd54008857a65",
+    "sha256": "8a8c6775f6b56a06bfe38aeff8cf6311a796c8b5ea5d0913963a0a13cd5fc1ae",
+    "validation": "selector_argument_reorder"
+  },
+  {
+    "jar": "Incendium_1.20.x_v5.3.5.jar",
+    "entry": "data/incendium/functions/castle/paratrooper/action/jumped.mcfunction",
+    "target": "kubejs/data/incendium/functions/castle/paratrooper/action/jumped.mcfunction",
+    "source_sha256": "e22fb2fa64f29c1fa552ae9584714d5bd30aa08ad5578b42baaa11dde040d492",
+    "sha256": "af70e6503f2bdfe59b6304f750d16eecd60a2e2c5355b1a094deaf58b57f21a9",
+    "validation": "selector_argument_reorder"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/items/ender_insignia/loop.mcfunction",
+    "target": "kubejs/data/stellarity/functions/items/ender_insignia/loop.mcfunction",
+    "source_sha256": "6793f439149917a1c63890a681347727603376bd1cf4ff0d3dcb44226dcf0f03",
+    "sha256": "d570d62978f09e796d0b8764bddeaeb2d36a512cdab12ef3ecec7761fa257dc0",
+    "validation": "selector_argument_reorder"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/items/soaring_insignia/loop.mcfunction",
+    "target": "kubejs/data/stellarity/functions/items/soaring_insignia/loop.mcfunction",
+    "source_sha256": "086508924b79fcb1e3f13455398d30af1c525720b8775b9264213bc442c3bc0d",
+    "sha256": "588e8c6e840447de4a2fdcfe26c1e873ffda67559cca9e7096b05f75fb7dfaa3",
+    "validation": "selector_argument_reorder"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/items/armors/main.mcfunction",
+    "target": "kubejs/data/stellarity/functions/items/armors/main.mcfunction",
+    "source_sha256": "1f9cff64b17223a26c9c0a00b623b1359cb727377b1599c09fa6b4e782f1f384",
+    "sha256": "af5485064642983457798f01931ececd7c559c497c0978164d6e73823fceab20",
+    "validation": "selector_argument_reorder"
+  },
+  {
+    "jar": "Stellarity-v2-0e.jar",
+    "entry": "data/stellarity/functions/mobs/eol/attacks/code/loops/ethereal_lance.mcfunction",
+    "target": "kubejs/data/stellarity/functions/mobs/eol/attacks/code/loops/ethereal_lance.mcfunction",
+    "source_sha256": "5a621f94a92e0df3f4712e4319dc08e160ded4132b4020b8ddf5e5dad7ce6f38",
+    "sha256": "09f402345e4444f29184bc63062d9e4d9f378a8e6ac881aac147eea002c00062",
+    "validation": "ethereal_lance_type_branch"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "title": "cmh.quest.life.une_annee_vecue.title",
+  "description": "cmh.quest.life.une_annee_vecue.description",
+  "description_completed": "cmh.quest.life.une_annee_vecue.description_completed",
+  "icon": {
+    "item": "minecraft:clock"
+  },
+  "chapter": "questlog:life",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/le_printemps_revient"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/les_longues_journees"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/les_feuilles_changent"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:life/le_premier_hiver"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:life/full_year",
+      "name": "cmh.quest.life.une_annee_vecue.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

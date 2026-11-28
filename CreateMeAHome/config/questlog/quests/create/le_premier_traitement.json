@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.create.le_premier_traitement.title",
+  "description": "cmh.quest.create.le_premier_traitement.description",
+  "description_completed": "cmh.quest.create.le_premier_traitement.description_completed",
+  "icon": {
+    "item": "create:millstone"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/reduire_en_poudre"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:create/mill_first_item",
+      "name": "cmh.quest.create.le_premier_traitement.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

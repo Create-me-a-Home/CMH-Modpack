@@ -1,0 +1,9 @@
+{
+    "replace":  false,
+    "values":  [
+                   "twigs:chiseled_bricks",
+                   "twigs:cracked_bricks",
+                   "twigs:mixed_bricks",
+                   "twigs:mossy_bricks"
+               ]
+}

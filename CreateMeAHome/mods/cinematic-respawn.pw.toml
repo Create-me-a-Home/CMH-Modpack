@@ -1,0 +1,17 @@
+name = "Cinematic Respawn"
+filename = "cinematic_respawn-1.20.1-fabric-1.5.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/CFJWaa89/versions/2r9FhU4p/cinematic_respawn-1.20.1-fabric-1.5.0.jar"
+hash-format = "sha512"
+hash = "13d0a91c73fd4561fa581a787009bdacee2d42ead9041e77f85f5bad5fe9f195f2920c2c3e222b697dd32ffff761b60cd16408b194f756eae74fd0c25615b9de"
+
+[update]
+[update.modrinth]
+mod-id = "CFJWaa89"
+version = "2r9FhU4p"
+
+[update.curseforge]
+file-id = 9682089
+project-id = 1579853

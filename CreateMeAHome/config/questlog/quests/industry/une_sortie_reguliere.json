@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.industry.une_sortie_reguliere.title",
+  "description": "cmh.quest.industry.une_sortie_reguliere.description",
+  "description_completed": "cmh.quest.industry.une_sortie_reguliere.description_completed",
+  "icon": {
+    "item": "create:chute"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/une_entree_reguliere"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/automatic_output",
+      "name": "cmh.quest.industry.une_sortie_reguliere.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

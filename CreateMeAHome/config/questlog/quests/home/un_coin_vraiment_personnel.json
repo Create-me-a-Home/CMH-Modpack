@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.home.un_coin_vraiment_personnel.title",
+  "description": "cmh.quest.home.un_coin_vraiment_personnel.description",
+  "description_completed": "cmh.quest.home.un_coin_vraiment_personnel.description_completed",
+  "icon": {
+    "item": "minecraft:flower_pot"
+  },
+  "chapter": "questlog:home",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:home/maison_habitee"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:home/personal_space",
+      "name": "cmh.quest.home.un_coin_vraiment_personnel.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

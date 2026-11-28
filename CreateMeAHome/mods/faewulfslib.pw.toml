@@ -1,0 +1,17 @@
+name = "Faewulf's Lib"
+filename = "faewulf_lib-fabric-1.20.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/q4N9H96q/versions/gvHbg4Bk/faewulf_lib-fabric-1.20.1-1.4.0.jar"
+hash-format = "sha512"
+hash = "7897eb8e277482acb01b7d5d79056f3a2efeb1c878b1f1fcabfe181bd470335b10345aa9a27cafffa9c5c3e14d00f2841cb2ec48a6e9c1c323aee4ae17ac634a"
+
+[update]
+[update.modrinth]
+mod-id = "q4N9H96q"
+version = "gvHbg4Bk"
+
+[update.curseforge]
+project-id = 1209568
+file-id = 8586052

@@ -1,0 +1,16 @@
+name = "Trash Cans"
+filename = "trashcans-1.1.2-fabric-mc1.20.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4QrnfueM/versions/r34biWNY/trashcans-1.1.2-fabric-mc1.20.4.jar"
+hash-format = "sha512"
+hash = "542775988305a71e832ba21fbaa5fffa7dd9df5c719ae6e15cc2095f807b4b9c157d5cb6f12ffd3fa3f53b7298eb9d31401d03fbb75ed08c621e00b8ee03f975"
+
+[update]
+[update.curseforge]
+file-id = 9289280
+project-id = 394535
+[update.modrinth]
+mod-id = "4QrnfueM"
+version = "r34biWNY"

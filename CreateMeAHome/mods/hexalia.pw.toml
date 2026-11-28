@@ -1,0 +1,16 @@
+name = "Hexalia"
+filename = "hexalia-1.3.8.2-1.20.1+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bkz5C0dQ/versions/4R0X15iG/hexalia-1.3.8.2-1.20.1%2Bfabric.jar"
+hash-format = "sha512"
+hash = "6bb9b9357d5b3e136a56e4c6713a8184176e575e6ef9a4033b8f6d168cda92a71f9468e375f51f93b6ff0aaf7da6918b8d9743478201320aaf23ba89262a96d9"
+
+[update]
+[update.curseforge]
+file-id = 9355724
+project-id = 962878
+[update.modrinth]
+mod-id = "bkz5C0dQ"
+version = "4R0X15iG"

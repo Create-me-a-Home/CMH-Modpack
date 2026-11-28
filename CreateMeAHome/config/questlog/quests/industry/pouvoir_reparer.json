@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.industry.pouvoir_reparer.title",
+  "description": "cmh.quest.industry.pouvoir_reparer.description",
+  "description_completed": "cmh.quest.industry.pouvoir_reparer.description_completed",
+  "icon": {
+    "item": "create:wrench"
+  },
+  "chapter": "questlog:industry",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:industry/une_cellule_de_production"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:industry/maintenance_access",
+      "name": "cmh.quest.industry.pouvoir_reparer.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

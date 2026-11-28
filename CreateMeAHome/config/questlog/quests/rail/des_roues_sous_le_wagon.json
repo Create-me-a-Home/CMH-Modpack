@@ -1,0 +1,31 @@
+{
+  "title": "cmh.quest.rail.des_roues_sous_le_wagon.title",
+  "description": "cmh.quest.rail.des_roues_sous_le_wagon.description",
+  "description_completed": "cmh.quest.rail.des_roues_sous_le_wagon.description_completed",
+  "icon": {
+    "item": "create:railway_casing"
+  },
+  "chapter": "questlog:transport",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:rail/la_premiere_gare"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "cmh:rail/first_bogey",
+      "name": "cmh.quest.rail.des_roues_sous_le_wagon.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.create.tourner_le_coin.title",
+  "description": "cmh.quest.create.tourner_le_coin.description",
+  "description_completed": "cmh.quest.create.tourner_le_coin.description_completed",
+  "icon": {
+    "item": "create:gearbox"
+  },
+  "chapter": "questlog:engineering",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/faire_voyager_la_rotation"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:gearbox",
+      "required_amount": 1,
+      "name": "cmh.quest.create.tourner_le_coin.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

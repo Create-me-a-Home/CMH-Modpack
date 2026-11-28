@@ -1,0 +1,38 @@
+{
+  "title": "cmh.quest.exploration.charger_la_cale.title",
+  "description": "cmh.quest.exploration.charger_la_cale.description",
+  "description_completed": "cmh.quest.exploration.charger_la_cale.description_completed",
+  "icon": {
+    "item": "minecraft:oak_chest_boat"
+  },
+  "chapter": "questlog:exploration",
+  "include_in_main": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:exploration/un_endroit_ou_accoster"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "minecraft:oak_chest_boat",
+      "required_amount": 1,
+      "name": "cmh.quest.exploration.charger_la_cale.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 6
+    }
+  ],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "translatable": true
+}

@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:cherry_table",
+                   "clutter:stripped_cherry_table"
+               ]
+}

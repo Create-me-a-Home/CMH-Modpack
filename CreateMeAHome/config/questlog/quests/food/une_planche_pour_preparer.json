@@ -1,0 +1,32 @@
+{
+  "title": "cmh.quest.food.une_planche_pour_preparer.title",
+  "description": "cmh.quest.food.une_planche_pour_preparer.description",
+  "description_completed": "cmh.quest.food.une_planche_pour_preparer.description_completed",
+  "icon": {
+    "item": "farmersdelight:cutting_board"
+  },
+  "chapter": "questlog:farming",
+  "include_in_main": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:food/la_cuisine_prend_forme"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "farmersdelight:cutting_board",
+      "required_amount": 1,
+      "name": "cmh.quest.food.une_planche_pour_preparer.objective.0",
+      "translatable": true
+    }
+  ],
+  "rewards": [],
+  "hidden": false,
+  "hide_when_completed": false,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "translatable": true
+}

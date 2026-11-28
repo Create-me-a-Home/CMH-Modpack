@@ -1,0 +1,10 @@
+{
+    "replace":  false,
+    "values":  [
+                   "clutter:cobblestone_chimney",
+                   "hearth_and_home:cobblestone_brick_chimney",
+                   "hearth_and_home:cobblestone_bricks",
+                   "hearth_and_home:cobblestone_chimney",
+                   "twigs:cobblestone_bricks"
+               ]
+}
