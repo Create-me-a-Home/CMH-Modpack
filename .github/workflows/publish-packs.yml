@@ -2,7 +2,7 @@ name: Publish Packs
 
 # Publie la version de pack.toml sur Modrinth et CurseForge quand une Release GitHub est publiee.
 # Secrets requis : MODRINTH_TOKEN (scope VERSION_CREATE + VERSION_READ), CURSEFORGE_TOKEN.
-# Variables requises : MODRINTH_PROJECT_ID, CURSEFORGE_PROJECT_ID.
+# Identifiants requis (variables ou secrets du depot) : MODRINTH_PROJECT_ID, CURSEFORGE_PROJECT_ID.
 on:
   release:
     types: [published]
@@ -28,8 +28,9 @@ jobs:
     env:
       MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
       CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
-      MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
-      CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+      # Identifiants publics : acceptes en variables ou en secrets du depot.
+      MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID || secrets.MODRINTH_PROJECT_ID }}
+      CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID || secrets.CURSEFORGE_PROJECT_ID }}
       TAG: ${{ github.event.release.tag_name || inputs.tag }}
       GH_TOKEN: ${{ github.token }}
 

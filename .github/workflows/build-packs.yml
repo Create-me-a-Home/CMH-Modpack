@@ -1,5 +1,7 @@
 name: Build Packs
 
+# Pas de build a chaque commit : lancement manuel (Actions > Build Packs > Run workflow),
+# ou par publish-packs.yml lors d'une release (build + publication).
 on:
   workflow_dispatch:
   workflow_call:
@@ -8,16 +10,6 @@ on:
         description: "Tag de la Release GitHub a laquelle attacher les exports"
         type: string
         default: ""
-  push:
-    branches:
-      - main
-    paths:
-      - "CreateMeAHome/**"
-      - ".github/workflows/build-packs.yml"
-  pull_request:
-    paths:
-      - "CreateMeAHome/**"
-      - ".github/workflows/build-packs.yml"
 
 jobs:
   build:
