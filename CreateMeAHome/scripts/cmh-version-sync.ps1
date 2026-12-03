@@ -6,6 +6,7 @@ $ErrorActionPreference = "Stop"
 $PackDir = (Resolve-Path $PackDir).Path
 $packToml = Join-Path $PackDir "pack.toml"
 $bccPath = Join-Path $PackDir "config/bcc.json"
+$nmpvcPath = Join-Path $PackDir "config/nmpvc-common.toml"
 
 function Get-PackTomlValue($Path, $Key) {
     $match = Select-String -LiteralPath $Path -Pattern ("(?m)^{0}\s*=\s*`"([^`"]+)`"" -f [regex]::Escape($Key)) | Select-Object -First 1
@@ -20,5 +21,10 @@ $bcc = Get-Content -LiteralPath $bccPath -Raw | ConvertFrom-Json
 $bcc.modpackName = $name
 $bcc.modpackVersion = $version
 $bcc | ConvertTo-Json -Depth 10 | Set-Content -LiteralPath $bccPath -Encoding UTF8
+
+$nmpvc = Get-Content -LiteralPath $nmpvcPath -Raw
+if ($nmpvc -notmatch '(?m)^modpack-versions\s*=\s*"[^"]*"') { throw "modpack-versions introuvable dans $nmpvcPath" }
+$nmpvc = [regex]::Replace($nmpvc, '(?m)^(modpack-versions\s*=\s*)"[^"]*"', { param($m) $m.Groups[1].Value + '"' + $version + '"' })
+[IO.File]::WriteAllText($nmpvcPath, $nmpvc, (New-Object System.Text.UTF8Encoding $false))
 
 Write-Host "Version synchronisee: $name $version"

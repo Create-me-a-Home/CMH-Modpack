@@ -28,6 +28,7 @@ jobs:
     env:
       MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
       CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+      CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
       # Identifiants publics : acceptes en variables ou en secrets du depot.
       MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID || secrets.MODRINTH_PROJECT_ID }}
       CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID || secrets.CURSEFORGE_PROJECT_ID }}
@@ -37,6 +38,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name || inputs.tag }}
 
       - name: Download exports from release
         run: gh release download "$TAG" --pattern 'Create-Me-a-Home-*' --dir dist
@@ -44,7 +47,7 @@ jobs:
       - name: Prepare release metadata
         run: |
           set -euo pipefail
-          for v in MODRINTH_TOKEN CURSEFORGE_TOKEN MODRINTH_PROJECT_ID CURSEFORGE_PROJECT_ID; do
+          for v in MODRINTH_TOKEN CURSEFORGE_TOKEN CURSEFORGE_API_KEY MODRINTH_PROJECT_ID CURSEFORGE_PROJECT_ID; do
             [ -n "${!v}" ] || { echo "::error::$v manquant"; exit 1; }
           done
           version=$(sed -n 's/^version *= *"\(.*\)"/\1/p' CreateMeAHome/pack.toml)
@@ -83,6 +86,11 @@ jobs:
       - name: Upload to CurseForge
         run: |
           set -euo pipefail
+          # Core API key is separate from the author upload token. Fail closed on lookup errors.
+          status=0
+          python CreateMeAHome/tools/check_curseforge_version.py "$CURSEFORGE_PROJECT_ID" "$VERSION" || status=$?
+          if [ "$status" != 0 ] && [ "$status" != 10 ]; then exit "$status"; fi
+          if [ "$status" = 10 ]; then echo "CurseForge: $VERSION existe deja, ignore."; exit 0; fi
           api=https://minecraft.curseforge.com/api/projects/$CURSEFORGE_PROJECT_ID/upload-file
           meta=$(jq -n --arg v "$VERSION" --arg mc "$MC" --arg t "$TYPE" --rawfile c changelog.md '{
             displayName: "Create Me a Home \($v)", changelog: $c, changelogType: "markdown",

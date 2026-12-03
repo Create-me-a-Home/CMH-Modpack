@@ -23,6 +23,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.release_tag || github.ref }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -48,6 +50,19 @@ jobs:
             CreateMeAHome/dist/.download-cache
           key: downloads-${{ hashFiles('CreateMeAHome/index.toml') }}
           restore-keys: downloads-
+      - name: Verify pack version
+        working-directory: CreateMeAHome
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          ./scripts/cmh-version-check.ps1 -PackDir .
+          if ($env:RELEASE_TAG) {
+            $version = (Select-String -LiteralPath ./pack.toml -Pattern '^version\s*=\s*"([^"]+)"').Matches[0].Groups[1].Value
+            if ($env:RELEASE_TAG -cne $version -and $env:RELEASE_TAG -cne "v$version") {
+              throw "Tag $env:RELEASE_TAG different de la version pack.toml $version"
+            }
+          }
+
       - name: Build exports
         working-directory: CreateMeAHome
         run: |
