@@ -3,7 +3,7 @@
   "description": "cmh.quest.home.habiter_le_foyer.description",
   "description_completed": "cmh.quest.home.habiter_le_foyer.description_completed",
   "icon": {
-    "item": "minecraft:bed"
+    "item": "minecraft:red_bed"
   },
   "chapter": "questlog:home",
   "include_in_main": true,

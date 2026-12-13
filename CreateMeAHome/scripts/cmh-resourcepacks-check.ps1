@@ -114,14 +114,6 @@ if (Test-Path -LiteralPath $paxi) {
     }
 }
 
-$moonsu = Test-Path -LiteralPath (Join-Path $PackDir "resourcepacks/better-gui-for-toms-simple-storage.pw.toml")
-$toms = Test-Path -LiteralPath (Join-Path $PackDir "resourcepacks/toms-create-storage.pw.toml")
-if ($moonsu -and $toms) {
-    Add-Error "Deux packs GUI Tom's concurrents sont encore presents."
-}
-if (-not $toms) {
-    Add-Error "Tom's Create Storage doit rester present."
-}
 
 if ($errors.Count -gt 0) {
     $errors | ForEach-Object { Write-Error $_ }

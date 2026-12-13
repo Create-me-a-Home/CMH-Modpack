@@ -1,6 +1,37 @@
 # Publication CurseForge
 
-`npm run cmh:build` produit trois archives depuis la meme source (`tools/release_exports.py`) :
+## En pause depuis le 2026-12-03
+
+Le pack est publie sur Modrinth uniquement. Les exigences propres a CurseForge (fichier CurseForge
+identique au fichier Modrinth, droits de redistribution dans les overrides) ne bloquent plus les choix
+de mods.
+
+Ce qui est coupe :
+
+- `cmh-build.ps1` ne construit le zip CurseForge (et l'audit) qu'avec `-CurseForge`.
+- `cmh-publish.ps1` publie sur Modrinth seul par defaut (`-Platforms Modrinth, CurseForge` pour les deux).
+- `.github/workflows/build-packs.yml` : zip CurseForge retire de la Release, artefact en `if: false`.
+- `.github/workflows/publish-packs.yml` : envoi CurseForge en `if: false`, secrets et zip CurseForge
+  plus exiges (le commentaire de l'etape « Prepare release metadata » dit quoi remettre).
+
+### Points d'attention pour la reprise
+
+A traiter avant de reactiver, puis lancer `npm run cmh:curseforge:audit` et un build `-CurseForge` :
+
+- **Immersive Interfaces** (Shrimpsnail) et **Immersive Interfaces - Mod Support Unofficial**
+  (Bareneil) : ARR, introuvables sur CurseForge. Accord des auteurs necessaire pour les overrides,
+  sinon les sortir de l'edition CurseForge. Absents de CREDITS.md tant qu'il n'y a pas d'accord.
+- **Metafichiers ajoutes pendant la pause** : ils n'ont pas de `[update.curseforge]`. Chercher le projet
+  (`packwiz curseforge add --addon-id <projet>` ou recherche), puis `tools/curseforge_realign.py`. Ce qui
+  reste sans lien part dans les overrides et doit figurer dans CREDITS.md avec une licence qui le permet.
+  Concernes au 2026-12-03 : Animated Items (CC BY-NC 4.0), Goose's Crops et Goose's Leaves (MIT), deja
+  credites. Ajoutes le 2026-12-13 : Horsing Around (LGPL-3.0 sur Modrinth, MIT selon son README), Rustling
+  Leaves (MIT, present sur CurseForge), Alex's Caves Continued (LGPL-3.0) et CodxLib (CC BY-NC-ND 4.0 :
+  redistribution non modifiee avec credit, a confirmer) ; verifier que le fichier CurseForge est identique.
+
+## Fonctionnement (quand CurseForge est actif)
+
+`npm run cmh:build -- -CurseForge` produit trois archives depuis la meme source (`tools/release_exports.py`) :
 
 - `dist/Create-Me-a-Home-<version>-client.mrpack` : format Modrinth. Fichiers communs dans
   `overrides/`, ressources et shaders dans `client-overrides/`, `server.properties` et le launcher

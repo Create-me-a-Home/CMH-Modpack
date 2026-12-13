@@ -107,7 +107,6 @@ $removedMustStayRemoved = @(
     "universal-sawmill",
     "betterend",
     "betternether",
-    "c2me-fabric",
     "item-obliterator",
     "yungs-better-end-island",
     "yungs-better-strongholds",

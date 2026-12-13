@@ -1,0 +1,13 @@
+name = "More Music Discs"
+filename = "morediscs-1.20.1-fabric-35.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pXYChc1a/versions/sQRvnfRW/morediscs-1.20.1-fabric-35.2.jar"
+hash-format = "sha512"
+hash = "29b7039dfa9f54c12ee3dbb2645f6b576cd9ece956858bd12d4b5ecce0ce0303b148cda5de0b748fd845894cfff5dc0a8b05d80deb4d102c3f8240615c76d9e7"
+
+[update]
+[update.modrinth]
+mod-id = "pXYChc1a"
+version = "sQRvnfRW"

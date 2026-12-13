@@ -83,7 +83,6 @@ jobs:
           gh release upload $env:RELEASE_TAG `
             "dist/Create-Me-a-Home-$env:PACK_VERSION-client.mrpack" `
             "dist/Create-Me-a-Home-$env:PACK_VERSION-server.zip" `
-            "dist/Create-Me-a-Home-$env:PACK_VERSION-curseforge.zip" `
             --clobber
           if ($LASTEXITCODE -ne 0) { throw "Envoi vers la Release $env:RELEASE_TAG echoue." }
 
@@ -97,8 +96,9 @@ jobs:
           retention-days: 3
           if-no-files-found: error
 
+      # CurseForge en pause (voir CreateMeAHome/CURSEFORGE.md) : cmh-build ne construit le zip qu'avec -CurseForge.
       - name: Upload CurseForge zip
-        if: inputs.release_tag == ''
+        if: false
         uses: actions/upload-artifact@v4
         with:
           name: Create-Me-a-Home-${{ env.PACK_VERSION }}-curseforge

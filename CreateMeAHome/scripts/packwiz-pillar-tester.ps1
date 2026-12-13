@@ -589,7 +589,8 @@ $AudioVisualClient = @(
     "particle-rain",
     "coolrain",
     "puddles-floods",
-    "immersive-winds",
+    "living-wind",
+    "windy-configurable",
     "chroma-lights",
     "extreme_sound_muffler"
 )

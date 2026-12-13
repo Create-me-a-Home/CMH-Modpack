@@ -1,0 +1,13 @@
+name = "Farmer's Cutting: Regions Unexplored"
+filename = "farmers-cutting-regions-unexplored-1.20.1-1.1b-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lFKDc2ny/versions/kKIRCI6Y/farmers-cutting-regions-unexplored-1.20.1-1.1b-fabric.jar"
+hash-format = "sha512"
+hash = "f57d5f46cdda0379296bfbe187b27752a9c5fa915cf69e6b6dd04bce3c8354228b800826e7e4975a89a01eb0eca682e838f00383f085c42f3bd33125125b9b8d"
+
+[update]
+[update.modrinth]
+mod-id = "lFKDc2ny"
+version = "kKIRCI6Y"

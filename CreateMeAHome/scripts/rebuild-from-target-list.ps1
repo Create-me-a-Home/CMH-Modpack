@@ -239,7 +239,6 @@ $KnownBad = @(
     "create-power-loader-fabric",
     "create-contraption-creatures",
     "polymorphic-toms-simple-storag",
-    "c2me-fabric",
     "eldritch-end",
     "qraftys-end-villages",
     "mouse-wheelie",

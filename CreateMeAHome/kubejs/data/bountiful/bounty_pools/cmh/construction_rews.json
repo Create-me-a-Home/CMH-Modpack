@@ -1,23 +1,57 @@
 {
-  "requires": ["create"],
+  "requires": [
+    "create",
+    "morediscs"
+  ],
   "content": {
     "construction_rew_zinc_ingot": {
       "type": "item",
       "content": "create:zinc_ingot",
-      "amount": { "min": 4, "max": 12 },
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
       "unitWorth": 170
     },
     "construction_rew_lead": {
       "type": "item",
       "content": "minecraft:lead",
-      "amount": { "min": 1, "max": 3 },
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
       "unitWorth": 260
     },
     "construction_rew_book": {
       "type": "item",
       "content": "minecraft:book",
-      "amount": { "min": 2, "max": 6 },
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
       "unitWorth": 180
+    },
+    "construction_rew_disc_42": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_42",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
+    },
+    "construction_rew_disc_tall": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_tall",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
     }
   }
 }

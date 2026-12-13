@@ -1,0 +1,13 @@
+name = "Goose's Leaves"
+filename = "Goose's Leaves.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LhUt64TP/versions/pqGtf6np/Goose%27s%20Leaves.zip"
+hash-format = "sha512"
+hash = "44208126ec6fe96911b17b6013ad67f93ad0c2b0442e9936780843eb90610525b4385dae22e8ce47e9cfa5fc829048ba07b16216407f0fcdbf6af9e5cd273d0b"
+
+[update]
+[update.modrinth]
+mod-id = "LhUt64TP"
+version = "pqGtf6np"

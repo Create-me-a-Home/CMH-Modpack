@@ -1,0 +1,13 @@
+name = "Immersive Interfaces - Mod Support Unofficial"
+filename = "§6Immersive_Interfaces_Modded.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zW0OkthM/versions/1EagTdHx/%C2%A76Immersive_Interfaces_Modded.zip"
+hash-format = "sha512"
+hash = "b17f7a21d125d5c528fb5ae8f03ae073552f13a615b6774aa04fd81be753e36fdeaddecd436b2a260f8afe4e78606cf0ef97e7fc7e61a61a36285984847d1a3a"
+
+[update]
+[update.modrinth]
+mod-id = "zW0OkthM"
+version = "1EagTdHx"

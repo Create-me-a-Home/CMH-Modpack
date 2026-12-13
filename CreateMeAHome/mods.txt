@@ -1,10 +1,12 @@
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/datapack/better-chiseled-bookshelf
-# hors pack (refus CurseForge 1.1.1: licence ou retire de CurseForge) https://modrinth.com/datapack/create-structures
+# hors pack (1.2.0-beta.1: remplace par Create: Structures Arise, refuse par CurseForge) https://modrinth.com/datapack/create-structures
+# hors pack (1.1.0-alpha.1: remplace par Planned) https://modrinth.com/datapack/creative-dimension
 https://modrinth.com/datapack/flower-tweaks
 https://modrinth.com/mod/wwoo
 https://modrinth.com/datapack/improved-pillager-outpost
 https://modrinth.com/datapack/incendium
 https://modrinth.com/datapack/lets-do-addon-structures
+# hors pack (1.1.0-alpha.1: remplace par Streams Reflowing) https://modrinth.com/datapack/navigable-rivers
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/datapack/qraftys-end-villages
 https://modrinth.com/datapack/stellarity
 https://modrinth.com/datapack/tectonic
@@ -21,6 +23,9 @@ https://modrinth.com/mod/advancement-plaques
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/advancements-reloaded
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/advancementunlocked
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/alan-unified-ui
+# Alex's Caves (https://modrinth.com/mod/alexs-caves) : Forge uniquement, remplace par son portage Fabric Alex's Caves Continued
+https://modrinth.com/mod/alexs-caves-continued
+https://modrinth.com/mod/alexs-caves-continued-delight
 https://modrinth.com/mod/allthetrims
 https://modrinth.com/mod/almanac
 https://modrinth.com/mod/ambientsounds
@@ -32,9 +37,11 @@ https://modrinth.com/mod/architectury-api
 https://modrinth.com/mod/areas
 https://modrinth.com/mod/armor-statues
 https://modrinth.com/mod/armourers-workshop
+https://modrinth.com/mod/asphodel-api
+https://modrinth.com/mod/async-locator
 https://modrinth.com/mod/athena-ctm
 https://modrinth.com/mod/attributefix
-https://modrinth.com/mod/azurelib
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/azurelib
 https://modrinth.com/mod/badoptimizations
 https://modrinth.com/mod/balm
 https://modrinth.com/mod/beautify-refabricated
@@ -43,6 +50,7 @@ https://modrinth.com/mod/better-climbing
 https://modrinth.com/mod/better-compatibility-checker
 https://modrinth.com/mod/better-mount-hud
 https://modrinth.com/mod/better-than-mending
+# hors pack (1.2.0-beta.3: crash client, conflit avec Custom Portal API de The Aether) https://modrinth.com/mod/betternetherportals
 https://modrinth.com/mod/biome_particle_weather
 https://modrinth.com/mod/biome-spawn-point
 https://modrinth.com/mod/bl4cks-sit
@@ -55,6 +63,7 @@ https://modrinth.com/mod/boids
 https://modrinth.com/mod/bookshelf-lib
 https://modrinth.com/mod/bottled-air
 https://modrinth.com/mod/bridging-mod
+https://modrinth.com/mod/c2me-fabric
 https://modrinth.com/mod/camerapture
 https://modrinth.com/mod/carry-on
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/carry-on-extend
@@ -62,15 +71,19 @@ https://modrinth.com/mod/celestial-config
 https://modrinth.com/mod/chat-heads
 https://modrinth.com/mod/chefs-delight
 https://modrinth.com/mod/cherished-worlds
+https://modrinth.com/mod/chimes
 https://modrinth.com/mod/chipped
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/chipped-x-create-fabric
 https://modrinth.com/mod/chroma-lights
 https://modrinth.com/mod/chunk-schedudeler
+# hors pack (1.2.0-beta.1: cache memoire d'environ 1,7 Go, textures Even Better Enchants integrees au pack) https://modrinth.com/mod/cit-resewn
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/clientsort
 https://modrinth.com/mod/cloth-config
+# hors pack (1.2.0-beta.3: les orbes d'XP restent rares, inutile de les fusionner) https://modrinth.com/mod/clumps
 https://modrinth.com/mod/clutter
 https://modrinth.com/mod/cluttered
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/coastal-waves
+https://modrinth.com/mod/codxlib
 https://modrinth.com/mod/collective
 https://modrinth.com/mod/comforts
 https://modrinth.com/mod/companion
@@ -97,7 +110,9 @@ https://modrinth.com/mod/cubes-without-borders
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/curios
 https://modrinth.com/mod/cycle-paintings
 https://modrinth.com/mod/debugify
+# hors pack (1.2.0-beta.1: compteur de morts integre au pack) https://modrinth.com/mod/death-count
 https://modrinth.com/mod/deeperdarker
+https://modrinth.com/mod/deimos
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/delightful-creators
 https://modrinth.com/mod/despawning-eggs-hatch
 https://modrinth.com/mod/detailab-compat
@@ -107,7 +122,7 @@ https://modrinth.com/mod/diagonal-walls
 https://modrinth.com/mod/diagonal-windows
 https://modrinth.com/mod/display-delight-fabric
 https://modrinth.com/mod/do-a-barrel-roll
-https://modrinth.com/mod/do-api
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/do-api
 https://modrinth.com/mod/double-doors
 https://modrinth.com/mod/dusty-decorations
 https://modrinth.com/mod/dynamiccrosshair
@@ -126,7 +141,7 @@ https://modrinth.com/mod/emojiful
 https://modrinth.com/mod/enchanter-fix
 https://modrinth.com/mod/enchantment-descriptions
 https://modrinth.com/mod/enders-delight
-# hors pack (1.1.1: remplace par Enhanced Celestials 2 ou refus CurseForge) https://modrinth.com/mod/enhanced-celestials
+# hors pack (1.2.0-beta.1: remplace par Enhanced Celestials 2) https://modrinth.com/mod/enhanced-celestials
 https://modrinth.com/mod/entityculling
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/etched
 https://modrinth.com/mod/euphoria-patches
@@ -139,14 +154,16 @@ https://modrinth.com/mod/extreme_sound_muffler
 https://modrinth.com/mod/fabric-api
 https://modrinth.com/mod/fabrishot
 https://modrinth.com/mod/fadeless
+https://modrinth.com/mod/farmers-cutting-oh-the-biomes-weve-gone
+https://modrinth.com/mod/farmers-cutting-regions-unexplored
+https://modrinth.com/mod/farmers-cutting-the-aether
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/farmers-delight-fabric
-https://modrinth.com/mod/farmers-delight-refabricated
 https://modrinth.com/mod/farmers-delight-refabricated
 https://modrinth.com/mod/farmers-knives
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/fastboot
 https://modrinth.com/mod/faster-random
 https://modrinth.com/mod/fastquit
-https://modrinth.com/mod/faux-custom-entity-data
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/faux-custom-entity-data
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/fazs-roleplay-clothes
 https://modrinth.com/mod/ferrite-core
 https://modrinth.com/mod/fetzis-asian-decoration
@@ -154,7 +171,7 @@ https://modrinth.com/mod/fetzis-displays
 https://modrinth.com/mod/fire-spread-tweaks
 https://modrinth.com/mod/forge-config-api-port
 https://modrinth.com/mod/friends-and-foes
-https://modrinth.com/mod/frozenlib
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/frozenlib
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/fruits-delight
 https://modrinth.com/mod/fzzy-config
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/geckoanimfix
@@ -168,23 +185,28 @@ https://modrinth.com/mod/golem-overhaul
 https://modrinth.com/mod/grind-enchantments
 https://modrinth.com/mod/gui-effect-timer
 https://modrinth.com/mod/handcrafted
-# hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/healing-campfire
+# hors pack (1.0.0-beta.1: experience utilitaire du debut retiree) https://modrinth.com/mod/healing-campfire
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/hearth-and-harvest
 https://modrinth.com/mod/hearth-and-home
 https://modrinth.com/mod/hexalia
 https://modrinth.com/mod/hoe-tweaks
+https://modrinth.com/mod/horsingaround
+https://modrinth.com/mod/hybrid-delights
 https://modrinth.com/mod/iceberg
 https://modrinth.com/mod/icterine
 https://modrinth.com/mod/immediatelyfast
 https://modrinth.com/mod/immersive-aircraft
 https://modrinth.com/mod/immersive-machinery
-https://modrinth.com/mod/immersive-winds
+https://modrinth.com/mod/immersive-overlays
+# hors pack (1.2.0-beta.3: remplace par Living Wind) https://modrinth.com/mod/immersive-winds
+# Living Wind : ARR, CurseForge uniquement, redistribution autorisee par l'auteur le 2026-12-13 : https://github.com/MacatMovie/Living_Wind/issues/39#issuecomment-7677103864
+https://www.curseforge.com/minecraft/mc-mods/living-wind
+https://www.curseforge.com/minecraft/mc-mods/windy-configurable
 https://modrinth.com/mod/improved-sign-editing
 https://modrinth.com/mod/improved-signs
 https://modrinth.com/mod/indium
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/inventory-hud+-by-soulspeed
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/inventory-management
-https://modrinth.com/mod/inventory-totem
 https://modrinth.com/mod/inventory-totem
 https://modrinth.com/mod/iris
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/iris-flw-compat
@@ -195,7 +217,6 @@ https://modrinth.com/mod/jade-addons-fabric
 https://modrinth.com/mod/jamlib
 https://modrinth.com/mod/joy-of-painting
 https://modrinth.com/mod/jump-over-fences
-https://modrinth.com/mod/justenoughbreeding
 https://modrinth.com/mod/justenoughbreeding
 https://modrinth.com/mod/just-enough-effect-descriptions-jeed
 https://modrinth.com/mod/just-hammers
@@ -224,9 +245,8 @@ https://modrinth.com/mod/lets-do-farm-charm
 https://modrinth.com/mod/lets-do-herbalbrews
 https://modrinth.com/mod/lets-do-meadow
 https://modrinth.com/mod/lets-do-vinery
-https://modrinth.com/mod/lets-do-vinery
-https://modrinth.com/mod/library-ferret
-https://modrinth.com/mod/libz
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/library-ferret
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/libz
 https://modrinth.com/mod/lithium
 https://modrinth.com/mod/lithostitched
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/lmft
@@ -236,13 +256,14 @@ https://modrinth.com/mod/loot-journal
 https://modrinth.com/mod/lootr
 https://modrinth.com/mod/macaws-paintings
 https://modrinth.com/mod/macaws-paths-and-pavings
-https://modrinth.com/mod/malilib
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/malilib
 https://modrinth.com/mod/manure
 https://modrinth.com/mod/mavapi
 https://modrinth.com/mod/mavm
-https://modrinth.com/mod/mcpitanlibarch
-https://modrinth.com/mod/melody
-# hors pack (1.1.1: addon Enhanced Celestials 1, Miner's Moon 2 absent de Modrinth pour 1.20.1) https://modrinth.com/mod/miners-moon
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/mcpitanlibarch
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/melody
+https://modrinth.com/mod/memoryleakfix
+# hors pack (1.2.0-beta.1: addon d'Enhanced Celestials 1, version EC2 absente de Modrinth pour 1.20.1) https://modrinth.com/mod/miners-moon
 https://modrinth.com/mod/mixin-conflict-helper
 https://modrinth.com/mod/mixintrace
 https://modrinth.com/mod/mmmmmmmmmmmm
@@ -250,8 +271,9 @@ https://modrinth.com/mod/modelfix
 https://modrinth.com/mod/modernfix
 https://modrinth.com/mod/modern-world-creation
 https://modrinth.com/mod/modmenu
-https://modrinth.com/mod/modmenu-badges-lib
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/modmenu-badges-lib
 https://modrinth.com/mod/moonlight
+https://modrinth.com/mod/more-music-discs
 https://modrinth.com/mod/morechathistory
 https://modrinth.com/mod/more-chiseled-bookshelf-variants
 https://modrinth.com/mod/moreculling
@@ -260,9 +282,7 @@ https://modrinth.com/mod/mouse-tweaks
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/mouse-wheelie
 https://modrinth.com/mod/mythic-upgrades
 https://modrinth.com/mod/naturalist
-https://modrinth.com/mod/naturalist
 https://modrinth.com/mod/naturally-charged-creepers
-https://modrinth.com/mod/naturally-trimmed
 https://modrinth.com/mod/naturally-trimmed
 https://modrinth.com/mod/natures-compass
 https://modrinth.com/mod/natures-delight
@@ -272,10 +292,9 @@ https://modrinth.com/mod/nethers-delight-refabricated
 https://modrinth.com/mod/niftycarts
 https://modrinth.com/mod/no-animal-tempt-delay
 https://modrinth.com/mod/no-chat-reports
-# hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://www.curseforge.com/minecraft/mc-mods/nyfs-modpack-version-check
+https://modrinth.com/mod/nyfs-modpack-version-checker
 https://modrinth.com/mod/noisium
 https://modrinth.com/mod/no-resource-pack-warnings
-https://modrinth.com/mod/not-enough-animations
 https://modrinth.com/mod/not-enough-animations
 https://modrinth.com/mod/notenoughcrashes
 https://modrinth.com/mod/notenoughrecipebook
@@ -288,18 +307,19 @@ https://modrinth.com/mod/oceans-delight
 https://modrinth.com/mod/octo-lib
 https://modrinth.com/mod/oh-the-biomes-weve-gone
 https://modrinth.com/mod/oh-the-trees-youll-grow
-https://modrinth.com/mod/omnilib
+# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/omnilib
 https://modrinth.com/mod/open-loader
 https://modrinth.com/mod/owo-lib
 https://modrinth.com/mod/packet-fixer
 https://modrinth.com/mod/pale-garden-backport
 https://modrinth.com/mod/pandalib
 https://modrinth.com/mod/pandas-falling-trees
+https://modrinth.com/mod/particle-core
 https://modrinth.com/mod/particle-rain
 https://modrinth.com/mod/patchouli
 https://modrinth.com/mod/paxi
 https://modrinth.com/mod/peaceful-hunger
-# hors pack (1.1.1: remplace par Enhanced Celestials 2 ou refus CurseForge) https://modrinth.com/mod/peaceful-moon
+# hors pack (1.2.0-beta.1: addon d'Enhanced Celestials 1, version EC2 absente de Modrinth pour 1.20.1) https://modrinth.com/mod/peaceful-moon
 https://modrinth.com/mod/perfect-plushies
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/pet-cemetery
 https://modrinth.com/mod/pet-names
@@ -309,13 +329,11 @@ https://modrinth.com/mod/polymorph
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/prehistoric-fauna
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/prehistoric-nature
 https://modrinth.com/mod/presence-footsteps
-https://modrinth.com/mod/presence-footsteps
 https://modrinth.com/mod/craftpresence
 https://modrinth.com/mod/prism-lib
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/progressive-bosses
 https://modrinth.com/mod/puddles-floods
 https://modrinth.com/mod/puzzle
-https://modrinth.com/mod/puzzles-lib
 https://modrinth.com/mod/puzzles-lib
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/quest-plaques
 https://modrinth.com/mod/radiant-gear
@@ -329,16 +347,18 @@ https://modrinth.com/mod/regions-unexplored
 https://modrinth.com/mod/repurposed-structures-fabric
 https://modrinth.com/mod/resourceful-config
 https://modrinth.com/mod/resourceful-lib
-https://modrinth.com/mod/resourceful-lib
 https://modrinth.com/mod/rhino
 https://modrinth.com/mod/ribbits
 https://modrinth.com/mod/rightclickharvest
 https://modrinth.com/mod/rrls
+https://modrinth.com/mod/rustling-leaves
 https://modrinth.com/mod/screenshot-to-clipboard
 https://modrinth.com/mod/screenshot-viewer
 https://modrinth.com/mod/seamless
+# hors pack (1.2.0-beta.1: remplace par Smooth Loading Screen) https://modrinth.com/mod/seamless-loading-screen
 https://modrinth.com/mod/secure-crops
 https://modrinth.com/mod/serene-seasons
+# hors pack (1.2.0-beta.3: reliquat des tests Velocity) https://modrinth.com/mod/server-portals
 https://modrinth.com/mod/show-me-what-you-got
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/shulker-drops-two
 https://modrinth.com/mod/skeleton-horse-spawn
@@ -360,7 +380,7 @@ https://modrinth.com/mod/spawn-mod
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/spelunkery
 https://modrinth.com/mod/stackdeobf
 https://modrinth.com/mod/stack-refill
-# hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/starter-kit
+# hors pack (1.0.0-beta.1: experience utilitaire du debut retiree) https://modrinth.com/mod/starter-kit
 https://modrinth.com/mod/stray-spawn
 https://modrinth.com/mod/structure-credits
 https://modrinth.com/mod/structure-layout-optimizer
@@ -371,7 +391,6 @@ https://modrinth.com/mod/supplementaries
 https://modrinth.com/mod/supplementaries-squared
 https://modrinth.com/mod/the-roads-more-travelled
 https://modrinth.com/mod/things
-https://modrinth.com/mod/toms-storage
 https://modrinth.com/mod/toms-storage
 https://modrinth.com/mod/tool-stats
 https://modrinth.com/mod/towns-and-towers
@@ -388,9 +407,12 @@ https://modrinth.com/mod/vanillabackport
 https://modrinth.com/mod/via-romana
 https://modrinth.com/mod/village-healthcare
 https://modrinth.com/mod/villager-names
+# hors pack (1.2.0-beta.1: non distribuable dans le pack CurseForge) https://modrinth.com/mod/villager-transportation
 https://modrinth.com/mod/villagersplus
 https://modrinth.com/mod/visuality
 https://modrinth.com/mod/wakes
+# Weather Glass : PolyForm Shield 1.0.0, CurseForge uniquement, redistribution permise par la licence avec sa Required Notice (voir CREDITS.md)
+https://www.curseforge.com/minecraft/mc-mods/weather-glass
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/welcome-screen
 https://modrinth.com/mod/what-are-they-up-to
 https://modrinth.com/mod/why-stacks-of-16
@@ -401,7 +423,6 @@ https://modrinth.com/mod/xaeros-world-map
 https://modrinth.com/mod/yacl
 https://modrinth.com/mod/yosbr
 https://modrinth.com/mod/you-shall-not-spawn
-https://modrinth.com/mod/yungs-api
 https://modrinth.com/mod/yungs-api
 https://modrinth.com/mod/yungs-better-dungeons
 https://modrinth.com/mod/yungs-better-mineshafts

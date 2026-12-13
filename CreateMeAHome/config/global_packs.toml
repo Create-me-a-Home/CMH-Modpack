@@ -5,6 +5,7 @@ log_pack_ids = false
 
 [resourcepacks]
 required = [
+    "resourcepacks/animated-items-1_20-1 - 1_4.zip",
     "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
     "resourcepacks/FA+All_Extensions-v1.10.1.zip",
     "resourcepacks/FA+Player-v1.1.zip",
@@ -21,6 +22,11 @@ required = [
     "resourcepacks/cmh-minimap-icons-1.0.0.zip",
     "resourcepacks/PS Shielded - Xaero Frame 1.0.0.zip",
     "resourcepacks/Os' Colorful Grasses (Short).zip",
+    "resourcepacks/Goose's Crops.zip",
+    # En test: retirer si le feuillage plus dense coute trop en foret.
+    # Si retire: supprimer aussi leaves.json, goose_leaves.json et les 6 *_leaves.json de
+    # Create Me a Home Overrides, dossier assets/minecraft/models/block (ils rendent le parent vanilla aux feuilles moddees).
+    "resourcepacks/Goose's Leaves.zip",
     "resourcepacks/Connected-Rocks 1.20-1.20.1 v3.1.1.zip",
     "resourcepacks/cubic-sun-moon-v1.8.5.zip",
     "resourcepacks/§a§lVocal Villagers §r§71.5.zip",
@@ -38,10 +44,10 @@ required = [
     "resourcepacks/[Let's Do] Seashells 1.1.zip",
     "resourcepacks/Create Utility.zip",
     "resourcepacks/CreatEnhanceDisplay.zip",
-    "resourcepacks/Create Style Interface 1.20.zip",
+    "resourcepacks/§6Immersive§8_§6Interfaces§8.zip",
+    "resourcepacks/§6Immersive_Interfaces_Modded.zip",
     "resourcepacks/CreateSophBackpacks.zip",
     "resourcepacks/CreateSophStorage.zip",
-    "resourcepacks/Create+Simple+Storage+Solid+GUI 1.1.zip",
     "resourcepacks/Create LootR Chest.zip",
     "resourcepacks/Create-Horse-Armor-1.0.0.zip",
     "resourcepacks/Create Immersive Aircrafts Resource Pack 1.20.1 - 3.0.zip",

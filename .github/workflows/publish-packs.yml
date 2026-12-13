@@ -47,7 +47,9 @@ jobs:
       - name: Prepare release metadata
         run: |
           set -euo pipefail
-          for v in MODRINTH_TOKEN CURSEFORGE_TOKEN CURSEFORGE_API_KEY MODRINTH_PROJECT_ID CURSEFORGE_PROJECT_ID; do
+          # CurseForge en pause (voir CreateMeAHome/CURSEFORGE.md) : remettre CURSEFORGE_TOKEN CURSEFORGE_API_KEY
+          # CURSEFORGE_PROJECT_ID ici, curseforge.zip dans la boucle des exports, et retirer le if: false plus bas.
+          for v in MODRINTH_TOKEN MODRINTH_PROJECT_ID; do
             [ -n "${!v}" ] || { echo "::error::$v manquant"; exit 1; }
           done
           version=$(sed -n 's/^version *= *"\(.*\)"/\1/p' CreateMeAHome/pack.toml)
@@ -57,10 +59,10 @@ jobs:
             echo "::error::Tag $TAG different de la version pack.toml $version"; exit 1
           fi
           case "$version" in *alpha*) type=alpha ;; *beta*|*rc*) type=beta ;; *) type=release ;; esac
-          # Section "## <version>" du CHANGELOG, jusqu'a la section suivante.
-          awk -v v="## $version" '$0==v{f=1;next} /^## /{f=0} f' CHANGELOG.md > changelog.md
+          # Section "## <version>" ou "## <version> — <titre>" du CHANGELOG, jusqu'a la section suivante.
+          awk -v v="## $version" '$0==v || index($0, v " — ")==1 {f=1;next} /^## /{f=0} f' CHANGELOG.md > changelog.md
           [ -s changelog.md ] || { echo "::error::Section ## $version absente de CHANGELOG.md"; exit 1; }
-          for f in client.mrpack server.zip curseforge.zip; do
+          for f in client.mrpack server.zip; do
             [ -f "dist/Create-Me-a-Home-$version-$f" ] || { echo "::error::Export manquant: $f"; exit 1; }
           done
           { echo "VERSION=$version"; echo "MC=$mc"; echo "TYPE=$type"; } >> "$GITHUB_ENV"
@@ -84,6 +86,7 @@ jobs:
             | jq '{id, version_number}'
 
       - name: Upload to CurseForge
+        if: false # CurseForge en pause (voir CreateMeAHome/CURSEFORGE.md)
         run: |
           set -euo pipefail
           # Core API key is separate from the author upload token. Fail closed on lookup errors.

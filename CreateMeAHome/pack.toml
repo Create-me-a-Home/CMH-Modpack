@@ -1,12 +1,12 @@
 name = "Create Me a Home"
 author = "Peyrlac"
-version = "1.2.0-beta.2"
+version = "1.2.0-beta.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "de6db5c8f02cd18ca259952c226a25eda9d14eaaefd3103a4338752ac5294ba1"
+hash = "b13ddbad7a13e89191cb6b891ea79d5f2df3edf1acfb2be54d7d85e4df722d36"
 
 [versions]
 fabric = "0.19.5"

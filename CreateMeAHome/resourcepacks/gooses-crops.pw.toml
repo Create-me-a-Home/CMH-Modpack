@@ -1,0 +1,13 @@
+name = "Goose's Crops"
+filename = "Goose's Crops.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TvjM4qME/versions/dJHQiBlF/Goose%27s%20Crops.zip"
+hash-format = "sha512"
+hash = "b14cadd978d9bb9390b5daeb96edb2e31d47da623a0684ab36618849fd52273e51c560e4eb2beb3d477556cc00d43179ecfd2c69d0f954e00a009d08160dbc3f"
+
+[update]
+[update.modrinth]
+mod-id = "TvjM4qME"
+version = "dJHQiBlF"

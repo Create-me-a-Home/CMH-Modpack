@@ -233,6 +233,7 @@ def main():
     ap.add_argument('--raw-mrpack', type=Path, required=True, help='packwiz modrinth export output')
     ap.add_argument('--dist', type=Path, required=True)
     ap.add_argument('--installer', default='1.1.2', help='Fabric server launcher version')
+    ap.add_argument('--curseforge', action='store_true', help='also build the CurseForge zip (paused, see CURSEFORGE.md)')
     args = ap.parse_args()
     pack_dir = args.pack.resolve()
     pack, metas = load_metafiles(pack_dir)
@@ -251,6 +252,10 @@ def main():
     write_zip(server_zip, server)
     if {p: sha(d) for p, d in read_zip(server_zip).items()} != {p: sha(d) for p, d in server.items()}:
         raise SystemExit('Zip serveur different de l installation serveur du mrpack.')
+    if not args.curseforge:
+        print(f'mrpack: {mrpack}\nserveur: {server_zip} ({len(server)} fichiers, conforme au mrpack serveur)')
+        print('CurseForge: en pause, pas de zip (voir CURSEFORGE.md).')
+        return
 
     _, client = install(mrpack, 'client', cache)
     cf_zip = args.dist / f'{base}-curseforge.zip'

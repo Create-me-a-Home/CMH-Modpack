@@ -1,0 +1,13 @@
+name = "Alex's Caves Continued Delight"
+filename = "accdelight-1.0.0-fabric+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7sC7Bn8p/versions/rWytkGag/accdelight-1.0.0-fabric%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "270085f2e4b37d5709eba92607d505ca36d959850bf86e9cea56c0753eefe57d2ec26d266d727594e8b0b960138e853e0629d3b4d7733b6fedfa1cd6e8469aa6"
+
+[update]
+[update.modrinth]
+mod-id = "7sC7Bn8p"
+version = "rWytkGag"

@@ -1,0 +1,13 @@
+name = "Hybrid Delights"
+filename = "hybrid_delights-fabric-1.20.1-1.3.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WR49BBCu/versions/UKVQhh7J/hybrid_delights-fabric-1.20.1-1.3.3.jar"
+hash-format = "sha512"
+hash = "f897653fef37bb068d8283194b8d8e4f3a4a0701c670eaa39396b634a3c901c6dba68c0d69bf502fdae0a16ec82c05f7773ad9d561474ce5c14a05c3a9979518"
+
+[update]
+[update.modrinth]
+mod-id = "WR49BBCu"
+version = "UKVQhh7J"

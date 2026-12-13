@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/goose_leaves",
+  "textures": {
+    "1": "block/birch_leaves",
+    "2": "block/birch"
+  }
+}

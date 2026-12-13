@@ -1,6 +1,7 @@
 {
   "requires": [
-    "numismatic-overhaul"
+    "numismatic-overhaul",
+    "morediscs"
   ],
   "content": {
     "village_rew_bronze": {
@@ -31,6 +32,28 @@
         "max": 6
       },
       "unitWorth": 360
+    },
+    "village_rew_disc_passion": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_passion",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
+    },
+    "village_rew_disc_thesyndicate": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_thesyndicate",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
     }
   }
 }

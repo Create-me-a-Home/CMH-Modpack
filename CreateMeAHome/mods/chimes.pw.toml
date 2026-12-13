@@ -1,0 +1,13 @@
+name = "Chimes"
+filename = "Chimes-v2.1.1-1.20.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mjGOuygR/versions/vPGqp9iv/Chimes-v2.1.1-1.20.1-Fabric.jar"
+hash-format = "sha512"
+hash = "0ce17be15619f2b2911ca86f5e4fcd3dad8824c41947f3782267e32a20fd0fe45d3cc36711e5e47b551f84633b2ac83f1f9af4a5eda07195c327ea765de505f3"
+
+[update]
+[update.modrinth]
+mod-id = "mjGOuygR"
+version = "vPGqp9iv"

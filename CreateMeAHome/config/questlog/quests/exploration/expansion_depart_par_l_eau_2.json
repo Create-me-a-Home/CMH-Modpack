@@ -3,7 +3,7 @@
   "description": "cmh.quest.exploration.expansion_depart_par_l_eau_2.description",
   "description_completed": "cmh.quest.exploration.expansion_depart_par_l_eau_2.description_completed",
   "icon": {
-    "item": "minecraft:boat"
+    "item": "minecraft:oak_boat"
   },
   "chapter": "questlog:exploration",
   "include_in_main": true,

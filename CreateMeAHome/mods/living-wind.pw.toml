@@ -1,0 +1,13 @@
+name = "Living Wind"
+filename = "LivingWind-Fabric-1.20.1-v1.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1ba6b5cf0aa6e6264ee5318647831cbd6981e92f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10279113
+project-id = 1743716

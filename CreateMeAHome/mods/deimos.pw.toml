@@ -1,0 +1,13 @@
+name = "Deimos"
+filename = "deimos-1.20.1-fabric-2.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WQaxNzFg/versions/Vt3h8bBS/deimos-1.20.1-fabric-2.9.jar"
+hash-format = "sha512"
+hash = "3043feb079cc7770de9542d5afe5f8f00720060b8ecaaed77fe4611aadb04143d31dd1ec3e4ab83b7c4dcadd33123c1b6c3fe97876e0e7e1535b321d4c6649a7"
+
+[update]
+[update.modrinth]
+mod-id = "WQaxNzFg"
+version = "Vt3h8bBS"

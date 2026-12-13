@@ -13,6 +13,13 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE_DIR = ROOT / "tools" / ".mod-lang-sources"
 LANG_DIR = ROOT / "resourcepacks" / "Create Me a Home Overrides" / "assets"
 LOCALES = ("en_us", "fr_fr", "es_es")
+# Titres de menus qu'Immersive Interfaces Mod Support vide pour afficher son illustration a la place :
+# les reimporter ici (priorite maximale) ferait reapparaitre le texte par-dessus.
+SKIP_KEYS = {
+    "farmersdelight.container.basket",
+    "farmersdelight.container.cabinet",
+    "farmersdelight.container.cooking_pot",
+}
 
 
 def load_json(raw: bytes, source: str) -> dict[str, str]:
@@ -50,7 +57,7 @@ def main() -> None:
                     locales[locale] = max(candidates, key=len)
 
         for locale in LOCALES:
-            values = locales.get(locale)
+            values = {k: v for k, v in locales.get(locale, {}).items() if k not in SKIP_KEYS}
             if not values:
                 continue
             target = LANG_DIR / namespace / "lang" / f"{locale}.json"

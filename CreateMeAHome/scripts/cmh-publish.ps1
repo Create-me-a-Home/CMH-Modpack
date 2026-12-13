@@ -3,17 +3,20 @@
 param(
     [string]$PackDir = (Join-Path $PSScriptRoot ".."),
     [Parameter(Mandatory = $true)][string]$ModrinthProjectId,
-    [Parameter(Mandatory = $true)][string]$CurseForgeProjectId,
+    [string]$CurseForgeProjectId,
     # Pour relancer une seule plateforme apres un echec (CurseForge n'a pas de protection anti-doublon).
-    [ValidateSet("Modrinth", "CurseForge")][string[]]$Platforms = @("Modrinth", "CurseForge")
+    # CurseForge en pause (voir CURSEFORGE.md) : Modrinth seul par defaut.
+    [ValidateSet("Modrinth", "CurseForge")][string[]]$Platforms = @("Modrinth")
 )
+$withCurseForge = $Platforms -contains "CurseForge"
+if ($withCurseForge -and -not $CurseForgeProjectId) { throw "CurseForgeProjectId requis pour publier sur CurseForge." }
 
 $ErrorActionPreference = "Stop"
 $PackDir = (Resolve-Path $PackDir).Path
 $repoRoot = Split-Path $PackDir -Parent
 $utf8 = New-Object System.Text.UTF8Encoding $false
 
-foreach ($v in @("MODRINTH_TOKEN", "CURSEFORGE_TOKEN")) {
+foreach ($v in @("MODRINTH_TOKEN") + @(if ($withCurseForge) { "CURSEFORGE_TOKEN" })) {
     if ([string]::IsNullOrEmpty([Environment]::GetEnvironmentVariable($v))) { throw "$v manquant dans l'environnement." }
 }
 
@@ -27,15 +30,19 @@ $version = Get-PackTomlValue "version"
 $mc = Get-PackTomlValue "minecraft"
 $type = if ($version -match "alpha") { "alpha" } elseif ($version -match "beta|rc") { "beta" } else { "release" }
 
-# Section "## <version>" du CHANGELOG, jusqu'a la section suivante.
+# Section "## <version>" ou "## <version> — <titre>" du CHANGELOG, jusqu'a la section suivante.
 $lines = Get-Content -LiteralPath (Join-Path $repoRoot "CHANGELOG.md") -Encoding UTF8
-$start = [array]::IndexOf($lines, "## $version")
+$titled = "## $version $([char]0x2014) "
+$start = -1
+for ($i = 0; $i -lt $lines.Count; $i++) {
+    if ($lines[$i] -eq "## $version" -or $lines[$i].StartsWith($titled)) { $start = $i; break }
+}
 if ($start -lt 0) { throw "Section ## $version absente de CHANGELOG.md" }
 $end = $start + 1
 while ($end -lt $lines.Count -and $lines[$end] -notmatch "^## ") { $end++ }
 $changelog = ($lines[($start + 1)..($end - 1)] -join "`n").Trim()
 
-& powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot "cmh-build.ps1") -PackDir $PackDir
+& powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot "cmh-build.ps1") -PackDir $PackDir @(if ($withCurseForge) { "-CurseForge" })
 if ($LASTEXITCODE -ne 0) { throw "cmh-build a echoue, rien n'est publie." }
 
 $dist = Join-Path $PackDir "dist"
@@ -73,7 +80,7 @@ if ($Platforms -contains "Modrinth") {
     }
 }
 
-if ($Platforms -contains "CurseForge") {
+if ($withCurseForge) {
     $api = "https://minecraft.curseforge.com/api/projects/$CurseForgeProjectId/upload-file"
     $metaFile = Join-Path $tmp "curseforge.json"
     [IO.File]::WriteAllText($metaFile, ([ordered]@{

@@ -1,6 +1,7 @@
 {
   "requires": [
-    "sereneseasons"
+    "sereneseasons",
+    "morediscs"
   ],
   "content": {
     "saisons_rew_wheat_seeds": {
@@ -30,6 +31,39 @@
         "max": 24
       },
       "unitWorth": 80
+    },
+    "saisons_rew_disc_seeds": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_seeds",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
+    },
+    "saisons_rew_disc_rain": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_rain",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
+    },
+    "saisons_rew_disc_forest": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_forest",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
     }
   }
 }

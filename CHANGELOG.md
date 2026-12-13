@@ -1,340 +1,518 @@
 # Changelog
 
-## 1.2.0-beta.2
+<!--
+Conventions
+- Alpha and beta: an introduction (the experiments made, the goal of this pre-release, the direction taken next,
+  how to update), then "### Added" and "### Removed" in full but briefly, and "### Updated" as a count only
+  ("N mods updated (full list in the X.Y.Z release notes)"). Empty sections are left out.
+- Stable release: everything since the previous stable release, merged by theme. It absorbs its alphas and betas
+  and reads on its own for a player coming from the previous stable release. Updates list every mod as
+  "**Name** `old version` → `new version`".
+- Mod and pack names in bold, versions in backticks.
+- "## Unreleased" is the next pre-release: replace "Unreleased" with its version when publishing.
+- "## 1.2.0 (draft)" accumulates the 1.2.0 cycle: add each beta's changes to it, drop "(draft)" at release.
+- Each stable release has a short title that sums up its whole cycle, the alphas and betas before it included:
+  "## <version> — <title>". Alphas and betas have none.
+- Publishing reads the "## <version>" section matching pack.toml (with or without its title).
+-->
 
-Second beta of 1.2.0: minimap icons made for the pack, and full credits for the projects included in the pack files.
+## 1.2.0 (draft) — On the Menu
 
-### Upgrading from 1.2.0-beta.1
-
-- Update the client and server together to `1.2.0-beta.2`.
-
-### Added
-
-- CMH Minimap Icons, made for the pack: 199 creatures from Hybrid Aquatic, Fowl Play, Clutter, the Aether, Golem Overhaul and other mods now have their own icon on Xaero's Minimap instead of a dot.
-- A `CREDITS.md` file in the pack lists every project included directly in the pack files, with its author, license and official page.
-
-### Changed
-
-- Even More Xaero's Minimap Mod Support was replaced by CMH Minimap Icons.
-- The original Even Better Enchants pack is listed and downloaded again to credit its author. It stays disabled: its textures are already built into the pack.
-- CurseForge installs now download Fresh Compats and Even Better Enchants from CurseForge instead of the pack files.
-
-### Fixes
-
-- Removed three stray empty files from the pack.
-
-## 1.2.0-beta.1
-
-Create Me a Home 1.2.0-beta.1 is a beta of 1.2.0, the first release published on CurseForge as well as Modrinth. It adds three addons made for the pack (served dishes, enchanted book piles and client fixes), new emotes and AFK Camera shots, 3D food and plants, improves the first hours of play, updates more than 100 mods and packs, and fixes several issues found in 1.1.0.
+Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted book piles, minimap icons, emotes and AFK Camera shots), a new look for menus, smoother first hours, and updates 103 mods and packs.
 
 ### Highlights
 
-- Now available on CurseForge, with the same content as the Modrinth pack.
-- New content made for the pack: dishes you can serve on the table and eat portion by portion, enchanted book piles, 10 emotes and 16 AFK Camera shots.
+- New content made for the pack: dishes you can serve on the table and eat portion by portion, enchanted book piles, minimap icons for 199 creatures, 10 emotes and 16 AFK Camera shots.
 - Smoother first hours: early quests now complete on their own when you reach the goal.
-- More than 100 mods and resource packs updated, tested together on a dedicated server.
-- Shaders are enabled by default again on new installs.
-- About 1.7 GB less memory used in game: the pack now runs smoothly with the Modrinth App default of 6 GB, which previously ran out of memory.
+- A new look for menus and inventories with **Immersive Interfaces**.
+- 3D food in hand and 3D flowers, mushrooms and plants.
+- 103 mods and packs updated, tested together on a dedicated server.
+- About 1.7 GB less memory used in game: the pack runs smoothly with the Modrinth App default of 6 GB.
 
 ### Upgrading from 1.1.0
 
 - Make a complete backup of the world before updating.
-- Update the client and server together to `1.2.0-beta.1`.
-- Server: use the clean 1.2.0-beta.1 server pack and restore only the backed-up `world/` directory.
+- Update the client and server together.
+- Server: use the clean server pack and restore only the backed-up `world/` directory.
+- The pack is published on Modrinth only. CurseForge releases are paused.
 
-### Content packs
+### Added
 
-#### Added
+#### Made for the pack
 
-- Cinematic Respawn and Immersive Panoramas (client-side).
-- Smooth Loading Screen (client-side).
-- CMH Enchanted Book Piles (client-side), a small addon made for the pack: enchanted books placed with Supplementaries or stored in a chiseled bookshelf show the colours of their enchantment.
-- CMH Tweaks (client-side), a second small addon made for the pack, with performance fixes for other mods: the game no longer reloads all resources a second time at startup (Aether with Tips, about 35 s saved), Gliders no longer searches every equipment slot for each block particle while you stand on the ground, and leather armour and Stellarity's Ancient, Hallowed and Shulker armour are no longer stretched when shaders are on.
-- CMH Served Dishes, a third addon made for the pack (client and server): about 115 finished dishes from Candlelight, Farm & Charm, Bakery, Meadow, Nature's Delight, Nether's Delight and other food mods can be served on a table. Sneak and right-click with the dish to place it as a 3D meal; small pieces (cookies, cupcakes, slices, sandwiches, pastries) stack up to 4 on one plate. Right-click to eat it there, with exactly the same food and effects as eating it in hand; sneak with an empty hand to take it back.
-- 10 new emotes made for the pack (Emotecraft): Stretch, Cheers!, Bow, Thinking, Sit down, Celebrate, Hammering, Shrug, Warm hands and Phew. They work with the Fresh Animations player model.
-- 16 new AFK Camera shots made for the pack: orbits, crane and pull-back reveals, a spiral descent, a drone flyover, a push-in, low hero arcs, a top-down tilt, a sky drop, tracking and over-the-shoulder shots. Close shots stay within a few blocks so they also work indoors.
-- Fresh Food and Weskerson's Nature (client-side): food is 3D in hand with its own eating animations, and flowers, mushrooms, azaleas, pumpkins, melons and cacti are 3D. Both are made for newer Minecraft versions and work here through Modefite and CMH Tweaks.
-- Fresh Animations add-ons: F.M.R.P (Friends & Foes mobs, such as the Moobloom, Wildfire and Iceologer) and Fresh Compats (Supplementaries' Red Merchant). Vanilla Backport's warm and cold cows, pigs and chickens now use Fresh Animations models; they previously had no eyes.
-- New dependencies: Respackopts and LibJF (for Connected Rocks), Hybrid API (for Hybrid Aquatic), and Modder Name Lib (for Rebind Narrator).
+- **CMH Served Dishes** (client and server): about 115 finished dishes from **Candlelight**, **Farm & Charm**, **Bakery**, **Meadow**, **Nature's Delight**, **Nether's Delight** and other food mods can be served on a table. Sneak and right-click with the dish to place it as a 3D meal; small pieces (cookies, cupcakes, slices, sandwiches, pastries) stack up to 4 on one plate. Right-click to eat it there, with the same food and effects as eating it in hand; sneak with an empty hand to take it back.
+- **CMH Enchanted Book Piles** (client-side): enchanted books placed with **Supplementaries** or stored in a chiseled bookshelf show the colours of their enchantment.
+- **CMH Tweaks** (client-side): the game no longer reloads all resources a second time at startup (**The Aether** with **Tips**, about 35 s saved), **Gliders** no longer searches every equipment slot for each block particle, leather armour and **Stellarity**'s Ancient, Hallowed and Shulker armour are no longer stretched with shaders, and screens opened in a world keep the vanilla background instead of **Immersive Panoramas**' blur, which flashed behind them with shaders.
+- **CMH Minimap Icons**: 199 creatures from **Hybrid Aquatic**, **Fowl Play**, **Clutter**, **The Aether**, **Golem Overhaul** and other mods have their own icon on **Xaero's Minimap** instead of a dot.
+- Enchanted book textures from [**Even Better Enchants**](https://modrinth.com/resourcepack/even-better-enchants) by Mythitorium, built into the pack without **CIT Resewn**: each enchanted book shows its enchantment, and books with several enchantments use a larger book. The 16 enchantments added by mods (**Create**, **Deeper Darker**, **Better Archeology**, **Farmer's Delight**, **Supplementaries**, **Vanilla Backport** and others) get new books in the same style.
+- 10 emotes (**Emotecraft**): Stretch, Cheers!, Bow, Thinking, Sit down, Celebrate, Hammering, Shrug, Warm hands and Phew. They work with the **Fresh Animations** player model.
+- 16 **AFK Camera** shots: orbits, crane and pull-back reveals, a spiral descent, a drone flyover, a push-in, low hero arcs, a top-down tilt, a sky drop, tracking and over-the-shoulder shots. Close shots stay within a few blocks so they also work indoors.
+- A `CREDITS.md` file lists every project included directly in the pack files, with its author, license and official page.
 
-#### Updated
+#### Mods and resource packs
 
-- Complementary Reimagined r5.10 with Euphoria Patches 1.11.2.
-- World generation: Oh The Biomes We've Gone 1.8.2, Oh The Trees You'll Grow 1.7.4, Streams Reflowing 2.17.5, Tidal Towns 2.0, and Repurposed Structures.
-- Gameplay and content: Questlog 3.5.5, Vanilla Backport 1.2.2, Supplementaries, Hybrid Aquatic 1.7.4, Small Ships 2.0.2, Immersive Aircraft 1.5, Mythic Upgrades 5.1, Friends & Foes, Fowl Play, Golem Overhaul, Copycats+, Steam 'n' Rails, Create Railways Navigator, Chef's Delight, Crate Delight, Every Compat, and Fetzi's Asian Decoration and Displays.
-- Visuals and resource packs: Entity Model Features 3.3.12, Entity Texture Features 7.2.7, Fresh Animations 1.11.2 with Extensions 1.10.1, Connected Rocks 3.1.1, Cubes Without Borders 5, Cycle Paintings 5, Seashells 1.1, Better Low Fire, and Vocal Villagers 1.5.
-- Performance and interface: Entity Culling 1.12, ImmediatelyFast, MakeUp Ultra Fast 9.6a, Jade, EMI Loot, and EMI Ores.
-- Libraries: GeckoLib 4.8.5, AzureLib, Moonlight, MCPitanLib 4, DragonLib 3.1 beta, Collective, CreativeCore, Accessories, Almanac, and Fragmentum 5.4.
+- **Immersive Interfaces** and **Immersive Interfaces - Mod Support Unofficial**: a new look for menus and inventories.
+- **Fresh Food** and **Weskerson's Nature** (client-side): food is 3D in hand with its own eating animations, and flowers, mushrooms, azaleas, pumpkins, melons and cacti are 3D. Both are made for newer Minecraft versions and work here through **Modefite** and **CMH Tweaks**.
+- **Fresh Animations** add-ons: **F.M.R.P** (**Friends & Foes** mobs, such as the Moobloom, Wildfire and Iceologer) and **Fresh Compats** (**Supplementaries**' Red Merchant). **Vanilla Backport**'s warm and cold cows, pigs and chickens now use **Fresh Animations** models; they previously had no eyes.
+- **Cinematic Respawn**, **Immersive Panoramas** and **Smooth Loading Screen** (client-side).
+- **Animated Items** `1.4`: animated textures for some items.
+- **Goose's Crops** and **Goose's Leaves** (in testing): fuller crops and leaves.
+- **Living Wind** `1.5.0`: wind that changes with the weather, with gusts and calm days. It blows particles, pushes **Immersive Aircraft** planes, and adds windmills, wind vanes, a wind pointer, an anemometer, flags, pinwheels, balloons and kites. Its windmill is crafted with **Create** parts. **Create** windmills turn faster or slower with the wind, from 5 % to 250 % of their usual speed. Included with the author's permission.
+- **Windy: Configurable** `1.2.1.1` (client-side): wind particles.
+- **Weather Glass** `0.6.2` (client-side): rain runs down windows, snow piles up at the bottom of the glass, frost covers it and your breath fogs frosted glass. It works on vanilla glass blocks and panes, stained and tinted glass included. Glass from other mods (**Create**, **Chipped**, **Every Compat** and others) is enabled automatically. Rain and dust follow the available wind, and The pack preconfigures the detected glass and wind sources to avoid their setup messages in chat. **Particle Rain**'s rain streaks no longer run down glass, so windows don't get rain from two mods. Settings are in **Mod Menu**.
+- **Chimes** `2.1.1`: wind chimes in bamboo, iron, copper and amethyst, and a glass wind bell whose sail and base come in 16 colours. They ring in the wind.
+- **Rustling Leaves** `2.9.3`: leaves fall from every tree, pile up on the ground, float on water and blow away with **Living Wind**'s gusts. They follow **Serene Seasons**: leaves in autumn, blossom in spring. Sneak with a hoe or a shovel to rake a pile. **Vanilla Backport**'s falling leaves are turned off, so trees don't shed twice.
+- **Horsing Around** `0.8.1`: horses, donkeys and mules ride like real animals, with walk, trot, canter and gallop, stamina, jumps without charging and a third-person camera over the shoulder.
+- **Alex's Caves Continued** `1.1.3`: the Fabric port of **Alex's Caves**, with six rare cave biomes (Magnetic Caves, Primordial Caves, Toxic Caves, Abyssal Chasm, Forlorn Hollows and Candy Cavity), their creatures, blocks and cave book. The biomes only appear in newly generated chunks. Nuclear bombs and the Tremorzilla's beam still hurt mobs and players, but no longer break blocks.
+- Performance: **Particle Core** `0.3.3` (client-side, culls off-screen particles), **Memory Leak Fix** `1.1.5`, **Async Locator** `1.3.0` (server-side: explorer maps, dolphins and `/locate` search for structures without freezing the server), and **C2ME** `0.2.0+alpha.11.18` (new chunks are generated and loaded on several CPU cores; in testing).
+- Default **Complementary Reimagined** settings (new installs, or players who never changed them): shadows up to 128 blocks instead of 192, and lighter light shafts and block reflections, for about 15 % more FPS with shaders. Creatures keep their shadows.
+- **More Music Discs** `35.2`: 112 new music discs, each placed where it fits: in structure chests (desert pyramids, ancient cities, Aether dungeons, Nether fortresses, End cities, shipwrecks, villages...), dropped by bosses and some mobs (a creeper killed by a skeleton, the Warden, the Wither, the Ender Dragon...), as rare bounty rewards, and four made with **Create** parts.
+- **Farmer's Delight** add-ons for other mods in the pack: **Hybrid Delights** `1.3.3` (dishes made from **Hybrid Aquatic** fish, cooked in the **Farmer's Delight** cooking pot or the **Farm & Charm** pot; cutting cod, salmon and tropical fish can also give roe), **Alex's Caves Continued Delight** `1.0.0` (every **Alex's Caves** meat can be cut on the cutting board, and new dishes come from the six caves), and **Farmer's Cutting** for **The Aether**, **Oh The Biomes We've Gone** and **Regions Unexplored** (their logs, planks, flowers and plants can be cut on the cutting board, like vanilla ones).
+- New dependencies: **Respackopts** and **LibJF** (for **Connected Rocks**), **Hybrid API** (for **Hybrid Aquatic**), **Modder Name Lib** (for **Rebind Narrator**), **CodxLib** (for **Alex's Caves Continued**) and **Deimos** (for **More Music Discs**).
 
-#### Removed or replaced
+#### Gameplay
 
-- Seamless Loading Screen was replaced by Smooth Loading Screen.
-- Enhanced Celestials was replaced by Enhanced Celestials 2 (Core, Default Lunar Events, and Shader Support for correct moons with shaders).
-- Create: Structures was replaced by Create: Structures Arise.
-- Removed Peaceful Moon and Miner's Moon: their Enhanced Celestials 2 versions are not available on Modrinth for 1.20.1.
-- Removed Villager Transportation: it cannot be distributed in the CurseForge pack, and both platforms ship the same content.
-- Death Count was removed; the death counter in the player list is now built into the pack.
-- Removed Prettier Horses and Prettier Horses x Fresh Animations: the Fresh Animations version was made for Fresh Animations 1.10 and broke with 1.11 (foals had no legs and horse armour did not follow the horse). Horses now use the Fresh Animations models.
-- Removed CIT Resewn and the two resource packs that only worked through it, Visual: Armor Trims and Even Better Enchants. CIT Resewn kept a cache on every item in memory, about 1.7 GB in this pack.
-- The [Even Better Enchants](https://modrinth.com/resourcepack/even-better-enchants) textures by Mythitorium are now built into the pack, without CIT Resewn: each enchanted book shows its enchantment, and books with several enchantments use a larger book. The 16 enchantments added by mods (Create, Deeper Darker, Better Archeology, Farmer's Delight, Supplementaries, Vanilla Backport and others) get new books in the same style.
-
-### Added and improved content
-
-- Rewrote the welcome text and the four root quest descriptions in English, French, and Spanish, and removed two unlock popups that appeared at the same time.
-- Early quests now complete automatically: first shelter, tilled soil, planted crop, fishing, finding a village (vanilla and modded), using a map, wall decoration, window, and the first full day.
-- "Wood in your hands" now asks for 16 crafted planks instead of repeating the 8 logs of the previous quest.
+- Early quests complete automatically: first shelter, tilled soil, planted crop, fishing, finding a village (vanilla and modded), using a map, wall decoration, window, and the first full day.
+- Rewrote the welcome text and the four root quest descriptions in English, French and Spanish, and removed two unlock popups that appeared at the same time.
+- "Wood in your hands" asks for 16 crafted planks instead of repeating the 8 logs of the previous quest.
 - The starter kit bauble is now a necklace: worn in the necklace slot, it slowly heals you in the light (1 health every 3 seconds in daylight or a well-lit room, every 6 seconds in dim light, nothing in the dark).
-- New craftable Dreamcatcher charm (string, phantom membrane, and feathers): worn in the charm slot, phantoms no longer appear for you and cannot hurt you.
-- New craftable accessories, each in its own slot: Wanderer's Anklet (faster on paths), Ferryman's Ring (faster swimming), and Builder's Gloves (Haste I).
-- The Discord status now shows a button to the Modrinth page.
-- Carry On can no longer pick up Sophisticated Storage blocks, Lootr containers, jukeboxes, or Beach Party radios.
+- New craftable Dreamcatcher charm (string, phantom membrane and feathers): worn in the charm slot, phantoms no longer appear for you and cannot hurt you.
+- New craftable accessories, each in its own slot: Wanderer's Anklet (faster on paths), Ferryman's Ring (faster swimming) and Builder's Gloves (Haste I).
+- **Carry On** can no longer pick up **Sophisticated Storage** blocks, **Lootr** containers, jukeboxes or **Beach Party** radios.
+- The Discord status (**CraftPresence**) shows a button to the Modrinth page.
 
-### Breaking changes
+### Updated
 
-- Seamless Loading Screen, Enhanced Celestials, Peaceful Moon, Miner's Moon, Villager Transportation, Create: Structures, Death Count, and CIT Resewn were removed or replaced. If you manage your mods by hand, delete their old jars before updating.
-- Peaceful Moon and Miner's Moon nights no longer occur.
-- Armor item icons no longer show their trim. Axolotl buckets from Cube-ish Buckets show a single texture.
-- Villagers can no longer ride camels and llamas.
-- Create: Structures buildings already generated stay in the world; new chunks generate Create: Structures Arise buildings instead.
-- Updated world generation (biomes, trees, rivers, villages, structures) only applies to new chunks. Existing worlds may show visible borders between old and new terrain.
+#### Mods
+
+- **Accessories** `1.0.0-beta.48` → `1.0.0-beta.49`
+- **Almanac** `1.0.2` → `1.26.11.1`
+- **AmbientSounds** `6.3.10` → `6.3.11`
+- **AzureLib** `3.1.24` → `3.2.9`
+- **Chalk** `2.2.4` → `2.2.0`
+- **Chef's Delight** `1.0.4` → `1.0.6`
+- **Collective** `8.58` → `8.88`
+- **Copycats+** `3.0.7` → `3.0.10`
+- **Crate Delight** `25.09.22` → `26.07.01`
+- **Create Railways Navigator** `beta-0.9.1-C6` → `beta-0.10.0-C6`
+- **Create: Steam 'n' Rails** `1.7.2` → `1.7.3`
+- **CreativeCore** `2.12.36` → `2.12.42`
+- **Cubes Without Borders** `3.0.0` → `5.0.0`
+- **Cycle Paintings** `4.2` → `5.0`
+- **Data Anchor** `1.0.0.23` → `1.0.0.24`
+- **Double Doors** `7.2` → `7.5`
+- **DragonLib** `beta-3.0.28` → `3.1.0-beta.1`
+- **EMI Loot** `0.7.9` → `0.7.10`
+- **EMI Ores** `1.2` → `1.3`
+- **EMIffect** `2.1.6` → `2.1.5`
+- **Entity Culling** `1.10.2` → `1.12.2`
+- **Entity Model Features** `3.2.4` → `3.3.12`
+- **Entity Texture Features** `7.1` → `7.2.7`
+- **Euphoria Patches** `1.10.5-r5.9.3` → `1.11.2-r5.10`
+- **Every Compat** `2.9.24` → `2.9.30`
+- **Fetzi's Asian Decoration** `1.7.4` → `1.8.2.1`
+- **Fetzi's Displays** `1.1.0` → `1.1.1`
+- **Fowl Play** `1.2.3` → `1.2.4`
+- **Fragmentum** `1.3.0` → `5.4.0`
+- **Friends & Foes** `5.0.2` → `5.0.5`
+- **GeckoLib** `4.8.3` → `4.8.5`
+- **Golem Overhaul** `1.1.0` → `1.1.1`
+- **GUI Effect Timer** `1.0` → `1.4`
+- **Hexalia** `1.3.2` → `1.3.8.2`
+- **Hybrid Aquatic** `1.6.9` → `1.7.4`
+- **ImmediatelyFast** `1.5.4` → `1.5.5`
+- **Immersive Aircraft** `1.4.0` → `1.5.0`
+- **Improved Sign Editing** `1.5` → `1.7`
+- **Inventory Totem** `3.4` → `3.6`
+- **Jade** `11.13.1` → `11.13.3`
+- **Jade Addons** `5.5.1` → `5.5.2`
+- **JamLib** `1.3.6` → `1.3.6-patch.1`
+- **Joy of Painting** `1.1.0` → `2.0.0`
+- **Just Enough Breeding** `3.0.0` → `3.1.1`
+- **Just Enough Effect Descriptions** `2.2.5` → `2.2.6`
+- **Kiss a Friend!** `2.0.0` → `2.0.1`
+- **Kiwi** `11.10.2` → `11.10.3`
+- **Knight Lib** `1.4.3` → `2.1.0`
+- **Knight Quest** `1.9.3` → `1.9.7`
+- **Let Me Despawn** `1.5.0` → `1.26.11.1`
+- **Let's Do EMI Compat** `1.8.1` → `1.8.2`
+- **Lithostitched** `1.4.11` → `1.4.12`
+- **Loot Journal** `6.1.2` → `6.2.2`
+- **Macaw's Paths and Pavings** `1.1.1` → `1.1.2`
+- **Manure** `3.9` → `5.0`
+- **MCPitanLib** `3.6.8` → `4.0.9`
+- **Moonlight** `2.16.33` → `2.16.39`
+- **More Chiseled Bookshelf Variants** `1.7.5` → `1.8.0`
+- **Mythic Upgrades** `4.2.0` → `5.1.1`
+- **Naturally Charged Creepers** `3.6` → `3.7`
+- **No Chat Reports** `v2.2.2` → `v2.2.3`
+- **Not Enough Animations** `1.12.3` → `1.12.7`
+- **Nutritious Milk** `3.5` → `3.6`
+- **Oh The Biomes We've Gone** `1.7.5` → `1.8.2`
+- **Oh The Trees You'll Grow** `1.6.0` → `1.7.4`
+- **PandaLib** `0.6.1` → `0.6.2`
+- **Particle Rain** `v4-beta.10` → `v4.0.4`
+- **Pet Names** `3.5` → `3.6`
+- **Piglin Names** `1.3` → `1.6`
+- **Platform** `1.4` → `1.4.2`
+- **Puzzles Lib** `v8.1.33` → `v8.1.36`
+- **Questlog** `2.0.6` → `3.5.5`
+- **Rain Be Gone Ritual** `3.5` → `3.8`
+- **Random Village Names** `4.0` → `5.0`
+- **Realistic Bees** `4.2` → `5.0`
+- **Rebind Narrator** `2025.12.23` → `2026.08.31`
+- **Repurposed Structures** `7.1.23` → `7.1.25`
+- **SeasonHUD** `2.0.10` → `2.0.12`
+- **Serene Seasons** `9.1.0.2` → `9.1.0.3`
+- **ShatterLib (OctoLib)** `0.5.0.1` → `0.5.0.2`
+- **Skeleton Horse Spawn** `4.1` → `4.5`
+- **Small Ships** `2.0.0-b1.4` → `2.0.2`
+- **Stack Refill** `4.9` → `6.2`
+- **Stray Spawn** `3.7` → `4.0`
+- **Streams Reflowing** `2.15.2` → `2.17.5`
+- **SuperMartijn642's Core Lib** `1.1.25` → `1.1.26b`
+- **Supplementaries** `3.1.44` → `3.1.45`
+- **The Roads More Travelled** `0.5` → `0.6`
+- **Tidal Towns** `1.3.4` → `2.0`
+- **Trash Cans** `1.0.18` → `1.1.2`
+- **Vanilla Backport** `1.1.7.10` → `1.2.2`
+- **Vanilla Backport Compat** `2.2` → `2.3`
+- **Zombie Villagers From Spawner** `4.1` → `4.2`
+
+#### Resource packs
+
+- **Better Low Fire** `0.1.16` → `0.1.17`
+- **Connected Rocks** `1.1.1` → `3.1.1`
+- **Fresh Animations** `1.10.4` → `1.11.2`
+- **Fresh Animations: Extensions** `1.8.1` → `1.10.1`
+- **Let's Do Seashells** `1.0` → `1.1`
+- **Os' Colorful Grasses** `S2` → `Short-26.3`
+- **True Doors** `1.1` → `1.4`
+- **Vocal Villagers** `1.4` → `1.5`
+
+#### Shaders
+
+- **Complementary Reimagined** `r5.9.3` → `r5.10`
+- **MakeUp Ultra Fast** `9.5e` → `9.6a`
+
+### Changed
+
+- **Create Sophisticated Storages** and **Create Immersive Aircrafts** keep their Create-style blocks, items and models, but their menus use the original look.
+- **Serene Seasons**: 44 hot biomes from **Nature's Spirit**, **Regions Unexplored**, **Oh The Biomes We've Gone** and **Hybrid Aquatic** (deserts, badlands, savannas, shrublands, jungles, rainforests, mangroves, coral reefs) now have the wet and dry seasons, like their vanilla equivalents.
+- Particle effects no longer show twice: rain, snow and the ripples rain makes on water now come from **Particle Rain** only. **Biome Particle Weather** keeps its biome particles (souls, weeping tears, sand, updrafts, fog, spores, tumbleweeds), and **Subtle Effects** alone handles slimes, amethyst sparkles and charged creepers, which **Visuality** no longer draws.
+
+### Removed or replaced
+
+- **Create Style Interface** was replaced by **Immersive Interfaces**.
+- Removed **Create Simple Storage Solid GUI**: **Tom's Simple Storage** terminals use their original look.
+- **Even More Xaero's Minimap Mod Support** was replaced by **CMH Minimap Icons**.
+- **Seamless Loading Screen** was replaced by **Smooth Loading Screen**.
+- **Enhanced Celestials** was replaced by **Enhanced Celestials 2** (Core, Default Lunar Events, and Shader Support for correct moons with shaders). Its lunar event names and messages are translated into French and Spanish.
+- **Create: Structures** was replaced by **Create: Structures Arise**.
+- Removed **Peaceful Moon** and **Miner's Moon**: their **Enhanced Celestials 2** versions are not available on Modrinth for 1.20.1.
+- Removed **Villager Transportation**: it could not be distributed in the CurseForge pack.
+- **Death Count** was removed; the death counter in the player list is now built into the pack.
+- Removed **Prettier Horses** and **Prettier Horses x Fresh Animations**: they broke with **Fresh Animations** `1.11` (foals had no legs and horse armour did not follow the horse). Horses now use the **Fresh Animations** models.
+- Removed **CIT Resewn** and the two resource packs that only worked through it, **Visual: Armor Trims** and **Even Better Enchants** (its textures are now built into the pack; the original pack is still downloaded, disabled, to credit its author). **CIT Resewn** kept a cache on every item in memory, about 1.7 GB in this pack.
+- Removed **Server Portals**, left over from proxy server tests.
+- **Immersive Winds** was replaced by **Living Wind**.
+- Removed 14 libraries that no mod in the pack uses anymore: **AzureLib**, **Cobweb**, **Configurable**, **Do API**, **Faux Custom Entity Data**, **FrozenLib**, **Library Ferret**, **LibZ**, **MaLiLib**, **MCPitanLib**, **Melody**, **ModMenu Badges Lib**, **Omnilib** and **Preloading Tricks**.
 
 ### Fixes
 
 - Shaders are enabled again on new installs. The default shader setting pointed to a pack name that is never generated, so the game started without shaders.
-- Fixed the first rotation and steam power quests in the Create chapter: placing any block completed them.
+- Default options apply on new installs: **YOSBR** was set to server-only, so clients never received them. New installs start at render distance 12 with reduced particles and skip the tutorial and accessibility screens.
+- Shader and **Sodium** settings are no longer reset by pack updates: they are only applied on first launch.
+- Fixed the chat not opening with T: **Simple Voice Distance** and **TrashSlot** used the same key. About twenty conflicting secondary keys (narrator, emote wheel, creative toolbars, inventory slot cycling, voice icons...) are unbound by default and can be set in Controls.
+- Fixed the first rotation and steam power quests in the **Create** chapter: placing any block completed them.
+- Fixed the "Visible rule I" quest: it asked for an item that does not exist in 1.20.1, so it could not be completed. Any sign now counts. Four other quests showed a missing icon.
 - Fixed the server entity broadcast range: 1.1.0 used a setting name Minecraft ignores, so servers ran at 100% instead of 75%.
-- Fixed Connected Rocks options not being saved.
-- Fixed Fresh Animations not being enabled on CurseForge installs.
-- Default options now apply on new installs: YOSBR was set to server-only, so clients never received them. New installs start at render distance 12 with reduced particles and skip the tutorial and accessibility screens.
-- Fixed the chat not opening with T: Simple Voice Distance and TrashSlot used the same key. About twenty conflicting secondary keys (narrator, emote wheel, creative toolbars, inventory slot cycling, voice icons...) are unbound by default and can be set in Controls.
-- Shader and Sodium settings are no longer reset by pack updates: they are only applied on first launch.
-- The server pack now contains exactly what the Modrinth pack installs on a server, plus the Fabric server launcher.
+- Fixed **Connected Rocks** options not being saved.
+- The server pack contains exactly what the Modrinth pack installs on a server, plus the Fabric server launcher.
+
+### Breaking changes
+
+- **Seamless Loading Screen**, **Enhanced Celestials**, **Peaceful Moon**, **Miner's Moon**, **Villager Transportation**, **Create: Structures**, **Death Count**, **CIT Resewn**, **Server Portals** and **Immersive Winds** were removed or replaced. If you manage your mods by hand, delete their old jars before updating.
+- **Peaceful Moon** and **Miner's Moon** nights no longer occur.
+- In the 44 biomes that switch to wet and dry seasons, crops grow as in summer all year: summer crops always grow there, and crops limited to spring, autumn or winter no longer grow.
+- **Create** windmills now follow the wind (**Living Wind**): machines they power slow down on calm days, and a network close to its stress limit can stop until the wind picks up.
+- Armor item icons no longer show their trim. Axolotl buckets from **Cube-ish Buckets** show a single texture.
+- Villagers can no longer ride camels and llamas.
+- **Create: Structures** buildings already generated stay in the world; new chunks generate **Create: Structures Arise** buildings instead.
+- Updated world generation (biomes, trees, rivers, villages, structures) only applies to new chunks. Existing worlds may show visible borders between old and new terrain.
 
 ### Known limitations
 
 - Some mods are kept on their previous version because the newer one is incompatible with this pack:
-  - Armourer's Workshop 3.2.7 beta: 3.4 crashes the server at startup.
-  - Farmer's Delight Refabricated 2.4.1 and Slice & Dice 3.5.2: Farmer's Delight 2.5 crashes with Nature's Delight.
-  - Wavify 1.2.1: 1.5 disconnects players from the server.
-  - Naturalist 5.0pre3: 2.0.9 removes animals and items that exist in current worlds.
-  - Beautify 2.0.0: 3.x duplicates the Every Compat wood decorations.
-  - VillagersPlus 3.1, TerraBlender 3.0.1.10, and WaterMedia 2.1.37.
-- The Every Compat mahogany shrub from Oh The Biomes We've Gone shows a missing texture.
+  - **Armourer's Workshop** `3.2.7-beta`: `3.4` crashes the server at startup.
+  - **Farmer's Delight Refabricated** `2.4.1` and **Slice & Dice** `3.5.2`: **Farmer's Delight** `2.5` crashes with **Nature's Delight**.
+  - **Wavify** `1.2.1`: `1.5` disconnects players from the server.
+  - **Naturalist** `5.0pre3`: `2.0.9` removes animals and items that exist in current worlds.
+  - **Beautify** `2.0.0`: `3.x` duplicates the **Every Compat** wood decorations.
+  - **VillagersPlus** `3.1`, **TerraBlender** `3.0.1.10` and **WaterMedia** `2.1.37`.
+- The **Every Compat** mahogany shrub from **Oh The Biomes We've Gone** shows a missing texture.
 
-## 1.1.0
+## 1.2.0-beta.3
 
-Create Me a Home 1.1.0 is the recommended stable release for new servers and upgrades from 1.0. It keeps the Create, building, exploration, villages, and transport focus while adding a dedicated server-stability pass.
+This beta tries a new artistic direction for the interface: **Immersive Interfaces** replaces the Create-style menus, to see how a warmer, more varied look fits the pack. Resource packs that also restyled menus in the Create style keep their blocks and items, but their menus go back to the original look. **Goose's Leaves** is in testing, to check how denser foliage performs in forests. **C2ME** is also in testing, to see whether faster chunk generation holds up with the pack's world generation mods. **Living Wind** replaces **Immersive Winds**, for wind that follows the weather; **Create** windmills now speed up and slow down with it. Hot biomes from biome mods (deserts, savannas, jungles...) now have the wet and dry seasons, like their vanilla equivalents. Rain, snow and a few other particle effects that two mods drew at once now come from one mod only. The "Visible rule I" quest can now be completed: it asked for an item that does not exist. From now on the pack is published on Modrinth only: CurseForge releases are paused. Back up your world before updating, and update the client and server together.
+
+### Added
+
+- **Immersive Interfaces** and **Immersive Interfaces - Mod Support Unofficial**: a new look for menus and inventories.
+- **Animated Items**: animated textures for some items.
+- **Goose's Crops**: fuller crops.
+- **Goose's Leaves** (in testing): fuller leaves.
+- **Living Wind** `1.5.0`: wind that changes with the weather, with gusts and calm days. It blows particles, pushes **Immersive Aircraft** planes, and adds windmills, wind vanes, a wind pointer, an anemometer, flags, pinwheels, balloons and kites. Its windmill is crafted with **Create** parts. **Create** windmills turn faster or slower with the wind, from 5 % to 250 % of their usual speed. Included with the author's permission.
+- **Windy: Configurable** `1.2.1.1` (client-side): wind particles.
+- **Weather Glass** `0.6.2` (client-side): rain, snow, frost and dust on windows, including glass from other mods. Rain and dust follow the available wind. The pack preconfigures the detected glass and wind sources to avoid their setup messages in chat. **Particle Rain** no longer draws its rain streaks on glass.
+- **Chimes** `2.1.1`: wind chimes and glass wind bells that ring in the wind.
+- **Rustling Leaves** `2.9.3`: falling leaves that pile up, float and blow with **Living Wind**, following **Serene Seasons**. **Vanilla Backport**'s falling leaves are turned off.
+- **Horsing Around** `0.8.1`: horses ride like real animals, with gaits, stamina and an over-the-shoulder camera.
+- **Alex's Caves Continued** `1.1.3`, with its library **CodxLib**: the Fabric port of **Alex's Caves** and its six cave biomes, in newly generated chunks only. Nuclear bombs and the Tremorzilla's beam no longer break blocks.
+- Performance: **Particle Core** (client-side, culls off-screen particles), **Memory Leak Fix**, **Async Locator** (server-side: maps and `/locate` search for structures without freezing the server), and **C2ME** (new chunks are generated and loaded on several CPU cores; in testing).
+- Default **Complementary Reimagined** settings (new installs, or players who never changed them): shadows up to 128 blocks instead of 192, and lighter light shafts and block reflections, for about 15 % more FPS with shaders. Creatures keep their shadows.
+- **More Music Discs**, with its library **Deimos**: 112 music discs found in structures, dropped by bosses and mobs, earned from bounties, or made with **Create** parts.
+- **Farmer's Delight** add-ons for other mods in the pack: **Hybrid Delights** (dishes from **Hybrid Aquatic** fish), **Alex's Caves Continued Delight** (cutting-board cuts and dishes for **Alex's Caves**), and **Farmer's Cutting** for **The Aether**, **Oh The Biomes We've Gone** and **Regions Unexplored**.
+- Original menu textures for **Sophisticated Storage** and **Immersive Aircraft**, over their Create-style resource packs.
+- **Enhanced Celestials 2** lunar event names and messages in French and Spanish.
+- **Alternate Current** now uses its Fabric build; the previous Forge build was ignored by the server.
+- Fixed **Via Romana** biome colours being rejected by the map configuration.
+
+### Removed
+
+- **Create Style Interface**: replaced by **Immersive Interfaces**.
+- **Create Simple Storage Solid GUI**: the Create-style menu for **Tom's Simple Storage**.
+- **Server Portals**: left over from proxy server tests.
+- **Immersive Winds**: replaced by **Living Wind**.
+- 14 libraries that no mod in the pack uses anymore: **AzureLib**, **Cobweb**, **Configurable**, **Do API**, **Faux Custom Entity Data**, **FrozenLib**, **Library Ferret**, **LibZ**, **MaLiLib**, **MCPitanLib**, **Melody**, **ModMenu Badges Lib**, **Omnilib** and **Preloading Tricks**.
+
+### Updated
+
+- 1 mod updated (full list in the 1.2.0 release notes).
+
+## 1.2.0-beta.2
+
+A short beta focused on credits and the minimap. It checks that every project included in the pack files is credited with its author and license, and tries minimap icons captured in game for the pack's own creatures instead of a third-party icon pack. The 1.2.0 cycle continues with the look and feel of the pack. Update the client and server together to `1.2.0-beta.2`.
+
+### Added
+
+- **CMH Minimap Icons**: icons for 199 creatures on **Xaero's Minimap**.
+- `CREDITS.md`: every project included directly in the pack files, with its author, license and official page.
+- **Even Better Enchants** listed again, disabled, to credit its author (its textures are built into the pack).
+
+### Removed
+
+- **Even More Xaero's Minimap Mod Support**: replaced by **CMH Minimap Icons**.
+
+## 1.2.0-beta.1
+
+First beta of 1.2.0. It experiments with three addons made for the pack, with 3D food and plants made for newer Minecraft versions and brought to 1.20.1 through **Modefite**, and with a CurseForge edition built from the same source as the Modrinth pack. It also removes **CIT Resewn**, which used about 1.7 GB of memory. The goal is smoother first hours and a lighter pack on the way to 1.2.0. Back up the world, then update the client and server together; on the server, use the clean server pack and restore only `world/`.
+
+### Added
+
+- **CMH Served Dishes**: serve dishes on a table and eat them portion by portion.
+- **CMH Enchanted Book Piles**: enchanted books show the colours of their enchantment.
+- **CMH Tweaks**: client performance and rendering fixes.
+- Enchanted book textures from **Even Better Enchants**, built into the pack.
+- **Fresh Food** and **Weskerson's Nature**: 3D food and plants.
+- **Modefite - Item Definition Backport**: lets those packs work on 1.20.1.
+- **F.M.R.P** and **Fresh Compats**: **Fresh Animations** add-ons.
+- **Cinematic Respawn**, **Immersive Panoramas** and **Smooth Loading Screen**.
+- **Enhanced Celestials 2**: Core, Default Lunar Events and Shader Support.
+- **Create: Structures Arise**.
+- **Respackopts**, **LibJF**, **Hybrid API** and **Modder Name Lib** (dependencies).
+- 10 emotes, 16 **AFK Camera** shots, new craftable accessories, and early quests that complete on their own.
+
+### Removed
+
+- **CIT Resewn**, **Visual: Armor Trims** and **Even Better Enchants**: about 1.7 GB of memory.
+- **Seamless Loading Screen**: replaced by **Smooth Loading Screen**.
+- **Enhanced Celestials**: replaced by **Enhanced Celestials 2**.
+- **Peaceful Moon** and **Miner's Moon**: no **Enhanced Celestials 2** version on Modrinth for 1.20.1.
+- **Create: Structures**: replaced by **Create: Structures Arise**.
+- **Villager Transportation**: could not be distributed in the CurseForge pack.
+- **Death Count**: the death counter is built into the pack.
+- **Prettier Horses** and **Prettier Horses x Fresh Animations**: broke with **Fresh Animations** `1.11`.
+
+### Updated
+
+- 103 mods and packs updated (full list in the 1.2.0 release notes).
+
+## 1.1.0 — Steady Streams
+
+Create Me a Home 1.1.0 is the recommended stable release for new servers and upgrades from 1.0. It expands the pack's progression, translates it into English, French and Spanish, and adds a server-stability pass.
+
+Server pack: [Download the 1.1.0 server pack](https://link.pierrelac.be/cmh-110-server)
 
 ### Highlights
 
-- Stable 1.1 release with a validated client/server distribution.
-- Dedicated server-stability pass covering optimization, networking, redstone calculations, and conservative default distances.
-- Migration path documented for existing 1.0 worlds.
+- Expanded quest lines (home, community, exploration, food, industry, life and rail) with matching advancements.
+- Quests, advancements, items and mod content localized in English, French and Spanish.
+- Server-stability pass covering optimization, networking, redstone calculations and conservative default distances.
+- River progression now built on **Streams Reflowing**, and a creative space with **Planned**.
 
-### Migration from 1.0
+### Upgrading from 1.0
 
 - Make a complete backup of the world before updating.
 - Update the client and server together to `1.1.0`.
 - Use the clean 1.1 server pack and restore only the backed-up `world/` directory.
 - Read the detailed guide at `docs/MIGRATION_1.0_TO_1.1.md`.
 
-### Content packs
+### Added
 
-#### Added
+- **ServerCore** `1.5.2` with a conservative optimization profile, **Krypton** `0.2.3` for server networking, and **Alternate Current** `1.7.0` for more efficient vanilla redstone.
+- **Fokuso**, **Planned** and **Streams Reflowing**.
+- **Fresh Animations: Player Extension** and additional **Xaero's Minimap** resource packs.
+- New home and community quests, expansion objectives and matching advancements.
 
-- ServerCore 1.5.2 with a conservative optimization profile.
-- Krypton 0.2.3 for server networking optimization.
-- Alternate Current 1.7.0 for more efficient vanilla redstone calculations.
+### Updated
 
-#### Updated
+- **Fabric Loader** `0.19.4` → `0.19.5`
 
-- Fabric Loader to 0.19.5.
-- Fzzy Config to 0.7.7+1.20.1.
-- Default server settings to `view-distance=14`, `simulation-distance=6`, and `entity-broadcast-range-percent=75`.
-- Packwiz metadata and client/server release artifacts.
+#### Mods
 
-#### Removed
+- **3D Skin Layers** `1.11.1` → `1.11.4`
+- **AmbientSounds** `6.3.8` → `6.3.10`
+- **Amendments** `2.2.5` → `2.2.6`
+- **Areas** `6.1` → `6.6`
+- **AzureLib** `3.1.9` → `3.1.24`
+- **Balm** `7.3.38` → `7.3.44`
+- **Biome Spawn Point** `2.4` → `3.0`
+- **Bottled Air** `2.5` → `2.6`
+- **Chat Heads** `0.15.1` → `0.15.7`
+- **Collective** `8.22` → `8.58`
+- **Companion** `5.3.1` → `5.4.1`
+- **CorgiLib** `4.0.3.4` → `4.0.3.6`
+- **Data Anchor** `1.0.0.20` → `1.0.0.23`
+- **Despawning Eggs Hatch** `4.5` → `4.6`
+- **Euphoria Patches** `1.10.1-r5.9.1` → `1.10.5-r5.9.3`
+- **Fabric API** `0.92.11` → `0.92.12`
+- **Fabric Language Kotlin** `1.13.11-kotlin.2.3.21` → `1.14.2-kotlin.2.4.21`
+- **Friends & Foes** `3.0.9` → `5.0.2`
+- **Fzzy Config** `0.7.6` → `0.7.7`
+- **Immersive Machinery** `0.2.0` → `0.2.1`
+- **More Culling** `0.24.5` → `0.24.6`
+- **Neruina** `3.3.3` → `3.3.5`
+- **No Animal Tempt Delay** `1.2` → `1.3`
+- **Platform** `1.3.4` → `1.4`
+- **Preloading Tricks** `3.6.0` → `3.7.3`
+- **Puddles & Floods** `v1.1.4-2` → `v1.1.6`
+- **Subtle Effects** `1.14.3` → `1.15.1-hotfix.1`
+- **SuperMartijn642's Core Lib** `1.1.21` → `1.1.25`
+- **Supplementaries** `3.1.43` → `3.1.44`
+- **SWAY API** `2.4.3` → `2.4.5`
+- **Via Romana** `2.2.2` → `2.2.3`
+- **Wavify** `1.1.2` → `1.2.1`
+- **Wireless Redstone** `1.2.2` → `1.3.0`
+- **Wool Tweaks** `3.9` → `4.1`
+- **Xaero's Minimap** `26.4.2` → `26.6.0`
+- **Xaero's World Map** `1.46.0` → `1.47.0`
+- **Zombie Villagers From Spawner** `3.9` → `4.1`
 
-- None.
+#### Shaders
 
-### Added and improved content
+- **Complementary Reimagined** `r5.9.1` → `r5.9.3`
 
-- Added a documented migration flow: back up the world, update the client and server together, and restore only the backed-up `world/` directory into a clean 1.1 server pack.
-- Validated Packwiz, compatibility, export, and server boot behavior for the final release.
-- Published `dist/Create-Me-a-Home-1.1.0-client.mrpack` and `dist/Create-Me-a-Home-1.1.0-server.zip`.
+### Changed
+
+- Expanded the home, community, exploration, food, industry, life and rail quest lines.
+- Improved English, French and Spanish localization, and fixed encoding issues and missing translations.
+- Default server settings: `view-distance=14`, `simulation-distance=6` and `entity-broadcast-range-percent=75`.
+
+### Removed or replaced
+
+- **Detailed Animations Reworked** was replaced by **Fresh Animations: Player Extension**.
+- **Creative Dimension** was replaced by **Planned**.
+- **Navigable Rivers** was replaced by **Streams Reflowing**.
 
 ### Breaking changes
 
-- Do not copy the old `mods/`, `config/`, `defaultconfigs/`, or `kubejs/` directories over the 1.1 files.
-- Existing 1.0 worlds are supported as the target migration scenario, but newly generated chunks may use the 1.1 world-generation changes.
-
-### Fixes
-
-- Completed final server boot, compatibility, export, and release validation.
-
-### Known limitations
-
-- Newly generated chunks in migrated 1.0 worlds may use the 1.1 world-generation changes.
+- Do not copy the old `mods/`, `config/`, `defaultconfigs/` or `kubejs/` directories over the 1.1 files.
+- Quest, advancement and datapack behaviour changed: back up existing worlds before updating.
+- Existing 1.0 worlds are supported, but newly generated chunks use the 1.1 world generation.
 
 ## 1.1.0-alpha.2
 
-This alpha expanded the pack's custom progression and refreshed several parts of the modpack foundation.
+Second alpha of 1.1, focused on content: the quest lines grow across every chapter, and the minimap gets icons for modded creatures. Localization is improved and encoding issues are fixed. Next: a server-stability pass before the 1.1.0 release. Back up existing worlds before updating.
 
-### Content packs
+### Added
 
-#### Added
+- Expanded home, community, exploration, food, industry, life and rail quest lines, with matching advancements and expansion objectives.
+- **Even More Xaero's Minimap Mod Support** and **Xaero's Naturalist Icons**: minimap icons for modded creatures.
 
-- Fokuso, Planned, and Streams Reflowing.
-- Fresh Animations: Player Extension and additional Xaero resource packs.
+### Updated
 
-#### Updated
-
-- Broad updates across libraries, performance, visuals, navigation, and quality-of-life features.
-- Create Me a Home Overrides, Complementary Reimagined, and related pack metadata.
-
-#### Removed or replaced
-
-- Detailed Animations Reworked was replaced by Fresh Animations: Player Extension.
-- Creative Dimension was replaced by Planned.
-- Navigable Rivers was replaced by Streams Reflowing.
-
-### Added and improved content
-
-- Expanded the home, community, exploration, food, industry, life, and rail quest lines.
-- Added matching advancements and expansion objectives.
-- Improved English, French, and Spanish localization.
-- Improved quest generation, advancement links, validation, and Packwiz metadata.
-
-### Fixes
-
-- Fixed encoding issues and polished missing or inconsistent translations.
-
-### Breaking changes
-
-- Existing worlds should be backed up before updating. The 1.1 progression and content changes may alter quest, advancement, and datapack behavior.
-- Navigable Rivers, Creative Dimension, and Detailed Animations Reworked were replaced. Remove stale copies from the instance before updating so the replacement packs can load cleanly.
-- If a quest or advancement becomes invalid after updating, regenerate the affected progression data or start a fresh test world.
+- 29 mods updated (full list in the 1.1.0 release notes).
 
 ## 1.1.0-alpha.1
 
-- Added new home and community quests with matching advancements.
-- Localized quest, advancement, item, and mod content across English, French, and Spanish.
-- Improved advancement generation and validation, including manual quest validation.
-- Added translation and content-generation tools and updated the pack metadata.
+First alpha of 1.1. It experiments with generated quests and advancements and with translations into English, French and Spanish, and replaces three packs with newer alternatives. The direction for 1.1: a larger progression across every chapter. Back up existing worlds; start a fresh test world if progression data fails to load, and remove stale copies of the replaced packs if you manage the instance by hand.
 
-### Breaking changes
+### Added
 
-- Potentially breaking relative to 1.0.0: quest, advancement, and generated-content data was expanded and reorganized.
-- Back up existing worlds, keep the updated generated files, and start a fresh test world if progression data fails to load correctly.
+- New home and community quests with matching advancements.
+- Quests, advancements, items and mod content in English, French and Spanish.
+- **Streams Reflowing**, **Planned**, **Fokuso** and **Fresh Animations: Player Extension**.
 
-## 1.0.0
+### Removed
 
-Create Me a Home 1.0.0 was the first stable release after the alpha and beta cycle.
+- **Navigable Rivers**: replaced by **Streams Reflowing**.
+- **Creative Dimension**: replaced by **Planned**.
+- **Detailed Animations Reworked**: replaced by **Fresh Animations: Player Extension**.
 
-This release established the stable foundation of the pack around exploration, rivers, villages, transport, quests, server stability, backups, and multiplayer readiness.
+### Updated
+
+- 8 mods and packs updated (full list in the 1.1.0 release notes).
+
+## 1.0.0 — Cogs and Currents
+
+Create Me a Home 1.0.0 is the first stable release. It establishes the pack around **Create**, exploration, rivers, villages, transport, quests and multiplayer.
 
 Server pack: [Download the 1.0.0 server pack](https://link.pierrelac.be/cmh-100-server)
 
 ### Highlights
 
-- First stable release with finalized 1.20.1 Fabric metadata and Modrinth packaging.
-- Exploration and fluvial progression built around rivers, villages, docks, boats, and transport networks.
-- Multiplayer foundation validated with client/server smoke tests, real player join, and Simple Voice Chat.
-- FastBack backup/restore flow and the main progression systems validated for release.
+- A 1.20.1 Fabric pack built around **Create**, exploration, decoration, transport and discovery.
+- River progression built around rivers, villages, docks, boats and transport networks.
+- A quest and advancement framework across home, community, exploration, **Create**, industry, life, food, dimensions and rail.
+- Multiplayer validated with client/server tests, a real player join and **Simple Voice Chat**.
 
-### Content packs
+### Added
 
-#### Added
-
-- Navigable Rivers, Trek, and Creative Dimension datapacks packaged through Paxi.
-- FastBack backup and restore support for server operations.
-
-#### Updated
-
-- Final Questlog, KubeJS, Bountiful, Paxi, and core configuration export.
-- Stable 1.20.1 Fabric metadata and final Modrinth packaging.
-
-#### Removed
-
-- None.
-
-### Added and improved content
-
-- Fluvial progression connected docks, boats, local logistics, Via Romana, NiftyCarts, Small Ships, Bountiful, and Create freight systems.
-- Multiplayer readiness validated through a real client/server join and Simple Voice Chat connection.
-- Server backup and restore flow validated with FastBack.
-- Key progression IDs and critical runtime paths verified.
-
-### Breaking changes
-
-- None expected for the stable 1.0.0 release. A backup is still recommended before updating an existing world.
+- Quests and advancements across home, community, exploration, **Create**, industry, life, food, dimensions and rail.
+- River progression connecting docks, boats, local logistics, **Via Romana**, **NiftyCarts**, **Small Ships**, **Bountiful** and **Create** freight.
+- **Navigable Rivers**, **Trek** and **Creative Dimension** datapacks through **Paxi**.
+- **FastBack** backup and restore for servers.
+- **CraftPresence** and **UniLib**.
 
 ### Fixes
 
 - Fixed critical advancement runtime errors and load-safe progression issues.
-- Final datapack, static release, and export checks passed.
 
 ### Known limitations
 
-- Full manual fluvial gameplay remains a recommended follow-up test.
-- Creative Dimension simultaneous two-player safety has not been proven.
-- Performance and deployment sizing were not fully benchmarked for every hardware configuration.
+- Full manual river gameplay remains a recommended follow-up test.
+- **Creative Dimension** with two players at the same time has not been proven safe.
+- Performance was not benchmarked on every hardware configuration.
 
 ## 1.0.0-beta.1
 
-The beta turned the initial playable pack into a more complete exploration and progression experience.
+The beta turns the initial playable pack into a fuller exploration and progression experience, and drops the early utility experiments that did not fit. Next: stabilise for 1.0.0, with multiplayer and backup validation. Back up existing worlds before updating.
 
-### Highlights
+### Added
 
-- Expanded the quest and advancement structure across exploration, Create, home, community, industry, life, food, dimensions, and rail progression.
-- Refined the 1.20.1 Fabric pack content around rivers, villages, transport, and discovery.
-- Added multiplayer-oriented utility support with CraftPresence and UniLib.
+- Expanded quests and advancements across exploration, **Create**, home, community, industry, life, food, dimensions and rail.
+- **CraftPresence** and **UniLib**.
 
-### Content packs
+### Removed
 
-#### Added
-
-- CraftPresence and UniLib.
-- Additional quest and advancement content across the main progression lines.
-
-#### Updated
-
-- Quest, advancement, configuration, and resource-pack content from the alpha release.
-- Navigable Rivers and Trek integration through Paxi.
-
-#### Removed
-
-- Several early utility and content experiments, including Loading Protection, Starter Kit, Healing Campfire, and selected auxiliary resource packs.
-
-### Breaking changes
-
-- None expected. Back up existing worlds before updating because progression and configuration content changed during the beta cycle.
+- **Loading Protection**, **Starter Kit**, **Healing Campfire** and some auxiliary resource packs: early experiments.
 
 ## 1.0.0-alpha.1
 
-The first archived alpha established the initial Create Me a Home experience and its core progression direction.
+First archived alpha. It sets the pack's direction: a 1.20.1 Fabric pack built around **Create**, exploration, decoration, transport and discovery, with progression following the rivers.
 
-### Highlights
+### Added
 
-- Initial 1.20.1 Fabric modpack structure built around Create, exploration, decoration, transport, and discovery.
-- First quest and advancement framework spanning home, community, exploration, Create, industry, life, food, dimensions, and rail content.
-- Navigable Rivers and Trek included through Paxi to establish the pack's fluvial progression.
-
-### Content packs
-
-#### Added
-
-- Initial quest, advancement, configuration, and custom resource-pack content.
-- Navigable Rivers and Trek datapacks through Paxi.
-
-#### Updated
-
-- None; this was the first archived alpha release.
-
-#### Removed
-
-- None.
-
-### Breaking changes
-
-- None expected. This was the first archived release; later updates may require a fresh world or progression reset during early testing.
+- The first quest and advancement framework.
+- **Navigable Rivers** and **Trek** datapacks through **Paxi**, for river progression.

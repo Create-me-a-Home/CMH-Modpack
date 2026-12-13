@@ -1,0 +1,13 @@
+name = "Horsing Around"
+filename = "horsing-around-0.8.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Lc7S9t3K/versions/CUhWkRds/horsing-around-0.8.1%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "4ac1fb940a94ca812f538a81e7ec38d6a546fc110a213442d7fb84587e14d1183e916a1729e65faec1df5db2c4fa3c9519ed1cda39a30458d1ce2367523428ef"
+
+[update]
+[update.modrinth]
+mod-id = "Lc7S9t3K"
+version = "CUhWkRds"

@@ -2,7 +2,8 @@
   "requires": [
     "villagersplus",
     "villagehealthcare",
-    "numismatic-overhaul"
+    "numismatic-overhaul",
+    "morediscs"
   ],
   "content": {
     "village_soins_rew_golden_carrot": {
@@ -31,6 +32,17 @@
         "max": 12
       },
       "unitWorth": 130
+    },
+    "village_soins_rew_disc_rainbows": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_rainbows",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
     }
   }
 }

@@ -1,0 +1,13 @@
+name = "Windy: Configurable"
+filename = "Windy_Fabric-1.20.1-v1.2.1.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "97588043f13997d8bd60f6328a731b234413c786"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9599383
+project-id = 1506251

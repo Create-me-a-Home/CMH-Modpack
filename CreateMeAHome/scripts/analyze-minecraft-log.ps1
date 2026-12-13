@@ -303,6 +303,11 @@ for ($i = 0; $i -lt $lines.Count; $i++) {
         continue
     }
 
+    if ($line -match 'Invalid path minecraft:textures/block/(vine_3D|Azalea_top)_e\.png') {
+        $findings += New-Finding "info" "weskersons-nature-uppercase-emissive" "Weskerson's Nature nomme des textures avec majuscules; la recherche de leur variante emissive '_e' echoue." $lineNumber $line "Non bloquant : le pack n'a pas de variante emissive pour ces textures."
+        continue
+    }
+
     if ($line -match 'Invalid path createdeco:textures/block/palettes/decals/BLANK_decal_dont_use_') {
         $findings += New-Finding "info" "createdeco-blank-decal-path" "Create Deco embarque une texture decal 'dont_use' avec majuscules, ignoree par le client." $lineNumber $line "Non bloquant : texture inutilisee par le mod lui-meme."
         continue

@@ -1,7 +1,8 @@
 # check-runtime-status.ps1
 
 param(
-    [string]$ServerDir = ".\test-profiles\server-current"
+    [string]$ServerDir = ".\test-profiles\server-current",
+    [int]$ServerPort = 25565
 )
 
 $ErrorActionPreference = "Stop"
@@ -31,9 +32,9 @@ if ($latestOut) {
 }
 
 $ready = $logText -match 'Done \([0-9\.,]+s\)! For help, type "help"'
-$listen = Get-NetTCPConnection -LocalPort 25565 -State Listen -ErrorAction SilentlyContinue
+$listen = Get-NetTCPConnection -LocalPort $ServerPort -State Listen -ErrorAction SilentlyContinue
 if (-not $listen) {
-    $netstat = netstat -ano | Select-String ':25565'
+    $netstat = netstat -ano | Select-String ":$ServerPort\b"
     $listen = $netstat | Where-Object { $_ -match 'LISTENING' }
 }
 $necronomiconWarning = $logText -match 'Mixin apply for mod necronomicon failed'
@@ -41,7 +42,7 @@ $necronomiconWarning = $logText -match 'Mixin apply for mod necronomicon failed'
 Write-Host "Compat runtime status" -ForegroundColor Cyan
 Write-Host "Server process: $(if ($process) { "running PID $($process.Id)" } else { "not running" })"
 Write-Host "Server ready log: $ready"
-Write-Host "Port 25565 listen: $(if ($listen) { "yes" } else { "no" })"
+Write-Host "Port $ServerPort listen: $(if ($listen) { "yes" } else { "no" })"
 Write-Host "Latest log: $(if ($latestOut) { $latestOut.FullName } else { "none" })"
 
 if ($necronomiconWarning) {
@@ -49,7 +50,7 @@ if ($necronomiconWarning) {
 }
 
 if ($process -and $ready -and $listen) {
-    Write-Host "OK: connect client to localhost:25565" -ForegroundColor Green
+    Write-Host "OK: connect client to localhost:$ServerPort" -ForegroundColor Green
     exit 0
 }
 

@@ -114,6 +114,14 @@ foreach ($staleRelative in $staleProfilePaths) {
     }
 }
 
+# metadata:curseforge metafiles have no url: the CurseForge CDN path comes from the file id (as in tools/release_exports.py).
+function Get-CurseForgeUrl($Content, $Filename) {
+    $id = [regex]::Match($Content, '(?m)^\s*file-id\s*=\s*(\d+)')
+    if (-not $id.Success) { return $null }
+    $n = [long]$id.Groups[1].Value
+    return "https://edge.forgecdn.net/files/$([math]::Floor($n / 1000))/$($n % 1000)/$([uri]::EscapeDataString($Filename))"
+}
+
 $expected = @{}
 foreach ($meta in Get-ChildItem (Join-Path $PackDir "mods") -File -Filter "*.pw.toml") {
     $content = Get-Content -LiteralPath $meta.FullName -Raw -Encoding UTF8
@@ -123,7 +131,7 @@ foreach ($meta in Get-ChildItem (Join-Path $PackDir "mods") -File -Filter "*.pw.
     if ($filename.Success -and $side.Success -and $side.Groups[1].Value -ne "server") {
         $expected[$filename.Groups[1].Value] = [pscustomobject]@{
             filename = $filename.Groups[1].Value
-            url = if ($url.Success) { $url.Groups[1].Value } else { $null }
+            url = if ($url.Success) { $url.Groups[1].Value } else { Get-CurseForgeUrl $content $filename.Groups[1].Value }
             source = $null
         }
     }

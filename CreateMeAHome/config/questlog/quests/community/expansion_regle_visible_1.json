@@ -3,7 +3,7 @@
   "description": "cmh.quest.community.expansion_regle_visible_1.description",
   "description_completed": "cmh.quest.community.expansion_regle_visible_1.description_completed",
   "icon": {
-    "item": "minecraft:sign"
+    "item": "minecraft:oak_sign"
   },
   "chapter": "questlog:community",
   "include_in_main": true,
@@ -16,7 +16,7 @@
   "objectives": [
     {
       "type": "questlog:item_obtain",
-      "item": "minecraft:sign",
+      "item": "#minecraft:signs",
       "required_amount": 1,
       "name": "cmh.quest.community.expansion_regle_visible_1.objective.0",
       "translatable": true

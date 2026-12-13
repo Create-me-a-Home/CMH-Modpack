@@ -1,6 +1,7 @@
 {
   "requires": [
-    "numismatic-overhaul"
+    "numismatic-overhaul",
+    "morediscs"
   ],
   "content": {
     "routes_rew_bronze": {
@@ -31,6 +32,28 @@
         "max": 2
       },
       "unitWorth": 420
+    },
+    "routes_rew_disc_droopylovesjean": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_droopylovesjean",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
+    },
+    "routes_rew_disc_axcktale": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_axcktale",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
     }
   }
 }

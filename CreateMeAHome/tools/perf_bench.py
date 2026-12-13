@@ -28,14 +28,17 @@ DISABLED = '.cmhbench-disabled'
 
 # Mods that change behaviour when the window is unfocused or idle: always off while benchmarking.
 ALWAYS_OFF = ['dynamic-fps', 'dynamic_fps', 'AFKcamera']
-AMBIENCE = ['BiomeParticleWeather', 'AmbientEnvironment', 'wakes', 'wavify', 'immersive-winds', 'puddleflood',
+AMBIENCE = ['BiomeParticleWeather', 'AmbientEnvironment', 'wakes', 'wavify', 'Windy_', 'puddleflood',
             'mc2_interactivefoliage', 'make_bubbles_pop', 'Boids', 'Chroma Lights', 'particlerain', 'coolrain']
 ENTITY_MODELS = ['entity_model_features', 'entity_texture_features']
 # Client-only ambience mods: the "both" ones register content, so dropping them client-side breaks the join.
-AMBIENCE_CLIENT = ['AmbientEnvironment', 'wakes', 'wavify', 'mc2_interactivefoliage', 'make_bubbles_pop']
+AMBIENCE_CLIENT = ['AmbientEnvironment', 'wakes', 'wavify', 'Windy_', 'mc2_interactivefoliage', 'make_bubbles_pop']
 FA_EXTRAS = ['FA+All_Extensions', 'FA+Player']
 EMF_TUNED = {'animationLODDistance': 12, 'retainDetailOnLowFps': False, 'retainDetailOnLargerMobs': False,
              'modelUpdateFrequency': 'Low'}
+
+SHADER_MEDIUM = {'SHADOW_QUALITY': '2', 'shadowDistance': '128.0', 'LIGHTSHAFT_QUALI_DEFINE': '1',
+                 'BLOCK_REFLECT_QUALITY': '1', 'ENTITY_SHADOW': '-1'}
 
 VARIANTS = {
     'baseline': {},
@@ -56,6 +59,9 @@ VARIANTS = {
     'emf_tuned': {'shaders': False, 'json': {'config/entity_model_features.json': EMF_TUNED}},
     'emf_tuned_core': {'shaders': False, 'drop_packs': FA_EXTRAS,
                        'json': {'config/entity_model_features.json': EMF_TUNED}},
+    # Complementary "MEDIUM" profile (the shader default is HIGH), with and without entity shadows.
+    'shader_medium': {'shader_opts': SHADER_MEDIUM},
+    'shader_medium_entity_shadow': {'shader_opts': {**SHADER_MEDIUM, 'ENTITY_SHADOW': '1'}},
 }
 
 
@@ -124,6 +130,15 @@ def apply_variant(v, args, saved, renamed):
         opts.write_text(re.sub('|'.join(r'"file/' + re.escape(d) + r'[^"]*",?' for d in v['drop_packs']), '',
                                opts.read_text(encoding='utf-8')), encoding='utf-8')
 
+    if v.get('shader_opts'):
+        pack = re.search(r'(?m)^shaderPack=(.*)$', iris.read_text(encoding='utf-8'))[1].strip()
+        path = PROFILE / 'shaderpacks' / f'{pack}.txt'
+        if path.exists():
+            backup(path, saved)
+        else:
+            saved[path] = None  # created by the variant: deleted on restore
+        path.write_text(''.join(f'{k}={val}\n' for k, val in v['shader_opts'].items()), encoding='utf-8')
+
     for rel, values in v.get('json', {}).items():
         path = PROFILE / rel
         backup(path, saved)
@@ -143,7 +158,10 @@ def restore(saved, renamed):
         if target.exists():
             target.rename(jar)
     for path, data in saved.items():
-        path.write_bytes(data)
+        if data is None:
+            path.unlink(missing_ok=True)
+        else:
+            path.write_bytes(data)
     PROBE.unlink(missing_ok=True)
 
 

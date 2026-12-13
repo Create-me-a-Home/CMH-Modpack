@@ -170,8 +170,10 @@ function Invoke-StartServerDirect($Id, $Name, $ServerDir, $JavaPath, $MemoryMb, 
     if (-not (Test-Path $logsDir)) {
         New-Item -ItemType Directory -Path $logsDir | Out-Null
     }
-    if (-not (Test-Path $JavaPath)) {
-        throw "Java introuvable: $JavaPath"
+    if (-not (Test-Path -LiteralPath $JavaPath -PathType Leaf)) {
+        $javaCommand = Get-Command $JavaPath -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+        if (-not $javaCommand) { throw "Java introuvable: $JavaPath" }
+        $JavaPath = $javaCommand.Source
     }
 
     $serverJar = Get-ChildItem -Path $ServerDir -File -Filter "fabric-server-*.jar" |
@@ -463,7 +465,7 @@ try {
         }
 
         Invoke-Captured "S1" "Preparation runtime serveur" {
-            $args = @("-ExecutionPolicy", "Bypass", "-File", (Join-Path $ScriptsDir "setup-compat-runtime.ps1"), "-PackDir", $PackDir, "-ServerDir", $ServerDir)
+            $args = @("-ExecutionPolicy", "Bypass", "-File", (Join-Path $ScriptsDir "setup-compat-runtime.ps1"), "-PackDir", $PackDir, "-ServerDir", $ServerDir, "-ServerPort", (Get-ServerPort $Server))
             if (-not $NoResetWorld) {
                 $args += "-ResetWorld"
             }
@@ -480,7 +482,7 @@ try {
     }
 
     Invoke-Captured "S3" "Etat serveur pret" {
-        & powershell -ExecutionPolicy Bypass -File (Join-Path $ScriptsDir "check-runtime-status.ps1") -ServerDir $ServerDir
+        & powershell -ExecutionPolicy Bypass -File (Join-Path $ScriptsDir "check-runtime-status.ps1") -ServerDir $ServerDir -ServerPort (Get-ServerPort $Server)
     }
 
     Invoke-Captured "C2" "Lancement client direct" {

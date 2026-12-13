@@ -3,7 +3,7 @@
   "description": "cmh.quest.community.expansion_identite_de_quartier_1.description",
   "description_completed": "cmh.quest.community.expansion_identite_de_quartier_1.description_completed",
   "icon": {
-    "item": "minecraft:banner"
+    "item": "minecraft:white_banner"
   },
   "chapter": "questlog:community",
   "include_in_main": true,

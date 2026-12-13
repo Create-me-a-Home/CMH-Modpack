@@ -1,0 +1,11 @@
+[generation]
+#Off: the warning only matches mod IDs from a fixed list (Twigs and Tectonic are in the pack on purpose).
+warn_generation_incompatibility = false
+
+[mob-behavior]
+#Whether the Tremorzilla beam breaks blocks at all. False keeps the beam's damage to mobs and players but leaves terrain alone, without turning off mob griefing for every other mob.
+tremorzilla_beam_breaks_blocks = false
+
+[item-behavior]
+#The maximum explosion resistance that a block can have to be destroyed by a nuclear explosion. Set to zero to disable all nuclear explosion block breaking.
+nuke_max_block_explosion_resistance = 0

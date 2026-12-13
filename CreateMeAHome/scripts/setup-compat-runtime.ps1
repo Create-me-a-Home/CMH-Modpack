@@ -7,6 +7,7 @@
 param(
     [string]$PackDir = ".",
     [string]$ServerDir = ".\test-profiles\server-current",
+    [int]$ServerPort = 25565,
     [string]$JavaPath = $(if ($env:CMH_JAVA) { $env:CMH_JAVA } else { "java" }),
     [string]$FabricInstallerVersion = "1.1.2",
     [string]$BenchmarkRconPassword = "cmh-local-benchmark",
@@ -33,6 +34,14 @@ function Get-MetafileValue($Content, $Key) {
         return $match.Groups[1].Value
     }
     return $null
+}
+
+# metadata:curseforge metafiles have no url: the CurseForge CDN path comes from the file id (as in tools/release_exports.py).
+function Get-CurseForgeUrl($Content, $Filename) {
+    $id = [regex]::Match($Content, '(?m)^\s*file-id\s*=\s*(\d+)')
+    if (-not $id.Success) { return $null }
+    $n = [long]$id.Groups[1].Value
+    return "https://edge.forgecdn.net/files/$([math]::Floor($n / 1000))/$($n % 1000)/$([uri]::EscapeDataString($Filename))"
 }
 
 function Download-File($Url, $OutFile) {
@@ -158,7 +167,7 @@ Set-Content -LiteralPath (Join-Path $ServerDir "eula.txt") -Value "eula=true"
 
 $serverProperties = @(
     "motd=Create Me a Home compat test",
-    "server-port=25565",
+    "server-port=$ServerPort",
     "online-mode=false",
     "enforce-secure-profile=false",
     "max-players=2",
@@ -208,6 +217,7 @@ foreach ($meta in Get-ChildItem -Path $ModsDir -File -Filter "*.pw.toml" | Sort-
     $side = Get-MetafileValue $content "side"
     $filename = Get-MetafileValue $content "filename"
     $url = Get-MetafileValue $content "url"
+    if (-not $url -and $filename) { $url = Get-CurseForgeUrl $content $filename }
 
     if (-not $filename -or -not $url) {
         Write-Host "Ignore metadata incomplete: $($meta.Name)" -ForegroundColor Yellow

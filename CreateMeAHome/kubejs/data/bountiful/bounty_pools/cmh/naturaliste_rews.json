@@ -1,6 +1,7 @@
 {
   "requires": [
-    "numismatic-overhaul"
+    "numismatic-overhaul",
+    "morediscs"
   ],
   "content": {
     "naturaliste_rew_bronze": {
@@ -31,6 +32,28 @@
         "max": 1
       },
       "unitWorth": 700
+    },
+    "naturaliste_rew_disc_avian": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_avian",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
+    },
+    "naturaliste_rew_disc_squiggles": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "morediscs:music_disc_squiggles",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "weightMult": 0.35
     }
   }
 }

@@ -1,5 +1,7 @@
 param(
-    [string]$PackDir = "."
+    [string]$PackDir = ".",
+    # CurseForge en pause (voir CURSEFORGE.md) : le zip CurseForge n'est construit qu'avec ce switch.
+    [switch]$CurseForge
 )
 
 $ErrorActionPreference = "Stop"
@@ -51,12 +53,16 @@ try {
         throw "Export packwiz introuvable: $rawPack"
     }
 
-    & python (Join-Path $PackDir "tools/curseforge_audit.py") $PackDir --report $curseforgeReport
-    if ($LASTEXITCODE -ne 0) { throw "Pre-controle CurseForge bloque: consulter $curseforgeReport." }
+    $exportArgs = @()
+    if ($CurseForge) {
+        & python (Join-Path $PackDir "tools/curseforge_audit.py") $PackDir --report $curseforgeReport
+        if ($LASTEXITCODE -ne 0) { throw "Pre-controle CurseForge bloque: consulter $curseforgeReport." }
+        $exportArgs += "--curseforge"
+    }
 
     # mrpack (overrides/client-overrides/server-overrides), zip serveur = installation serveur du mrpack,
-    # zip CurseForge = installation client du mrpack avec references verifiees.
-    & python (Join-Path $PackDir "tools/release_exports.py") $PackDir --raw-mrpack $rawPack --dist $dist
+    # zip CurseForge (avec -CurseForge) = installation client du mrpack avec references verifiees.
+    & python (Join-Path $PackDir "tools/release_exports.py") $PackDir --raw-mrpack $rawPack --dist $dist @exportArgs
     if ($LASTEXITCODE -ne 0) { throw "Exports de release echoues." }
     Remove-Item -LiteralPath $rawPack -Force
 }
