@@ -72,18 +72,26 @@ jobs:
           set -euo pipefail
           api=https://api.modrinth.com/v2
           # Relancer le workflow ne doit pas creer de doublon.
-          existing=$(curl -fsS -H "Authorization: $MODRINTH_TOKEN" "$api/project/$MODRINTH_PROJECT_ID/version" \
-            | jq --arg v "$VERSION" '[.[] | select(.version_number == $v)] | length')
+          response="$RUNNER_TEMP/modrinth-response.json"
+          if ! curl --fail-with-body -sS -o "$response" -H "Authorization: $MODRINTH_TOKEN" "$api/project/$MODRINTH_PROJECT_ID/version"; then
+            [ ! -f "$response" ] || cat "$response" >&2
+            exit 1
+          fi
+          existing=$(jq --arg v "$VERSION" '[.[] | select(.version_number == $v)] | length' "$response")
           if [ "$existing" != "0" ]; then echo "Modrinth: $VERSION existe deja, ignore."; exit 0; fi
-          data=$(jq -n --arg p "$MODRINTH_PROJECT_ID" --arg v "$VERSION" --arg mc "$MC" --arg t "$TYPE" \
+          jq -n --arg p "$MODRINTH_PROJECT_ID" --arg v "$VERSION" --arg mc "$MC" --arg t "$TYPE" \
             --rawfile c changelog.md '{
               project_id: $p, name: "Create Me a Home \($v)", version_number: $v, changelog: $c,
               game_versions: [$mc], loaders: ["fabric"], version_type: $t, featured: true,
-              dependencies: [], file_parts: ["mrpack"], primary_file: "mrpack"}')
-          curl -fsS -X POST "$api/version" -H "Authorization: $MODRINTH_TOKEN" \
-            -F "data=$data;type=application/json" \
-            -F "mrpack=@dist/Create-Me-a-Home-$VERSION-client.mrpack;type=application/x-modrinth-modpack+zip" \
-            | jq '{id, version_number}'
+              dependencies: [], file_parts: ["mrpack"], primary_file: "mrpack"}' > "$RUNNER_TEMP/modrinth-metadata.json"
+          rm -f -- "$response"
+          if ! curl --fail-with-body -sS -o "$response" -X POST "$api/version" -H "Authorization: $MODRINTH_TOKEN" \
+            -F "data=<$RUNNER_TEMP/modrinth-metadata.json;type=application/json" \
+            -F "mrpack=@dist/Create-Me-a-Home-$VERSION-client.mrpack;type=application/x-modrinth-modpack+zip"; then
+            [ ! -f "$response" ] || cat "$response" >&2
+            exit 1
+          fi
+          jq '{id, version_number}' "$response"
 
       - name: Upload to CurseForge
         if: false # CurseForge en pause (voir CreateMeAHome/CURSEFORGE.md)
