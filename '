@@ -1,1 +1,0 @@
-cd "/d/Development/Create| findstr /i /c:".env.example" /c:".env.examples" /c:".env.sample" /c:".env.samples" /c:".env.template" /c:".env.templates" /c:".env.dist" /c:".env.defaults" /c:".env.default" /c:".env.docs" /c:".env.doc" >nul 2>&1
