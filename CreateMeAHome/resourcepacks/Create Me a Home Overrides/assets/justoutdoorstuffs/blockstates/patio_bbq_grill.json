@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "justoutdoorstuffs:block/patio_bbq_grill"
+    },
+    "facing=east": {
+      "model": "justoutdoorstuffs:block/patio_bbq_grill",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "justoutdoorstuffs:block/patio_bbq_grill",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "justoutdoorstuffs:block/patio_bbq_grill",
+      "y": 270
+    },
+    "facing=down": {
+      "model": "justoutdoorstuffs:block/patio_bbq_grill"
+    }
+  }
+}

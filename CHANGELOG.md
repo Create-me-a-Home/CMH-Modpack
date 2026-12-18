@@ -57,10 +57,11 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - **Cinematic Respawn**, **Immersive Panoramas** and **Smooth Loading Screen** (client-side).
 - **Animated Items** `1.4`: animated textures for some items.
 - **Goose's Crops** and **Goose's Leaves** (in testing): fuller crops and leaves.
-- **Living Wind** `1.5.0`: wind that changes with the weather, with gusts and calm days. It blows particles, pushes **Immersive Aircraft** planes, and adds windmills, wind vanes, a wind pointer, an anemometer, flags, pinwheels, balloons and kites. Its windmill is crafted with **Create** parts. **Create** windmills turn faster or slower with the wind, from 5 % to 250 % of their usual speed. Included with the author's permission.
+- **Living Wind** `1.5.1`: wind that changes with the weather, with gusts and calm days. It blows particles, pushes **Immersive Aircraft** planes, and adds windmills, wind vanes, a wind pointer, an anemometer, flags, pinwheels, balloons, kites and confetti. Its windmill is crafted with **Create** parts. **Create** windmills turn faster or slower with the wind, from 5 % to 250 % of their usual speed.
 - **Windy: Configurable** `1.2.1.1` (client-side): wind particles.
 - **Weather Glass** `0.6.2` (client-side): rain runs down windows, snow piles up at the bottom of the glass, frost covers it and your breath fogs frosted glass. It works on vanilla glass blocks and panes, stained and tinted glass included. Glass from other mods (**Create**, **Chipped**, **Every Compat** and others) is enabled automatically. Rain and dust follow the available wind, and The pack preconfigures the detected glass and wind sources to avoid their setup messages in chat. **Particle Rain**'s rain streaks no longer run down glass, so windows don't get rain from two mods. Settings are in **Mod Menu**.
 - **Chimes** `2.1.1`: wind chimes in bamboo, iron, copper and amethyst, and a glass wind bell whose sail and base come in 16 colours. They ring in the wind.
+- **Sign Plates: Letters & Symbols** `1.2.1`: iron plates with letters, numbers, arrows and symbols, readable from afar. They go on any side of a block, in any orientation; right-click one to choose its background, frame, symbol, colour and glow. Crafted from iron ingots and deepslate. The pack adds French and Spanish translations.
 - **Rustling Leaves** `2.9.3`: leaves fall from every tree, pile up on the ground, float on water and blow away with **Living Wind**'s gusts. They follow **Serene Seasons**: leaves in autumn, blossom in spring. Sneak with a hoe or a shovel to rake a pile. **Vanilla Backport**'s falling leaves are turned off, so trees don't shed twice.
 - **Horsing Around** `0.8.1`: horses, donkeys and mules ride like real animals, with walk, trot, canter and gallop, stamina, jumps without charging and a third-person camera over the shoulder.
 - **Alex's Caves Continued** `1.1.3`: the Fabric port of **Alex's Caves**, with six rare cave biomes (Magnetic Caves, Primordial Caves, Toxic Caves, Abyssal Chasm, Forlorn Hollows and Candy Cavity), their creatures, blocks and cave book. The biomes only appear in newly generated chunks. Nuclear bombs and the Tremorzilla's beam still hurt mobs and players, but no longer break blocks.
@@ -251,6 +252,18 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
   - **Beautify** `2.0.0`: `3.x` duplicates the **Every Compat** wood decorations.
   - **VillagersPlus** `3.1`, **TerraBlender** `3.0.1.10` and **WaterMedia** `2.1.37`.
 - The **Every Compat** mahogany shrub from **Oh The Biomes We've Gone** shows a missing texture.
+
+## 1.2.0-beta.4
+
+A short beta with two mods by MacatMovie. **Living Wind** is now on Modrinth, so the pack downloads it from there instead of carrying its file, and moves to `1.5.1`: confetti, balloons that float against ceilings instead of popping, and smaller falling leaves closer to the vanilla style. Its new settings are translated into French and Spanish. **Sign Plates** comes in, to see how large letters and symbols that can be read from afar work for signposting builds and shops. The 1.2.0 cycle continues with the look and feel of the pack. Update the client and server together to `1.2.0-beta.4`.
+
+### Added
+
+- **Sign Plates: Letters & Symbols** `1.2.1`: iron plates with letters, numbers, arrows and symbols, readable from afar. They go on any side of a block, in any orientation; right-click one to choose its background, frame, symbol, colour and glow. Crafted from iron ingots and deepslate. The pack adds French and Spanish translations.
+
+### Updated
+
+- 1 mod updated (full list in the 1.2.0 release notes).
 
 ## 1.2.0-beta.3
 

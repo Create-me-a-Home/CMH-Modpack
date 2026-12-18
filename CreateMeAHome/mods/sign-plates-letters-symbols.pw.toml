@@ -1,0 +1,13 @@
+name = "Sign Plates: Letters & Symbols"
+filename = "SignPlates-Fabric-1.20.1-v1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wugi0dCa/versions/8iWDEnhK/SignPlates-Fabric-1.20.1-v1.2.1.jar"
+hash-format = "sha512"
+hash = "6e7ade7d5f7dff0d069382ca3fa91bccd60042c1e58abc6e77a676f04e5313baad3a9768ceb0d715a67d36ddeaa96b7b324c6d439c73294e433bfd46762c9dab"
+
+[update]
+[update.modrinth]
+mod-id = "wugi0dCa"
+version = "8iWDEnhK"

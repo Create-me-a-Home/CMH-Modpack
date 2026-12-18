@@ -1,13 +1,13 @@
 name = "Living Wind"
-filename = "LivingWind-Fabric-1.20.1-v1.5.0.jar"
+filename = "LivingWind-Fabric-1.20.1-v1.5.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "1ba6b5cf0aa6e6264ee5318647831cbd6981e92f"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/gP8Rl27v/versions/Nr10KEbS/LivingWind-Fabric-1.20.1-v1.5.1.jar"
+hash-format = "sha512"
+hash = "bf04a58222253224371508618124d08e20810af1cd62e3b6ac8f43ccf1cc3ef76bee719202c58d45f6d9074fb599f035911cc77f92caf9074b771216181f6014"
 
 [update]
-[update.curseforge]
-file-id = 10279113
-project-id = 1743716
+[update.modrinth]
+mod-id = "gP8Rl27v"
+version = "Nr10KEbS"

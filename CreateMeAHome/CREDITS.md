@@ -4,7 +4,7 @@ Create Me a Home is made by Peyrlac. Every mod and resource pack downloaded from
 
 The projects below are included directly in the pack files, because they are not on Modrinth or CurseForge, or their file there is different. Each one is included unmodified, under its license or with the author's permission. All credit goes to their authors. Please support them on their official pages.
 
-AI assistants help with the automation of Create Me a Home (build, release and test scripts, checks), under Peyrlac's direction: Peyrlac decides, tests and validates every change. The design and the artistic direction are Peyrlac's.
+AI assistants were first used to automate Create Me a Home: the build, release and test scripts, and the checks run before each release. Their role has since grown to speed up development: the pack's KubeJS and automation scripts, fine-tuned configs, the technical implementation of quests, the translations, and the CMH mods listed at the end are written with AI coding assistants, mainly Claude (Anthropic). The pack stays human-curated: Peyrlac chooses the mods, decides the design and the progression, tests every change in game, fine-tunes it and validates it before release. The textures made for the pack come from in-game captures, existing textures and scripts, not from image-generation AI.
 
 ## Mods
 
@@ -15,7 +15,6 @@ AI assistants help with the automation of Create Me a Home (build, release and t
 | Boids | Tomate0613 | MIT | https://modrinth.com/mod/boids |
 | EMI Chipped Integration | RaneKun (Java 17 rebuild by Peyrlac) | MIT | https://github.com/RaneKun/emi-chipped-integration (rebuild: https://github.com/peyrlac/emi-chipped-integration-minecraft-mod-java-17) |
 | Kiss a Friend! | slonkazoid | Apache-2.0 | https://modrinth.com/mod/kiss-a-friend |
-| Living Wind | MacatMovie | All rights reserved (redistribution allowed by the author: https://github.com/MacatMovie/Living_Wind/issues/39#issuecomment-7677103864) | https://www.curseforge.com/minecraft/mc-mods/living-wind |
 | Loading Protection | nullifyac (LoadingProtection Team) | MIT | https://www.curseforge.com/minecraft/mc-mods/loading-protection |
 | Spud's shops | Spudacious5705, janko1902, kinggreen | MIT | https://modrinth.com/mod/spuds-shops |
 | Super Duper Grabber | kesevone | CC BY-NC 4.0 | https://modrinth.com/mod/super-duper-grabber |
