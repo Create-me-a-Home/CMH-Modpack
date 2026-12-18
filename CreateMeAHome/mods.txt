@@ -199,8 +199,7 @@ https://modrinth.com/mod/immersive-aircraft
 https://modrinth.com/mod/immersive-machinery
 https://modrinth.com/mod/immersive-overlays
 # hors pack (1.2.0-beta.3: remplace par Living Wind) https://modrinth.com/mod/immersive-winds
-# Living Wind : ARR, CurseForge uniquement, redistribution autorisee par l'auteur le 2026-12-13 : https://github.com/MacatMovie/Living_Wind/issues/39#issuecomment-7677103864
-https://www.curseforge.com/minecraft/mc-mods/living-wind
+https://modrinth.com/mod/living-wind
 https://www.curseforge.com/minecraft/mc-mods/windy-configurable
 https://modrinth.com/mod/improved-sign-editing
 https://modrinth.com/mod/improved-signs
@@ -360,6 +359,7 @@ https://modrinth.com/mod/secure-crops
 https://modrinth.com/mod/serene-seasons
 # hors pack (1.2.0-beta.3: reliquat des tests Velocity) https://modrinth.com/mod/server-portals
 https://modrinth.com/mod/show-me-what-you-got
+https://modrinth.com/mod/sign-plates-letters-symbols
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/shulker-drops-two
 https://modrinth.com/mod/skeleton-horse-spawn
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/skeleton-uprising

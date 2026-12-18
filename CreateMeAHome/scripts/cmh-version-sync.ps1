@@ -20,7 +20,8 @@ $version = Get-PackTomlValue $packToml "version"
 $bcc = Get-Content -LiteralPath $bccPath -Raw | ConvertFrom-Json
 $bcc.modpackName = $name
 $bcc.modpackVersion = $version
-$bcc | ConvertTo-Json -Depth 10 | Set-Content -LiteralPath $bccPath -Encoding UTF8
+# No BOM: Windows PowerShell's Set-Content -Encoding UTF8 adds one, which Java JSON readers often reject.
+[IO.File]::WriteAllText($bccPath, ($bcc | ConvertTo-Json -Depth 10) + "`r`n", (New-Object System.Text.UTF8Encoding $false))
 
 $nmpvc = Get-Content -LiteralPath $nmpvcPath -Raw
 if ($nmpvc -notmatch '(?m)^modpack-versions\s*=\s*"[^"]*"') { throw "modpack-versions introuvable dans $nmpvcPath" }

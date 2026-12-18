@@ -1,8 +1,8 @@
 ﻿# Create Me a Home - inventaire des mods
 
-- Mis a jour: 2026-12-13 22:05:37
+- Mis a jour: 2026-12-17 22:52:52
 - Palier valide indique: non precise
-- Actifs: 455
+- Actifs: 456
 - Desactives: 0
 - CSV: `test-reports/mod-inventory.csv`
 
@@ -365,6 +365,7 @@
 - `servercore` [server] ServerCore
 - `show-me-what-you-got` [both] Show Me What You Got
 - `shutters` [both] Shutters
+- `sign-plates-letters-symbols` [both] Sign Plates: Letters & Symbols
 - `simple-datapacks` [server] Simple Datapacks
 - `simple-voice-chat` [both] Simple Voice Chat
 - `simplevoice-distance` [both] Simple Voice Distance
