@@ -2318,7 +2318,7 @@ hash = "a66d4a8d2dd07ec720eeefe69efa3666b71b1d4f0f62732cb2101d3d9efdf4fc"
 
 [[files]]
 file = "config/global_packs.toml"
-hash = "7897e03ec4b63b2e033413c152baf010e58c7a3862cb362347c7626010b67a12"
+hash = "c8fe191a4841c3245596abbf475912a2a049ded36c9c2cd80c417a93703810c0"
 
 [[files]]
 file = "config/immediatelyfast.json"
@@ -14825,11 +14825,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/gooses-leaves.pw.toml"
 hash = "44d9019134ad5ae8c0c1939f20191fbd37ab7add9af9ba674dc1cecbfd606940"
-metafile = true
-
-[[files]]
-file = "resourcepacks/icon-fresh.pw.toml"
-hash = "c498ce1178fb60f0c61d3340eae4300ea97114066da0c4ab3ddf8ae1dc12b2ef"
 metafile = true
 
 [[files]]
