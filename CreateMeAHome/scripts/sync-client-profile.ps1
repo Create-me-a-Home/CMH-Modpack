@@ -79,16 +79,22 @@ $shaderPacksSrc = Join-Path $PackDir "shaderpacks"
 $shaderPacksDst = Join-Path $profileDir "shaderpacks"
 $configSrc = Join-Path $PackDir "config"
 $configDst = Join-Path $profileDir "config"
-$yosbrOptionsSrc = Join-Path $PackDir "config\yosbr\options.txt"
-$profileOptionsDst = Join-Path $profileDir "options.txt"
 $kubeJsSrc = Join-Path $PackDir "kubejs"
 $kubeJsDst = Join-Path $profileDir "kubejs"
 New-Item -ItemType Directory -Path $modsDir -Force | Out-Null
 New-Item -ItemType Directory -Path $resourcePacksDir -Force | Out-Null
 
 Sync-DirectoryMirror $configSrc $configDst "config"
-if (Test-Path $yosbrOptionsSrc) {
-    Copy-Item -LiteralPath $yosbrOptionsSrc -Destination $profileOptionsDst -Force
+# /MIR deletes the files yosbr copied on first launch (config/iris.properties...): put its defaults back as on a fresh install.
+# options.txt is always reset, as before; a config file the pack also ships outside yosbr keeps the pack's version.
+$yosbrSrc = Join-Path $configSrc "yosbr"
+foreach ($yosbrFile in Get-ChildItem $yosbrSrc -File -Recurse -ErrorAction SilentlyContinue) {
+    $relative = $yosbrFile.FullName.Substring($yosbrSrc.Length + 1)
+    $yosbrTarget = Join-Path $profileDir $relative
+    if ($relative -eq "options.txt" -or -not (Test-Path -LiteralPath $yosbrTarget)) {
+        New-Item -ItemType Directory -Path (Split-Path -Parent $yosbrTarget) -Force | Out-Null
+        Copy-Item -LiteralPath $yosbrFile.FullName -Destination $yosbrTarget -Force
+    }
 }
 Sync-DirectoryMirror $kubeJsSrc $kubeJsDst "kubejs"
 # Shaders are Packwiz metafiles: download the zips (Euphoria Patcher needs them) instead of mirroring .pw.toml files.
@@ -122,6 +128,38 @@ function Get-CurseForgeUrl($Content, $Filename) {
     return "https://edge.forgecdn.net/files/$([math]::Floor($n / 1000))/$($n % 1000)/$([uri]::EscapeDataString($Filename))"
 }
 
+function Get-DownloadHash($Content) {
+    $section = [regex]::Match($Content, '(?ms)^\[download\]\s*\r?\n(.*?)(?=^\[|\z)').Groups[1].Value
+    $format = [regex]::Match($section, '(?m)^\s*hash-format\s*=\s*"([^"]+)"')
+    $hash = [regex]::Match($section, '(?m)^\s*hash\s*=\s*"([^"]+)"')
+    if ($format.Success -ne $hash.Success) { throw "Hash de telechargement incomplet." }
+    if ($hash.Success) {
+        if ($format.Groups[1].Value -notin @('sha1', 'sha256', 'sha512', 'md5')) { throw "Format de hash inconnu: $($format.Groups[1].Value)" }
+        return @{ algorithm = $format.Groups[1].Value; value = $hash.Groups[1].Value }
+    }
+    return $null
+}
+
+function Test-EntryHash($Path, $Entry) {
+    if (-not (Test-Path -LiteralPath $Path)) { return $false }
+    if ($Entry.hash) { return (Get-FileHash -LiteralPath $Path -Algorithm $Entry.hash.algorithm).Hash -eq $Entry.hash.value }
+    if ($Entry.source) { return (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash -eq (Get-FileHash -LiteralPath $Entry.source -Algorithm SHA256).Hash }
+    return $false
+}
+
+function Save-Entry($Entry, $Target) {
+    $tmp = Join-Path (Split-Path -Parent $Target) ([guid]::NewGuid().ToString() + '.tmp')
+    try {
+        if ($Entry.source) { Copy-Item -LiteralPath $Entry.source -Destination $tmp }
+        else { $client.DownloadFile($Entry.url, $tmp) }
+        if (($Entry.hash -or $Entry.source) -and -not (Test-EntryHash $tmp $Entry)) { throw "Hash incorrect pour $($Entry.filename)." }
+        Move-Item -LiteralPath $tmp -Destination $Target -Force
+    }
+    finally {
+        if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Force }
+    }
+}
+
 $expected = @{}
 foreach ($meta in Get-ChildItem (Join-Path $PackDir "mods") -File -Filter "*.pw.toml") {
     $content = Get-Content -LiteralPath $meta.FullName -Raw -Encoding UTF8
@@ -133,6 +171,7 @@ foreach ($meta in Get-ChildItem (Join-Path $PackDir "mods") -File -Filter "*.pw.
             filename = $filename.Groups[1].Value
             url = if ($url.Success) { $url.Groups[1].Value } else { Get-CurseForgeUrl $content $filename.Groups[1].Value }
             source = $null
+            hash = Get-DownloadHash $content
         }
     }
 }
@@ -142,6 +181,7 @@ foreach ($localJar in Get-ChildItem (Join-Path $PackDir "mods") -File -Filter "*
         filename = $localJar.Name
         url = $null
         source = $localJar.FullName
+        hash = $null
     }
 }
 
@@ -157,6 +197,8 @@ function Get-ExpectedPacks($packSubDir) {
             $result[$filename.Groups[1].Value] = [pscustomobject]@{
                 filename = $filename.Groups[1].Value
                 url = if ($url.Success) { $url.Groups[1].Value } else { $null }
+                source = $null
+                hash = Get-DownloadHash $content
             }
         }
     }
@@ -164,6 +206,14 @@ function Get-ExpectedPacks($packSubDir) {
 }
 $expectedResourcePacks = Get-ExpectedPacks (Join-Path $PackDir "resourcepacks")
 $expectedShaderPacks = Get-ExpectedPacks $shaderPacksSrc
+foreach ($localPack in Get-ChildItem $resourcePacksSrc -File -Filter "*.zip" -ErrorAction SilentlyContinue) {
+    $expectedResourcePacks[$localPack.Name] = [pscustomobject]@{
+        filename = $localPack.Name
+        url = $null
+        source = $localPack.FullName
+        hash = $null
+    }
+}
 
 $removed = 0
 foreach ($jar in Get-ChildItem $modsDir -File -Filter "*.jar" -ErrorAction SilentlyContinue) {
@@ -180,6 +230,12 @@ foreach ($zip in Get-ChildItem $resourcePacksDir -File -Filter "*.zip" -ErrorAct
         $removedResourcePacks++
     }
 }
+foreach ($profilePackDir in Get-ChildItem $resourcePacksDir -Directory -ErrorAction SilentlyContinue) {
+    if (-not (Test-Path -LiteralPath (Join-Path $resourcePacksSrc $profilePackDir.Name) -PathType Container)) {
+        Remove-Item -LiteralPath $profilePackDir.FullName -Recurse -Force
+        $removedResourcePacks++
+    }
+}
 
 $downloaded = 0
 $downloadedResourcePacks = 0
@@ -189,51 +245,34 @@ $client = [System.Net.WebClient]::new()
 try {
     foreach ($entry in $expected.Values) {
         $target = Join-Path $modsDir $entry.filename
-        if (Test-Path $target) {
-            continue
-        }
-        if ($entry.source) {
-            Copy-Item -LiteralPath $entry.source -Destination $target -Force
-            $downloaded++
-            continue
-        }
-        if (-not $entry.url) {
+        if (Test-EntryHash $target $entry) { continue }
+        if (-not $entry.source -and -not $entry.url) {
             $missingUrls.Add($entry.filename) | Out-Null
             continue
         }
-        $tmp = Join-Path $env:TEMP ([guid]::NewGuid().ToString() + ".jar")
-        $client.DownloadFile($entry.url, $tmp)
-        Move-Item -LiteralPath $tmp -Destination $target -Force
+        Save-Entry $entry $target
         $downloaded++
     }
 
     foreach ($entry in $expectedResourcePacks.Values) {
         $target = Join-Path $resourcePacksDir $entry.filename
-        if (Test-Path $target) {
-            continue
-        }
-        if (-not $entry.url) {
+        if (Test-EntryHash $target $entry) { continue }
+        if (-not $entry.source -and -not $entry.url) {
             $missingUrls.Add($entry.filename) | Out-Null
             continue
         }
-        $tmp = Join-Path $env:TEMP ([guid]::NewGuid().ToString() + ".zip")
-        $client.DownloadFile($entry.url, $tmp)
-        Move-Item -LiteralPath $tmp -Destination $target -Force
+        Save-Entry $entry $target
         $downloadedResourcePacks++
     }
 
     foreach ($entry in $expectedShaderPacks.Values) {
         $target = Join-Path $shaderPacksDst $entry.filename
-        if (Test-Path $target) {
-            continue
-        }
+        if (Test-EntryHash $target $entry) { continue }
         if (-not $entry.url) {
             $missingUrls.Add($entry.filename) | Out-Null
             continue
         }
-        $tmp = Join-Path $env:TEMP ([guid]::NewGuid().ToString() + ".zip")
-        $client.DownloadFile($entry.url, $tmp)
-        Move-Item -LiteralPath $tmp -Destination $target -Force
+        Save-Entry $entry $target
     }
 
     if (Test-Path $resourcePacksSrc) {
