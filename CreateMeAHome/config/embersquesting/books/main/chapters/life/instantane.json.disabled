@@ -16,7 +16,9 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "use_item",
+      "item": "camerapture:camera",
+      "count": 3,
       "title": "<lang key=cmh.quest.life.instantane.objective.0>"
     }
   ]

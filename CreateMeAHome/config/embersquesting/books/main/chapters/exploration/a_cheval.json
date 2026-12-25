@@ -19,6 +19,7 @@
       "type": "stat",
       "stat": "minecraft:horse_one_cm",
       "min": 100000,
+      "since_start": true,
       "title": "<lang key=cmh.quest.exploration.a_cheval.objective.0>"
     }
   ],

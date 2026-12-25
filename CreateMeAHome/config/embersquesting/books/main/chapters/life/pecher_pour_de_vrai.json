@@ -19,6 +19,7 @@
       "type": "stat",
       "stat": "minecraft:fish_caught",
       "min": 5,
+      "since_start": true,
       "title": "<lang key=cmh.quest.life.pecher_pour_de_vrai.objective.0>"
     }
   ]

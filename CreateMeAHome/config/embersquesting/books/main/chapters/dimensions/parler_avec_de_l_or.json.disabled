@@ -16,7 +16,9 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "use_on_entity",
+      "item": "minecraft:gold_ingot",
+      "entity": "minecraft:piglin",
       "title": "<lang key=cmh.quest.dimensions.parler_avec_de_l_or.objective.0>"
     }
   ]

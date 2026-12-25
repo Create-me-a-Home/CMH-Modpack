@@ -8,7 +8,8 @@
   "y": 4.5,
   "deps": {
     "all": [
-      "exploration/portrait_sauvage"
+      "exploration/portrait_sauvage",
+      "dimensions/tomber_vers_le_haut"
     ]
   },
   "notify": {
@@ -16,7 +17,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "observe",
+      "entity": "aether:aerwhale",
       "title": "<lang key=cmh.quest.exploration.une_rencontre_rare.objective.0>"
     }
   ]

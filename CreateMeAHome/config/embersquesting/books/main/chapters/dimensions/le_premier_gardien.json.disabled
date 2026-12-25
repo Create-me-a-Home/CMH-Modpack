@@ -16,7 +16,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "kill",
+      "entity": "aether:slider",
       "title": "<lang key=cmh.quest.dimensions.le_premier_gardien.objective.0>"
     }
   ]

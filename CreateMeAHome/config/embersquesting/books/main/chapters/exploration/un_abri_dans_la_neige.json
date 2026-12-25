@@ -17,7 +17,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "location",
+      "structure": "minecraft:igloo",
       "title": "<lang key=cmh.quest.exploration.un_abri_dans_la_neige.objective.0>"
     }
   ]

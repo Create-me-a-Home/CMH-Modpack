@@ -19,6 +19,7 @@
       "type": "stat",
       "stat": "minecraft:sprint_one_cm",
       "min": 500000,
+      "since_start": true,
       "title": "<lang key=cmh.quest.exploration.courir_vraiment_loin.objective.0>"
     }
   ]

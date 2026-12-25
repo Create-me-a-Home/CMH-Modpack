@@ -17,7 +17,20 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "condition",
+      "when": [
+        {
+          "type": "state",
+          "state": "in_water"
+        },
+        {
+          "type": "near_entity",
+          "entity": "#minecraft:axolotl_hunt_targets",
+          "radius": 8,
+          "count": 3
+        }
+      ],
+      "seconds": 30,
       "title": "<lang key=cmh.quest.life.nager_avec_eux.objective.0>"
     }
   ]

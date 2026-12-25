@@ -20,6 +20,7 @@
       "type": "stat",
       "stat": "minecraft:sleep_in_bed",
       "min": 1,
+      "since_start": true,
       "title": "<lang key=cmh.quest.home.enfin_une_vraie_nuit.objective.0>"
     }
   ]

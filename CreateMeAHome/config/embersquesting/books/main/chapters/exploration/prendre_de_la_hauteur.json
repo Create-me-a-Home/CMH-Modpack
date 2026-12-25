@@ -20,6 +20,7 @@
       "type": "stat",
       "stat": "minecraft:climb_one_cm",
       "min": 10000,
+      "since_start": true,
       "title": "<lang key=cmh.quest.exploration.prendre_de_la_hauteur.objective.0>"
     }
   ]

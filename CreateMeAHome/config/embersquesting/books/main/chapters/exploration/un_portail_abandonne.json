@@ -17,7 +17,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "location",
+      "structure": "#minecraft:ruined_portal",
       "title": "<lang key=cmh.quest.exploration.un_portail_abandonne.objective.0>"
     }
   ]

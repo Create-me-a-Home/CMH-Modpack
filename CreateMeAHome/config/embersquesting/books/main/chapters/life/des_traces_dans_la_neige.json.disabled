@@ -17,7 +17,21 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "condition",
+      "when": [
+        {
+          "type": "weather",
+          "weather": "snow"
+        },
+        {
+          "type": "sky"
+        },
+        {
+          "type": "state",
+          "state": "sprinting"
+        }
+      ],
+      "seconds": 30,
       "title": "<lang key=cmh.quest.life.des_traces_dans_la_neige.objective.0>"
     }
   ]

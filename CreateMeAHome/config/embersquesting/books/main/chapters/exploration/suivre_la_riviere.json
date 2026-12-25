@@ -19,6 +19,7 @@
       "type": "stat",
       "stat": "minecraft:boat_one_cm",
       "min": 100000,
+      "since_start": true,
       "title": "<lang key=cmh.quest.exploration.suivre_la_riviere.objective.0>"
     }
   ],

@@ -17,7 +17,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "use_on_block",
+      "block": "#handcrafted:chairs",
       "title": "<lang key=cmh.quest.home.prendre_le_temps_de_s_asseoir.objective.0>"
     }
   ]

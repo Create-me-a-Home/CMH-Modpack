@@ -17,7 +17,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "location",
+      "structure": "#betterdungeons:better_dungeons",
       "title": "<lang key=cmh.quest.exploration.quelque_chose_sous_la_terre.objective.0>"
     }
   ]

@@ -20,6 +20,7 @@
       "type": "stat",
       "stat": "minecraft:pot_flower",
       "min": 1,
+      "since_start": true,
       "title": "<lang key=cmh.quest.home.un_peu_de_vie.objective.0>"
     }
   ]

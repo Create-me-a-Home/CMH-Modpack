@@ -17,7 +17,9 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "use_on_block",
+      "block": "shutter:oak_shutter",
+      "count": 2,
       "title": "<lang key=cmh.quest.home.fermer_les_volets.objective.0>"
     }
   ]

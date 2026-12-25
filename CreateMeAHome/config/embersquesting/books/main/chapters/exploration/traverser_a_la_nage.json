@@ -19,6 +19,7 @@
       "type": "stat",
       "stat": "minecraft:swim_one_cm",
       "min": 100000,
+      "since_start": true,
       "title": "<lang key=cmh.quest.exploration.traverser_a_la_nage.objective.0>"
     }
   ]

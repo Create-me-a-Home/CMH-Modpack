@@ -17,7 +17,9 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "observe",
+      "entity": "minecraft:fox",
+      "ticks": 100,
       "title": "<lang key=cmh.quest.life.observer_sans_capturer.objective.0>"
     }
   ]

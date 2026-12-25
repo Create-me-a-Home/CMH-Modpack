@@ -17,7 +17,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "location",
+      "structure": "minecraft:swamp_hut",
       "title": "<lang key=cmh.quest.exploration.une_cabane_dans_le_marais.objective.0>"
     }
   ]

@@ -17,7 +17,9 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "observe",
+      "entity": "hybrid_aquatic:octopus",
+      "ticks": 100,
       "title": "<lang key=cmh.quest.life.vie_hybride.objective.0>"
     }
   ]

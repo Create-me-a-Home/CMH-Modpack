@@ -17,7 +17,13 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "craft",
+      "items": [
+        "farmersdelight:apple_pie",
+        "farmersdelight:sweet_berry_cheesecake",
+        "farmersdelight:chocolate_pie",
+        "minecraft:pumpkin_pie"
+      ],
       "title": "<lang key=cmh.quest.food.quelque_chose_de_sucre.objective.0>"
     }
   ]

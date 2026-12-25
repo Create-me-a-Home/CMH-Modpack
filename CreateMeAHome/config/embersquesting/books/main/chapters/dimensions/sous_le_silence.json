@@ -16,8 +16,18 @@
   },
   "tasks": [
     {
-      "type": "location",
-      "biome": "minecraft:deep_dark",
+      "type": "condition",
+      "when": [
+        {
+          "type": "biome",
+          "biome": "minecraft:deep_dark"
+        },
+        {
+          "type": "state",
+          "state": "sneaking"
+        }
+      ],
+      "seconds": 30,
       "title": "<lang key=cmh.quest.dimensions.sous_le_silence.objective.0>"
     }
   ]

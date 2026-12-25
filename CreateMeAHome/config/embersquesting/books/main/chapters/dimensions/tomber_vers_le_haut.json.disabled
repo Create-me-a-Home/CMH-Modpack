@@ -16,7 +16,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "location",
+      "dimension": "aether:the_aether",
       "title": "<lang key=cmh.quest.dimensions.tomber_vers_le_haut.objective.0>"
     }
   ]

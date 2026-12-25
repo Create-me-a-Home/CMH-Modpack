@@ -16,8 +16,15 @@
   },
   "tasks": [
     {
-      "type": "advancement",
-      "advancement": "cmh:home/first_shelter",
+      "type": "place_block",
+      "block": "#minecraft:beds",
+      "while": [
+        {
+          "type": "sky",
+          "sky": false,
+          "at": "target"
+        }
+      ],
       "title": "<lang key=cmh.quest.home.habiter_le_foyer.objective.0>"
     }
   ],

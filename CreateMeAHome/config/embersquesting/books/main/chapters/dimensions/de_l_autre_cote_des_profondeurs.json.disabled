@@ -16,7 +16,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "location",
+      "dimension": "deeperdarker:otherside",
       "title": "<lang key=cmh.quest.dimensions.de_l_autre_cote_des_profondeurs.objective.0>"
     }
   ]

@@ -19,6 +19,7 @@
       "type": "stat",
       "stat": "minecraft:walk_one_cm",
       "min": 1000,
+      "since_start": true,
       "title": "<lang key=cmh.quest.home.ouvrir_sur_le_monde.objective.0>"
     }
   ],

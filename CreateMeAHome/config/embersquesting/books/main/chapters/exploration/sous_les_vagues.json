@@ -17,7 +17,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "location",
+      "structure": "#minecraft:ocean_ruin",
       "title": "<lang key=cmh.quest.exploration.sous_les_vagues.objective.0>"
     }
   ]

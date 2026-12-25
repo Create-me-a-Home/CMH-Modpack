@@ -17,8 +17,10 @@
   },
   "tasks": [
     {
-      "type": "advancement",
-      "advancement": "cmh:life/day_counter",
+      "type": "stat",
+      "stat": "minecraft:play_time",
+      "min": 120000,
+      "since_start": true,
       "title": "<lang key=cmh.quest.life.combien_de_jours_deja.objective.0>"
     }
   ]

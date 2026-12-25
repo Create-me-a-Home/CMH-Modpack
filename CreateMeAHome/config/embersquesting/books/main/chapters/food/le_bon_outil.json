@@ -17,7 +17,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "craft",
+      "tag": "farmersdelight:tools/knives",
       "title": "<lang key=cmh.quest.food.le_bon_outil.objective.0>"
     }
   ]

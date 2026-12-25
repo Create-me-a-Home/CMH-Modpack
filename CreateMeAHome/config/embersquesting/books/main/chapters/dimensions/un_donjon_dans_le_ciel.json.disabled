@@ -16,7 +16,8 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "location",
+      "structure": "aether:bronze_dungeon",
       "title": "<lang key=cmh.quest.dimensions.un_donjon_dans_le_ciel.objective.0>"
     }
   ]

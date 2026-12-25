@@ -20,6 +20,7 @@
       "type": "stat",
       "stat": "minecraft:deaths",
       "min": 1,
+      "since_start": true,
       "title": "<lang key=cmh.quest.home.ca_arrive_a_tout_le_monde.objective.0>"
     }
   ]

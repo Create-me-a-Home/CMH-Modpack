@@ -17,7 +17,9 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "use_on_entity",
+      "item": "minecraft:shears",
+      "entity": "minecraft:sheep",
       "title": "<lang key=cmh.quest.food.la_laine_sans_violence.objective.0>"
     }
   ]

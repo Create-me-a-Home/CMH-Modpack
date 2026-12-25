@@ -17,7 +17,14 @@
   },
   "tasks": [
     {
-      "type": "checkmark",
+      "type": "place_block",
+      "block": "#minecraft:campfires",
+      "while": [
+        {
+          "type": "sky",
+          "at": "target"
+        }
+      ],
       "title": "<lang key=cmh.quest.home.expansion_foyer_exterieur_1.objective.0>"
     }
   ]
