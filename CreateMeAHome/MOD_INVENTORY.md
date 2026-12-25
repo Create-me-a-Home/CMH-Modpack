@@ -1,6 +1,6 @@
 ﻿# Create Me a Home - inventaire des mods
 
-- Mis a jour: 2026-12-25 21:54:47
+- Mis a jour: 2026-12-25 23:21:48
 - Palier valide indique: non precise
 - Actifs: 455
 - Desactives: 0
@@ -461,7 +461,7 @@
 - `zoomify` [client] Zoomify (Zoom)
 - `cmh-book-piles-1.0.0` [both] cmh-book-piles-1.0.0
 - `cmh-dishes-1.0.0` [both] cmh-dishes-1.0.0
-- `cmh-tweaks-1.1.0` [both] cmh-tweaks-1.1.0
+- `cmh-tweaks-1.2.0` [both] cmh-tweaks-1.2.0
 - `emi-chipped-1.0.0` [both] emi-chipped-1.0.0
 
 ## Desactives

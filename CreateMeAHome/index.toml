@@ -7017,8 +7017,8 @@ file = "mods/cmh-dishes-1.0.0.jar"
 hash = "3ebe9976e55aa7163ca320b3f61c601569b8ef3389ab7837003f16742ceb8653"
 
 [[files]]
-file = "mods/cmh-tweaks-1.1.0.jar"
-hash = "53f39059066321a3d9f3c5a3fb8cc38866ba46ca98bb1423d13b52a5843e0956"
+file = "mods/cmh-tweaks-1.2.0.jar"
+hash = "ffdbe6418d5dee0c21ee8b204e180e425028ae6ba92de40d786576c036240bb3"
 
 [[files]]
 file = "mods/codxlib.pw.toml"

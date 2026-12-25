@@ -18,15 +18,15 @@ Conventions
 
 ## 1.2.0 (draft) — On the Menu
 
-Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted book piles, minimap icons, emotes and AFK Camera shots), a new look for menus, smoother first hours, and updates 140 mods and packs.
+Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted book piles, emotes and AFK Camera shots), a new look for menus, smoother first hours, and updates 139 mods and packs.
 
 ### Highlights
 
-- New content made for the pack: dishes you can serve on the table and eat portion by portion, enchanted book piles, minimap icons for 199 creatures, 10 emotes and 16 AFK Camera shots.
+- New content made for the pack: dishes you can serve on the table and eat portion by portion, enchanted book piles, 10 emotes and 16 AFK Camera shots.
 - Smoother first hours: early quests now complete on their own when you reach the goal.
 - A new look for menus and inventories with **Immersive Interfaces**.
 - 3D food in hand and 3D flowers, mushrooms and plants.
-- 140 mods and packs updated, tested together on a dedicated server.
+- 139 mods and packs updated, tested together on a dedicated server.
 - About 1.7 GB less memory used in game: the pack runs with 6 GB, the Modrinth App default, and 8 GB is recommended with shaders.
 
 ### Upgrading from 1.1.0
@@ -42,8 +42,7 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 
 - **CMH Served Dishes** (client and server): about 115 finished dishes from **Candlelight**, **Farm & Charm**, **Bakery**, **Meadow**, **Nature's Delight**, **Nether's Delight** and other food mods can be served on a table. Sneak and right-click with the dish to place it as a 3D meal; small pieces (cookies, cupcakes, slices, sandwiches, pastries) stack up to 4 on one plate. Right-click to eat it there, with the same food and effects as eating it in hand; sneak with an empty hand to take it back.
 - **CMH Enchanted Book Piles** (client-side): enchanted books placed with **Supplementaries** or stored in a chiseled bookshelf show the colours of their enchantment.
-- **CMH Tweaks** (client-side): the game no longer reloads all resources a second time at startup (**The Aether** with **Tips**, about 35 s saved), **Gliders** no longer searches every equipment slot for each block particle, leather armour and **Stellarity**'s Ancient, Hallowed and Shulker armour are no longer stretched with shaders, and screens opened in a world keep the vanilla background instead of **Immersive Panoramas**' blur, which flashed behind them with shaders.
-- [**CMH Minimap Icons**](https://modrinth.com/resourcepack/cmh-minimap-icons): 199 creatures from **Hybrid Aquatic**, **Fowl Play**, **Clutter**, **The Aether**, **Golem Overhaul** and other mods have their own icon on **Xaero's Minimap** instead of a dot.
+- **CMH Tweaks** (client-side): the game no longer reloads all resources a second time at startup (**The Aether** with **Tips**, about 35 s saved), **Gliders** no longer searches every equipment slot for each block particle, leather armour and **Stellarity**'s Ancient, Hallowed and Shulker armour are no longer stretched with shaders, and screens opened in a world keep the vanilla background instead of **Immersive Panoramas**' blur, which flashed behind them with shaders. Joining a world no longer freezes the game for about 30 seconds and the **EMI** item list is ready about 40 seconds sooner; "Loading terrain" now stays until the terrain around you is built, then fades into the world. Create stations show as markers on **Ember's Atlas**.
 - Enchanted book textures from [**Even Better Enchants**](https://modrinth.com/resourcepack/even-better-enchants) by Mythitorium, built into the pack without **CIT Resewn**: each enchanted book shows its enchantment, and books with several enchantments use a larger book. The 16 enchantments added by mods (**Create**, **Deeper Darker**, **Better Archeology**, **Farmer's Delight**, **Supplementaries**, **Vanilla Backport** and others) get new books in the same style.
 - 10 emotes (**Emotecraft**): Stretch, Cheers!, Bow, Thinking, Sit down, Celebrate, Hammering, Shrug, Warm hands and Phew. They work with the **Fresh Animations** player model.
 - 16 **AFK Camera** shots: orbits, crane and pull-back reveals, a spiral descent, a drone flyover, a push-in, low hero arcs, a top-down tilt, a sky drop, tracking and over-the-shoulder shots. Close shots stay within a few blocks so they also work indoors.
@@ -223,7 +222,6 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - **Fresh Animations** `1.10.4` → `1.11.3`
 - **Fresh Animations: Extensions** `1.8.1` → `1.10.3`
 - **Fresh Food** `1.3.8` → `1.3.9`
-- **Icon Xaero's** `1.22` → `1.23`
 - **Let's Do Seashells** `1.0` → `1.1`
 - **Os' Colorful Grasses** `S2` → `Short-26.3`
 - **True Doors** `1.1` → `1.4`
@@ -245,7 +243,7 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 
 - **Create Style Interface** was replaced by **Immersive Interfaces**.
 - Removed **Create Simple Storage Solid GUI**: **Tom's Simple Storage** terminals use their original look.
-- **Even More Xaero's Minimap Mod Support** was replaced by **CMH Minimap Icons**.
+- Removed **Even More Xaero's Minimap Mod Support**: Xaero's Minimap leaves the pack.
 - **Seamless Loading Screen** was replaced by **Smooth Loading Screen**.
 - **Enhanced Celestials** was replaced by **Enhanced Celestials 2** (Core, Default Lunar Events, and Shader Support for correct moons with shaders). Its lunar event names and messages are translated into French and Spanish.
 - **Create: Structures** was replaced by **Create: Structures Arise**.
@@ -317,7 +315,7 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 ### Removed
 
 - **QuestLog**, replaced by Ember's Questing.
-- **Xaero's Minimap** and **Xaero's World Map**, replaced by Ember's Atlas, with the resource packs made for them: **Icon Xaero's**, **Xaero's Naturalist Icons**, **CMH Minimap Icons** and **Purpura Skies: Xaero's Minimap Frame**. The Create train map, which needed Xaero's World Map, goes with them. Removing Xaero's World Map also avoids a crash of Create 6.0.8.1 with Fabric Loader 0.20.
+- **Xaero's Minimap** and **Xaero's World Map**, replaced by Ember's Atlas, with the resource packs made for them: **Icon Xaero's**, **Icon Fresh**, **Xaero's Naturalist Icons**, **CMH Minimap Icons** and **Purpura Skies: Xaero's Minimap Frame**. The Create train map, which needed Xaero's World Map, goes with them; Create stations stay visible, as markers on Ember's Atlas. Removing Xaero's World Map also avoids a crash of Create 6.0.8.1 with Fabric Loader 0.20.
 - **TxniLib**: no mod in the pack uses it anymore.
 - **Obscure API**: Aquamirae `7` no longer needs it. Its three enchantments (Distance, Fast Spin and Mirror) go with it.
 - **Reese's Sodium Options**: **Sodium Options API** `2` has its own settings screen.
@@ -326,6 +324,7 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 ### Updated
 
 - 90 mods and packs updated (full list in the 1.2.0 release notes).
+- **CMH Tweaks** (client-side) moves to `1.2.0`. Joining a world no longer freezes the game for about 30 seconds, and the **EMI** item list is ready about 40 seconds sooner. Create stations show as markers on **Ember's Atlas**, in a "Create stations" group, on the map, the minimap and as waypoints; they follow renamed and removed stations. **Gliders** updraft particles first check that the block makes updrafts (fire, magma, campfires) before looking for a glider in your equipment slots: while you flew, this search ran for every animated block nearby and took about 4 % of the render thread.
 
 ### Changed
 
