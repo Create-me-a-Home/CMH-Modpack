@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.home.une_image_dans_la_maison.title>",
+  "icon": "minecraft:painting",
+  "description": [
+    "<lang key=cmh.quest.home.une_image_dans_la_maison.description>"
+  ],
+  "x": 6,
+  "y": -4.5,
+  "deps": {
+    "all": [
+      "home/accrocher_un_souvenir"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.une_image_dans_la_maison.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "waterframes:frame",
+      "count": 1,
+      "title": "<lang key=cmh.quest.home.une_image_dans_la_maison.objective.1>"
+    }
+  ]
+}

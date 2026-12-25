@@ -1,5 +1,6 @@
 {
   "values": [
-    "deathcount:load"
+    "deathcount:load",
+    "cmh:stellarity_join_message_off"
   ]
 }

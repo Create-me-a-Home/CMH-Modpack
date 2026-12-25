@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.pas_seulement_quatre_murs.title>",
+  "icon": "minecraft:oak_fence",
+  "description": [
+    "<lang key=cmh.quest.home.pas_seulement_quatre_murs.description>"
+  ],
+  "x": 20,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "home/voir_dehors",
+      "home/une_maison_avec_un_dehors"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.pas_seulement_quatre_murs.objective.0>"
+    }
+  ]
+}

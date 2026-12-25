@@ -1,0 +1,7 @@
+{
+  "title": "<lang key=cmh.chapter.home>",
+  "icon": "minecraft:campfire",
+  "order": 10,
+  "scope": "solo",
+  "visibility": "always_hidden"
+}

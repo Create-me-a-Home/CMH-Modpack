@@ -1,0 +1,33 @@
+{
+  "title": "<lang key=cmh.quest.industry.automatisation_responsable.title>",
+  "icon": "create:stockpile_switch",
+  "description": [
+    "<lang key=cmh.quest.industry.automatisation_responsable.description>"
+  ],
+  "x": 12,
+  "y": -2.25,
+  "deps": {
+    "all": [
+      "industry/suffisant_c_est_suffisant",
+      "industry/on_coupe_en_partant",
+      "industry/le_trop_plein_n_est_pas_un_systeme",
+      "industry/la_vitesse_n_est_pas_le_but"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.automatisation_responsable.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:silver_coin",
+      "count": 2
+    }
+  ]
+}

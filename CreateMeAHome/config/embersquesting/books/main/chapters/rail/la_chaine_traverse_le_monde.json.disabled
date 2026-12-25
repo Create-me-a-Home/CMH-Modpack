@@ -1,0 +1,44 @@
+{
+  "title": "<lang key=cmh.quest.rail.la_chaine_traverse_le_monde.title>",
+  "icon": "create:track",
+  "description": [
+    "<lang key=cmh.quest.rail.la_chaine_traverse_le_monde.description>"
+  ],
+  "x": 26,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "rail/du_champ_a_la_ville",
+      "rail/de_la_mine_a_l_atelier",
+      "rail/de_l_atelier_au_marche",
+      "rail/une_plateforme_logistique"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.la_chaine_traverse_le_monde.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.la_chaine_traverse_le_monde.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:portable_storage_interface",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.la_chaine_traverse_le_monde.objective.2>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:item_vault",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.la_chaine_traverse_le_monde.objective.3>"
+    }
+  ]
+}

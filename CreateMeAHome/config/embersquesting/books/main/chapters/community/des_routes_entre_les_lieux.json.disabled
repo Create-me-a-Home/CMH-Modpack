@@ -1,0 +1,30 @@
+{
+  "title": "<lang key=cmh.quest.community.des_routes_entre_les_lieux.title>",
+  "icon": "minecraft:dirt_path",
+  "description": [
+    "<lang key=cmh.quest.community.des_routes_entre_les_lieux.description>"
+  ],
+  "x": 8,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "community/un_chemin_plutot_qu_une_tranchee",
+      "community/un_deuxieme_lieu_existe"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.des_routes_entre_les_lieux.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "via_romana:warp_block",
+      "count": 1,
+      "title": "<lang key=cmh.quest.community.des_routes_entre_les_lieux.objective.1>"
+    }
+  ]
+}

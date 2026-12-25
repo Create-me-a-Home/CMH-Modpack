@@ -177,6 +177,7 @@
   "gui.c.temperature.temperate": "Tempéré",
   "gui.c.temperature.heat_stroke": "Coup de chaleur",
   "gui.c.temperature.frostbite": "Gelures",
+  "gui.c.temperature.icy": "Glacial",
   "gui.c.temperature.normal": "Normal",
   "gui.c.direction.north": "Nord",
   "gui.c.direction.east": "Est",

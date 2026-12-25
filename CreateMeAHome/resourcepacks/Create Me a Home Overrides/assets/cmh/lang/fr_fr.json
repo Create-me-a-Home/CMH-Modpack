@@ -3171,5 +3171,10 @@
   "item.cmh.ferryman_ring": "Anneau du passeur",
   "tooltip.cmh.ferryman_ring": "Anneau : nage plus vite dans les rivières et la mer",
   "item.cmh.builder_gloves": "Gants du bâtisseur",
-  "tooltip.cmh.builder_gloves": "Main : mine et construis un peu plus vite"
+  "tooltip.cmh.builder_gloves": "Main : mine et construis un peu plus vite",
+  "cmh.questlog_import.done": "Ta progression QuestLog a été reprise dans le livre de quêtes : %s quêtes terminées, %s en cours.",
+  "cmh.menu.discord": "Discord",
+  "cmh.menu.modrinth": "Modrinth",
+  "cmh.menu.github": "GitHub",
+  "cmh.menu.host_server": "Héberger un serveur"
 }

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.une_courroie_entre_les_postes.title>",
+  "icon": "create:belt_connector",
+  "description": [
+    "<lang key=cmh.quest.create.une_courroie_entre_les_postes.description>"
+  ],
+  "x": 10,
+  "y": 7.5,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:belt_connector",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.une_courroie_entre_les_postes.objective.0>"
+    }
+  ]
+}

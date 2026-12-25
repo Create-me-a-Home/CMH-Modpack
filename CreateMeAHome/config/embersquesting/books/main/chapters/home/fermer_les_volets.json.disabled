@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.fermer_les_volets.title>",
+  "icon": "minecraft:oak_trapdoor",
+  "description": [
+    "<lang key=cmh.quest.home.fermer_les_volets.description>"
+  ],
+  "x": 6,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "home/voir_dehors"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.fermer_les_volets.objective.0>"
+    }
+  ]
+}

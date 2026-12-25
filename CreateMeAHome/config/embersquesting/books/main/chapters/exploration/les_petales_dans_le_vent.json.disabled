@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.les_petales_dans_le_vent.title>",
+  "icon": "minecraft:cherry_sapling",
+  "description": [
+    "<lang key=cmh.quest.exploration.les_petales_dans_le_vent.description>"
+  ],
+  "x": 0,
+  "y": -4.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:cherry_grove",
+      "title": "<lang key=cmh.quest.exploration.les_petales_dans_le_vent.objective.0>"
+    }
+  ]
+}

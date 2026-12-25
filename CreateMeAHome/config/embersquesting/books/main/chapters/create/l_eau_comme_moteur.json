@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.l_eau_comme_moteur.title>",
+  "icon": "create:water_wheel",
+  "description": [
+    "<lang key=cmh.quest.create.l_eau_comme_moteur.description>"
+  ],
+  "x": 4,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "create/premier_alliage"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:water_wheel",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.l_eau_comme_moteur.objective.0>"
+    }
+  ]
+}

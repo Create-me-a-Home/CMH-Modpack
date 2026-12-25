@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.prendre_le_temps_de_s_asseoir.title>",
+  "icon": "minecraft:oak_stairs",
+  "description": [
+    "<lang key=cmh.quest.home.prendre_le_temps_de_s_asseoir.description>"
+  ],
+  "x": 4,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "home/habiter_le_foyer"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.prendre_le_temps_de_s_asseoir.objective.0>"
+    }
+  ]
+}

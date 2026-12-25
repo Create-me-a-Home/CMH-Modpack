@@ -1,0 +1,37 @@
+{
+  "title": "<lang key=cmh.quest.exploration.a_cheval.title>",
+  "icon": "minecraft:saddle",
+  "description": [
+    "<lang key=cmh.quest.exploration.a_cheval.description>"
+  ],
+  "x": 2,
+  "y": -11.25,
+  "deps": {
+    "all": [
+      "exploration/la_route_se_mesure"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:horse_one_cm",
+      "min": 100000,
+      "title": "<lang key=cmh.quest.exploration.a_cheval.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "minecraft:wheat",
+      "count": 12
+    }
+  ]
+}

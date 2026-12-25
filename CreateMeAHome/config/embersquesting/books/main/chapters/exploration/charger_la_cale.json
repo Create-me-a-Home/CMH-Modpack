@@ -1,0 +1,32 @@
+{
+  "title": "<lang key=cmh.quest.exploration.charger_la_cale.title>",
+  "icon": "minecraft:oak_chest_boat",
+  "description": [
+    "<lang key=cmh.quest.exploration.charger_la_cale.description>"
+  ],
+  "x": 6,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "exploration/un_endroit_ou_accoster"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:oak_chest_boat",
+      "count": 1,
+      "title": "<lang key=cmh.quest.exploration.charger_la_cale.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 6
+    }
+  ]
+}

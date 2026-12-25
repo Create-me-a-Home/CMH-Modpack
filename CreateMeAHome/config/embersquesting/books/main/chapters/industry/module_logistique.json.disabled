@@ -1,0 +1,35 @@
+{
+  "title": "<lang key=cmh.quest.industry.module_logistique.title>",
+  "icon": "create:brass_funnel",
+  "description": [
+    "<lang key=cmh.quest.industry.module_logistique.description>"
+  ],
+  "x": 14,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "industry/automatisation_responsable"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.module_logistique.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:brass_funnel",
+      "count": 1,
+      "title": "<lang key=cmh.quest.industry.module_logistique.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:depot",
+      "count": 1,
+      "title": "<lang key=cmh.quest.industry.module_logistique.objective.2>"
+    }
+  ]
+}

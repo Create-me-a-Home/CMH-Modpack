@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.exploration.expansion_boussole_de_biome_1.title>",
+  "icon": "naturescompass:naturescompass",
+  "description": [
+    "<lang key=cmh.quest.exploration.expansion_boussole_de_biome_1.description>"
+  ],
+  "x": 4,
+  "y": -6.0,
+  "deps": {
+    "all": [
+      "exploration/garder_le_nord"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "naturescompass:naturescompass",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.exploration.expansion_boussole_de_biome_1.objective.0>"
+    }
+  ]
+}

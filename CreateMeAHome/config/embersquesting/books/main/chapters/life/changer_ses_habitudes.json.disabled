@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.life.changer_ses_habitudes.title>",
+  "icon": "minecraft:clock",
+  "description": [
+    "<lang key=cmh.quest.life.changer_ses_habitudes.description>"
+  ],
+  "x": 4,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "life/le_printemps_revient",
+      "life/les_longues_journees",
+      "life/les_feuilles_changent",
+      "life/le_premier_hiver"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.changer_ses_habitudes.objective.0>"
+    }
+  ]
+}

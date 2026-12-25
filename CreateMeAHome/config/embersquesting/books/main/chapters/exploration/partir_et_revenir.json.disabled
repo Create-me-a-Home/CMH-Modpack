@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.partir_et_revenir.title>",
+  "icon": "minecraft:lodestone",
+  "description": [
+    "<lang key=cmh.quest.exploration.partir_et_revenir.description>"
+  ],
+  "x": 6,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "exploration/courir_vraiment_loin",
+      "exploration/mettre_le_monde_sur_papier"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.partir_et_revenir.objective.0>"
+    }
+  ]
+}

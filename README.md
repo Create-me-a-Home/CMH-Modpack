@@ -15,7 +15,7 @@ This repository is where the pack is made: the pack itself, and every script use
 | `CreateMeAHome/mods/`, `resourcepacks/`, `shaderpacks/` | One `.pw.toml` file per project, pointing to its official download on Modrinth (and CurseForge when the same file exists there). The only jars are the pack's own mods. |
 | `CreateMeAHome/config/`, `defaultconfigs/` | Mod configuration. `config/yosbr/` holds the defaults applied on a new install only. |
 | `CreateMeAHome/kubejs/` | Recipes, quests, loot, tags, data packs and client assets written for the pack. |
-| `CreateMeAHome/resourcepacks/Create Me a Home Overrides/` | The pack's own resource pack (translations, model fixes). CMH Minimap Icons comes from its own repository, as a zip. |
+| `CreateMeAHome/resourcepacks/Create Me a Home Overrides/`, `CMH Essentials/` | The pack's own resource packs: Overrides on top of the others (translations, model fixes), Essentials under them (a selection of [Vanilla Tweaks](https://vanillatweaks.net/)). |
 | `CreateMeAHome/emotes/` | Emotecraft emotes made for the pack. |
 | `CreateMeAHome/CREDITS.md` | Every third-party project shipped inside the pack files, with its author and license. |
 | `CreateMeAHome/scripts/` | Build and release, checks, local test server and client launch, smoke and performance tests. |
@@ -55,7 +55,7 @@ Fork the repository, change `name`, `author` and `version` in `CreateMeAHome/pac
 
 AI is used as an assistance tool throughout the development of this modpack. It helps with Packwiz-based assembly, compatibility checks, visual and design consistency, brainstorming, progression design, balancing, and automating repetitive or tedious tasks involved in modpack creation. Final creative decisions and curation remain human-made, and every change is reviewed, tested and validated by the author before release.
 
-Human-made images and textures remain the priority, and their artists are credited and valued. The visuals made for the pack, such as the Xaero's Minimap icons and the enchanted book piles, come from in-game captures and from existing human-made textures, not from image-generation AI.
+Human-made images and textures remain the priority, and their artists are credited and valued. The visuals made for the pack, such as the minimap icons and the enchanted book piles, come from in-game captures and from existing human-made textures, not from image-generation AI.
 
 ## License
 

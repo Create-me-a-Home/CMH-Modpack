@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.la_lave_devient_une_route.title>",
+  "icon": "minecraft:lava_bucket",
+  "description": [
+    "<lang key=cmh.quest.dimensions.la_lave_devient_une_route.description>"
+  ],
+  "x": 8,
+  "y": -3.75,
+  "deps": {
+    "all": [
+      "dimensions/au_dessus_de_la_lave"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.la_lave_devient_une_route.objective.0>"
+    }
+  ]
+}

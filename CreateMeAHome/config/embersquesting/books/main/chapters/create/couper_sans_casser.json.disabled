@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.couper_sans_casser.title>",
+  "icon": "create:clutch",
+  "description": [
+    "<lang key=cmh.quest.create.couper_sans_casser.description>"
+  ],
+  "x": 12,
+  "y": 8.25,
+  "deps": {
+    "all": [
+      "create/faire_voyager_la_rotation"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:clutch",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.couper_sans_casser.objective.0>"
+    }
+  ]
+}

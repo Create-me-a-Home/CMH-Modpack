@@ -1,0 +1,36 @@
+{
+  "title": "<lang key=cmh.quest.rail.un_wagon_qui_a_un_metier.title>",
+  "icon": "minecraft:chest_minecart",
+  "description": [
+    "<lang key=cmh.quest.rail.un_wagon_qui_a_un_metier.description>"
+  ],
+  "x": 18,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "rail/le_stockage_vient_au_train",
+      "rail/un_coffre_a_l_echelle_industrielle"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.un_wagon_qui_a_un_metier.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:item_vault",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.un_wagon_qui_a_un_metier.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:portable_storage_interface",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.un_wagon_qui_a_un_metier.objective.2>"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+name = "Golem Patrol"
+filename = "golem_patrol-fabric-1.0.1+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3O15PWQy/versions/lYYxqIsz/golem_patrol-fabric-1.0.1%2Bmc1.20.1.jar"
+hash-format = "sha512"
+hash = "11267537897232260c1f9b8b0f19f8d15749cab46a5bb282bc3db6927a5f60b45666074201c3ef69a53e7bc8c3c4ea7b46e66ea1d4bf646ce84b4493d0717131"
+
+[update]
+[update.modrinth]
+mod-id = "3O15PWQy"
+version = "lYYxqIsz"

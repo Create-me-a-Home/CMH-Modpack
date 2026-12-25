@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.au_dessus_des_nuages_bas.title>",
+  "icon": "minecraft:cornflower",
+  "description": [
+    "<lang key=cmh.quest.exploration.au_dessus_des_nuages_bas.description>"
+  ],
+  "x": 0,
+  "y": -27.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:meadow",
+      "title": "<lang key=cmh.quest.exploration.au_dessus_des_nuages_bas.objective.0>"
+    }
+  ]
+}

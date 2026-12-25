@@ -1,0 +1,18 @@
+{
+  "title": "<lang key=cmh.quest.home.le_monde_est_grand.title>",
+  "icon": "minecraft:compass",
+  "description": [
+    "<lang key=cmh.quest.home.le_monde_est_grand.description>"
+  ],
+  "x": 0,
+  "y": 0.0,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.le_monde_est_grand.objective.0>"
+    }
+  ]
+}

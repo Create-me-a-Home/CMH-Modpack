@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.expansion_observer_avant_d_entrer_2.title>",
+  "icon": "minecraft:spyglass",
+  "description": [
+    "<lang key=cmh.quest.exploration.expansion_observer_avant_d_entrer_2.description>"
+  ],
+  "x": 26,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "exploration/expansion_boussole_de_biome_2"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.expansion_observer_avant_d_entrer_2.objective.0>"
+    }
+  ]
+}

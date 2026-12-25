@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.life.le_bateau_laisse_une_trace.title>",
+  "icon": "minecraft:oak_boat",
+  "description": [
+    "<lang key=cmh.quest.life.le_bateau_laisse_une_trace.description>"
+  ],
+  "x": 0,
+  "y": -6.0,
+  "deps": {
+    "all": [
+      "exploration/suivre_la_riviere"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:life/boat_wake",
+      "title": "<lang key=cmh.quest.life.le_bateau_laisse_une_trace.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.le_monument.title>",
+  "icon": "minecraft:sea_lantern",
+  "description": [
+    "<lang key=cmh.quest.exploration.le_monument.description>"
+  ],
+  "x": 0,
+  "y": -9.0,
+  "deps": {
+    "all": [
+      "home/un_endroit_a_soi"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "structure": "minecraft:monument",
+      "title": "<lang key=cmh.quest.exploration.le_monument.objective.0>"
+    }
+  ]
+}

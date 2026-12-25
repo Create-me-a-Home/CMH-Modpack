@@ -1,16 +1,16 @@
 name = "Hoe Tweaks"
-filename = "hoetweaks-1.20.1-3.6.jar"
+filename = "hoetweaks-1.20.1-3.7.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/9vlChzlU/versions/vXFn7L4a/hoetweaks-1.20.1-3.6.jar"
+url = "https://cdn.modrinth.com/data/9vlChzlU/versions/AoIq4Srg/hoetweaks-1.20.1-3.7.jar"
 hash-format = "sha512"
-hash = "79d0e2a4dcb96ab0f5639dfe6c34177b4e15012bb666961a8bdc1adbda921366775e96196af5584a64ab8f29865d9c6ca75c51d775ff1d1c406dcd8d06c30bf3"
+hash = "c82e0838b7c13152b5ed1bb8cbe46b7a9beb424d54ad62ad3136aa1f4e072ddadc535c1dc7715912ac338e8166d5a57c39b66179872f9fb35da940a50f8f9d71"
 
 [update]
 [update.modrinth]
 mod-id = "9vlChzlU"
-version = "vXFn7L4a"
+version = "AoIq4Srg"
 
 [update.curseforge]
 project-id = 523830

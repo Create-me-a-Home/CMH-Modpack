@@ -3,14 +3,14 @@ filename = "Fresh Food.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/UoLAbzII/versions/ghfAWfn6/Fresh%20Food.zip"
+url = "https://cdn.modrinth.com/data/UoLAbzII/versions/pAHPKNRe/Fresh%20Food.zip"
 hash-format = "sha512"
-hash = "f449cb6c2efbeb981305b441e6db4d7c8f8cf5ae9bb9eebc2dbc9637a96aa2e24eb8bf14d9f1fdfb06eb0c996faa89970cb29cbe8083f24354ef858ef5958303"
+hash = "bd39bc6e0be53c829099d57e60baf0130549f71fbfba6723a0ae354667eda954a4b73d2abb590f342de5e3ba2cf7ab291d8194dd48a49cbfa7c697cc9f23085b"
 
 [update]
 [update.modrinth]
 mod-id = "UoLAbzII"
-version = "ghfAWfn6"
+version = "pAHPKNRe"
 
 [update.curseforge]
 project-id = 1238490

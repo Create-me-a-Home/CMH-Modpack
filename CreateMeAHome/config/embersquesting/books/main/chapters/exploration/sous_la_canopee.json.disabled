@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.sous_la_canopee.title>",
+  "icon": "minecraft:jungle_sapling",
+  "description": [
+    "<lang key=cmh.quest.exploration.sous_la_canopee.description>"
+  ],
+  "x": 0,
+  "y": 10.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:jungle",
+      "title": "<lang key=cmh.quest.exploration.sous_la_canopee.objective.0>"
+    }
+  ]
+}

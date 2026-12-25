@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.life.nager_avec_eux.title>",
+  "icon": "minecraft:cod",
+  "description": [
+    "<lang key=cmh.quest.life.nager_avec_eux.description>"
+  ],
+  "x": 2,
+  "y": 9.75,
+  "deps": {
+    "all": [
+      "life/un_monde_sous_la_surface"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.nager_avec_eux.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.food.le_classique.title>",
+  "icon": "minecraft:cake",
+  "description": [
+    "<lang key=cmh.quest.food.le_classique.description>"
+  ],
+  "x": 14,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "food/du_lait_frais",
+      "food/des_oeufs_frais"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:cake",
+      "count": 1,
+      "title": "<lang key=cmh.quest.food.le_classique.objective.0>"
+    }
+  ]
+}

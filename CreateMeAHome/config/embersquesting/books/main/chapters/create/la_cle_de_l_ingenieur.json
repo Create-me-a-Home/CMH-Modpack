@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.la_cle_de_l_ingenieur.title>",
+  "icon": "create:wrench",
+  "description": [
+    "<lang key=cmh.quest.create.la_cle_de_l_ingenieur.description>"
+  ],
+  "x": 4,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "create/premier_alliage"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:wrench",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.la_cle_de_l_ingenieur.objective.0>"
+    }
+  ]
+}

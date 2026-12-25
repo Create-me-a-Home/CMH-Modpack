@@ -28,7 +28,7 @@ def load_json(path):
 
 
 def flatten_objective_types(quest):
-    return [obj.get("type", "") for obj in quest.get("objectives", []) if isinstance(obj, dict)]
+    return [task.get("type", "") for task in quest.get("tasks", []) if isinstance(task, dict)]
 
 
 def advancement_triggers(pack, adv_id):
@@ -76,7 +76,9 @@ def main():
     pack = Path(args.pack_dir).resolve()
     findings = []
 
-    for path in sorted((pack / "config/questlog/quests").rglob("*.json")):
+    for path in sorted((pack / "config/embersquesting/books/main/chapters").rglob("*.json")):
+        if path.name == "chapter.json":
+            continue
         quest = load_json(path)
         if not quest:
             continue
@@ -85,13 +87,13 @@ def main():
         text = f"{title} {desc}".lower()
         types = flatten_objective_types(quest)
         rel = path.relative_to(pack).as_posix()
-        adv_ids = [obj.get("advancement") for obj in quest.get("objectives", []) if isinstance(obj, dict) and obj.get("type") == "questlog:advancement"]
+        adv_ids = [obj.get("advancement") for obj in quest.get("tasks", []) if isinstance(obj, dict) and obj.get("type") == "advancement"]
         manual_advancement = bool(adv_ids) and all(
             advancement_triggers(pack, adv_id) == ["minecraft:impossible"]
             for adv_id in adv_ids
         )
 
-        if any(term in text for term in SOCIAL_TERMS) and "questlog:advancement" in types and not manual_advancement:
+        if any(term in text for term in SOCIAL_TERMS) and "advancement" in types and not manual_advancement:
             findings.append(
                 {
                     "quest": rel,
@@ -101,7 +103,7 @@ def main():
                     "objective_types": types,
                 }
             )
-        if any(term in text for term in PLACE_TERMS) and any(t in types for t in ["questlog:item_craft", "questlog:item_obtain"]):
+        if any(term in text for term in PLACE_TERMS) and any(t in types for t in ["craft", "item"]):
             findings.append(
                 {
                     "quest": rel,
@@ -111,7 +113,7 @@ def main():
                     "objective_types": types,
                 }
             )
-        if any(term in text for term in CRAFT_TERMS) and "questlog:item_obtain" in types:
+        if any(term in text for term in CRAFT_TERMS) and "item" in types:
             findings.append(
                 {
                     "quest": rel,

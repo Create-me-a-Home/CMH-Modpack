@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.l_hiver_permanent.title>",
+  "icon": "minecraft:snow_block",
+  "description": [
+    "<lang key=cmh.quest.exploration.l_hiver_permanent.description>"
+  ],
+  "x": 0,
+  "y": -13.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:snowy_plains",
+      "title": "<lang key=cmh.quest.exploration.l_hiver_permanent.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.entre_les_mangroves.title>",
+  "icon": "minecraft:mangrove_propagule",
+  "description": [
+    "<lang key=cmh.quest.exploration.entre_les_mangroves.description>"
+  ],
+  "x": 0,
+  "y": -18.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:mangrove_swamp",
+      "title": "<lang key=cmh.quest.exploration.entre_les_mangroves.objective.0>"
+    }
+  ]
+}

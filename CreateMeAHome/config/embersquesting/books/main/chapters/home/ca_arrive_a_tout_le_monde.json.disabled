@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.ca_arrive_a_tout_le_monde.title>",
+  "icon": "minecraft:skeleton_skull",
+  "description": [
+    "<lang key=cmh.quest.home.ca_arrive_a_tout_le_monde.description>"
+  ],
+  "x": 4,
+  "y": -6.0,
+  "deps": {
+    "all": [
+      "home/habiter_le_foyer"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:deaths",
+      "min": 1,
+      "title": "<lang key=cmh.quest.home.ca_arrive_a_tout_le_monde.objective.0>"
+    }
+  ]
+}

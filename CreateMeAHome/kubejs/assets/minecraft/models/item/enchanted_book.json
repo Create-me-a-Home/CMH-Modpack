@@ -312,24 +312,6 @@
     },
     {
       "predicate": {
-        "cmh:enchanted_book": 0.052
-      },
-      "model": "cmh:item/enchanted_book/obscure_api/distance"
-    },
-    {
-      "predicate": {
-        "cmh:enchanted_book": 0.053
-      },
-      "model": "cmh:item/enchanted_book/obscure_api/fast_spin"
-    },
-    {
-      "predicate": {
-        "cmh:enchanted_book": 0.054
-      },
-      "model": "cmh:item/enchanted_book/obscure_api/mirror"
-    },
-    {
-      "predicate": {
         "cmh:enchanted_book": 0.055
       },
       "model": "cmh:item/enchanted_book/supplementaries/stasis"

@@ -1,0 +1,13 @@
+name = "Ember's Teams and Claims"
+filename = "embersteamsandclaims-fabric-1.20.1-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cNlS26J4/versions/9PfZX78Q/embersteamsandclaims-fabric-1.20.1-2.1.0.jar"
+hash-format = "sha512"
+hash = "d7dd8841e77ce525de26689c4b5b014dfea90d702601da5b2639b9dce75c2fc4f160647e9acbed91572ca5928e91a0176a82af56a1255d06a975078f83a0fd94"
+
+[update]
+[update.modrinth]
+mod-id = "cNlS26J4"
+version = "9PfZX78Q"

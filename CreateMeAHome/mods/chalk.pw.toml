@@ -1,16 +1,16 @@
 name = "Chalk (Fabric)"
-filename = "chalk-2.2.0.jar"
+filename = "chalk-2.2.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OrtjXTCH/versions/jWMVQdZu/chalk-2.2.0.jar"
+url = "https://cdn.modrinth.com/data/OrtjXTCH/versions/AnIA4EcY/chalk-2.2.4.jar"
 hash-format = "sha512"
-hash = "d214521ae4bae118b5d2f567c1ab094d940130d2cadfd9284b2e39429ac79b088f82f54d704c865fc18e3af903690b1d5cf296ad8e19c727877f5b818e27d988"
+hash = "75d8a61b9d037f8bae30d6694dab4813b5f77fdf20c0bfd7a6ec9d2e25815cc03473b28a0366cbf33eda9bd90070e3d6a442fc051270161741b1924eba201a7e"
 
 [update]
 [update.modrinth]
 mod-id = "OrtjXTCH"
-version = "jWMVQdZu"
+version = "AnIA4EcY"
 
 [update.curseforge]
 project-id = 535541

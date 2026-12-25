@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.create.et_pourtant_elle_tourne.title>",
+  "icon": "create:cogwheel",
+  "description": [
+    "<lang key=cmh.quest.create.et_pourtant_elle_tourne.description>"
+  ],
+  "x": 8,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "create/la_riviere_travaille"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:create/first_rotation",
+      "title": "<lang key=cmh.quest.create.et_pourtant_elle_tourne.objective.0>"
+    }
+  ]
+}

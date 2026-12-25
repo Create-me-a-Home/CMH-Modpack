@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.exploration.deux_cartes_ne_racontent_pas_la_meme_chose.title>",
+  "icon": "minecraft:filled_map",
+  "description": [
+    "<lang key=cmh.quest.exploration.deux_cartes_ne_racontent_pas_la_meme_chose.description>"
+  ],
+  "x": 0,
+  "y": -19.5,
+  "deps": {
+    "all": [
+      "home/un_endroit_a_soi"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.deux_cartes_ne_racontent_pas_la_meme_chose.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.des_traces_sous_nos_pieds.title>",
+  "icon": "minecraft:brush",
+  "description": [
+    "<lang key=cmh.quest.exploration.des_traces_sous_nos_pieds.description>"
+  ],
+  "x": 0,
+  "y": -21.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "structure": "minecraft:trail_ruins",
+      "title": "<lang key=cmh.quest.exploration.des_traces_sous_nos_pieds.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.tourner_le_coin.title>",
+  "icon": "create:gearbox",
+  "description": [
+    "<lang key=cmh.quest.create.tourner_le_coin.description>"
+  ],
+  "x": 12,
+  "y": 11.25,
+  "deps": {
+    "all": [
+      "create/faire_voyager_la_rotation"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:gearbox",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.tourner_le_coin.objective.0>"
+    }
+  ]
+}

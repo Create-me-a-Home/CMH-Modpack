@@ -29,6 +29,10 @@ A traiter avant de reactiver, puis lancer `npm run cmh:curseforge:audit` et un b
   Leaves (MIT, present sur CurseForge), Alex's Caves Continued (LGPL-3.0) et CodxLib (CC BY-NC-ND 4.0 :
   redistribution non modifiee avec credit, a confirmer) ; verifier que le fichier CurseForge est identique.
 
+- **Mises a jour du 2026-12-24** (89 metafichiers, dont Aquamirae 7 et Streams Reflowing 3.0, loader 0.20.1) : les `[update.curseforge]` gardent l'ancien
+  file-id. Lancer `tools/curseforge_realign.py` sur `mods/`, `resourcepacks/` et `shaderpacks/` avant la reprise.
+  Chalk et EMIffect reviennent a leur derniere version Modrinth (2.2.4 et 2.1.6), plus recente que le fichier CurseForge.
+
 ## Fonctionnement (quand CurseForge est actif)
 
 `npm run cmh:build -- -CurseForge` produit trois archives depuis la meme source (`tools/release_exports.py`) :

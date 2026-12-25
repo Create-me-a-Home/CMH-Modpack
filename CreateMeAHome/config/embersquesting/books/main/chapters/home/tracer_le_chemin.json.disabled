@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.tracer_le_chemin.title>",
+  "icon": "minecraft:cartography_table",
+  "description": [
+    "<lang key=cmh.quest.home.tracer_le_chemin.description>"
+  ],
+  "x": 20,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "home/un_atelier_qui_vit"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:interact_with_cartography_table",
+      "min": 1,
+      "title": "<lang key=cmh.quest.home.tracer_le_chemin.objective.0>"
+    }
+  ]
+}

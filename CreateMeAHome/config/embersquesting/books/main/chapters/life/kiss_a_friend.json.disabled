@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.life.kiss_a_friend.title>",
+  "icon": "minecraft:poppy",
+  "description": [
+    "<lang key=cmh.quest.life.kiss_a_friend.description>"
+  ],
+  "x": 2,
+  "y": -12.75,
+  "deps": {
+    "all": [
+      "life/dire_bonjour_autrement"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.kiss_a_friend.objective.0>"
+    }
+  ]
+}

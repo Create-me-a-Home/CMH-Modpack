@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.sous_les_vagues.title>",
+  "icon": "minecraft:prismarine",
+  "description": [
+    "<lang key=cmh.quest.exploration.sous_les_vagues.description>"
+  ],
+  "x": 0,
+  "y": 15.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.sous_les_vagues.objective.0>"
+    }
+  ]
+}

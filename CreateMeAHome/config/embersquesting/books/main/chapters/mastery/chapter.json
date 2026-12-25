@@ -1,0 +1,7 @@
+{
+  "title": "<lang key=cmh.chapter.mastery>",
+  "icon": "minecraft:dragon_egg",
+  "order": 100,
+  "scope": "solo",
+  "visibility": "always_hidden"
+}

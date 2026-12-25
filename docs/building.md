@@ -49,7 +49,9 @@ These scripts rebuild assets that are already committed. Install the Python depe
 
 ## The pack's own addons
 
-The jars of CMH Enchanted Book Piles, CMH Served Dishes and CMH Tweaks in `mods/`, and the CMH Minimap Icons zip in `resourcepacks/`, are the files of the addons' GitHub Releases. The pack never builds them: each addon is built by the release workflow of its own repository, from a version tag.
+The jars of CMH Enchanted Book Piles, CMH Served Dishes and CMH Tweaks in `mods/` are the files of the addons' GitHub Releases. The pack never builds them: each addon is built by the release workflow of its own repository, from a version tag.
+
+The server zip leaves out Ember's mods (Ember's Atlas, Questing, Teams and Claims, Restrictions Lib): Ember's Modding License lets a launcher download them, not a server pack ship them. `tools/release_exports.py` (`DOWNLOAD_ONLY`) replaces them with `DOWNLOAD-EMBER-MODS.txt`, the curl commands that fetch them from Modrinth; add any new Ember mod to that list.
 
 ## Releasing
 

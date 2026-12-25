@@ -1,0 +1,31 @@
+{
+  "title": "<lang key=cmh.quest.home.faire_vivre_le_quotidien.title>",
+  "icon": "minecraft:clock",
+  "description": [
+    "<lang key=cmh.quest.home.faire_vivre_le_quotidien.description>"
+  ],
+  "x": 2,
+  "y": -2.25,
+  "deps": {
+    "all": [
+      "home/le_monde_est_grand"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:life/day_counter",
+      "title": "<lang key=cmh.quest.home.faire_vivre_le_quotidien.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 1
+    }
+  ]
+}

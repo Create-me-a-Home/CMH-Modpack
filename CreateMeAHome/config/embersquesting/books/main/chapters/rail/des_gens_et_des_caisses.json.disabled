@@ -1,0 +1,36 @@
+{
+  "title": "<lang key=cmh.quest.rail.des_gens_et_des_caisses.title>",
+  "icon": "minecraft:chest_minecart",
+  "description": [
+    "<lang key=cmh.quest.rail.des_gens_et_des_caisses.description>"
+  ],
+  "x": 28,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "rail/la_chaine_traverse_le_monde",
+      "rail/une_vraie_ligne_publique"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.des_gens_et_des_caisses.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track_station",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.des_gens_et_des_caisses.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:item_vault",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.des_gens_et_des_caisses.objective.2>"
+    }
+  ]
+}

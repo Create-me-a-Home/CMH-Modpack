@@ -1,16 +1,16 @@
 name = "Biome Spawn Point"
-filename = "biomespawnpoint-1.20.1-3.0.jar"
+filename = "biomespawnpoint-1.20.1-4.2.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/mtfbtanr/versions/5cLDhv9W/biomespawnpoint-1.20.1-3.0.jar"
+url = "https://cdn.modrinth.com/data/mtfbtanr/versions/pCy1ugMD/biomespawnpoint-1.20.1-4.2.jar"
 hash-format = "sha512"
-hash = "05b557e0964e6a74dcecdd3cb5c37f3e09a8981e7354597640119836975bc730cae4f96b2ad0273830a6abec5bc6bbff929767dcd6f4f7a9ffdadc5b11109614"
+hash = "956a2a1c67fdb7741e448aac8cc8d031f6436359fe1bbf101a18fcb0b5abafce98f885d2c12c8bd7868ab23fb6cccd3fdaf197ee7b179f1cf0306767318fbf05"
 
 [update]
 [update.modrinth]
 mod-id = "mtfbtanr"
-version = "5cLDhv9W"
+version = "pCy1ugMD"
 
 [update.curseforge]
 project-id = 695238

@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.les_dents_s_emboitent.title>",
+  "icon": "create:cogwheel",
+  "description": [
+    "<lang key=cmh.quest.create.les_dents_s_emboitent.description>"
+  ],
+  "x": 6,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "create/un_simple_axe"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:cogwheel",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.les_dents_s_emboitent.objective.0>"
+    }
+  ]
+}

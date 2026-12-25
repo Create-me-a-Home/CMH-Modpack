@@ -4,7 +4,7 @@ import json
 import sys
 from pathlib import Path
 
-CHECK_DIRS = ["config/questlog", "kubejs"]
+CHECK_DIRS = ["config/embersquesting", "kubejs"]
 RUNTIME_ONLY_FILES = {
     "kubejs": {
         "README.txt",

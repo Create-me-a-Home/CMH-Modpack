@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.herbes_hautes_et_acacias.title>",
+  "icon": "minecraft:acacia_sapling",
+  "description": [
+    "<lang key=cmh.quest.exploration.herbes_hautes_et_acacias.description>"
+  ],
+  "x": 0,
+  "y": -15.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:savanna",
+      "title": "<lang key=cmh.quest.exploration.herbes_hautes_et_acacias.objective.0>"
+    }
+  ]
+}

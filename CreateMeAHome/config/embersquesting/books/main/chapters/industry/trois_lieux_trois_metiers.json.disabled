@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.industry.trois_lieux_trois_metiers.title>",
+  "icon": "minecraft:lodestone",
+  "description": [
+    "<lang key=cmh.quest.industry.trois_lieux_trois_metiers.description>"
+  ],
+  "x": 18,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "industry/industrie_distribuee"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.trois_lieux_trois_metiers.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.le_tonneau_du_coin.title>",
+  "icon": "minecraft:barrel",
+  "description": [
+    "<lang key=cmh.quest.home.le_tonneau_du_coin.description>"
+  ],
+  "x": 6,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "home/ce_qui_nous_appartient"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:barrel",
+      "count": 1,
+      "title": "<lang key=cmh.quest.home.le_tonneau_du_coin.objective.0>"
+    }
+  ]
+}

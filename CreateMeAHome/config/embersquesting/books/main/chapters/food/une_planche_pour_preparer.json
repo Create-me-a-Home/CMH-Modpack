@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.food.une_planche_pour_preparer.title>",
+  "icon": "farmersdelight:cutting_board",
+  "description": [
+    "<lang key=cmh.quest.food.une_planche_pour_preparer.description>"
+  ],
+  "x": 12,
+  "y": -6.75,
+  "deps": {
+    "all": [
+      "food/la_cuisine_prend_forme"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "farmersdelight:cutting_board",
+      "count": 1,
+      "title": "<lang key=cmh.quest.food.une_planche_pour_preparer.objective.0>"
+    }
+  ]
+}

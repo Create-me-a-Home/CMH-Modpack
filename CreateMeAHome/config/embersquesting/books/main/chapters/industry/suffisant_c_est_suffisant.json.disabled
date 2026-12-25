@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.industry.suffisant_c_est_suffisant.title>",
+  "icon": "create:stockpile_switch",
+  "description": [
+    "<lang key=cmh.quest.industry.suffisant_c_est_suffisant.description>"
+  ],
+  "x": 4,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "industry/voir_le_stock",
+      "industry/definir_un_seuil",
+      "industry/un_vrai_interrupteur_mecanique"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.suffisant_c_est_suffisant.objective.0>"
+    }
+  ]
+}

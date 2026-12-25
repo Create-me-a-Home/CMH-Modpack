@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.food.rien_ne_se_perd.title>",
+  "icon": "minecraft:composter",
+  "description": [
+    "<lang key=cmh.quest.food.rien_ne_se_perd.description>"
+  ],
+  "x": 8,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "food/premiere_recolte"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "use_on_block",
+      "block": "minecraft:composter",
+      "count": 1,
+      "title": "<lang key=cmh.quest.food.rien_ne_se_perd.objective.0>"
+    }
+  ]
+}

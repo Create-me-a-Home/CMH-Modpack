@@ -1,0 +1,7 @@
+{
+  "title": "<lang key=cmh.chapter.dimensions>",
+  "icon": "minecraft:ender_eye",
+  "order": 70,
+  "scope": "solo",
+  "visibility": "always_hidden"
+}

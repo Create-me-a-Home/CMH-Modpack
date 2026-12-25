@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.rail.ecrire_l_horaire.title>",
+  "icon": "create:schedule",
+  "description": [
+    "<lang key=cmh.quest.rail.ecrire_l_horaire.description>"
+  ],
+  "x": 14,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "rail/tous_a_bord"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:schedule",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.ecrire_l_horaire.objective.0>"
+    }
+  ]
+}

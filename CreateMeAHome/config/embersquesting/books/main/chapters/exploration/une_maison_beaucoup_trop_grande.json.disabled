@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.une_maison_beaucoup_trop_grande.title>",
+  "icon": "minecraft:dark_oak_log",
+  "description": [
+    "<lang key=cmh.quest.exploration.une_maison_beaucoup_trop_grande.description>"
+  ],
+  "x": 0,
+  "y": 25.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "structure": "minecraft:mansion",
+      "title": "<lang key=cmh.quest.exploration.une_maison_beaucoup_trop_grande.objective.0>"
+    }
+  ]
+}

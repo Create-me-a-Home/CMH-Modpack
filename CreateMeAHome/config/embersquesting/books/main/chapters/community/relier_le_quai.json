@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.relier_le_quai.title>",
+  "icon": "via_romana:warp_block",
+  "description": [
+    "<lang key=cmh.quest.community.relier_le_quai.description>"
+  ],
+  "x": 0,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "exploration/charger_la_cale"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "place_block",
+      "block": "via_romana:warp_block",
+      "count": 1,
+      "title": "<lang key=cmh.quest.community.relier_le_quai.objective.0>"
+    }
+  ]
+}

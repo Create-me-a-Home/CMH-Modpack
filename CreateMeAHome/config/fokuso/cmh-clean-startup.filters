@@ -6,5 +6,5 @@
 Fetzi's Mod Collection Discord
 Be sure to check the Wiki.*Fetzi's (Asian Decoration|Displays)
 
-# Simple Voice Chat repeats this onboarding hint when the voice connection retries.
-^\[Simple Voice Chat\] Press V to set up$
+# Weather Glass lists the glass it found in other mods on first launch; it has no option to turn this off.
+^\[Weather Glass\] found \d+ kinds of glass from other mods: .*$

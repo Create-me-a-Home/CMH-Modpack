@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.le_monde_change.title>",
+  "icon": "minecraft:clock",
+  "description": [
+    "<lang key=cmh.quest.food.le_monde_change.description>"
+  ],
+  "x": 10,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "food/un_vrai_champ"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.le_monde_change.objective.0>"
+    }
+  ]
+}

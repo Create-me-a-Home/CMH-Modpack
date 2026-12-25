@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.pousser_mecaniquement.title>",
+  "icon": "create:mechanical_piston",
+  "description": [
+    "<lang key=cmh.quest.create.pousser_mecaniquement.description>"
+  ],
+  "x": 10,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:mechanical_piston",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.pousser_mecaniquement.objective.0>"
+    }
+  ]
+}

@@ -1,16 +1,16 @@
 name = "Genshin Instruments"
-filename = "genshinstrument-fabric-1.20-1.20.1-5.0.jar"
+filename = "genshinstrument-fabric-1.20-1.20.1-5.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/UUD6Qkij/versions/8PJLSO5u/genshinstrument-fabric-1.20-1.20.1-5.0.jar"
+url = "https://cdn.modrinth.com/data/UUD6Qkij/versions/2DmhB7yn/genshinstrument-fabric-1.20-1.20.1-5.2.jar"
 hash-format = "sha512"
-hash = "b7a3b06f778036fef290270c7f48fca6ac8a2e566009a4997539c3b963f8d4bde07f4a4c7820d9281d390e4a905cdf4bb96102aa7d28daa6c11c5b17647c1472"
+hash = "1a20de4200ae5df89a13c842a3a93777f1649608d8da4136e15c33f893395809dd7602bf2ff1441bf696b53667a09449bb21d711fbc64e6b874ec8672d5972c9"
 
 [update]
 [update.modrinth]
 mod-id = "UUD6Qkij"
-version = "8PJLSO5u"
+version = "2DmhB7yn"
 
 [update.curseforge]
 project-id = 848761

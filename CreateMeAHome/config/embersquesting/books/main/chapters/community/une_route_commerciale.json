@@ -1,0 +1,36 @@
+{
+  "title": "<lang key=cmh.quest.community.une_route_commerciale.title>",
+  "icon": "niftycarts:oak_supply_cart",
+  "description": [
+    "<lang key=cmh.quest.community.une_route_commerciale.description>"
+  ],
+  "x": 2,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "community/relier_le_quai"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.une_route_commerciale.objective.0>"
+    },
+    {
+      "type": "craft",
+      "item": "niftycarts:oak_supply_cart",
+      "count": 1,
+      "title": "<lang key=cmh.quest.community.une_route_commerciale.objective.1>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 10
+    }
+  ]
+}

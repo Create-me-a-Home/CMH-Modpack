@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.community.le_stockage_n_a_pas_besoin_d_etre_au_salon.title>",
+  "icon": "minecraft:barrel",
+  "description": [
+    "<lang key=cmh.quest.community.le_stockage_n_a_pas_besoin_d_etre_au_salon.description>"
+  ],
+  "x": 10,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "community/demenager_une_production"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.le_stockage_n_a_pas_besoin_d_etre_au_salon.objective.0>"
+    }
+  ]
+}

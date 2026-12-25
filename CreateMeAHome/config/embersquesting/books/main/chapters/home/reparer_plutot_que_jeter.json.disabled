@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.reparer_plutot_que_jeter.title>",
+  "icon": "minecraft:anvil",
+  "description": [
+    "<lang key=cmh.quest.home.reparer_plutot_que_jeter.description>"
+  ],
+  "x": 20,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "home/un_atelier_qui_vit"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:interact_with_anvil",
+      "min": 1,
+      "title": "<lang key=cmh.quest.home.reparer_plutot_que_jeter.objective.0>"
+    }
+  ]
+}

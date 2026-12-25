@@ -1,16 +1,16 @@
 name = "3D Skin Layers"
-filename = "skinlayers3d-fabric-1.11.4-mc1.20.1.jar"
+filename = "skinlayers3d-fabric-1.12.0-mc1.20.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/JzJIXHNT/skinlayers3d-fabric-1.11.4-mc1.20.1.jar"
+url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/wg8JlEK4/skinlayers3d-fabric-1.12.0-mc1.20.1.jar"
 hash-format = "sha512"
-hash = "3a1b05587cd84ed03ae6d056ed15829ad0a52953858a67389f874fc2ef815e401d3e8493adea67f5ab8e0a9fb36c4fcc67937aa52cbff9ef8feb030ddfe96756"
+hash = "7de0ae3cadd8d5585718a39e7a36c57583890af12a61b7112b2447d2978bdeb8670bdc0c8c04ce26b18f9a3f1bdd496b76c96e8bf3918e50a074d929df21d2e1"
 
 [update]
 [update.modrinth]
 mod-id = "zV5r3pPn"
-version = "JzJIXHNT"
+version = "wg8JlEK4"
 
 [update.curseforge]
 project-id = 521480

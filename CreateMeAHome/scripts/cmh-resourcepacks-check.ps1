@@ -53,6 +53,10 @@ if ($required.Count -eq 0 -or $required[$required.Count - 1] -ne "resourcepacks/
     Add-Error "Create Me a Home Overrides doit etre la derniere entree resourcepacks.required pour apparaitre en priorite maximale dans Minecraft."
 }
 
+if ($required.Count -eq 0 -or $required[0] -ne "resourcepacks/CMH Essentials") {
+    Add-Error "CMH Essentials doit etre la premiere entree resourcepacks.required pour rester sous tous les autres packs."
+}
+
 $duplicates = @($required | Group-Object | Where-Object { $_.Count -gt 1 } | ForEach-Object { $_.Name })
 if ($duplicates.Count -gt 0) {
     Add-Error "Entrees Global Packs dupliquees: $($duplicates -join ', ')"
@@ -69,8 +73,8 @@ function Assert-Before($LowerPriority, $HigherPriority) {
     }
 }
 
-Assert-Before "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip" "resourcepacks/FA+All_Extensions-v1.10.1.zip"
-Assert-Before "resourcepacks/FA+All_Extensions-v1.10.1.zip" "resourcepacks/FA+Player-v1.1.zip"
+Assert-Before "resourcepacks/FreshAnimations_v1.11.3_1.20+.zip" "resourcepacks/FA+All_Extensions-v1.10.3.zip"
+Assert-Before "resourcepacks/FA+All_Extensions-v1.10.3.zip" "resourcepacks/FA+Player-v1.1.zip"
 Assert-Before "resourcepacks/FA+Player-v1.1.zip" "resourcepacks/Freshly Modded 3.0.5.zip"
 Assert-Before "resourcepacks/FA+Player-v1.1.zip" "resourcepacks/FreshCompats_v1.6.zip"
 Assert-Before "resourcepacks/Better_Cats_V0.09.zip" "resourcepacks/Fresh Better Cats v1.0 1.21.zip"

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.traverser_a_la_nage.title>",
+  "icon": "minecraft:kelp",
+  "description": [
+    "<lang key=cmh.quest.exploration.traverser_a_la_nage.description>"
+  ],
+  "x": 4,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "exploration/suivre_la_riviere"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:swim_one_cm",
+      "min": 100000,
+      "title": "<lang key=cmh.quest.exploration.traverser_a_la_nage.objective.0>"
+    }
+  ]
+}

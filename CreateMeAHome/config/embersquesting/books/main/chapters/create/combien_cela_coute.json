@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.combien_cela_coute.title>",
+  "icon": "create:stressometer",
+  "description": [
+    "<lang key=cmh.quest.create.combien_cela_coute.description>"
+  ],
+  "x": 10,
+  "y": -9.0,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:stressometer",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.combien_cela_coute.objective.0>"
+    }
+  ]
+}

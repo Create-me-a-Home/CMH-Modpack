@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.community.un_stock_vraiment_partage.title>",
+  "icon": "minecraft:barrel",
+  "description": [
+    "<lang key=cmh.quest.community.un_stock_vraiment_partage.description>"
+  ],
+  "x": 4,
+  "y": 6.0,
+  "deps": {
+    "all": [
+      "community/le_premier_batiment_public"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.un_stock_vraiment_partage.objective.0>"
+    }
+  ]
+}

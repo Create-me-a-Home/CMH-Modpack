@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.une_ligne_bien_rangee.title>",
+  "icon": "create:encased_chain_drive",
+  "description": [
+    "<lang key=cmh.quest.create.une_ligne_bien_rangee.description>"
+  ],
+  "x": 12,
+  "y": 12.75,
+  "deps": {
+    "all": [
+      "create/faire_voyager_la_rotation"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:encased_chain_drive",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.une_ligne_bien_rangee.objective.0>"
+    }
+  ]
+}

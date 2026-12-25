@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.quelque_chose_sous_la_terre.title>",
+  "icon": "minecraft:map",
+  "description": [
+    "<lang key=cmh.quest.exploration.quelque_chose_sous_la_terre.description>"
+  ],
+  "x": 0,
+  "y": 6.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.quelque_chose_sous_la_terre.objective.0>"
+    }
+  ]
+}

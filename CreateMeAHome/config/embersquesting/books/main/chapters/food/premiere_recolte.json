@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.food.premiere_recolte.title>",
+  "icon": "minecraft:wheat",
+  "description": [
+    "<lang key=cmh.quest.food.premiere_recolte.description>"
+  ],
+  "x": 6,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "food/planter_soi_meme"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:wheat",
+      "count": 3,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.food.premiere_recolte.objective.0>"
+    }
+  ]
+}

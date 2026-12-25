@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.pas_de_mega_usine_unique.title>",
+  "icon": "minecraft:map",
+  "description": [
+    "<lang key=cmh.quest.industry.pas_de_mega_usine_unique.description>"
+  ],
+  "x": 14,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "industry/deux_sites_deux_roles",
+      "industry/transporter_plutot_que_dupliquer"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.pas_de_mega_usine_unique.objective.0>"
+    }
+  ]
+}

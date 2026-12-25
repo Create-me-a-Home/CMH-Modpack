@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.life.vie_hybride.title>",
+  "icon": "minecraft:nautilus_shell",
+  "description": [
+    "<lang key=cmh.quest.life.vie_hybride.description>"
+  ],
+  "x": 2,
+  "y": 12.75,
+  "deps": {
+    "all": [
+      "life/un_monde_sous_la_surface"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.vie_hybride.objective.0>"
+    }
+  ]
+}

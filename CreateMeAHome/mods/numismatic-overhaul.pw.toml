@@ -1,16 +1,16 @@
 name = "Numismatic Overhaul"
-filename = "numismatic-overhaul-0.2.18+1.20.jar"
+filename = "numismatic-overhaul-0.2.19+1.20.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZXm8hVxN/versions/nMuxLkSq/numismatic-overhaul-0.2.18%2B1.20.jar"
+url = "https://cdn.modrinth.com/data/ZXm8hVxN/versions/PKrV9xEP/numismatic-overhaul-0.2.19%2B1.20.jar"
 hash-format = "sha512"
-hash = "c0656905ff5ec8c75a3c600d3eb03d61a56ae1019b823ed650ff58135c7161ffea99f27cf7d80384cd5f24297065bacde8c216fde55733dec525823e04c8ba5b"
+hash = "5698b2123495bd89e3eb329b6df317d2eb64f5664dee182ef5108ab19fdc7e642dd2558c2256dad7897eb3838e277671097cb7e12dd92059ed6bb87296abf994"
 
 [update]
 [update.modrinth]
 mod-id = "ZXm8hVxN"
-version = "nMuxLkSq"
+version = "PKrV9xEP"
 
 [update.curseforge]
 project-id = 568316

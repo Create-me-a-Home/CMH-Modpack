@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.le_silence_du_sculk.title>",
+  "icon": "minecraft:sculk",
+  "description": [
+    "<lang key=cmh.quest.exploration.le_silence_du_sculk.description>"
+  ],
+  "x": 0,
+  "y": -6.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:deep_dark",
+      "title": "<lang key=cmh.quest.exploration.le_silence_du_sculk.objective.0>"
+    }
+  ]
+}

@@ -47,6 +47,8 @@ height = sys.argv[6]
 use_java_console = sys.argv[7].lower() == "true"
 # Default to the Modrinth App launch (no GC flag, so G1): Serial GC caused multi-second pauses on this pack.
 extra_jvm_args = os.environ.get("CMH_JVM_ARGS", "").split()
+# Game arguments, e.g. "--borderless" (Cubes Without Borders) for benchmarks in borderless fullscreen.
+extra_game_args = os.environ.get("CMH_GAME_ARGS", "").split()
 
 appdata = Path(os.environ["APPDATA"])
 root = appdata / "ModrinthApp"
@@ -229,7 +231,7 @@ def expand(arg):
 
 jvm_args = [expand(a) for a in flatten_args(manifest.get("arguments", {}).get("jvm", []))]
 game_args = [expand(a) for a in flatten_args(manifest.get("arguments", {}).get("game", []))]
-cmd = [str(java_bin), f"-Xmx{memory_mb}M", f"-Xms1024M"] + extra_jvm_args + jvm_args + [manifest["mainClass"]] + game_args
+cmd = [str(java_bin), f"-Xmx{memory_mb}M", f"-Xms1024M"] + extra_jvm_args + jvm_args + [manifest["mainClass"]] + game_args + extra_game_args
 
 stamp = time.strftime("%Y%m%d-%H%M%S")
 stdout_path = logs_dir / f"direct-client-{stamp}.out.log"

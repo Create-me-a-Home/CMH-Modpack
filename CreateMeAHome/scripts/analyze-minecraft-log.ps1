@@ -70,6 +70,16 @@ for ($i = 0; $i -lt $lines.Count; $i++) {
         continue
     }
 
+    if ($line -match '\[Rhino\] Failed to get declared methods for com\.lowdragmc\.lowdraglib2\.') {
+        $findings += New-Finding "info" "ldlib2-rhino-client-class-scan" "KubeJS (Rhino) ne peut pas lire des classes client de LDLib2, embarque par Ember's Questing, sur le serveur." $lineNumber $line "Non bloquant: ligne INFO de scan des bindings KubeJS; seules les classes d'interface client de LDLib2 sont concernees."
+        continue
+    }
+
+    if ($line -match "Registry 'ldlib2:attachment_types' was empty after loading") {
+        $findings += New-Finding "info" "ldlib2-empty-attachment-registry" "LDLib2, embarque par Ember's Questing, n'enregistre aucun type d'attachement dans ce pack." $lineNumber $line "Non bloquant si Ember's Questing charge ses quetes (Loaded N quests ... 0 problems)."
+        continue
+    }
+
     if ($line -match '(?i)(NoClassDefFoundError|ClassCastException|NoSuchMethodError|NoSuchFieldError|MixinTransformerError|MixinApplyError)') {
         $findings += New-Finding "fatal" "runtime-linkage" "Erreur Java de liaison ou mixin critique." $lineNumber $line "Verifier que tous les mods ciblent Minecraft 1.20.1/Fabric et que les bibliotheques requises sont presentes."
         continue

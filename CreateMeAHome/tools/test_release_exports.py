@@ -4,7 +4,8 @@ import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from release_exports import build_curseforge, override_target, read_zip, rename_references, same_content  # noqa: E402
+from release_exports import (DOWNLOAD_NOTE, build_curseforge, override_target, read_zip, rename_references,  # noqa: E402
+                             same_content, split_download_only)
 
 
 def jar(entries):
@@ -61,11 +62,22 @@ def test_curseforge_zip_has_no_directory_entries(tmp):
     assert read_zip(out, 'overrides/') == {'config/a.txt': b'x'}
 
 
+def test_split_download_only():
+    index = {'files': [{'path': 'mods/embersatlas-fabric-1.20.1-1.2.1.jar', 'downloads': ['https://cdn.modrinth.com/a.jar']},
+                       {'path': 'mods/create.jar', 'downloads': ['https://cdn.modrinth.com/c.jar']}]}
+    files = {'mods/embersatlas-fabric-1.20.1-1.2.1.jar': b'e', 'mods/create.jar': b'c'}
+    out = split_download_only(index, files)
+    assert set(out) == {'mods/create.jar', DOWNLOAD_NOTE}
+    assert b'curl -L -o "mods/embersatlas-fabric-1.20.1-1.2.1.jar" "https://cdn.modrinth.com/a.jar"' in out[DOWNLOAD_NOTE]
+    assert split_download_only(index, {'mods/create.jar': b'c'}) == {'mods/create.jar': b'c'}
+
+
 if __name__ == '__main__':
     import tempfile
     test_override_target()
     test_same_content()
     test_rename_references()
+    test_split_download_only()
     with tempfile.TemporaryDirectory() as d:
         test_curseforge_zip_has_no_directory_entries(Path(d))
     print('ok')

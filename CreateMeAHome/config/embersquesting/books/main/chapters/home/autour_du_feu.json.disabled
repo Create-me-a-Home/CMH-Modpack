@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.autour_du_feu.title>",
+  "icon": "minecraft:campfire",
+  "description": [
+    "<lang key=cmh.quest.home.autour_du_feu.description>"
+  ],
+  "x": 4,
+  "y": -7.5,
+  "deps": {
+    "all": [
+      "home/habiter_le_foyer"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:interact_with_campfire",
+      "min": 1,
+      "title": "<lang key=cmh.quest.home.autour_du_feu.objective.0>"
+    }
+  ]
+}

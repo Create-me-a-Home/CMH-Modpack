@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.de_l_autre_cote_des_profondeurs.title>",
+  "icon": "minecraft:sculk_catalyst",
+  "description": [
+    "<lang key=cmh.quest.dimensions.de_l_autre_cote_des_profondeurs.description>"
+  ],
+  "x": 14,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "dimensions/une_ouverture_impossible"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.de_l_autre_cote_des_profondeurs.objective.0>"
+    }
+  ]
+}

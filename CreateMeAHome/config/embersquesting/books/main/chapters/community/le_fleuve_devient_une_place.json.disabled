@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.le_fleuve_devient_une_place.title>",
+  "icon": "minecraft:bell",
+  "description": [
+    "<lang key=cmh.quest.community.le_fleuve_devient_une_place.description>"
+  ],
+  "x": 10,
+  "y": -4.5,
+  "deps": {
+    "all": [
+      "community/une_route_commerciale",
+      "community/des_routes_entre_les_lieux",
+      "community/relier_le_quai"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.le_fleuve_devient_une_place.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.un_donjon_dans_le_ciel.title>",
+  "icon": "minecraft:chest",
+  "description": [
+    "<lang key=cmh.quest.dimensions.un_donjon_dans_le_ciel.description>"
+  ],
+  "x": 20,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "dimensions/tomber_vers_le_haut"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.un_donjon_dans_le_ciel.objective.0>"
+    }
+  ]
+}

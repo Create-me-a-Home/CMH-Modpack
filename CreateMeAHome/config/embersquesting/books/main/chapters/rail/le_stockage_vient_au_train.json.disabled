@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.rail.le_stockage_vient_au_train.title>",
+  "icon": "create:portable_storage_interface",
+  "description": [
+    "<lang key=cmh.quest.rail.le_stockage_vient_au_train.description>"
+  ],
+  "x": 14,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "rail/tous_a_bord"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:portable_storage_interface",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.le_stockage_vient_au_train.objective.0>"
+    }
+  ]
+}

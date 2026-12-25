@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.a_boire_aussi.title>",
+  "icon": "minecraft:honey_bottle",
+  "description": [
+    "<lang key=cmh.quest.food.a_boire_aussi.description>"
+  ],
+  "x": 14,
+  "y": -6.75,
+  "deps": {
+    "all": [
+      "food/un_vrai_plat"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.a_boire_aussi.objective.0>"
+    }
+  ]
+}

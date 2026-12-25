@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.quel_etait_ce_bruit.title>",
+  "icon": "minecraft:ghast_tear",
+  "description": [
+    "<lang key=cmh.quest.dimensions.quel_etait_ce_bruit.description>"
+  ],
+  "x": 6,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "dimensions/de_l_autre_cote"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "observe",
+      "entity": "minecraft:ghast",
+      "title": "<lang key=cmh.quest.dimensions.quel_etait_ce_bruit.objective.0>"
+    }
+  ]
+}

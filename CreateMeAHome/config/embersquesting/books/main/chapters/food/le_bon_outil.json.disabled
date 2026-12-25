@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.le_bon_outil.title>",
+  "icon": "minecraft:iron_sword",
+  "description": [
+    "<lang key=cmh.quest.food.le_bon_outil.description>"
+  ],
+  "x": 14,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "food/une_planche_pour_preparer"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.le_bon_outil.objective.0>"
+    }
+  ]
+}

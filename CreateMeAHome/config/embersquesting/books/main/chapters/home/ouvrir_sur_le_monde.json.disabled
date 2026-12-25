@@ -1,0 +1,32 @@
+{
+  "title": "<lang key=cmh.quest.home.ouvrir_sur_le_monde.title>",
+  "icon": "minecraft:map",
+  "description": [
+    "<lang key=cmh.quest.home.ouvrir_sur_le_monde.description>"
+  ],
+  "x": 2,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "home/le_monde_est_grand"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:walk_one_cm",
+      "min": 1000,
+      "title": "<lang key=cmh.quest.home.ouvrir_sur_le_monde.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 1
+    }
+  ]
+}

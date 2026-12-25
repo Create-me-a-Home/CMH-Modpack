@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.food.un_repas_partage.title>",
+  "icon": "minecraft:bowl",
+  "description": [
+    "<lang key=cmh.quest.food.un_repas_partage.description>"
+  ],
+  "x": 16,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "food/manger_correctement"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.un_repas_partage.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.life.la_distance_change_la_conversation.title>",
+  "icon": "minecraft:echo_shard",
+  "description": [
+    "<lang key=cmh.quest.life.la_distance_change_la_conversation.description>"
+  ],
+  "x": 2,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "life/on_t_entend"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.la_distance_change_la_conversation.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "<lang key=cmh.quest.food.planter_soi_meme.title>",
+  "icon": "minecraft:wheat_seeds",
+  "description": [
+    "<lang key=cmh.quest.food.planter_soi_meme.description>"
+  ],
+  "x": 4,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "food/preparer_la_terre"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:food/plant_crop",
+      "title": "<lang key=cmh.quest.food.planter_soi_meme.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "minecraft:wheat",
+      "count": 1,
+      "title": "<lang key=cmh.quest.food.planter_soi_meme.objective.1>"
+    }
+  ]
+}

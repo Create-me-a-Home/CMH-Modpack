@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.faire_voyager_la_rotation.title>",
+  "icon": "create:shaft",
+  "description": [
+    "<lang key=cmh.quest.create.faire_voyager_la_rotation.description>"
+  ],
+  "x": 10,
+  "y": 9.0,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne",
+      "create/un_simple_axe"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.faire_voyager_la_rotation.objective.0>"
+    }
+  ]
+}

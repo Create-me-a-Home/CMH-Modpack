@@ -1,0 +1,37 @@
+{
+  "title": "<lang key=cmh.quest.exploration.un_village_sur_la_route.title>",
+  "icon": "minecraft:bell",
+  "description": [
+    "<lang key=cmh.quest.exploration.un_village_sur_la_route.description>"
+  ],
+  "x": 0,
+  "y": 21.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:exploration/find_village",
+      "title": "<lang key=cmh.quest.exploration.un_village_sur_la_route.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 10
+    },
+    {
+      "type": "item",
+      "item": "minecraft:lead",
+      "count": 2
+    }
+  ]
+}

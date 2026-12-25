@@ -1,11 +1,11 @@
 name = "Manure"
-filename = "manure-1.20.1-5.0.jar"
+filename = "manure-1.20.1-5.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Vl1qd1sW/versions/hrZQPlYo/manure-1.20.1-5.0.jar"
+url = "https://cdn.modrinth.com/data/Vl1qd1sW/versions/Ty3XkqRS/manure-1.20.1-5.1.jar"
 hash-format = "sha512"
-hash = "34086cdff235744bf56184a1deec8b31ed3227bf22b7fae11de32f7dad52a5b1dd38cfd874968845a7b490e2df780811c80e747b5164cae23050a4f63bc203e3"
+hash = "a7e118e3825d707afad8058541283d1a89a1cf5468cd36c1ab6ba2005ff3f69559c5693e0cff9e37a21893e9e718c0f99cc87bddc39687db74ac7817708c277c"
 
 [update]
 [update.curseforge]
@@ -13,4 +13,4 @@ file-id = 9531348
 project-id = 699577
 [update.modrinth]
 mod-id = "Vl1qd1sW"
-version = "hrZQPlYo"
+version = "Ty3XkqRS"

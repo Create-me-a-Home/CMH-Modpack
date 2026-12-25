@@ -1,0 +1,3 @@
+[hud]
+	#Say once in chat how to open the claim map and the party screen
+	key_hint = false

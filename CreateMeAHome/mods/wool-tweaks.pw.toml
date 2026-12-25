@@ -1,16 +1,16 @@
 name = "Wool Tweaks"
-filename = "wooltweaks-1.20.1-4.1.jar"
+filename = "wooltweaks-1.20.1-4.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lqQsKUma/versions/yS7fqvke/wooltweaks-1.20.1-4.1.jar"
+url = "https://cdn.modrinth.com/data/lqQsKUma/versions/7xV8FsGP/wooltweaks-1.20.1-4.2.jar"
 hash-format = "sha512"
-hash = "2bc039d04bd95b03f9aed5c0fdc2ed082cb752f37d1e071d0913f8bf0264183dfd0430adb5ebab1b91938580a88fc0a912168615cc3d4023c5b130e89f90d950"
+hash = "cf9d6487714e5bb90a554ac104b197a305465f73d17265cf43064fa6ee2272673e068c997d02ceca72ab773922acf7a85fcf119a03277923187f0241b6798916"
 
 [update]
 [update.modrinth]
 mod-id = "lqQsKUma"
-version = "yS7fqvke"
+version = "7xV8FsGP"
 
 [update.curseforge]
 project-id = 414111

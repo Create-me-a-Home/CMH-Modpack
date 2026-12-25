@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.manger_dehors.title>",
+  "icon": "minecraft:campfire",
+  "description": [
+    "<lang key=cmh.quest.food.manger_dehors.description>"
+  ],
+  "x": 16,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "food/manger_correctement"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.manger_dehors.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.exploration.la_route_se_mesure.title>",
+  "icon": "minecraft:leather_boots",
+  "description": [
+    "<lang key=cmh.quest.exploration.la_route_se_mesure.description>"
+  ],
+  "x": 0,
+  "y": -12.0,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:walk_one_cm",
+      "min": 100000,
+      "title": "<lang key=cmh.quest.exploration.la_route_se_mesure.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 2
+    }
+  ]
+}

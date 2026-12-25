@@ -3,15 +3,11 @@ from __future__ import annotations
 
 import json
 import re
-import subprocess
-import io
-import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LANG = ROOT / "resourcepacks" / "Create Me a Home Overrides" / "assets" / "cmh" / "lang" / "fr_fr.json"
 TIPS_LANG = ROOT / "resourcepacks" / "Create Me a Home Overrides" / "assets" / "cmh_tips" / "lang" / "fr_fr.json"
-QUEST_ROOT = ROOT / "config" / "questlog" / "quests"
 
 WORD_FIXES = {
     "Securise": "Sécurise", "securise": "sécurise", "lumiere": "lumière",
@@ -64,44 +60,10 @@ def accents(value: str) -> str:
     return value
 
 
-def load_original_quests():
-    raw = subprocess.check_output(["git", "archive", "--format=zip", "HEAD", "CreateMeAHome/config/questlog/quests"])
-    result = {}
-    with zipfile.ZipFile(io.BytesIO(raw)) as archive:
-        prefix = "CreateMeAHome/config/questlog/quests/"
-        for name in archive.namelist():
-            if not name.startswith(prefix) or not name.endswith(".json"):
-                continue
-            result[name.removeprefix(prefix)] = json.loads(archive.read(name).decode("utf-8-sig"))
-    return result
-
-
-def original_quest(relative: str, originals):
-    rel = relative.split(".")
-    field = rel.pop()
-    objective_index = None
-    if rel and rel[-1] == "objective":
-        rel.pop()
-        objective_index = int(field)
-    path = QUEST_ROOT.joinpath(*rel).with_suffix(".json")
-    lookup = path.relative_to(QUEST_ROOT).as_posix()
-    data = originals.get(lookup)
-    if data is None:
-        return None
-    if objective_index is not None:
-        return data.get("objectives", [])[objective_index].get("name")
-    return data.get(field)
-
-
 def main():
-    originals = load_original_quests()
     for path in (LANG, TIPS_LANG):
         data = json.loads(path.read_text(encoding="utf-8"))
         for key, value in list(data.items()):
-            if path == LANG and key.startswith("cmh.quest."):
-                restored = original_quest(key.removeprefix("cmh.quest."), originals)
-                if restored is not None:
-                    value = restored
             if isinstance(value, str):
                 data[key] = accents(value)
         path.write_text(json.dumps(dict(sorted(data.items())), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

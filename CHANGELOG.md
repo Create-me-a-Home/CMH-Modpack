@@ -18,7 +18,7 @@ Conventions
 
 ## 1.2.0 (draft) — On the Menu
 
-Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted book piles, minimap icons, emotes and AFK Camera shots), a new look for menus, smoother first hours, and updates 103 mods and packs.
+Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted book piles, minimap icons, emotes and AFK Camera shots), a new look for menus, smoother first hours, and updates 140 mods and packs.
 
 ### Highlights
 
@@ -26,7 +26,7 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - Smoother first hours: early quests now complete on their own when you reach the goal.
 - A new look for menus and inventories with **Immersive Interfaces**.
 - 3D food in hand and 3D flowers, mushrooms and plants.
-- 103 mods and packs updated, tested together on a dedicated server.
+- 140 mods and packs updated, tested together on a dedicated server.
 - About 1.7 GB less memory used in game: the pack runs smoothly with the Modrinth App default of 6 GB.
 
 ### Upgrading from 1.1.0
@@ -43,7 +43,7 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - **CMH Served Dishes** (client and server): about 115 finished dishes from **Candlelight**, **Farm & Charm**, **Bakery**, **Meadow**, **Nature's Delight**, **Nether's Delight** and other food mods can be served on a table. Sneak and right-click with the dish to place it as a 3D meal; small pieces (cookies, cupcakes, slices, sandwiches, pastries) stack up to 4 on one plate. Right-click to eat it there, with the same food and effects as eating it in hand; sneak with an empty hand to take it back.
 - **CMH Enchanted Book Piles** (client-side): enchanted books placed with **Supplementaries** or stored in a chiseled bookshelf show the colours of their enchantment.
 - **CMH Tweaks** (client-side): the game no longer reloads all resources a second time at startup (**The Aether** with **Tips**, about 35 s saved), **Gliders** no longer searches every equipment slot for each block particle, leather armour and **Stellarity**'s Ancient, Hallowed and Shulker armour are no longer stretched with shaders, and screens opened in a world keep the vanilla background instead of **Immersive Panoramas**' blur, which flashed behind them with shaders.
-- **CMH Minimap Icons**: 199 creatures from **Hybrid Aquatic**, **Fowl Play**, **Clutter**, **The Aether**, **Golem Overhaul** and other mods have their own icon on **Xaero's Minimap** instead of a dot.
+- [**CMH Minimap Icons**](https://modrinth.com/resourcepack/cmh-minimap-icons): 199 creatures from **Hybrid Aquatic**, **Fowl Play**, **Clutter**, **The Aether**, **Golem Overhaul** and other mods have their own icon on **Xaero's Minimap** instead of a dot.
 - Enchanted book textures from [**Even Better Enchants**](https://modrinth.com/resourcepack/even-better-enchants) by Mythitorium, built into the pack without **CIT Resewn**: each enchanted book shows its enchantment, and books with several enchantments use a larger book. The 16 enchantments added by mods (**Create**, **Deeper Darker**, **Better Archeology**, **Farmer's Delight**, **Supplementaries**, **Vanilla Backport** and others) get new books in the same style.
 - 10 emotes (**Emotecraft**): Stretch, Cheers!, Bow, Thinking, Sit down, Celebrate, Hammering, Shrug, Warm hands and Phew. They work with the **Fresh Animations** player model.
 - 16 **AFK Camera** shots: orbits, crane and pull-back reveals, a spiral descent, a drone flyover, a push-in, low hero arcs, a top-down tilt, a sky drop, tracking and over-the-shoulder shots. Close shots stay within a few blocks so they also work indoors.
@@ -84,108 +84,146 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 
 ### Updated
 
+- **Fabric Loader** `0.19.5` → `0.20.1`
+
 #### Mods
 
+- **3D Skin Layers** `1.11.4` → `1.12.0`
+- **Accelerated Decay** `3.0.1` → `20.1.1`
 - **Accessories** `1.0.0-beta.48` → `1.0.0-beta.49`
+- **Achievements Optimizer** `1.0.1` → `3.0.0`
 - **Almanac** `1.0.2` → `1.26.11.1`
-- **AmbientSounds** `6.3.10` → `6.3.11`
+- **Alternate Current** `1.7.0` → `1.9.0`
+- **AmbientSounds** `6.3.10` → `6.4.1`
+- **Aquamirae** `6.0.0` → `7.1.14` (beta)
+- **Areas** `6.6` → `8.1`
+- **Asphodel API** `1.4.3` → `1.4.5`
 - **AzureLib** `3.1.24` → `3.2.9`
-- **Chalk** `2.2.4` → `2.2.0`
+- **Biome Spawn Point** `3.0` → `4.2`
+- **Bottled Air** `2.6` → `2.7`
+- **Carry On** `2.1.2.7` → `2.1.6`
 - **Chef's Delight** `1.0.4` → `1.0.6`
-- **Collective** `8.58` → `8.88`
+- **Cloth Config** `11.1.136` → `11.1.165`
+- **Collective** `8.58` → `9.8`
 - **Copycats+** `3.0.7` → `3.0.10`
 - **Crate Delight** `25.09.22` → `26.07.01`
-- **Create Railways Navigator** `beta-0.9.1-C6` → `beta-0.10.0-C6`
-- **Create: Steam 'n' Rails** `1.7.2` → `1.7.3`
-- **CreativeCore** `2.12.36` → `2.12.42`
-- **Cubes Without Borders** `3.0.0` → `5.0.0`
+- **Create Railways Navigator** `beta-0.9.1-C6` → `beta-0.10.1-C6`
+- **Create: Steam 'n' Rails** `1.7.2` → `1.7.4`
+- **CreativeCore** `2.12.36` → `2.12.44`
+- **Cubes Without Borders** `3.0.0` → `5.0.1`
 - **Cycle Paintings** `4.2` → `5.0`
 - **Data Anchor** `1.0.0.23` → `1.0.0.24`
-- **Double Doors** `7.2` → `7.5`
-- **DragonLib** `beta-3.0.28` → `3.1.0-beta.1`
+- **Despawning Eggs Hatch** `4.6` → `5.0`
+- **Double Doors** `7.2` → `7.6`
+- **DragonLib** `beta-3.0.28` → `3.1.1`
 - **EMI Loot** `0.7.9` → `0.7.10`
 - **EMI Ores** `1.2` → `1.3`
-- **EMIffect** `2.1.6` → `2.1.5`
-- **Entity Culling** `1.10.2` → `1.12.2`
-- **Entity Model Features** `3.2.4` → `3.3.12`
-- **Entity Texture Features** `7.1` → `7.2.7`
-- **Euphoria Patches** `1.10.5-r5.9.3` → `1.11.2-r5.10`
-- **Every Compat** `2.9.24` → `2.9.30`
-- **Fetzi's Asian Decoration** `1.7.4` → `1.8.2.1`
-- **Fetzi's Displays** `1.1.0` → `1.1.1`
+- **Entity Culling** `1.10.2` → `1.12.3`
+- **Entity Model Features** `3.2.4` → `3.3.17`
+- **Entity Texture Features** `7.1` → `7.2.11`
+- **Euphoria Patches** `1.10.5-r5.9.3` → `1.11.8-r5.10.1`
+- **Even More Instruments** `6.1.4` → `6.2`
+- **Every Compat** `2.9.24` → `2.9.31`
+- **Fabric API** `0.92.12` → `0.92.13`
+- **Fabric Language Kotlin** `1.14.2+kotlin.2.4.21` → `1.14.4+kotlin.2.5.0`
+- **Fetzi's Asian Decoration** `1.7.4` → `1.8.2.2`
+- **Fetzi's Displays** `1.1.0` → `1.2.0`
+- **Fire Spread Tweaks** `2.8` → `3.0`
 - **Fowl Play** `1.2.3` → `1.2.4`
-- **Fragmentum** `1.3.0` → `5.4.0`
-- **Friends & Foes** `5.0.2` → `5.0.5`
-- **GeckoLib** `4.8.3` → `4.8.5`
+- **Fragmentum** `1.3.0` → `5.6.0`
+- **Friends & Foes** `5.0.2` → `5.0.9`
+- **GeckoLib** `4.8.3` → `4.8.6`
+- **Genshin Instruments** `5.0` → `5.2`
 - **Golem Overhaul** `1.1.0` → `1.1.1`
 - **GUI Effect Timer** `1.0` → `1.4`
-- **Hexalia** `1.3.2` → `1.3.8.2`
-- **Hybrid Aquatic** `1.6.9` → `1.7.4`
-- **ImmediatelyFast** `1.5.4` → `1.5.5`
+- **Hexalia** `1.3.2` → `1.3.8.3`
+- **Hoe Tweaks** `3.6` → `3.7`
+- **Hybrid API** `1.2.0` → `1.2.1`
+- **Hybrid Aquatic** `1.6.9` → `1.7.5`
+- **ImmediatelyFast** `1.5.4` → `1.5.6`
 - **Immersive Aircraft** `1.4.0` → `1.5.0`
-- **Improved Sign Editing** `1.5` → `1.7`
-- **Inventory Totem** `3.4` → `3.6`
+- **Immersive Optimization** `0.2.0` → `0.3.0`
+- **Immersive Overlays** `1.8.9` → `1.8.10`
+- **Immersive Panoramas** `1.1` → `1.2`
+- **Improved Sign Editing** `1.5` → `2.0`
+- **Interactive Foliage** `1.3.0` → `2.3.1`
+- **Inventory Totem** `3.4` → `3.7`
 - **Jade** `11.13.1` → `11.13.3`
 - **Jade Addons** `5.5.1` → `5.5.2`
 - **JamLib** `1.3.6` → `1.3.6-patch.1`
-- **Joy of Painting** `1.1.0` → `2.0.0`
+- **Joy of Painting** `1.1.0` → `3.0.0`
 - **Just Enough Breeding** `3.0.0` → `3.1.1`
 - **Just Enough Effect Descriptions** `2.2.5` → `2.2.6`
-- **Kiss a Friend!** `2.0.0` → `2.0.1`
+- **Kiss a Friend!** `2.0.0` → `2.1.0`
 - **Kiwi** `11.10.2` → `11.10.3`
-- **Knight Lib** `1.4.3` → `2.1.0`
+- **Knight Lib** `1.4.3` → `2.1.1`
 - **Knight Quest** `1.9.3` → `1.9.7`
 - **Let Me Despawn** `1.5.0` → `1.26.11.1`
 - **Let's Do EMI Compat** `1.8.1` → `1.8.2`
 - **Lithostitched** `1.4.11` → `1.4.12`
-- **Loot Journal** `6.1.2` → `6.2.2`
+- **Loot Journal** `6.1.2` → `7.1.0`
 - **Macaw's Paths and Pavings** `1.1.1` → `1.1.2`
-- **Manure** `3.9` → `5.0`
+- **Manure** `3.9` → `5.1`
 - **MCPitanLib** `3.6.8` → `4.0.9`
-- **Moonlight** `2.16.33` → `2.16.39`
+- **Moonlight** `2.16.33` → `2.16.40`
 - **More Chiseled Bookshelf Variants** `1.7.5` → `1.8.0`
 - **Mythic Upgrades** `4.2.0` → `5.1.1`
 - **Naturally Charged Creepers** `3.6` → `3.7`
-- **No Chat Reports** `v2.2.2` → `v2.2.3`
-- **Not Enough Animations** `1.12.3` → `1.12.7`
-- **Nutritious Milk** `3.5` → `3.6`
-- **Oh The Biomes We've Gone** `1.7.5` → `1.8.2`
+- **No Chat Reports** `v2.2.2` → `v2.2.6`
+- **Not Enough Animations** `1.12.3` → `1.12.8`
+- **Numismatic Overhaul** `0.2.18` → `0.2.19`
+- **Nutritious Milk** `3.5` → `3.7`
+- **Oh The Biomes We've Gone** `1.7.5` → `1.8.3`
 - **Oh The Trees You'll Grow** `1.6.0` → `1.7.4`
 - **PandaLib** `0.6.1` → `0.6.2`
-- **Particle Rain** `v4-beta.10` → `v4.0.4`
-- **Pet Names** `3.5` → `3.6`
+- **Particle Rain** `v4-beta.10` → `v4.0.5`
+- **Pet Names** `3.5` → `3.7`
 - **Piglin Names** `1.3` → `1.6`
 - **Platform** `1.4` → `1.4.2`
+- **Polymorph** `0.49.10` → `0.49.11`
 - **Puzzles Lib** `v8.1.33` → `v8.1.36`
-- **Questlog** `2.0.6` → `3.5.5`
-- **Rain Be Gone Ritual** `3.5` → `3.8`
-- **Random Village Names** `4.0` → `5.0`
+- **Questlog** `2.0.6` → `3.6.0`
+- **Rain Be Gone Ritual** `3.5` → `4.1`
+- **Random Village Names** `4.0` → `6.0`
 - **Realistic Bees** `4.2` → `5.0`
 - **Rebind Narrator** `2025.12.23` → `2026.08.31`
 - **Repurposed Structures** `7.1.23` → `7.1.25`
+- **RightClickHarvest** `4.6.1` → `4.7.2`
 - **SeasonHUD** `2.0.10` → `2.0.12`
 - **Serene Seasons** `9.1.0.2` → `9.1.0.3`
 - **ShatterLib (OctoLib)** `0.5.0.1` → `0.5.0.2`
+- **Simple Datapacks** `2.7` → `2.9.1`
+- **Simple Voice Chat** `2.6.22` → `2.6.28`
 - **Skeleton Horse Spawn** `4.1` → `4.5`
 - **Small Ships** `2.0.0-b1.4` → `2.0.2`
+- **Sodium Options API** `1.0.10` → `2.2.0`
+- **Sodium Options Mod Compat** `1.0.0` → `2.0.0`
 - **Stack Refill** `4.9` → `6.2`
 - **Stray Spawn** `3.7` → `4.0`
-- **Streams Reflowing** `2.15.2` → `2.17.5`
-- **SuperMartijn642's Core Lib** `1.1.25` → `1.1.26b`
+- **Streams Reflowing** `2.15.2` → `3.0.0-pre218` (pre-release)
+- **Structure Layout Optimizer** `1.0.11` → `1.0.12`
+- **Subtle Effects** `1.15.1-hotfix.1` → `1.15.3`
+- **SuperMartijn642's Config Lib** `1.1.8a` → `1.1.8.2`
+- **SuperMartijn642's Core Lib** `1.1.25` → `1.1.29`
 - **Supplementaries** `3.1.44` → `3.1.45`
+- **SWAY** `2.4.5` → `2.5.0`
 - **The Roads More Travelled** `0.5` → `0.6`
 - **Tidal Towns** `1.3.4` → `2.0`
-- **Trash Cans** `1.0.18` → `1.1.2`
+- **Trash Cans** `1.0.18` → `1.1.3`
 - **Vanilla Backport** `1.1.7.10` → `1.2.2`
-- **Vanilla Backport Compat** `2.2` → `2.3`
+- **Vanilla Backport Compat** `2.2` → `2.4`
+- **Wool Tweaks** `4.1` → `4.2`
 - **Zombie Villagers From Spawner** `4.1` → `4.2`
 
 #### Resource packs
 
-- **Better Low Fire** `0.1.16` → `0.1.17`
-- **Connected Rocks** `1.1.1` → `3.1.1`
-- **Fresh Animations** `1.10.4` → `1.11.2`
-- **Fresh Animations: Extensions** `1.8.1` → `1.10.1`
+- **Better Low Fire** `0.1.16` → `0.1.18`
+- **Connected Rocks** `1.1.1` → `3.2`
+- **Cube-ish Buckets Compats** `7.0` → `8.0`
+- **Fresh Animations** `1.10.4` → `1.11.3`
+- **Fresh Animations: Extensions** `1.8.1` → `1.10.3`
+- **Fresh Food** `1.3.8` → `1.3.9`
+- **Icon Xaero's** `1.22` → `1.23`
 - **Let's Do Seashells** `1.0` → `1.1`
 - **Os' Colorful Grasses** `S2` → `Short-26.3`
 - **True Doors** `1.1` → `1.4`
@@ -193,8 +231,9 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 
 #### Shaders
 
-- **Complementary Reimagined** `r5.9.3` → `r5.10`
-- **MakeUp Ultra Fast** `9.5e` → `9.6a`
+- **Complementary Reimagined** `r5.9.3` → `r5.10.1`
+- **MakeUp Ultra Fast** `9.5e` → `9.6b`
+- **Super Duper Vanilla** `1.3.8` → `1.3.9.h2`
 
 ### Changed
 
@@ -217,7 +256,8 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - Removed **CIT Resewn** and the two resource packs that only worked through it, **Visual: Armor Trims** and **Even Better Enchants** (its textures are now built into the pack; the original pack is still downloaded, disabled, to credit its author). **CIT Resewn** kept a cache on every item in memory, about 1.7 GB in this pack.
 - Removed **Server Portals**, left over from proxy server tests.
 - **Immersive Winds** was replaced by **Living Wind**.
-- Removed 14 libraries that no mod in the pack uses anymore: **AzureLib**, **Cobweb**, **Configurable**, **Do API**, **Faux Custom Entity Data**, **FrozenLib**, **Library Ferret**, **LibZ**, **MaLiLib**, **MCPitanLib**, **Melody**, **ModMenu Badges Lib**, **Omnilib** and **Preloading Tricks**.
+- Removed 16 libraries that no mod in the pack uses anymore: **AzureLib**, **Cobweb**, **Configurable**, **Do API**, **Faux Custom Entity Data**, **FrozenLib**, **Library Ferret**, **LibZ**, **MaLiLib**, **MCPitanLib**, **Melody**, **ModMenu Badges Lib**, **Obscure API**, **Omnilib**, **Preloading Tricks** and **TxniLib**.
+- Removed **Reese's Sodium Options**: **Sodium Options API** `2` has its own settings screen.
 
 ### Fixes
 
@@ -255,15 +295,65 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 
 ## 1.2.0-beta.4
 
-A short beta with two mods by MacatMovie. **Living Wind** is now on Modrinth, so the pack downloads it from there instead of carrying its file, and moves to `1.5.1`: confetti, balloons that float against ceilings instead of popping, and smaller falling leaves closer to the vanilla style. Its new settings are translated into French and Spanish. **Sign Plates** comes in, to see how large letters and symbols that can be read from afar work for signposting builds and shops. The 1.2.0 cycle continues with the look and feel of the pack. Update the client and server together to `1.2.0-beta.4`.
+The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap and World Map, and **Ember's Questing** replaces QuestLog: your waypoints, the map you explored and the quests you completed carry over. **Ember's Teams and Claims** lets you protect your builds. For now the quest book holds 51 quests, in five chapters: the others need objectives the game cannot check yet, and come back in a later beta. 89 mods, resource packs and shaders move to their latest version for Fabric 1.20.1, and the pack moves to **Fabric Loader** `0.20.1`, which three of them require. **Collective** `9` and the 15 Serilum mods that need it are updated together. **Carry On** catches up on three years of fixes, including desyncs with **ModernFix**. **Aquamirae** moves to `7` (a beta), which rebuilds the Ice Maze with new creatures, armour sets and a new dimension, the Maelstrom: the items it renamed are converted in existing worlds, but elodea, buckets of spinefish, the Oxygelium painting and the pillager patrol spawn egg are gone. The pack translates it into French. **Streams Reflowing** moves to `3.0` (a pre-release): stream planning about three times faster, banks that no longer hang over caves or leave holes at chunk edges, natural banks with pools and gravel bars in new worlds, bank scenery, frozen waterfalls, and currents that carry **Small Ships**. Existing worlds keep their streams and the classic bank style; the fixes apply to land you explore from now on. **Living Wind** now comes from Modrinth and moves to `1.5.1`. **Sign Plates**, **Golem Patrol** and **Soft Imprints** come in. **Deeper and Darker** `2.0` (a beta that removes existing Otherside portals) stays on its current version for now, as does **BadOptimizations** `3` (it crashes the game after joining a server).
+
+### Upgrading from 1.2.0-beta.3
+
+- Update the client and the server together to `1.2.0-beta.4`.
+- Server owners: Ember's mods are not in the server zip, as their licence forbids it. Before the first start, download them with the commands in `DOWNLOAD-EMBER-MODS.txt`, at the root of the zip.
+- Keep the Xaero's folders until everyone has played once: Ember's Atlas imports your waypoints on first launch and, on a server, the map you explored the first time you enter each dimension.
+- The first time each player joins, the quests they completed in QuestLog are completed in the book, and objectives in progress keep their count. Their rewards can be claimed in the book, even if they were already claimed in QuestLog.
 
 ### Added
 
 - **Sign Plates: Letters & Symbols** `1.2.1`: iron plates with letters, numbers, arrows and symbols, readable from afar. They go on any side of a block, in any orientation; right-click one to choose its background, frame, symbol, colour and glow. Crafted from iron ingots and deepslate. The pack adds French and Spanish translations.
+- **Soft Imprints** `2.8.0` (client-side): players and mobs leave footprints in snow and sand.
+- **Golem Patrol** `1.0.1`: iron golems patrol past the village doors by day, stand watch at night, walk villagers home at dusk and come running when a bell rings.
+- **CMH Essentials**, a new resource pack made for the pack, loaded under all the others, with 23 tweaks from [**Vanilla Tweaks**](https://vanillatweaks.net/): 3D ladders and iron bars, varied stone, cobblestone, bricks, planks, grass and gravel, round log tops, visible sapling growth and honey levels, hoppers that show their direction, flint-tipped arrows, a golden crown and more. **Fresh Animations**, **Create Utility** and **Create Enhanced Display** keep their own textures where they overlap.
+- **Ember's Atlas** `1.2.1` replaces Xaero's Minimap and World Map: a minimap and a world map in parchment or antique styles, structures marked on the map, in multiplayer too, and creature faces on the minimap. The map opens in the parchment style, and it also shows the land your team has explored. The minimap is smaller than the mod's default: about a quarter of the screen height with the automatic interface scale, instead of half. On first launch it imports your Xaero's waypoints, in single player and on servers. On a server, the map you explored with Xaero's World Map is imported the first time you enter each dimension. The keys to place a marker and to ping are unbound on new installs, so they do not clash with the backpack key and with pick block.
+- **Ember's Teams and Claims** `2.1.0` and **Ember's Restrictions Lib** `1.0.3`: create a team, claim chunks to protect your builds, and choose who may build there. Each player can claim 16 chunks by default. In a claim, players cannot fight each other unless the team allows it, and teammates never hurt each other. Visitors can still buy from Numismatic Overhaul and Spud's Shops shops and sit on stairs, slabs and seats. `/party home` is turned off, as the pack has no teleportation. Their licence forbids shipping Ember's mods in a server pack: server owners download them with the commands in `DOWNLOAD-EMBER-MODS.txt`, at the root of the server zip, before the first start.
+- **Ember's Questing** `1.12.0` replaces QuestLog: the quests open in a quest book (K key, or the book button in the inventory). For now it holds 51 quests, in the Create, Exploration, Food, Life and Community chapters. The 482 others are set aside until a later beta: about 300 had an objective only an operator could validate (sharing a meal, welcoming a neighbour, visiting a friend…), and the rest come after one of them. Side quests are marked optional, as the book has no main journal chapter. Task progress no longer shows above the hotbar (it can be turned back on in the book settings, Notifications page). Server owners download Ember's Questing with the other Ember's mods, from `DOWNLOAD-EMBER-MODS.txt`.
+
+### Removed
+
+- **QuestLog**, replaced by Ember's Questing.
+- **Xaero's Minimap** and **Xaero's World Map**, replaced by Ember's Atlas, with the resource packs made for them: **Icon Xaero's**, **Xaero's Naturalist Icons**, **CMH Minimap Icons** and **Purpura Skies: Xaero's Minimap Frame**. The Create train map, which needed Xaero's World Map, goes with them. Removing Xaero's World Map also avoids a crash of Create 6.0.8.1 with Fabric Loader 0.20.
+- **TxniLib**: no mod in the pack uses it anymore.
+- **Obscure API**: Aquamirae `7` no longer needs it. Its three enchantments (Distance, Fast Spin and Mirror) go with it.
+- **Reese's Sodium Options**: **Sodium Options API** `2` has its own settings screen.
+- **Smooth Loading Screen** (client-side): **Immersive Panoramas** alone sets the title screen panorama, and **CMH Tweaks** now fades the last loading image into the world when you join a world or server.
 
 ### Updated
 
-- 1 mod updated (full list in the 1.2.0 release notes).
+- 90 mods and packs updated (full list in the 1.2.0 release notes).
+
+### Changed
+
+- **Living Wind** now comes from Modrinth instead of being carried in the pack, and moves to `1.5.1`: confetti, balloons that float against ceilings instead of popping, and smaller falling leaves closer to the vanilla style. Its new settings are translated into French and Spanish.
+- Fewer chat messages when you start the game or join a world: the **Crash Assistant** greeting, the **Stellarity** credits, the glass count from **Weather Glass** and the **Ember's Teams and Claims** key hint no longer show. **Simple Voice Chat**'s "Press V to set up" shows again.
+- The **Numismatic Overhaul** pawn shop, new in `0.2.19`, needs Create brass like the shop: two brass sheets, a silver coin, planks and a chest.
+- The new **Joy of Painting** canvas sizes, from 3×2 to 4×4, can also be made in mechanical crafters, with one canvas per block of the painting. The deployer now makes long canvases from a canvas and a wooden slab: with a stick, it only ever made tall canvases.
+- **Aquamirae** `7` no longer replaces the title screen panorama on new installs (option "Themed Main Menu").
+- On new installs, **Interactive Foliage** moves plants in the wind up to about two chunks around you, instead of five at render distance 12: about 6 % more FPS with shaders. Plants farther away stay still, and plants still bend when you walk through them. Existing installs keep their setting: set Distance to Performance in the mod's settings (Mod Menu).
+- **Streams Reflowing** settings now come from a config pack, `config/streamsreflowing/packs/create-me-a-home.properties`, listed under **Config packs** in its settings screen. Your own settings, in `config/reflowing.properties`, always win; your old settings file is imported on first start. The server plans its own streams: helping it would send players the world seed.
+- The **Farmer's Delight** advancement "Crops of the Wild" is no longer announced in chat: the starter kit gives it to every new player on their first join.
+- Each key now does one thing on new installs. Some keys were shared by up to five actions, and Minecraft only passes a key to one of them, so the others could do nothing: the voice chat menu (V), the accessories screen (H), the claim map (N), the quest book (K) or getting out of an aircraft (R), for example. These keep their key. Moved:
+  - shaders on and off (**Iris**) to F7;
+  - aircraft boost to X and soul elytra boost to Z;
+  - minimap enlarge to 0, next to the minimap zoom keys;
+  - quiver to Y;
+  - **Small Ships** sail to `;`, and **Nifty Carts** attach and slow to `'` and `\`;
+  - netherite golem summon to `[` and sculk transmitter to `]`;
+  - **Armourer's Workshop** undo to Backspace;
+  - **Ember's Questing** build preview rotation and missing blocks to End and Home;
+  - **Horsing Around** camera shoulder to F4;
+  - **Genshin Instruments** transpose down to Right Ctrl, so freelook while riding works with Left Alt.
+
+  Unbound: voice chat group and disable (both are in the V menu), the second backpack upgrade toggle (like the first), petting animals (**Clutter**), the **Immersive Machinery** horn, two **Fetzi's Displays** keys and the **Aether** invisibility toggle. Keys are named after their place on a QWERTY keyboard; on AZERTY, `;` `'` `\` `[` `]` are M, ù, *, ^ and $, 0 is à and Z is W. Existing installs keep their controls: change them in Options > Controls.
+
+### Fixes
+
+- About one wolf in five from the **Vanilla Backport** variants no longer looks like a pile of dogs. This affected wild and baby wolves from forests, snowy and old growth taigas, jungles, groves, savannas and badlands, and angry snowy wolves. **Better Dogs** has no plain texture for these variants, so they were drawn with every breed of its model at once. They now always get one of its breeds.
 
 ## 1.2.0-beta.3
 

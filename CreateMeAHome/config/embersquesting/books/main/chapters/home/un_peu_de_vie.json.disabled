@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.un_peu_de_vie.title>",
+  "icon": "minecraft:flower_pot",
+  "description": [
+    "<lang key=cmh.quest.home.un_peu_de_vie.description>"
+  ],
+  "x": 4,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "home/habiter_le_foyer"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:pot_flower",
+      "min": 1,
+      "title": "<lang key=cmh.quest.home.un_peu_de_vie.objective.0>"
+    }
+  ]
+}

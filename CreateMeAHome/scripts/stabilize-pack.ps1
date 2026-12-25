@@ -270,9 +270,7 @@ $clientOnly = @(
     "tool-stats",
     "travelers-titles",
     "visuality",
-    "wakes",
-    "xaeros-minimap",
-    "xaeros-world-map"
+    "wakes"
 )
 
 foreach ($slug in $clientOnly) {

@@ -1,0 +1,31 @@
+{
+  "title": "<lang key=cmh.quest.exploration.un_endroit_ou_accoster.title>",
+  "icon": "minecraft:barrel",
+  "description": [
+    "<lang key=cmh.quest.exploration.un_endroit_ou_accoster.description>"
+  ],
+  "x": 4,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "exploration/suivre_la_riviere"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "place_block",
+      "block": "minecraft:barrel",
+      "count": 1,
+      "title": "<lang key=cmh.quest.exploration.un_endroit_ou_accoster.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "minecraft:lantern",
+      "count": 1,
+      "title": "<lang key=cmh.quest.exploration.un_endroit_ou_accoster.objective.1>"
+    }
+  ]
+}

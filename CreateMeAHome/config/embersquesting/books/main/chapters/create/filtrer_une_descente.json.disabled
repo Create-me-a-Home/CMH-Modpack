@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.create.filtrer_une_descente.title>",
+  "icon": "create:smart_chute",
+  "description": [
+    "<lang key=cmh.quest.create.filtrer_une_descente.description>"
+  ],
+  "x": 18,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "create/l_age_du_laiton",
+      "create/descendre_naturellement"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:smart_chute",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.filtrer_une_descente.objective.0>"
+    }
+  ]
+}

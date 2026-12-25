@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.industry.couper_mecaniquement.title>",
+  "icon": "create:mechanical_saw",
+  "description": [
+    "<lang key=cmh.quest.industry.couper_mecaniquement.description>"
+  ],
+  "x": 0,
+  "y": -6.75,
+  "deps": {
+    "all": [
+      "create/ecraser_pour_de_bon"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.couper_mecaniquement.objective.0>"
+    }
+  ]
+}

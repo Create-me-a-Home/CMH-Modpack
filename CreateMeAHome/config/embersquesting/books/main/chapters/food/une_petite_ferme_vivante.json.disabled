@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.food.une_petite_ferme_vivante.title>",
+  "icon": "minecraft:lead",
+  "description": [
+    "<lang key=cmh.quest.food.une_petite_ferme_vivante.description>"
+  ],
+  "x": 14,
+  "y": 3.75,
+  "deps": {
+    "all": [
+      "food/un_enclos_digne_de_ce_nom"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.une_petite_ferme_vivante.objective.0>"
+    }
+  ]
+}

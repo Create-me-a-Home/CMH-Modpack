@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.une_pierre_qui_ne_brule_pas.title>",
+  "icon": "minecraft:obsidian",
+  "description": [
+    "<lang key=cmh.quest.dimensions.une_pierre_qui_ne_brule_pas.description>"
+  ],
+  "x": 0,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "home/un_endroit_a_soi"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:obsidian",
+      "count": 10,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.dimensions.une_pierre_qui_ne_brule_pas.objective.0>"
+    }
+  ]
+}

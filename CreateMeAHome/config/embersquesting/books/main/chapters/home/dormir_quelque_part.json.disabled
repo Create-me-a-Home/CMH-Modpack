@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.home.dormir_quelque_part.title>",
+  "icon": "minecraft:red_bed",
+  "description": [
+    "<lang key=cmh.quest.home.dormir_quelque_part.description>"
+  ],
+  "x": 14,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "home/repousser_la_nuit"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "tag": "minecraft:beds",
+      "count": 1,
+      "title": "<lang key=cmh.quest.home.dormir_quelque_part.objective.0>"
+    }
+  ]
+}

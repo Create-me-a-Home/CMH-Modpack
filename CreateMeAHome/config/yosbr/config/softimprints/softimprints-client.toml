@@ -1,0 +1,4 @@
+[general]
+	#CMH: the 48 nearest creatures within 64 blocks leave imprints (defaults 101 and 257 mean no limit)
+	max_track_entities = 48
+	entities_track_range = 64

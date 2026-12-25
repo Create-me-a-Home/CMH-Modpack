@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.create.la_mecanique_se_deplace.title>",
+  "icon": "create:mechanical_bearing",
+  "description": [
+    "<lang key=cmh.quest.create.la_mecanique_se_deplace.description>"
+  ],
+  "x": 14,
+  "y": -6.0,
+  "deps": {
+    "all": [
+      "create/la_machine_devient_un_objet",
+      "create/pousser_mecaniquement"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.la_mecanique_se_deplace.objective.0>"
+    }
+  ]
+}

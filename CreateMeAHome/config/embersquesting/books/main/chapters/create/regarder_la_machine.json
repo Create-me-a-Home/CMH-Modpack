@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.create.regarder_la_machine.title>",
+  "icon": "create:goggles",
+  "description": [
+    "<lang key=cmh.quest.create.regarder_la_machine.description>"
+  ],
+  "x": 4,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "create/premier_alliage"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "create:goggles",
+      "count": 1,
+      "mode": "detect",
+      "slots": [
+        "armor"
+      ],
+      "title": "<lang key=cmh.quest.create.regarder_la_machine.objective.0>"
+    }
+  ]
+}

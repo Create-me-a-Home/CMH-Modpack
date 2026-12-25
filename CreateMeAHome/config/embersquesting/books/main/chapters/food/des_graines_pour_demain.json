@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.food.des_graines_pour_demain.title>",
+  "icon": "minecraft:wheat_seeds",
+  "description": [
+    "<lang key=cmh.quest.food.des_graines_pour_demain.description>"
+  ],
+  "x": 0,
+  "y": 0.0,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:wheat_seeds",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.food.des_graines_pour_demain.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.une_table_pour_commencer.title>",
+  "icon": "minecraft:crafting_table",
+  "description": [
+    "<lang key=cmh.quest.home.une_table_pour_commencer.description>"
+  ],
+  "x": 6,
+  "y": 6.0,
+  "deps": {
+    "all": [
+      "home/du_bois_entre_les_mains"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:crafting_table",
+      "count": 1,
+      "title": "<lang key=cmh.quest.home.une_table_pour_commencer.objective.0>"
+    }
+  ]
+}

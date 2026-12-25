@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.terres_rouges.title>",
+  "icon": "minecraft:red_sand",
+  "description": [
+    "<lang key=cmh.quest.exploration.terres_rouges.description>"
+  ],
+  "x": 0,
+  "y": 16.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:badlands",
+      "title": "<lang key=cmh.quest.exploration.terres_rouges.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.exploration.les_ruines_ont_une_histoire.title>",
+  "icon": "minecraft:brush",
+  "description": [
+    "<lang key=cmh.quest.exploration.les_ruines_ont_une_histoire.description>"
+  ],
+  "x": 0,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "home/un_endroit_a_soi"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.les_ruines_ont_une_histoire.objective.0>"
+    }
+  ]
+}

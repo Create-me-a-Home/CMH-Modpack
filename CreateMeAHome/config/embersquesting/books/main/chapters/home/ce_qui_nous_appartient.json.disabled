@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.ce_qui_nous_appartient.title>",
+  "icon": "minecraft:chest",
+  "description": [
+    "<lang key=cmh.quest.home.ce_qui_nous_appartient.description>"
+  ],
+  "x": 4,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "home/poser_les_fondations"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:chest",
+      "count": 1,
+      "title": "<lang key=cmh.quest.home.ce_qui_nous_appartient.objective.0>"
+    }
+  ]
+}

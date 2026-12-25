@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.le_sable_a_perte_de_vue.title>",
+  "icon": "minecraft:sand",
+  "description": [
+    "<lang key=cmh.quest.exploration.le_sable_a_perte_de_vue.description>"
+  ],
+  "x": 0,
+  "y": -7.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:desert",
+      "title": "<lang key=cmh.quest.exploration.le_sable_a_perte_de_vue.objective.0>"
+    }
+  ]
+}

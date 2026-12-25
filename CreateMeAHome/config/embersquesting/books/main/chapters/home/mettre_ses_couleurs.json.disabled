@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.mettre_ses_couleurs.title>",
+  "icon": "minecraft:loom",
+  "description": [
+    "<lang key=cmh.quest.home.mettre_ses_couleurs.description>"
+  ],
+  "x": 20,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "home/un_atelier_qui_vit"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:interact_with_loom",
+      "min": 1,
+      "title": "<lang key=cmh.quest.home.mettre_ses_couleurs.objective.0>"
+    }
+  ]
+}

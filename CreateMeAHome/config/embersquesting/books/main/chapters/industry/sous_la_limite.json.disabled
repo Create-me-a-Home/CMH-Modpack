@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.industry.sous_la_limite.title>",
+  "icon": "create:stressometer",
+  "description": [
+    "<lang key=cmh.quest.industry.sous_la_limite.description>"
+  ],
+  "x": 6,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "create/la_limite_du_reseau",
+      "industry/une_cellule_de_production"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.sous_la_limite.objective.0>"
+    }
+  ]
+}

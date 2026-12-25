@@ -1,8 +1,8 @@
 ﻿# Create Me a Home - inventaire des mods
 
-- Mis a jour: 2026-12-17 22:52:52
+- Mis a jour: 2026-12-25 13:02:50
 - Palier valide indique: non precise
-- Actifs: 456
+- Actifs: 455
 - Desactives: 0
 - CSV: `test-reports/mod-inventory.csv`
 
@@ -130,6 +130,10 @@
 - `easy-magic` [both] Easy Magic
 - `eating-animation` [client] Eating Animation
 - `ebe` [both] Enhanced Block Entities
+- `embers-atlas` [both] Ember's Atlas
+- `embers-questing` [both] Ember's Questing
+- `embers-restrictions-lib` [both] Ember's Restrictions Lib
+- `embers-teams-and-claims` [both] Ember's Teams and Claims
 - `emi` [client] EMI
 - `emi-create-schematics` [client] EMI: Create Schematics
 - `emi-enchanting` [client] EMI Enchanting
@@ -187,6 +191,7 @@
 - `glitchcore` [both] GlitchCore
 - `globalpacks` [both] Global Packs
 - `golem-overhaul` [both] Golem Overhaul
+- `golem-patrol` [both] Golem Patrol
 - `grind-enchantments` [both] Grind Enchantments
 - `gui-effect-timer` [client] GUI Effect Timer
 - `handcrafted` [both] Handcrafted
@@ -308,7 +313,6 @@
 - `numismatic-overhaul` [both] Numismatic Overhaul
 - `nutritious-milk` [both] Nutritious Milk
 - `nyfs-modpack-version-checker` [both] Nyf's Modpack Version Check
-- `obscure-api` [both] Obscure API
 - `oceans-delight` [both] Ocean's Delight
 - `octo-lib` [both] ShatterLib | OctoLib
 - `oh-the-biomes-weve-gone` [both] Oh The Biomes We've Gone
@@ -337,14 +341,12 @@
 - `puddles-floods` [both] Puddles & Floods
 - `puzzle` [both] Puzzle
 - `puzzles-lib` [both] Puzzles Lib
-- `questlog` [both] Questlog
 - `radiant-gear` [both] Radiant Gear
 - `rain-be-gone-ritual` [both] Rain Be Gone Ritual
 - `random-village-names` [both] Random Village Names
 - `realistic-bees` [both] Realistic Bees
 - `rebind-narrator` [client] Rebind Narrator
 - `recipe-generator` [both] Recipe Generator
-- `reeses-sodium-options` [client] Reese's Sodium Options
 - `regions-unexplored` [both] Regions Unexplored
 - `repurposed-structures-fabric` [both] Repurposed Structures - Fabric
 - `resourceful-config` [both] Resourceful Config
@@ -374,7 +376,7 @@
 - `small-ships` [both] Small Ships
 - `smartbrainlib` [both] SmartBrainLib
 - `smarter-farmers-farmers-replant` [both] Smarter Farmers (farmers replant)
-- `smooth-loading-screen` [client] Smooth Loading Screen
+- `snow-imprints` [client] Soft Imprints
 - `sodium` [client] Sodium
 - `sodium-extra` [client] Sodium Extra
 - `sodium-options-api` [client] Sodium Options API
@@ -418,7 +420,6 @@
 - `trowel` [both] Trowel
 - `twigs` [both] Twigs
 - `two-players-one-horse` [both] Two Players One Horse
-- `txnilib` [client] TxniLib
 - `typewriter-daycounter` [both] Typewriter Day Counter
 - `unilib` [client] UniLib
 - `universal-bone-meal` [both] Universal Bone Meal
@@ -446,8 +447,6 @@
 - `wiretap` [server] Wiretap
 - `wool-tweaks` [both] Wool Tweaks
 - `wwoo` [both] William Wythers' Overhauled Overworld
-- `xaeros-minimap` [client] Xaero's Minimap
-- `xaeros-world-map` [client] Xaero's World Map
 - `yacl` [both] YetAnotherConfigLib (YACL)
 - `yosbr` [client] Your Options Shall Be Respected (YOSBR)
 - `you-shall-not-spawn` [server] You Shall Not Spawn!
@@ -462,7 +461,7 @@
 - `zoomify` [client] Zoomify (Zoom)
 - `cmh-book-piles-1.0.0` [both] cmh-book-piles-1.0.0
 - `cmh-dishes-1.0.0` [both] cmh-dishes-1.0.0
-- `cmh-tweaks-1.0.1` [both] cmh-tweaks-1.0.1
+- `cmh-tweaks-1.1.0` [both] cmh-tweaks-1.1.0
 - `emi-chipped-1.0.0` [both] emi-chipped-1.0.0
 
 ## Desactives

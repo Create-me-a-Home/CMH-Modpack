@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.community.une_place_pour_se_croiser.title>",
+  "icon": "minecraft:bell",
+  "description": [
+    "<lang key=cmh.quest.community.une_place_pour_se_croiser.description>"
+  ],
+  "x": 10,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "community/le_premier_batiment_public",
+      "community/donner_un_nom_au_monde"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.une_place_pour_se_croiser.objective.0>"
+    }
+  ]
+}

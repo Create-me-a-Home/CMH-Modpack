@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.create.l_andesite_devient_utile.title>",
+  "icon": "minecraft:andesite",
+  "description": [
+    "<lang key=cmh.quest.create.l_andesite_devient_utile.description>"
+  ],
+  "x": 0,
+  "y": -0.75,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:andesite",
+      "count": 8,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.create.l_andesite_devient_utile.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 2
+    }
+  ]
+}

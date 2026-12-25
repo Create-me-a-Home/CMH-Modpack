@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.premier_alliage.title>",
+  "icon": "create:andesite_alloy",
+  "description": [
+    "<lang key=cmh.quest.create.premier_alliage.description>"
+  ],
+  "x": 2,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "create/l_andesite_devient_utile"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:andesite_alloy",
+      "count": 4,
+      "title": "<lang key=cmh.quest.create.premier_alliage.objective.0>"
+    }
+  ]
+}

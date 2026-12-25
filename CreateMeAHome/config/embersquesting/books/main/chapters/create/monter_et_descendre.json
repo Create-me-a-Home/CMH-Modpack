@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.monter_et_descendre.title>",
+  "icon": "create:rope_pulley",
+  "description": [
+    "<lang key=cmh.quest.create.monter_et_descendre.description>"
+  ],
+  "x": 10,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:rope_pulley",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.monter_et_descendre.objective.0>"
+    }
+  ]
+}

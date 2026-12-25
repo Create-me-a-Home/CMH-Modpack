@@ -1,11 +1,11 @@
 name = "AmbientSounds"
-filename = "AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar"
+filename = "AmbientSounds_FABRIC_v6.4.1_mc1.20.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/fM515JnW/versions/skzzVNCx/AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar"
+url = "https://cdn.modrinth.com/data/fM515JnW/versions/Ej2gsSX0/AmbientSounds_FABRIC_v6.4.1_mc1.20.1.jar"
 hash-format = "sha512"
-hash = "fd496f4b39d8f9c64df661c6d2b8d4eba8c0d3cb240d3308449fd25939311bd940cb7a02dca4e405e3744e8309c7a84b0bc45c458c7d41dab44cd2c4c1a02cf1"
+hash = "3d4e3bed608febddbf47c686652af7fd4382f765df76f89c8fdea183f18fe1d202f1476c8ee1cf760ffa3ca7b31ee4b183d5d1e289346a071880d57ffe4fb74c"
 
 [update]
 [update.curseforge]
@@ -13,4 +13,4 @@ file-id = 9254820
 project-id = 254284
 [update.modrinth]
 mod-id = "fM515JnW"
-version = "skzzVNCx"
+version = "Ej2gsSX0"

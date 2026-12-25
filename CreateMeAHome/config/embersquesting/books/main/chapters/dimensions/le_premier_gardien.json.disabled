@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.le_premier_gardien.title>",
+  "icon": "minecraft:diamond_sword",
+  "description": [
+    "<lang key=cmh.quest.dimensions.le_premier_gardien.description>"
+  ],
+  "x": 22,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "dimensions/un_donjon_dans_le_ciel"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.le_premier_gardien.objective.0>"
+    }
+  ]
+}

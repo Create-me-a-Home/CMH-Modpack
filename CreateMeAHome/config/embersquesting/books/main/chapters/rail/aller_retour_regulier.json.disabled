@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.rail.aller_retour_regulier.title>",
+  "icon": "create:schedule",
+  "description": [
+    "<lang key=cmh.quest.rail.aller_retour_regulier.description>"
+  ],
+  "x": 22,
+  "y": -4.5,
+  "deps": {
+    "all": [
+      "rail/le_train_sait_ou_aller",
+      "rail/deux_lieux_deviennent_voisins"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.aller_retour_regulier.objective.0>"
+    }
+  ]
+}

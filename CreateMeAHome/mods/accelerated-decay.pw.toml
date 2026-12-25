@@ -1,16 +1,16 @@
 name = "Accelerated Decay"
-filename = "accelerated-decay-fabric-3.0.1+mc1.20.1.jar"
+filename = "accelerated-decay-fabric-20.1.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/laX5CckD/versions/gPvUi9eS/accelerated-decay-fabric-3.0.1%2Bmc1.20.1.jar"
+url = "https://cdn.modrinth.com/data/laX5CckD/versions/2LeThW3L/accelerated-decay-fabric-20.1.1.jar"
 hash-format = "sha512"
-hash = "60970e0543bb64f6809ca17855ed0598932ec0b51529f9977288ad7b032f0b492a94d620a5c74fe54cc4f029f14128fb15294e183f5ffc5498dc88cfb03fb25e"
+hash = "f54e890db7fe66cd0fc299f07f6e964396c2d79b3fa69a1ffb514f657bbe4a3295a600b2ddc92f24ed2dbff99d57ac46d71c92e8ba1ab24cb95f672ab34973c0"
 
 [update]
 [update.modrinth]
 mod-id = "laX5CckD"
-version = "gPvUi9eS"
+version = "2LeThW3L"
 
 [update.curseforge]
 project-id = 699872

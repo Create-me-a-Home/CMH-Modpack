@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.rail.trois_arrets_un_reseau.title>",
+  "icon": "create:track_station",
+  "description": [
+    "<lang key=cmh.quest.rail.trois_arrets_un_reseau.description>"
+  ],
+  "x": 22,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "rail/deux_lieux_deviennent_voisins"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.trois_arrets_un_reseau.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track_station",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.trois_arrets_un_reseau.objective.1>"
+    }
+  ]
+}

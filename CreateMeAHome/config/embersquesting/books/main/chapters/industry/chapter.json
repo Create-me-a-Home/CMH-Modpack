@@ -1,0 +1,7 @@
+{
+  "title": "<lang key=cmh.chapter.industry>",
+  "icon": "create:stockpile_switch",
+  "order": 40,
+  "scope": "solo",
+  "visibility": "always_hidden"
+}

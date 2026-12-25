@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.home.maison_habitee.title>",
+  "icon": "minecraft:bell",
+  "description": [
+    "<lang key=cmh.quest.home.maison_habitee.description>"
+  ],
+  "x": 22,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "home/chaque_chose_a_sa_place",
+      "home/une_piece_qui_raconte_quelque_chose",
+      "home/pas_seulement_quatre_murs"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.maison_habitee.objective.0>"
+    }
+  ]
+}

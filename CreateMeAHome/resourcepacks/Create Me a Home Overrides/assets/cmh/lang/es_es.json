@@ -3171,5 +3171,10 @@
   "item.cmh.ferryman_ring": "Anillo del barquero",
   "tooltip.cmh.ferryman_ring": "Anillo: nada más rápido en ríos y mares",
   "item.cmh.builder_gloves": "Guantes del constructor",
-  "tooltip.cmh.builder_gloves": "Mano: pica y construye un poco más rápido"
+  "tooltip.cmh.builder_gloves": "Mano: pica y construye un poco más rápido",
+  "cmh.questlog_import.done": "Tu progreso de QuestLog se ha trasladado al libro de misiones: %s misiones completadas, %s en curso.",
+  "cmh.menu.discord": "Discord",
+  "cmh.menu.modrinth": "Modrinth",
+  "cmh.menu.github": "GitHub",
+  "cmh.menu.host_server": "Alojar un servidor"
 }

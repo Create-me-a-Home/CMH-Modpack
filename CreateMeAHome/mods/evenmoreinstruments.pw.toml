@@ -1,16 +1,16 @@
 name = "Even More Instruments!"
-filename = "evenmoreinstruments-fabric-1.20-1.20.1-6.1.4.jar"
+filename = "evenmoreinstruments-fabric-1.20-1.20.1-6.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Mcs3cqJ1/versions/X2qbymcw/evenmoreinstruments-fabric-1.20-1.20.1-6.1.4.jar"
+url = "https://cdn.modrinth.com/data/Mcs3cqJ1/versions/NHGwmKTW/evenmoreinstruments-fabric-1.20-1.20.1-6.2.jar"
 hash-format = "sha512"
-hash = "5fb9cc1203bc25e9bea156dc17b76373be35604198fd228cf61a7390885653de5438d99f75e31aad742a0c1cc5053731a41f3a9653473e06b19fcff1149cbfe2"
+hash = "aec60b079e79e1a49912e383d1d6b118e692960d15e60a0e01d6f13d5c1106c41e591fa61fa2b18cc2c489b7ca865e9fa6e9f1ad41d546a21825d8db76c0aebd"
 
 [update]
 [update.modrinth]
 mod-id = "Mcs3cqJ1"
-version = "X2qbymcw"
+version = "NHGwmKTW"
 
 [update.curseforge]
 project-id = 898118

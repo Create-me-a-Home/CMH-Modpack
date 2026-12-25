@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.presser_le_monde.title>",
+  "icon": "create:mechanical_press",
+  "description": [
+    "<lang key=cmh.quest.create.presser_le_monde.description>"
+  ],
+  "x": 10,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:mechanical_press",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.presser_le_monde.objective.0>"
+    }
+  ]
+}

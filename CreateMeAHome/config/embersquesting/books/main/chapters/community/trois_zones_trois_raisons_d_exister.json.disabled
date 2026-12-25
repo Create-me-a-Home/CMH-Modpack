@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.trois_zones_trois_raisons_d_exister.title>",
+  "icon": "minecraft:filled_map",
+  "description": [
+    "<lang key=cmh.quest.community.trois_zones_trois_raisons_d_exister.description>"
+  ],
+  "x": 12,
+  "y": -2.25,
+  "deps": {
+    "all": [
+      "community/le_quartier_agricole",
+      "community/le_quartier_industriel",
+      "community/le_stockage_n_a_pas_besoin_d_etre_au_salon"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.trois_zones_trois_raisons_d_exister.objective.0>"
+    }
+  ]
+}

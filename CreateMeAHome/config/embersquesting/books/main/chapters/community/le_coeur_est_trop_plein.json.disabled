@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.community.le_coeur_est_trop_plein.title>",
+  "icon": "create:stressometer",
+  "description": [
+    "<lang key=cmh.quest.community.le_coeur_est_trop_plein.description>"
+  ],
+  "x": 6,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "community/un_atelier_pour_depanner"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.le_coeur_est_trop_plein.objective.0>"
+    }
+  ]
+}

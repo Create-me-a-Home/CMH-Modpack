@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.inverser_a_la_demande.title>",
+  "icon": "create:gearshift",
+  "description": [
+    "<lang key=cmh.quest.create.inverser_a_la_demande.description>"
+  ],
+  "x": 12,
+  "y": 9.75,
+  "deps": {
+    "all": [
+      "create/faire_voyager_la_rotation"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:gearshift",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.inverser_a_la_demande.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.le_froid_des_coniferes.title>",
+  "icon": "minecraft:spruce_sapling",
+  "description": [
+    "<lang key=cmh.quest.exploration.le_froid_des_coniferes.description>"
+  ],
+  "x": 0,
+  "y": -10.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:taiga",
+      "title": "<lang key=cmh.quest.exploration.le_froid_des_coniferes.objective.0>"
+    }
+  ]
+}

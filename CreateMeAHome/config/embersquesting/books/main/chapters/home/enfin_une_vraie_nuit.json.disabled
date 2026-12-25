@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.enfin_une_vraie_nuit.title>",
+  "icon": "minecraft:white_bed",
+  "description": [
+    "<lang key=cmh.quest.home.enfin_une_vraie_nuit.description>"
+  ],
+  "x": 4,
+  "y": -4.5,
+  "deps": {
+    "all": [
+      "home/habiter_le_foyer"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:sleep_in_bed",
+      "min": 1,
+      "title": "<lang key=cmh.quest.home.enfin_une_vraie_nuit.objective.0>"
+    }
+  ]
+}

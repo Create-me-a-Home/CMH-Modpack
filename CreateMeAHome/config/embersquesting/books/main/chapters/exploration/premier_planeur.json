@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.premier_planeur.title>",
+  "icon": "minecraft:leather",
+  "description": [
+    "<lang key=cmh.quest.exploration.premier_planeur.description>"
+  ],
+  "x": 2,
+  "y": -3.75,
+  "deps": {
+    "all": [
+      "exploration/la_route_se_mesure"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "vc_gliders:recipes/transportation/paraglider_wood",
+      "title": "<lang key=cmh.quest.exploration.premier_planeur.objective.0>"
+    }
+  ]
+}

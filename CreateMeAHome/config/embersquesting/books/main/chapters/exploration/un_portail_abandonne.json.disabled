@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.un_portail_abandonne.title>",
+  "icon": "minecraft:crying_obsidian",
+  "description": [
+    "<lang key=cmh.quest.exploration.un_portail_abandonne.description>"
+  ],
+  "x": 0,
+  "y": 19.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.un_portail_abandonne.objective.0>"
+    }
+  ]
+}

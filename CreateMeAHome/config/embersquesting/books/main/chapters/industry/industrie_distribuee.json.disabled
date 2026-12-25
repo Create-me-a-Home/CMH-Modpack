@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.industry.industrie_distribuee.title>",
+  "icon": "create:track",
+  "description": [
+    "<lang key=cmh.quest.industry.industrie_distribuee.description>"
+  ],
+  "x": 16,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "industry/la_specialisation_a_du_sens",
+      "industry/traiter_pres_de_la_source",
+      "industry/transporter_plutot_que_dupliquer",
+      "industry/un_site_peut_dormir",
+      "industry/pas_de_mega_usine_unique"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.industrie_distribuee.objective.0>"
+    }
+  ]
+}

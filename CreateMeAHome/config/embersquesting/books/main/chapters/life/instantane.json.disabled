@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.life.instantane.title>",
+  "icon": "minecraft:spyglass",
+  "description": [
+    "<lang key=cmh.quest.life.instantane.description>"
+  ],
+  "x": 0,
+  "y": -7.5,
+  "deps": {
+    "all": [
+      "exploration/premier_cliche"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.instantane.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.une_grotte_vivante.title>",
+  "icon": "minecraft:glow_berries",
+  "description": [
+    "<lang key=cmh.quest.exploration.une_grotte_vivante.description>"
+  ],
+  "x": 0,
+  "y": 24.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:lush_caves",
+      "title": "<lang key=cmh.quest.exploration.une_grotte_vivante.objective.0>"
+    }
+  ]
+}

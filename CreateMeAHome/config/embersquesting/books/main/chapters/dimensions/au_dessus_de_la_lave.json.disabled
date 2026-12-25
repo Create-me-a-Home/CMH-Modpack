@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.au_dessus_de_la_lave.title>",
+  "icon": "minecraft:warped_fungus_on_a_stick",
+  "description": [
+    "<lang key=cmh.quest.dimensions.au_dessus_de_la_lave.description>"
+  ],
+  "x": 6,
+  "y": -7.5,
+  "deps": {
+    "all": [
+      "dimensions/de_l_autre_cote"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.au_dessus_de_la_lave.objective.0>"
+    }
+  ]
+}

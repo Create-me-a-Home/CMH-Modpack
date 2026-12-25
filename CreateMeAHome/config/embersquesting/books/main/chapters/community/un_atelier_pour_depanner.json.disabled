@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.community.un_atelier_pour_depanner.title>",
+  "icon": "create:andesite_casing",
+  "description": [
+    "<lang key=cmh.quest.community.un_atelier_pour_depanner.description>"
+  ],
+  "x": 4,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "community/le_premier_batiment_public"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.un_atelier_pour_depanner.objective.0>"
+    }
+  ]
+}

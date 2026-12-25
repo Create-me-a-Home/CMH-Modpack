@@ -1,0 +1,39 @@
+{
+  "title": "<lang key=cmh.quest.exploration.premier_vol_mecanique.title>",
+  "icon": "immersive_aircraft:biplane",
+  "description": [
+    "<lang key=cmh.quest.exploration.premier_vol_mecanique.description>"
+  ],
+  "x": 0,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "create/la_precision_demande_du_temps",
+      "create/acier_mecanique"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "immersive_aircraft:biplane",
+      "count": 1,
+      "title": "<lang key=cmh.quest.exploration.premier_vol_mecanique.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:silver_coin",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 8
+    }
+  ]
+}

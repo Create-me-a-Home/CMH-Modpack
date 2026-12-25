@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.une_ville_sans_habitants.title>",
+  "icon": "minecraft:reinforced_deepslate",
+  "description": [
+    "<lang key=cmh.quest.dimensions.une_ville_sans_habitants.description>"
+  ],
+  "x": 2,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "dimensions/sous_le_silence"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "structure": "minecraft:ancient_city",
+      "title": "<lang key=cmh.quest.dimensions.une_ville_sans_habitants.objective.0>"
+    }
+  ]
+}

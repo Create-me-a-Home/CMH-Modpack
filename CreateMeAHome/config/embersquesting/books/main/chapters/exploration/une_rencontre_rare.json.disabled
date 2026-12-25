@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.exploration.une_rencontre_rare.title>",
+  "icon": "minecraft:name_tag",
+  "description": [
+    "<lang key=cmh.quest.exploration.une_rencontre_rare.description>"
+  ],
+  "x": 4,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "exploration/portrait_sauvage"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.une_rencontre_rare.objective.0>"
+    }
+  ]
+}

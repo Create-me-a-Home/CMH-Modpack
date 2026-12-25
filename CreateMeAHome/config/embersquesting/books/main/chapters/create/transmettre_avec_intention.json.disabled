@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.transmettre_avec_intention.title>",
+  "icon": "create:gearbox",
+  "description": [
+    "<lang key=cmh.quest.create.transmettre_avec_intention.description>"
+  ],
+  "x": 18,
+  "y": 3.75,
+  "deps": {
+    "all": [
+      "create/couper_sans_casser",
+      "create/dans_l_autre_sens",
+      "create/vite_mais_pas_trop"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.transmettre_avec_intention.objective.0>"
+    }
+  ]
+}

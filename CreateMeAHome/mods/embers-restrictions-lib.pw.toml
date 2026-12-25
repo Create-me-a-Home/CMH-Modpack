@@ -1,0 +1,13 @@
+name = "Ember's Restrictions Lib"
+filename = "embersrestrictionslib-fabric-1.20.1-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Hjl1kitR/versions/FKurMd1x/embersrestrictionslib-fabric-1.20.1-1.0.3.jar"
+hash-format = "sha512"
+hash = "05b3b5097b00344d83c84ba4f1cb5b68c25c0da4f1d90734e5f1a6bd1de6f964955647ea3688e4b4e499811304a3ea6eb8a18a211175e6460c20e284b69f537c"
+
+[update]
+[update.modrinth]
+mod-id = "Hjl1kitR"
+version = "FKurMd1x"

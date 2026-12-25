@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.la_vapeur_attend_son_heure.title>",
+  "icon": "create:steam_engine",
+  "description": [
+    "<lang key=cmh.quest.create.la_vapeur_attend_son_heure.description>"
+  ],
+  "x": 10,
+  "y": -4.5,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:steam_engine",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.la_vapeur_attend_son_heure.objective.0>"
+    }
+  ]
+}

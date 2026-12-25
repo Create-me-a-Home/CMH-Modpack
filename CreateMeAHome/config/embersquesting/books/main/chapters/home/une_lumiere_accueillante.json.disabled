@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.une_lumiere_accueillante.title>",
+  "icon": "minecraft:lantern",
+  "description": [
+    "<lang key=cmh.quest.home.une_lumiere_accueillante.description>"
+  ],
+  "x": 4,
+  "y": 9.0,
+  "deps": {
+    "all": [
+      "home/poser_les_fondations"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:lantern",
+      "count": 2,
+      "title": "<lang key=cmh.quest.home.une_lumiere_accueillante.objective.0>"
+    }
+  ]
+}

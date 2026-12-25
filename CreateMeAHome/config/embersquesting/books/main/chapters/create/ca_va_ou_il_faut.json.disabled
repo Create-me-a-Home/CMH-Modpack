@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.create.ca_va_ou_il_faut.title>",
+  "icon": "create:brass_funnel",
+  "description": [
+    "<lang key=cmh.quest.create.ca_va_ou_il_faut.description>"
+  ],
+  "x": 16,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "create/laisser_tomber_au_bon_endroit"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.ca_va_ou_il_faut.objective.0>"
+    }
+  ]
+}

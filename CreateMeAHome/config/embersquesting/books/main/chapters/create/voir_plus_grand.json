@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.voir_plus_grand.title>",
+  "icon": "create:large_cogwheel",
+  "description": [
+    "<lang key=cmh.quest.create.voir_plus_grand.description>"
+  ],
+  "x": 8,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "create/les_dents_s_emboitent"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:large_cogwheel",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.voir_plus_grand.objective.0>"
+    }
+  ]
+}

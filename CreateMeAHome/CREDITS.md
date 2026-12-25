@@ -43,6 +43,7 @@ AI assistants were first used to automate Create Me a Home: the build, release a
 | Goose's Crops | absolutehonker | MIT | https://modrinth.com/resourcepack/gooses-crops |
 | Goose's Leaves | absolutehonker | MIT | https://modrinth.com/resourcepack/gooses-leaves |
 | Lively Turtle Helmet | Angelos, ChronicSpaz | All rights reserved | https://modrinth.com/resourcepack/lively-turtle-helmet |
+| Vanilla Tweaks | André, rx, Stridey, ioblackshaw; formerly Xisumavoid (original creator), MSpaceDev, RockyAvalon, tr33c, Upperjeans, Pollie, Rick South, Grant | Vanilla Tweaks terms (free use in a modified pack, with credit) | https://vanillatweaks.net/ |
 | Vocal Villagers | Owehttamy | CC BY-NC-SA 4.0 | https://modrinth.com/resourcepack/vvi |
 | Weskerson's Nature | weskerson | All rights reserved (modpack use allowed by the author) | https://modrinth.com/resourcepack/weskersons-nature |
 
@@ -54,10 +55,11 @@ AI assistants were first used to automate Create Me a Home: the build, release a
 
 - Enchanted book textures from [Even Better Enchants](https://modrinth.com/resourcepack/even-better-enchants) by Mythitorium (Apache-2.0), shown without CIT Resewn. The original pack is downloaded from its official page with the pack but stays disabled, because it needs CIT Resewn.
 
+- 23 resource pack tweaks from [Vanilla Tweaks](https://vanillatweaks.net/), merged into CMH Essentials, the pack's base resource pack, loaded under all the others. The textures that other packs of the modpack replace anyway were left out; the full list and changes are in `resourcepacks/CMH Essentials/credits.txt`.
+
 ## Made for the pack
 
 - CMH Enchanted Book Piles, CMH Served Dishes and CMH Tweaks by Peyrlac (GPL-3.0 with additional terms).
-- CMH Minimap Icons by Peyrlac (GPL-3.0 with additional terms): minimap icons for the pack's creatures, captured in game.
 - The pack's quests, recipes, scripts, translations, emotes and AFK Camera shots.
 
 If you are the author of one of these projects and want it credited differently or removed, open an issue on the pack's repository or contact Peyrlac.

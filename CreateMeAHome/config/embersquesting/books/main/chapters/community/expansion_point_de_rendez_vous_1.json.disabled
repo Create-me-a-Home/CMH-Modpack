@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.community.expansion_point_de_rendez_vous_1.title>",
+  "icon": "minecraft:bell",
+  "description": [
+    "<lang key=cmh.quest.community.expansion_point_de_rendez_vous_1.description>"
+  ],
+  "x": 12,
+  "y": -5.25,
+  "deps": {
+    "all": [
+      "community/expansion_nommer_un_lieu_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:bell",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.community.expansion_point_de_rendez_vous_1.objective.0>"
+    }
+  ]
+}

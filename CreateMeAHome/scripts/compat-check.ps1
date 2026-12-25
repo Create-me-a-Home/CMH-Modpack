@@ -81,7 +81,26 @@ function Test-StartedRidingEntityCriterion($Criterion, [string]$EntityType) {
     return $Criterion.conditions.player.vehicle.type -eq $EntityType
 }
 
-function Test-AdvancementHasPlacedBlock($Path, [string]$BlockId, [string]$Label) {
+$EmberQuestsDir = Join-Path $PackDir "config\embersquesting\books\main\chapters"
+
+# Ember's Questing quest "<chapter>/<name>", or $null.
+function Get-EmberQuest([string]$QuestId) {
+    $questPath = Join-Path $EmberQuestsDir (($QuestId -replace '/', '\') + ".json")
+    if (-not (Test-Path -LiteralPath $questPath)) {
+        return $null
+    }
+    return Get-Content -LiteralPath $questPath -Raw | ConvertFrom-Json
+}
+
+function Test-EmberQuestDependsOn($Quest, [string]$QuestId) {
+    return (ConvertTo-Array $Quest.deps.all) -contains $QuestId
+}
+
+function Test-AdvancementHasPlacedBlock($Path, [string]$BlockId, [string]$Label, [string]$QuestId) {
+    # A quest renamed to .json.disabled is out of the book: nothing to validate.
+    if ($QuestId -and (Test-Path -LiteralPath (Join-Path $EmberQuestsDir (($QuestId -replace '/', '\') + ".json.disabled")))) {
+        return
+    }
     if (-not (Test-Path -LiteralPath $Path)) {
         Add-Issue "Advancement CMH introuvable pour controle ${Label}: $Path"
         return
@@ -95,35 +114,13 @@ function Test-AdvancementHasPlacedBlock($Path, [string]$BlockId, [string]$Label)
                 $hasCriterion = $true
             }
         }
-        if (-not $hasCriterion) {
-            $advancementId = $null
-            $advancementsRoot = Join-Path $PackDir "kubejs\data"
-            $resolvedRoot = (Resolve-Path -LiteralPath $advancementsRoot).Path.TrimEnd('\', '/')
-            $resolvedPath = (Resolve-Path -LiteralPath $Path).Path
-            if ($resolvedPath.StartsWith($resolvedRoot)) {
-                $advancementId = $resolvedPath.Substring($resolvedRoot.Length + 1)
-                $advancementId = $advancementId -replace '\\', '/'
-                $advancementId = $advancementId -replace '/advancements/', ':'
-                $advancementId = $advancementId -replace '[.]json$', ''
-            }
-
-            $questDir = Join-Path $PackDir "config\questlog\quests"
-            if ($advancementId -and (Test-Path -LiteralPath $questDir)) {
-                foreach ($questFile in (Get-ChildItem -LiteralPath $questDir -Recurse -File -Filter "*.json")) {
-                    $quest = Get-Content -LiteralPath $questFile.FullName -Raw | ConvertFrom-Json
-                    $referencesAdvancement = $false
-                    $placesBlock = $false
-                    foreach ($objective in (ConvertTo-Array $quest.objectives)) {
-                        if ($objective.type -eq "questlog:advancement" -and $objective.advancement -eq $advancementId) {
-                            $referencesAdvancement = $true
-                        }
-                        if ($objective.type -eq "questlog:block_place" -and $objective.block -eq $BlockId) {
-                            $placesBlock = $true
-                        }
-                    }
-                    if ($referencesAdvancement -and $placesBlock) {
+        # A manual advancement (no criterion) is replaced by an Ember's Questing quest: that quest must place the block.
+        if (-not $hasCriterion -and $QuestId) {
+            $quest = Get-EmberQuest $QuestId
+            if ($quest) {
+                foreach ($task in (ConvertTo-Array $quest.tasks)) {
+                    if ($task.type -eq "place_block" -and $task.block -eq $BlockId) {
                         $hasCriterion = $true
-                        break
                     }
                 }
             }
@@ -218,7 +215,7 @@ function Get-NamespacedIds($Value) {
 }
 
 function Test-ReliableSmallShipsObjective($Objective) {
-    if ($Objective.type -in @("questlog:item", "questlog:item_craft", "questlog:block_place")) {
+    if ($Objective.type -in @("item", "craft", "place_block")) {
         foreach ($id in (Get-NamespacedIds $Objective)) {
             if ($id -like "smallships:*") {
                 return $true
@@ -399,7 +396,7 @@ else {
 }
 
 $economyScanRoots = @(
-    (Join-Path $PackDir "config\questlog"),
+    (Join-Path $PackDir "config\embersquesting"),
     (Join-Path $PackDir "kubejs\data\cmh\advancements"),
     (Join-Path $PackDir "kubejs\data\bountiful")
 )
@@ -521,13 +518,13 @@ if (Test-Path -LiteralPath $ViaRomanaConfig) {
         }
     }
 
-    $viaRomanaQuest = Join-Path $PackDir "config\questlog\quests\community\des_routes_entre_les_lieux.json"
-    if (Test-Path -LiteralPath $viaRomanaQuest) {
+    $routeQuest = $null
+    try { $routeQuest = Get-EmberQuest "community/des_routes_entre_les_lieux" } catch { Add-Issue "JSON quete Via Romana invalide: $($_.Exception.Message)" }
+    if ($routeQuest) {
         try {
-            $routeQuest = Get-Content -LiteralPath $viaRomanaQuest -Raw | ConvertFrom-Json
             $placesWarpBlock = $false
-            foreach ($objective in (ConvertTo-Array $routeQuest.objectives)) {
-                if ($objective.type -eq "questlog:block_place" -and $objective.block -eq "via_romana:warp_block") {
+            foreach ($objective in (ConvertTo-Array $routeQuest.tasks)) {
+                if ($objective.type -eq "place_block" -and $objective.block -eq "via_romana:warp_block") {
                     $placesWarpBlock = $true
                 }
             }
@@ -540,7 +537,7 @@ if (Test-Path -LiteralPath $ViaRomanaConfig) {
         }
     }
 
-    Test-AdvancementHasPlacedBlock (Join-Path $PackDir "kubejs\data\cmh\advancements\manual\community\des_routes_entre_les_lieux.json") "via_romana:warp_block" "L'avancement manuel Via Romana"
+    Test-AdvancementHasPlacedBlock (Join-Path $PackDir "kubejs\data\cmh\advancements\manual\community\des_routes_entre_les_lieux.json") "via_romana:warp_block" "L'avancement manuel Via Romana" "community/des_routes_entre_les_lieux"
 }
 
 $NumismaticConfig = Join-Path $PackDir "config\numismatic-overhaul.json5"
@@ -565,14 +562,14 @@ if (Test-Path -LiteralPath $NumismaticConfig) {
     }
 }
 
-Test-AdvancementHasPlacedBlock (Join-Path $PackDir "kubejs\data\cmh\advancements\life\waterframe_gallery.json") "waterframes:frame" "La galerie WaterFrames"
+Test-AdvancementHasPlacedBlock (Join-Path $PackDir "kubejs\data\cmh\advancements\life\waterframe_gallery.json") "waterframes:frame" "La galerie WaterFrames" "life/une_galerie_dans_le_monde"
 
-$WaterframesGalleryQuest = Join-Path $PackDir "config\questlog\quests\life\une_galerie_dans_le_monde.json"
+$WaterframesGalleryQuest = Join-Path $EmberQuestsDir "life\une_galerie_dans_le_monde.json"
 if (Test-Path -LiteralPath $WaterframesGalleryQuest) {
     try {
         $galleryQuestJson = Get-Content -LiteralPath $WaterframesGalleryQuest -Raw | ConvertFrom-Json
-        foreach ($requirement in (ConvertTo-Array $galleryQuestJson.requirements)) {
-            if ($requirement.type -eq "questlog:quest_complete" -and $requirement.quest -eq "questlog:life/instantane") {
+        foreach ($requirement in (ConvertTo-Array $galleryQuestJson.deps.all)) {
+            if ($requirement -eq "life/instantane") {
                 Add-Issue "La galerie WaterFrames ne doit pas dependre d'Instantane tant que Camerapture n'a pas de trigger fiable."
             }
         }
@@ -582,13 +579,13 @@ if (Test-Path -LiteralPath $WaterframesGalleryQuest) {
     }
 }
 
-$GyrodyneQuest = Join-Path $PackDir "config\questlog\quests\exploration\gyrodyne_mecanique.json"
+$GyrodyneQuest = Join-Path $EmberQuestsDir "exploration\gyrodyne_mecanique.json"
 if (Test-Path -LiteralPath $GyrodyneQuest) {
     try {
         $gyrodyneQuestJson = Get-Content -LiteralPath $GyrodyneQuest -Raw | ConvertFrom-Json
         $requiresAetherResource = $false
-        foreach ($requirement in (ConvertTo-Array $gyrodyneQuestJson.requirements)) {
-            if ($requirement.type -eq "questlog:quest_complete" -and $requirement.quest -eq "questlog:dimensions/ramener_quelque_chose_du_ciel") {
+        foreach ($requirement in (ConvertTo-Array $gyrodyneQuestJson.deps.all)) {
+            if ($requirement -eq "dimensions/ramener_quelque_chose_du_ciel") {
                 $requiresAetherResource = $true
             }
         }
@@ -615,13 +612,13 @@ if (Test-Path -LiteralPath $GyrodyneRecipe) {
     }
 }
 
-$AdvancedNetheriteStepTwoQuest = Join-Path $PackDir "config\questlog\quests\mastery\expansion_materiau_durable_2.json"
+$AdvancedNetheriteStepTwoQuest = Join-Path $EmberQuestsDir "mastery\expansion_materiau_durable_2.json"
 if (Test-Path -LiteralPath $AdvancedNetheriteStepTwoQuest) {
     try {
         $advancedNetheriteStepTwo = Get-Content -LiteralPath $AdvancedNetheriteStepTwoQuest -Raw | ConvertFrom-Json
         $requiresStepOne = $false
-        foreach ($requirement in (ConvertTo-Array $advancedNetheriteStepTwo.requirements)) {
-            if ($requirement.type -eq "questlog:quest_complete" -and $requirement.quest -eq "questlog:mastery/expansion_materiau_durable_1") {
+        foreach ($requirement in (ConvertTo-Array $advancedNetheriteStepTwo.deps.all)) {
+            if ($requirement -eq "mastery/expansion_materiau_durable_1") {
                 $requiresStepOne = $true
             }
         }
@@ -634,12 +631,12 @@ if (Test-Path -LiteralPath $AdvancedNetheriteStepTwoQuest) {
     }
 }
 
-$NaturalistQuest = Join-Path $PackDir "config\questlog\quests\life\naturaliste.json"
+$NaturalistQuest = Join-Path $EmberQuestsDir "life\naturaliste.json"
 if (Test-Path -LiteralPath $NaturalistQuest) {
     try {
         $naturalistQuestJson = Get-Content -LiteralPath $NaturalistQuest -Raw | ConvertFrom-Json
-        foreach ($requirement in (ConvertTo-Array $naturalistQuestJson.requirements)) {
-            if ($requirement.type -eq "questlog:quest_complete" -and $requirement.quest -eq "questlog:life/vie_hybride") {
+        foreach ($requirement in (ConvertTo-Array $naturalistQuestJson.deps.all)) {
+            if ($requirement -eq "life/vie_hybride") {
                 Add-Issue "Naturaliste ne doit pas dependre de vie_hybride tant que Hybrid Aquatic n'est pas confirme en runtime."
             }
         }
@@ -649,11 +646,11 @@ if (Test-Path -LiteralPath $NaturalistQuest) {
     }
 }
 
-$TrainControlsQuest = Join-Path $PackDir "config\questlog\quests\rail\prendre_les_commandes.json"
+$TrainControlsQuest = Join-Path $EmberQuestsDir "rail\prendre_les_commandes.json"
 if (Test-Path -LiteralPath $TrainControlsQuest) {
     try {
         $trainControlsQuestJson = Get-Content -LiteralPath $TrainControlsQuest -Raw | ConvertFrom-Json
-        if ($trainControlsQuestJson.icon.item -ne "create:controls") {
+        if ($trainControlsQuestJson.icon -ne "create:controls") {
             Add-Issue "Prendre les commandes doit utiliser l'ID exact Create create:controls."
         }
     }
@@ -665,32 +662,32 @@ if (Test-Path -LiteralPath $TrainControlsQuest) {
 $CmhAdvancementsDir = Join-Path $PackDir "kubejs\data\cmh\advancements"
 if (Test-Path -LiteralPath $CmhAdvancementsDir) {
     $technicalPlacementChecks = @(
-        @{ Path = "industry\logistics_module.json"; Block = "create:brass_funnel"; Label = "Module logistique" },
-        @{ Path = "industry\market_delivery.json"; Block = "spudaciousshops:crate_shop"; Label = "Livrer plutot qu'entasser" },
-        @{ Path = "industry\transport_not_duplicate.json"; Block = "create:portable_storage_interface"; Label = "Transporter plutot que dupliquer" },
-        @{ Path = "rail\auto_loading.json"; Block = "create:portable_storage_interface"; Label = "Charger sans main humaine" },
-        @{ Path = "rail\auto_unloading.json"; Block = "create:portable_storage_interface"; Label = "Decharger a destination" },
-        @{ Path = "rail\drive_train.json"; Block = "create:controls"; Label = "Prendre les commandes" },
-        @{ Path = "rail\first_platform.json"; Block = "create:track_station"; Label = "Un quai qui ressemble a quelque chose" },
-        @{ Path = "rail\freight_car.json"; Block = "create:item_vault"; Label = "Un wagon qui a un metier" },
-        @{ Path = "rail\maintenance_depot.json"; Block = "create:controls"; Label = "Le depot ferroviaire" },
-        @{ Path = "rail\mixed_service.json"; Block = "create:item_vault"; Label = "Des gens et des caisses" },
-        @{ Path = "rail\passenger_station.json"; Block = "minecraft:lantern"; Label = "Attendre a l'abri" },
-        @{ Path = "rail\public_line.json"; Block = "minecraft:bell"; Label = "Une vraie ligne publique" },
-        @{ Path = "rail\rail_supply_chain.json"; Block = "create:portable_storage_interface"; Label = "La chaine traverse le monde" },
-        @{ Path = "rail\rail_warehouse.json"; Block = "create:item_vault"; Label = "Une plateforme logistique" },
-        @{ Path = "rail\regional_network.json"; Block = "create:display_board"; Label = "Reseau regional" },
-        @{ Path = "rail\second_station.json"; Block = "create:track_station"; Label = "Une destination de plus" },
-        @{ Path = "rail\signal_block.json"; Block = "create:track_signal"; Label = "Un canton propre" },
-        @{ Path = "rail\three_stations.json"; Block = "create:track_station"; Label = "Trois arrets, un reseau" },
-        @{ Path = "rail\timetable_route.json"; Block = "create:display_board"; Label = "Un reseau lisible" },
-        @{ Path = "rail\track_curve.json"; Block = "create:track"; Label = "Le train suit la courbe" },
-        @{ Path = "rail\track_junction.json"; Block = "create:track_signal"; Label = "Deux chemins possibles" },
-        @{ Path = "rail\track_slope.json"; Block = "create:track"; Label = "Prendre de la hauteur" }
+        @{ Path = "industry\logistics_module.json"; Block = "create:brass_funnel"; Label = "Module logistique"; Quest = "industry/module_logistique" },
+        @{ Path = "industry\market_delivery.json"; Block = "spudaciousshops:crate_shop"; Label = "Livrer plutot qu'entasser"; Quest = "industry/livrer_plutot_qu_entasser" },
+        @{ Path = "industry\transport_not_duplicate.json"; Block = "create:portable_storage_interface"; Label = "Transporter plutot que dupliquer"; Quest = "industry/transporter_plutot_que_dupliquer" },
+        @{ Path = "rail\auto_loading.json"; Block = "create:portable_storage_interface"; Label = "Charger sans main humaine"; Quest = "rail/charger_sans_main_humaine" },
+        @{ Path = "rail\auto_unloading.json"; Block = "create:portable_storage_interface"; Label = "Decharger a destination"; Quest = "rail/decharger_a_destination" },
+        @{ Path = "rail\drive_train.json"; Block = "create:controls"; Label = "Prendre les commandes"; Quest = "rail/prendre_les_commandes" },
+        @{ Path = "rail\first_platform.json"; Block = "create:track_station"; Label = "Un quai qui ressemble a quelque chose"; Quest = "rail/un_quai_qui_ressemble_a_quelque_chose" },
+        @{ Path = "rail\freight_car.json"; Block = "create:item_vault"; Label = "Un wagon qui a un metier"; Quest = "rail/un_wagon_qui_a_un_metier" },
+        @{ Path = "rail\maintenance_depot.json"; Block = "create:controls"; Label = "Le depot ferroviaire"; Quest = "rail/le_depot" },
+        @{ Path = "rail\mixed_service.json"; Block = "create:item_vault"; Label = "Des gens et des caisses"; Quest = "rail/des_gens_et_des_caisses" },
+        @{ Path = "rail\passenger_station.json"; Block = "minecraft:lantern"; Label = "Attendre a l'abri"; Quest = "rail/attendre_a_l_abri" },
+        @{ Path = "rail\public_line.json"; Block = "minecraft:bell"; Label = "Une vraie ligne publique"; Quest = "rail/une_vraie_ligne_publique" },
+        @{ Path = "rail\rail_supply_chain.json"; Block = "create:portable_storage_interface"; Label = "La chaine traverse le monde"; Quest = "rail/la_chaine_traverse_le_monde" },
+        @{ Path = "rail\rail_warehouse.json"; Block = "create:item_vault"; Label = "Une plateforme logistique"; Quest = "rail/une_plateforme_logistique" },
+        @{ Path = "rail\regional_network.json"; Block = "create:display_board"; Label = "Reseau regional"; Quest = "rail/reseau_regional" },
+        @{ Path = "rail\second_station.json"; Block = "create:track_station"; Label = "Une destination de plus"; Quest = "rail/une_destination_de_plus" },
+        @{ Path = "rail\signal_block.json"; Block = "create:track_signal"; Label = "Un canton propre"; Quest = "rail/un_canton_propre" },
+        @{ Path = "rail\three_stations.json"; Block = "create:track_station"; Label = "Trois arrets, un reseau"; Quest = "rail/trois_arrets_un_reseau" },
+        @{ Path = "rail\timetable_route.json"; Block = "create:display_board"; Label = "Un reseau lisible"; Quest = "rail/un_reseau_lisible" },
+        @{ Path = "rail\track_curve.json"; Block = "create:track"; Label = "Le train suit la courbe"; Quest = "rail/le_train_suit_la_courbe" },
+        @{ Path = "rail\track_junction.json"; Block = "create:track_signal"; Label = "Deux chemins possibles"; Quest = "rail/deux_chemins_possibles" },
+        @{ Path = "rail\track_slope.json"; Block = "create:track"; Label = "Prendre de la hauteur"; Quest = "rail/prendre_de_la_hauteur" }
     )
 
     foreach ($check in $technicalPlacementChecks) {
-        Test-AdvancementHasPlacedBlock (Join-Path $CmhAdvancementsDir $check.Path) $check.Block $check.Label
+        Test-AdvancementHasPlacedBlock (Join-Path $CmhAdvancementsDir $check.Path) $check.Block $check.Label $check.Quest
     }
 
     Test-AdvancementHasStartedRidingEntity (Join-Path $CmhAdvancementsDir "rail\train_500m.json") "minecraft:minecart" "Plus qu'un tour de jardin"
@@ -699,7 +696,7 @@ if (Test-Path -LiteralPath $CmhAdvancementsDir) {
     Test-AdvancementHasStartedRidingEntity (Join-Path $CmhAdvancementsDir "life\boat_wake.json") "minecraft:boat" "Le bateau laisse une trace"
 }
 
-$SpendCoinQuest = Join-Path $PackDir "config\questlog\quests\community\depenser_pas_seulement_accumuler.json"
+$SpendCoinQuest = Join-Path $EmberQuestsDir "community\depenser_pas_seulement_accumuler.json"
 if (Test-Path -LiteralPath $SpendCoinQuest) {
     try {
         $spendCoinQuestJson = Get-Content -LiteralPath $SpendCoinQuest -Raw | ConvertFrom-Json
@@ -714,7 +711,7 @@ if (Test-Path -LiteralPath $SpendCoinQuest) {
     }
 }
 
-$CirculatingEconomyQuest = Join-Path $PackDir "config\questlog\quests\community\une_economie_qui_circule.json"
+$CirculatingEconomyQuest = Join-Path $EmberQuestsDir "community\une_economie_qui_circule.json"
 if (Test-Path -LiteralPath $CirculatingEconomyQuest) {
     try {
         $circulatingEconomyQuestJson = Get-Content -LiteralPath $CirculatingEconomyQuest -Raw | ConvertFrom-Json
@@ -729,17 +726,17 @@ if (Test-Path -LiteralPath $CirculatingEconomyQuest) {
     }
 }
 
-$VillageShuttleQuest = Join-Path $PackDir "config\questlog\quests\community\navette_de_village.json"
+$VillageShuttleQuest = Join-Path $EmberQuestsDir "community\navette_de_village.json"
 if (Test-Path -LiteralPath $VillageShuttleQuest) {
     try {
         $villageShuttleQuestJson = Get-Content -LiteralPath $VillageShuttleQuest -Raw | ConvertFrom-Json
         $requiresVillageRoute = $false
         $requiresRouteNetwork = $false
-        foreach ($requirement in (ConvertTo-Array $villageShuttleQuestJson.requirements)) {
-            if ($requirement.type -eq "questlog:quest_complete" -and $requirement.quest -eq "questlog:exploration/un_village_sur_la_route") {
+        foreach ($requirement in (ConvertTo-Array $villageShuttleQuestJson.deps.all)) {
+            if ($requirement -eq "exploration/un_village_sur_la_route") {
                 $requiresVillageRoute = $true
             }
-            if ($requirement.type -eq "questlog:quest_complete" -and $requirement.quest -eq "questlog:community/des_routes_entre_les_lieux") {
+            if ($requirement -eq "community/des_routes_entre_les_lieux") {
                 $requiresRouteNetwork = $true
             }
         }
@@ -824,23 +821,29 @@ if (Test-Path -LiteralPath $SyncProfileScript) {
     }
 }
 
-$QuestlogDir = Join-Path $PackDir "config\questlog"
-$QuestChaptersDir = Join-Path $QuestlogDir "chapters"
-$QuestDir = Join-Path $QuestlogDir "quests"
 $CmhAdvancementsDir = Join-Path $PackDir "kubejs\data\cmh\advancements"
-if (Test-Path -LiteralPath $QuestDir) {
+if (Test-Path -LiteralPath (Join-Path $PackDir "config\questlog")) {
+    Add-Issue "config/questlog est encore la: QuestLog est remplace par Ember's Questing (config/embersquesting)."
+}
+if (-not (Test-Path -LiteralPath $EmberQuestsDir)) {
+    Add-Issue "Quetes Ember's Questing introuvables: $EmberQuestsDir"
+}
+else {
+    # Ember's Questing: one folder per chapter (chapter.json), one file per quest, id "<chapter>/<file>".
     $knownChapters = New-Object System.Collections.Generic.HashSet[string]
-    if (Test-Path -LiteralPath $QuestChaptersDir) {
-        Get-ChildItem -LiteralPath $QuestChaptersDir -File -Filter "*.json" | ForEach-Object {
-            $null = $knownChapters.Add($_.BaseName)
+    Get-ChildItem -LiteralPath $EmberQuestsDir -Directory | ForEach-Object {
+        if (Test-Path -LiteralPath (Join-Path $_.FullName "chapter.json")) {
+            $null = $knownChapters.Add($_.Name)
+        }
+        else {
+            Add-Issue "Chapitre Ember's Questing sans chapter.json: $($_.Name)"
         }
     }
 
+    $questFiles = @(Get-ChildItem -LiteralPath $EmberQuestsDir -Recurse -File -Filter "*.json" | Where-Object { $_.Name -ne "chapter.json" })
     $knownQuests = New-Object System.Collections.Generic.HashSet[string]
-    Get-ChildItem -LiteralPath $QuestDir -Recurse -File -Filter "*.json" | ForEach-Object {
-        $chapter = Split-Path $_.DirectoryName -Leaf
-        $questId = "questlog:$chapter/$($_.BaseName)"
-        $null = $knownQuests.Add($questId)
+    foreach ($questFile in $questFiles) {
+        $null = $knownQuests.Add("$(Split-Path $questFile.DirectoryName -Leaf)/$($questFile.BaseName)")
     }
 
     $knownCmhAdvancements = New-Object System.Collections.Generic.HashSet[string]
@@ -854,40 +857,30 @@ if (Test-Path -LiteralPath $QuestDir) {
         }
     }
 
-    Get-ChildItem -LiteralPath $QuestDir -Recurse -File -Filter "*.json" | ForEach-Object {
+    $questFiles | ForEach-Object {
         $relative = Resolve-Path -LiteralPath $_.FullName -Relative
         try {
             $quest = Get-Content -LiteralPath $_.FullName -Raw | ConvertFrom-Json
         }
         catch {
-            Add-Issue "JSON QuestLog invalide dans ${relative}: $($_.Exception.Message)"
+            Add-Issue "JSON Ember's Questing invalide dans ${relative}: $($_.Exception.Message)"
             return
         }
 
-        if ($quest.chapter -match '^questlog:(.+)$') {
-            $chapterId = $Matches[1]
-            if (-not $knownChapters.Contains($chapterId)) {
-                Add-Issue "Chapitre QuestLog inconnu dans ${relative}: $($quest.chapter)"
-            }
-        }
-        elseif ($quest.chapter) {
-            Add-Issue "Namespace de chapitre inattendu dans ${relative}: $($quest.chapter)"
-        }
-
-        foreach ($requirement in (ConvertTo-Array $quest.requirements)) {
-            if (($requirement.type -eq "questlog:quest_complete") -and $requirement.quest) {
-                if (-not $knownQuests.Contains($requirement.quest)) {
-                    Add-Issue "Reference de quete introuvable dans ${relative}: $($requirement.quest)"
-                }
+        $chapterId = Split-Path $_.DirectoryName -Leaf
+        foreach ($dependency in (@(ConvertTo-Array $quest.deps.all) + @(ConvertTo-Array $quest.deps.any))) {
+            $dependencyId = if ($dependency -like "*/*") { $dependency } else { "$chapterId/$dependency" }
+            if (-not $knownQuests.Contains($dependencyId)) {
+                Add-Issue "Reference de quete introuvable dans ${relative}: $dependency"
             }
         }
 
         $hasSmallShipsId = $false
         $hasReliableSmallShipsObjective = $false
-        $isRiverLogisticsQuest = ($_.FullName -like "*\quests\transport\*")
+        $isRiverLogisticsQuest = $false
 
-        foreach ($objective in (ConvertTo-Array $quest.objectives)) {
-            if (($objective.type -eq "questlog:advancement") -and $objective.advancement -and ($objective.advancement -like "cmh:*")) {
+        foreach ($objective in (ConvertTo-Array $quest.tasks)) {
+            if (($objective.type -eq "advancement") -and $objective.advancement -and ($objective.advancement -like "cmh:*")) {
                 if (-not $knownCmhAdvancements.Contains($objective.advancement)) {
                     Add-Issue "Advancement CMH introuvable dans ${relative}: $($objective.advancement)"
                 }
@@ -908,14 +901,14 @@ if (Test-Path -LiteralPath $QuestDir) {
 
         foreach ($reward in (ConvertTo-Array $quest.rewards)) {
             if ($reward.item -eq "numismatic-overhaul:gold_coin") {
-                Add-Issue "Reward QuestLog trop inflationniste dans ${relative}: gold coin interdit."
+                Add-Issue "Reward de quete trop inflationniste dans ${relative}: gold coin interdit."
             }
             if ($isRiverLogisticsQuest) {
                 if ($reward.item -eq "numismatic-overhaul:silver_coin" -and [int]$reward.count -gt 3) {
-                    Add-Issue "Reward QuestLog silver trop eleve dans ${relative}: $($reward.count)."
+                    Add-Issue "Reward de quete silver trop eleve dans ${relative}: $($reward.count)."
                 }
                 if ($reward.item -eq "numismatic-overhaul:bronze_coin" -and [int]$reward.count -gt 28) {
-                    Add-Issue "Reward QuestLog bronze trop eleve dans ${relative}: $($reward.count)."
+                    Add-Issue "Reward de quete bronze trop eleve dans ${relative}: $($reward.count)."
                 }
             }
         }
@@ -926,7 +919,7 @@ if (Test-Path -LiteralPath $QuestDir) {
                 $hasSmallShipsId = $true
                 $isRiverLogisticsQuest = $true
             }
-            if ($namespace -in @("minecraft", "questlog", "cmh")) {
+            if ($namespace -in @("minecraft", "cmh")) {
                 continue
             }
 
@@ -940,7 +933,7 @@ if (Test-Path -LiteralPath $QuestDir) {
         }
 
         if ($hasSmallShipsId -and -not $hasReliableSmallShipsObjective) {
-            Add-Issue "Dependance Small Ships obligatoire sans trigger QuestLog fiable dans ${relative}."
+            Add-Issue "Dependance Small Ships obligatoire sans tache de quete fiable dans ${relative}."
         }
     }
 }

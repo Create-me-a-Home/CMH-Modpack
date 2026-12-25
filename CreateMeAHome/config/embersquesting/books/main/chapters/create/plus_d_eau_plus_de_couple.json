@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.plus_d_eau_plus_de_couple.title>",
+  "icon": "create:large_water_wheel",
+  "description": [
+    "<lang key=cmh.quest.create.plus_d_eau_plus_de_couple.description>"
+  ],
+  "x": 10,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:large_water_wheel",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.plus_d_eau_plus_de_couple.objective.0>"
+    }
+  ]
+}

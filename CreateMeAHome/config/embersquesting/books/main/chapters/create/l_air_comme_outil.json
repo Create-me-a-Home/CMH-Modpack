@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.l_air_comme_outil.title>",
+  "icon": "create:encased_fan",
+  "description": [
+    "<lang key=cmh.quest.create.l_air_comme_outil.description>"
+  ],
+  "x": 10,
+  "y": -6.0,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:encased_fan",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.l_air_comme_outil.objective.0>"
+    }
+  ]
+}

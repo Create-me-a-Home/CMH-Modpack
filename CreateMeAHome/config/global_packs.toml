@@ -5,9 +5,12 @@ log_pack_ids = false
 
 [resourcepacks]
 required = [
+    # Sandwich: CMH Essentials first (lowest priority, the other packs win over its tweaks),
+    # Create Me a Home Overrides last (highest priority, it wins over every pack).
+    "resourcepacks/CMH Essentials",
     "resourcepacks/animated-items-1_20-1 - 1_4.zip",
-    "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
-    "resourcepacks/FA+All_Extensions-v1.10.1.zip",
+    "resourcepacks/FreshAnimations_v1.11.3_1.20+.zip",
+    "resourcepacks/FA+All_Extensions-v1.10.3.zip",
     "resourcepacks/FA+Player-v1.1.zip",
     "resourcepacks/Freshly Modded 3.0.5.zip",
     "resourcepacks/FreshCompats_v1.6.zip",
@@ -17,17 +20,13 @@ required = [
     "resourcepacks/Better_Cats_V0.09.zip",
     "resourcepacks/Fresh Better Cats v1.0 1.21.zip",
     "resourcepacks/Icon Fresh 1.2.zip",
-    "resourcepacks/Icon Xaero's 1.22.zip",
-    "resourcepacks/Xaeros Naturalist Icons - 1.20.1.zip",
-    "resourcepacks/cmh-minimap-icons-1.0.0.zip",
-    "resourcepacks/PS Shielded - Xaero Frame 1.0.0.zip",
     "resourcepacks/Os' Colorful Grasses (Short).zip",
     "resourcepacks/Goose's Crops.zip",
     # En test: retirer si le feuillage plus dense coute trop en foret.
     # Si retire: supprimer aussi leaves.json, goose_leaves.json et les 6 *_leaves.json de
     # Create Me a Home Overrides, dossier assets/minecraft/models/block (ils rendent le parent vanilla aux feuilles moddees).
     "resourcepacks/Goose's Leaves.zip",
-    "resourcepacks/Connected-Rocks 1.20-1.20.1 v3.1.1.zip",
+    "resourcepacks/Connected-Rocks 1.20-1.20.1 v3.2.zip",
     "resourcepacks/cubic-sun-moon-v1.8.5.zip",
     "resourcepacks/§a§lVocal Villagers §r§71.5.zip",
     "resourcepacks/Cozy_Beds-v1.4-pre1.21.4.zip",
@@ -39,7 +38,7 @@ required = [
     "resourcepacks/Cube-ish Buckets Compats.zip",
     "resourcepacks/Lively Turtle Helmet x Joyful Motions.zip",
     "resourcepacks/enchant icons 1.20 v1.3.zip",
-    "resourcepacks/better-low-fire-0.1.17+mc1.20-26.3.zip",
+    "resourcepacks/better-low-fire-0.1.18+mc1.20-26.4.zip",
     "resourcepacks/Comforts Modernized - V1.1.zip",
     "resourcepacks/[Let's Do] Seashells 1.1.zip",
     "resourcepacks/Create Utility.zip",

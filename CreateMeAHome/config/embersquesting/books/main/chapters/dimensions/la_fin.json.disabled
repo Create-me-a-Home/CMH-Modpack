@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.la_fin.title>",
+  "icon": "minecraft:end_stone",
+  "description": [
+    "<lang key=cmh.quest.dimensions.la_fin.description>"
+  ],
+  "x": 32,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "dimensions/le_cercle_est_complet"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "dimension": "minecraft:the_end",
+      "title": "<lang key=cmh.quest.dimensions.la_fin.objective.0>"
+    }
+  ]
+}

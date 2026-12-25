@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.food.la_cuisine_prend_forme.title>",
+  "icon": "farmersdelight:cooking_pot",
+  "description": [
+    "<lang key=cmh.quest.food.la_cuisine_prend_forme.description>"
+  ],
+  "x": 10,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "food/du_champ_au_pain"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "farmersdelight:cooking_pot",
+      "count": 1,
+      "title": "<lang key=cmh.quest.food.la_cuisine_prend_forme.objective.0>"
+    }
+  ]
+}

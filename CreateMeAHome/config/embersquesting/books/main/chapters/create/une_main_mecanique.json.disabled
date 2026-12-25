@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.une_main_mecanique.title>",
+  "icon": "create:deployer",
+  "description": [
+    "<lang key=cmh.quest.create.une_main_mecanique.description>"
+  ],
+  "x": 22,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "create/la_precision_demande_du_temps"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:deployer",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.une_main_mecanique.objective.0>"
+    }
+  ]
+}

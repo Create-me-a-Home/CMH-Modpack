@@ -1,0 +1,30 @@
+{
+  "title": "<lang key=cmh.quest.community.vendre_son_travail.title>",
+  "icon": "minecraft:chest",
+  "description": [
+    "<lang key=cmh.quest.community.vendre_son_travail.description>"
+  ],
+  "x": 6,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "community/la_premiere_boutique"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.vendre_son_travail.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 16
+    }
+  ]
+}

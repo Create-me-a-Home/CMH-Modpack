@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.sous_les_arbres.title>",
+  "icon": "minecraft:oak_sapling",
+  "description": [
+    "<lang key=cmh.quest.exploration.sous_les_arbres.description>"
+  ],
+  "x": 0,
+  "y": 13.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:forest",
+      "title": "<lang key=cmh.quest.exploration.sous_les_arbres.objective.0>"
+    }
+  ]
+}

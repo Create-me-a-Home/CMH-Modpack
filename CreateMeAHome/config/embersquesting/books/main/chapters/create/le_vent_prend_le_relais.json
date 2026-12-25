@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.le_vent_prend_le_relais.title>",
+  "icon": "create:windmill_bearing",
+  "description": [
+    "<lang key=cmh.quest.create.le_vent_prend_le_relais.description>"
+  ],
+  "x": 10,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:windmill_bearing",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.le_vent_prend_le_relais.objective.0>"
+    }
+  ]
+}

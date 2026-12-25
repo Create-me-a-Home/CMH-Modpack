@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.life.pecher_pour_de_vrai.title>",
+  "icon": "minecraft:fishing_rod",
+  "description": [
+    "<lang key=cmh.quest.life.pecher_pour_de_vrai.description>"
+  ],
+  "x": 0,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "exploration/suivre_la_riviere"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:fish_caught",
+      "min": 5,
+      "title": "<lang key=cmh.quest.life.pecher_pour_de_vrai.objective.0>"
+    }
+  ]
+}

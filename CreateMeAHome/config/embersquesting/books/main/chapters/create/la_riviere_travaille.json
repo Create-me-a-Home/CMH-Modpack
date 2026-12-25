@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.la_riviere_travaille.title>",
+  "icon": "create:water_wheel",
+  "description": [
+    "<lang key=cmh.quest.create.la_riviere_travaille.description>"
+  ],
+  "x": 6,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "create/l_eau_comme_moteur"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "place_block",
+      "block": "create:water_wheel",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.la_riviere_travaille.objective.0>"
+    }
+  ]
+}

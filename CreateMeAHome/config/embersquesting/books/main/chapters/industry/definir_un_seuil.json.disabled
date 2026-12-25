@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.industry.definir_un_seuil.title>",
+  "icon": "create:stockpile_switch",
+  "description": [
+    "<lang key=cmh.quest.industry.definir_un_seuil.description>"
+  ],
+  "x": 0,
+  "y": -5.25,
+  "deps": {
+    "all": [
+      "create/l_age_du_laiton"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:stockpile_switch",
+      "count": 1,
+      "title": "<lang key=cmh.quest.industry.definir_un_seuil.objective.0>"
+    }
+  ]
+}

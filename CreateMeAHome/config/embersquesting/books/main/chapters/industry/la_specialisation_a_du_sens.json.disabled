@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.industry.la_specialisation_a_du_sens.title>",
+  "icon": "minecraft:barrel",
+  "description": [
+    "<lang key=cmh.quest.industry.la_specialisation_a_du_sens.description>"
+  ],
+  "x": 10,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "industry/deux_sites_deux_roles"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.la_specialisation_a_du_sens.objective.0>"
+    }
+  ]
+}

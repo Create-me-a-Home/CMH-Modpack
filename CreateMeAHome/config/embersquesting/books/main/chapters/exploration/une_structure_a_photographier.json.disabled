@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.une_structure_a_photographier.title>",
+  "icon": "minecraft:spyglass",
+  "description": [
+    "<lang key=cmh.quest.exploration.une_structure_a_photographier.description>"
+  ],
+  "x": 0,
+  "y": 27.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.une_structure_a_photographier.objective.0>"
+    }
+  ]
+}

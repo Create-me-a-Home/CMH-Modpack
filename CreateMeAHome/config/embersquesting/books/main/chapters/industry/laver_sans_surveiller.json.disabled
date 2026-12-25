@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.laver_sans_surveiller.title>",
+  "icon": "create:encased_fan",
+  "description": [
+    "<lang key=cmh.quest.industry.laver_sans_surveiller.description>"
+  ],
+  "x": 0,
+  "y": -2.25,
+  "deps": {
+    "all": [
+      "create/laver_plutot_que_fondre",
+      "create/la_chaine_avance"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.laver_sans_surveiller.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "<lang key=cmh.quest.home.habiter_le_foyer.title>",
+  "icon": "minecraft:red_bed",
+  "description": [
+    "<lang key=cmh.quest.home.habiter_le_foyer.description>"
+  ],
+  "x": 2,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "home/le_monde_est_grand"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:home/first_shelter",
+      "title": "<lang key=cmh.quest.home.habiter_le_foyer.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 1
+    }
+  ]
+}

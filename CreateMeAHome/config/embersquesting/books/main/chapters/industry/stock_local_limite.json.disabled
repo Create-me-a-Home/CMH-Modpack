@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.industry.stock_local_limite.title>",
+  "icon": "create:stockpile_switch",
+  "description": [
+    "<lang key=cmh.quest.industry.stock_local_limite.description>"
+  ],
+  "x": 6,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "industry/suffisant_c_est_suffisant"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.stock_local_limite.objective.0>"
+    }
+  ]
+}

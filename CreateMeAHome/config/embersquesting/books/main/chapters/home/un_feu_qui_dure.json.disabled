@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.un_feu_qui_dure.title>",
+  "icon": "minecraft:furnace",
+  "description": [
+    "<lang key=cmh.quest.home.un_feu_qui_dure.description>"
+  ],
+  "x": 10,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "home/sous_la_pierre"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:furnace",
+      "count": 1,
+      "title": "<lang key=cmh.quest.home.un_feu_qui_dure.objective.0>"
+    }
+  ]
+}

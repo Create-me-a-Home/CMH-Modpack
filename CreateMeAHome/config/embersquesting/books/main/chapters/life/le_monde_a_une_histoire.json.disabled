@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.life.le_monde_a_une_histoire.title>",
+  "icon": "minecraft:bell",
+  "description": [
+    "<lang key=cmh.quest.life.le_monde_a_une_histoire.description>"
+  ],
+  "x": 8,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "life/une_annee_vecue",
+      "life/une_soiree_qui_n_avance_pas_la_tech",
+      "life/un_memorial"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.le_monde_a_une_histoire.objective.0>"
+    }
+  ]
+}

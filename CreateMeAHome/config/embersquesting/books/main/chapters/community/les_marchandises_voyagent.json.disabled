@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.community.les_marchandises_voyagent.title>",
+  "icon": "minecraft:chest_minecart",
+  "description": [
+    "<lang key=cmh.quest.community.les_marchandises_voyagent.description>"
+  ],
+  "x": 12,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "community/relier_plutot_que_rapprocher",
+      "rail/la_chaine_traverse_le_monde"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.les_marchandises_voyagent.objective.0>"
+    }
+  ]
+}

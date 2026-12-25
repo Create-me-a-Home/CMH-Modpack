@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.rail.poser_la_premiere_traverse.title>",
+  "icon": "create:track",
+  "description": [
+    "<lang key=cmh.quest.rail.poser_la_premiere_traverse.description>"
+  ],
+  "x": 0,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "create/la_precision_demande_du_temps"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "place_block",
+      "block": "create:track",
+      "count": 16,
+      "title": "<lang key=cmh.quest.rail.poser_la_premiere_traverse.objective.0>"
+    }
+  ]
+}

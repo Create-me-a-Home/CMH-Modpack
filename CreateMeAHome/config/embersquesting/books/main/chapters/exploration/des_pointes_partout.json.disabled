@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.des_pointes_partout.title>",
+  "icon": "minecraft:pointed_dripstone",
+  "description": [
+    "<lang key=cmh.quest.exploration.des_pointes_partout.description>"
+  ],
+  "x": 0,
+  "y": -24.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:dripstone_caves",
+      "title": "<lang key=cmh.quest.exploration.des_pointes_partout.objective.0>"
+    }
+  ]
+}

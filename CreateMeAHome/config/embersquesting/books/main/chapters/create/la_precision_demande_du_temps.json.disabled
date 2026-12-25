@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.create.la_precision_demande_du_temps.title>",
+  "icon": "create:precision_mechanism",
+  "description": [
+    "<lang key=cmh.quest.create.la_precision_demande_du_temps.description>"
+  ],
+  "x": 20,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "create/l_age_du_laiton",
+      "create/l_electronique_a_l_ancienne"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.la_precision_demande_du_temps.objective.0>"
+    }
+  ]
+}

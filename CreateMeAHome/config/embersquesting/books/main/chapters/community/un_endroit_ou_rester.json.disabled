@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.community.un_endroit_ou_rester.title>",
+  "icon": "minecraft:campfire",
+  "description": [
+    "<lang key=cmh.quest.community.un_endroit_ou_rester.description>"
+  ],
+  "x": 12,
+  "y": 5.25,
+  "deps": {
+    "all": [
+      "community/une_place_pour_se_croiser",
+      "life/une_soiree_qui_n_avance_pas_la_tech"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.un_endroit_ou_rester.objective.0>"
+    }
+  ]
+}

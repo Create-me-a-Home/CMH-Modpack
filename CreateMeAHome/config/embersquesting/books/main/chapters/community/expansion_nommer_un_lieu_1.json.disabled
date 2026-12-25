@@ -1,0 +1,31 @@
+{
+  "title": "<lang key=cmh.quest.community.expansion_nommer_un_lieu_1.title>",
+  "icon": "minecraft:name_tag",
+  "description": [
+    "<lang key=cmh.quest.community.expansion_nommer_un_lieu_1.description>"
+  ],
+  "x": 10,
+  "y": -6.0,
+  "deps": {
+    "all": [
+      "community/expansion_commande_locale_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.expansion_nommer_un_lieu_1.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 4
+    }
+  ]
+}

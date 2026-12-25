@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.melanger_mecaniquement.title>",
+  "icon": "create:mechanical_mixer",
+  "description": [
+    "<lang key=cmh.quest.create.melanger_mecaniquement.description>"
+  ],
+  "x": 10,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:mechanical_mixer",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.melanger_mecaniquement.objective.0>"
+    }
+  ]
+}

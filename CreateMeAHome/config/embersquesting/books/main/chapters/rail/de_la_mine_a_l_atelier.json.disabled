@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.rail.de_la_mine_a_l_atelier.title>",
+  "icon": "minecraft:raw_iron",
+  "description": [
+    "<lang key=cmh.quest.rail.de_la_mine_a_l_atelier.description>"
+  ],
+  "x": 24,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "rail/decharger_a_destination"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.de_la_mine_a_l_atelier.objective.0>"
+    }
+  ]
+}

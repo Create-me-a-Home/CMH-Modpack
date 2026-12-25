@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.create.une_chaudiere_vivante.title>",
+  "icon": "create:steam_engine",
+  "description": [
+    "<lang key=cmh.quest.create.une_chaudiere_vivante.description>"
+  ],
+  "x": 12,
+  "y": -5.25,
+  "deps": {
+    "all": [
+      "create/la_vapeur_attend_son_heure"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:create/steam_power",
+      "title": "<lang key=cmh.quest.create.une_chaudiere_vivante.objective.0>"
+    }
+  ]
+}

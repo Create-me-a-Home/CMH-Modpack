@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.un_atelier_loin_de_l_atelier.title>",
+  "icon": "create:andesite_casing",
+  "description": [
+    "<lang key=cmh.quest.industry.un_atelier_loin_de_l_atelier.description>"
+  ],
+  "x": 6,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "industry/une_cellule_de_production",
+      "home/un_foyer_pas_une_base"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.un_atelier_loin_de_l_atelier.objective.0>"
+    }
+  ]
+}

@@ -26,6 +26,9 @@ CLIENT_ONLY = ('resourcepacks/', 'shaderpacks/', 'options.txt', 'servers.dat', '
 SERVER_ONLY = ('server.properties',)
 MANIFEST_DIRS = ('mods/', 'resourcepacks/', 'shaderpacks/')  # CurseForge installs these by class
 IGNORED_JAR_ENTRIES = ('META-INF/MANIFEST.MF',)
+# Ember's Modding License: a launcher must download these jars from Modrinth, a server pack must not contain them.
+DOWNLOAD_ONLY = ('mods/embersatlas-', 'mods/embersquesting-', 'mods/embersteamsandclaims-', 'mods/embersrestrictionslib-')
+DOWNLOAD_NOTE = 'DOWNLOAD-EMBER-MODS.txt'
 
 
 def sha(data, algo='sha1'):
@@ -96,6 +99,20 @@ def install(mrpack, side, cache):
                 if name.startswith(prefix) and not name.endswith('/'):
                     files[name[len(prefix):]] = z.read(name)
     return index, files
+
+
+def split_download_only(index, files):
+    """Drop DOWNLOAD_ONLY jars from `files` and add DOWNLOAD_NOTE with the commands that fetch them."""
+    urls = {f['path']: f['downloads'][0] for f in index['files']}
+    paths = sorted(p for p in files if p.startswith(DOWNLOAD_ONLY))
+    if not paths:
+        return files
+    lines = ["Ember's mods are under the Ember's Modding License, which forbids shipping them in a server pack.",
+             'Run these commands in the server folder before the first start (curl comes with Windows 10+, macOS and Linux):', '']
+    lines += [f'curl -L -o "{p}" "{urls[p]}"' for p in paths]
+    out = {p: d for p, d in files.items() if p not in paths}
+    out[DOWNLOAD_NOTE] = ('\n'.join(lines) + '\n').encode()
+    return out
 
 
 def write_zip(out, files):
@@ -247,7 +264,8 @@ def main():
     mrpack = args.dist / f'{base}-client.mrpack'
     build_mrpack(args.raw_mrpack, mrpack, metas, launcher_name, launcher)
 
-    _, server = install(mrpack, 'server', cache)
+    server_index, server = install(mrpack, 'server', cache)
+    server = split_download_only(server_index, server)
     server_zip = args.dist / f'{base}-server.zip'
     write_zip(server_zip, server)
     if {p: sha(d) for p, d in read_zip(server_zip).items()} != {p: sha(d) for p, d in server.items()}:

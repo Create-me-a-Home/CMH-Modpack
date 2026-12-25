@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.un_echo_dans_la_poche.title>",
+  "icon": "minecraft:echo_shard",
+  "description": [
+    "<lang key=cmh.quest.dimensions.un_echo_dans_la_poche.description>"
+  ],
+  "x": 4,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "dimensions/une_ville_sans_habitants"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:echo_shard",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.dimensions.un_echo_dans_la_poche.objective.0>"
+    }
+  ]
+}

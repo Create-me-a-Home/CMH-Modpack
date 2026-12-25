@@ -1,0 +1,30 @@
+{
+  "title": "<lang key=cmh.quest.community.la_premiere_piece.title>",
+  "icon": "minecraft:gold_nugget",
+  "description": [
+    "<lang key=cmh.quest.community.la_premiere_piece.description>"
+  ],
+  "x": 2,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "community/premier_contrat"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.la_premiere_piece.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 12
+    }
+  ]
+}

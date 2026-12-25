@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.pas_cette_fois.title>",
+  "icon": "minecraft:fire_charge",
+  "description": [
+    "<lang key=cmh.quest.dimensions.pas_cette_fois.description>"
+  ],
+  "x": 8,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "dimensions/quel_etait_ce_bruit"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.pas_cette_fois.objective.0>"
+    }
+  ]
+}

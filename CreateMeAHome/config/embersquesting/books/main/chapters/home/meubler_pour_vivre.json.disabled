@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.home.meubler_pour_vivre.title>",
+  "icon": "minecraft:oak_stairs",
+  "description": [
+    "<lang key=cmh.quest.home.meubler_pour_vivre.description>"
+  ],
+  "x": 6,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "home/prendre_le_temps_de_s_asseoir"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.meubler_pour_vivre.objective.0>"
+    }
+  ]
+}

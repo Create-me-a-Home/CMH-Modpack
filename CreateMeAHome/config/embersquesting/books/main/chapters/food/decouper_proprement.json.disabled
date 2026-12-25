@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.food.decouper_proprement.title>",
+  "icon": "farmersdelight:cutting_board",
+  "description": [
+    "<lang key=cmh.quest.food.decouper_proprement.description>"
+  ],
+  "x": 16,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "food/une_planche_pour_preparer",
+      "food/le_bon_outil"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.decouper_proprement.objective.0>"
+    }
+  ]
+}

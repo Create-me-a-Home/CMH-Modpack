@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.quitter_la_plaine.title>",
+  "icon": "minecraft:grass_block",
+  "description": [
+    "<lang key=cmh.quest.exploration.quitter_la_plaine.description>"
+  ],
+  "x": 0,
+  "y": 7.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:plains",
+      "title": "<lang key=cmh.quest.exploration.quitter_la_plaine.objective.0>"
+    }
+  ]
+}

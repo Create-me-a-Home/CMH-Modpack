@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.les_pieds_dans_l_eau.title>",
+  "icon": "minecraft:lily_pad",
+  "description": [
+    "<lang key=cmh.quest.exploration.les_pieds_dans_l_eau.description>"
+  ],
+  "x": 0,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:swamp",
+      "title": "<lang key=cmh.quest.exploration.les_pieds_dans_l_eau.objective.0>"
+    }
+  ]
+}

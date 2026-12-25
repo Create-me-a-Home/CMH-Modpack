@@ -1,11 +1,11 @@
 name = "Fetzi's Asian Decoration"
-filename = "fetzisasiandeco-fabric-1.8.2.1-1.20.1.jar"
+filename = "fetzisasiandeco-fabric-1.8.2.2-1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Eg3hDPUB/versions/lxPuP3GN/fetzisasiandeco-fabric-1.8.2.1-1.20.1.jar"
+url = "https://cdn.modrinth.com/data/Eg3hDPUB/versions/Q5eaKZO9/fetzisasiandeco-fabric-1.8.2.2-1.20.1.jar"
 hash-format = "sha512"
-hash = "1bf55ce763b8d88d1c4990d4dccb57beb3f90bee93fab780dd8cdfe8f5b3804eb11b410ae6bbdae652fabf9d81f95d0a28480f6bfd43abab15de1a634df8a0aa"
+hash = "6154a8cf27b7bda5b8e28c5b2fc901b8123ca249ea224cf1e80fffc1e4f0bbd9bf39ba32e208103bf37e7e189d845bc58b4014ce31c0b6fb4381d83ba0f7e147"
 
 [update]
 [update.curseforge]
@@ -13,4 +13,4 @@ file-id = 9091249
 project-id = 678856
 [update.modrinth]
 mod-id = "Eg3hDPUB"
-version = "lxPuP3GN"
+version = "Q5eaKZO9"

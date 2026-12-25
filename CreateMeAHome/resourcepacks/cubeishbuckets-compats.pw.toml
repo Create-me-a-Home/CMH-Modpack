@@ -3,14 +3,14 @@ filename = "Cube-ish Buckets Compats.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yEDzuqsM/versions/g11VzRRT/Cube-ish%20Buckets%20Compats.zip"
+url = "https://cdn.modrinth.com/data/yEDzuqsM/versions/wm9KfZH1/Cube-ish%20Buckets%20Compats.zip"
 hash-format = "sha512"
-hash = "8de31e32fd248140f6d8a1aa1dc3baecad0da74f9f63fbd3911b7bdd85604c9d2c85e135876f6fcf3570c965c61491ecaad93b4b5050858c9f98853153d4936e"
+hash = "d862ef96f04373c2caa3336d6459a99230c2d621921842d96c15a193f688f826e894af914831e844c002016341843f2e559c4d31d5a29c8aa9180e1602bde284"
 
 [update]
 [update.modrinth]
 mod-id = "yEDzuqsM"
-version = "g11VzRRT"
+version = "wm9KfZH1"
 
 [update.curseforge]
 project-id = 1577437

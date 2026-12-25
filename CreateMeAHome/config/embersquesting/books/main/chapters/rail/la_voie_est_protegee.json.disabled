@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.rail.la_voie_est_protegee.title>",
+  "icon": "create:track_signal",
+  "description": [
+    "<lang key=cmh.quest.rail.la_voie_est_protegee.description>"
+  ],
+  "x": 22,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "rail/un_signal_vaut_mieux_qu_un_accident"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "place_block",
+      "block": "create:track_signal",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.la_voie_est_protegee.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.ramener_un_souvenir.title>",
+  "icon": "minecraft:item_frame",
+  "description": [
+    "<lang key=cmh.quest.exploration.ramener_un_souvenir.description>"
+  ],
+  "x": 0,
+  "y": 9.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.ramener_un_souvenir.objective.0>"
+    }
+  ]
+}

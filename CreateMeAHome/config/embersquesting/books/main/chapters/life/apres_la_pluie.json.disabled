@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.life.apres_la_pluie.title>",
+  "icon": "minecraft:water_bucket",
+  "description": [
+    "<lang key=cmh.quest.life.apres_la_pluie.description>"
+  ],
+  "x": 4,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "life/la_meteo_compte"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.apres_la_pluie.objective.0>"
+    }
+  ]
+}

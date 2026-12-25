@@ -9,7 +9,7 @@ ID_RE = re.compile(r"(?<![A-Za-z0-9_.-])([a-z0-9_.-]+:[a-z0-9_./-]+)")
 
 IGNORED_NAMESPACES = {
     "cmh",
-    "questlog",
+    "embersquesting",
     "minecraft",
     "c",
     "fabric",

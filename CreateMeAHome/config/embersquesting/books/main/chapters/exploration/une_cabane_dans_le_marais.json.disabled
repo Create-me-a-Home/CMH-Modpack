@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.une_cabane_dans_le_marais.title>",
+  "icon": "minecraft:cauldron",
+  "description": [
+    "<lang key=cmh.quest.exploration.une_cabane_dans_le_marais.description>"
+  ],
+  "x": 0,
+  "y": 22.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.une_cabane_dans_le_marais.objective.0>"
+    }
+  ]
+}

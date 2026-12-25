@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.mettre_le_monde_sur_papier.title>",
+  "icon": "minecraft:filled_map",
+  "description": [
+    "<lang key=cmh.quest.exploration.mettre_le_monde_sur_papier.description>"
+  ],
+  "x": 4,
+  "y": -4.5,
+  "deps": {
+    "all": [
+      "exploration/garder_le_nord"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:exploration/map_region",
+      "title": "<lang key=cmh.quest.exploration.mettre_le_monde_sur_papier.objective.0>"
+    }
+  ]
+}

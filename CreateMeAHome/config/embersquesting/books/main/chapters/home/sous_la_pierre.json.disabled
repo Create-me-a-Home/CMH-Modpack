@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.sous_la_pierre.title>",
+  "icon": "minecraft:cobblestone",
+  "description": [
+    "<lang key=cmh.quest.home.sous_la_pierre.description>"
+  ],
+  "x": 8,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "home/une_table_pour_commencer"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "break_block",
+      "block": "minecraft:stone",
+      "count": 8,
+      "title": "<lang key=cmh.quest.home.sous_la_pierre.objective.0>"
+    }
+  ]
+}

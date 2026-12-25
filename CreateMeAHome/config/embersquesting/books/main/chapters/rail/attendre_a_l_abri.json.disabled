@@ -1,0 +1,36 @@
+{
+  "title": "<lang key=cmh.quest.rail.attendre_a_l_abri.title>",
+  "icon": "minecraft:lantern",
+  "description": [
+    "<lang key=cmh.quest.rail.attendre_a_l_abri.description>"
+  ],
+  "x": 20,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "rail/un_quai_qui_ressemble_a_quelque_chose",
+      "rail/une_destination_de_plus"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.attendre_a_l_abri.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track_station",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.attendre_a_l_abri.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "minecraft:lantern",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.attendre_a_l_abri.objective.2>"
+    }
+  ]
+}

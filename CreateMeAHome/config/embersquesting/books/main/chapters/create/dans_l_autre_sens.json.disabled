@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.create.dans_l_autre_sens.title>",
+  "icon": "create:gearshift",
+  "description": [
+    "<lang key=cmh.quest.create.dans_l_autre_sens.description>"
+  ],
+  "x": 14,
+  "y": 7.5,
+  "deps": {
+    "all": [
+      "create/inverser_a_la_demande"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.dans_l_autre_sens.objective.0>"
+    }
+  ]
+}

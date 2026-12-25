@@ -1,0 +1,13 @@
+name = "Ember's Atlas"
+filename = "embersatlas-fabric-1.20.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dssQIXdp/versions/KNWZ8INS/embersatlas-fabric-1.20.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "97bf2d0348b9eb8e796aef5be7929c040d9bbed4f69fabddb3fceb84b6e221d2410841fc4386f349ab039d173a0bb307b184a607e39c566c01f43cd7f7c9ba74"
+
+[update]
+[update.modrinth]
+mod-id = "dssQIXdp"
+version = "KNWZ8INS"

@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.rail.un_canton_propre.title>",
+  "icon": "create:track_signal",
+  "description": [
+    "<lang key=cmh.quest.rail.un_canton_propre.description>"
+  ],
+  "x": 24,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "rail/la_voie_est_protegee"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.un_canton_propre.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track_signal",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.un_canton_propre.objective.1>"
+    }
+  ]
+}

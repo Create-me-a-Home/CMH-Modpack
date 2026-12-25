@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.home.voir_dehors.title>",
+  "icon": "minecraft:glass_pane",
+  "description": [
+    "<lang key=cmh.quest.home.voir_dehors.description>"
+  ],
+  "x": 4,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "home/habiter_le_foyer"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:home/window_or_balcony",
+      "title": "<lang key=cmh.quest.home.voir_dehors.objective.0>"
+    }
+  ]
+}

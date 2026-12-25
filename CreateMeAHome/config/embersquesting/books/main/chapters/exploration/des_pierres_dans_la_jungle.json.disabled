@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.des_pierres_dans_la_jungle.title>",
+  "icon": "minecraft:mossy_cobblestone",
+  "description": [
+    "<lang key=cmh.quest.exploration.des_pierres_dans_la_jungle.description>"
+  ],
+  "x": 0,
+  "y": -25.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "structure": "minecraft:jungle_pyramid",
+      "title": "<lang key=cmh.quest.exploration.des_pierres_dans_la_jungle.objective.0>"
+    }
+  ]
+}

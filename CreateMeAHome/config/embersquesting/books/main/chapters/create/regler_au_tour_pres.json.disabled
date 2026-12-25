@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.regler_au_tour_pres.title>",
+  "icon": "create:rotation_speed_controller",
+  "description": [
+    "<lang key=cmh.quest.create.regler_au_tour_pres.description>"
+  ],
+  "x": 22,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "create/la_precision_demande_du_temps"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:rotation_speed_controller",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.regler_au_tour_pres.objective.0>"
+    }
+  ]
+}

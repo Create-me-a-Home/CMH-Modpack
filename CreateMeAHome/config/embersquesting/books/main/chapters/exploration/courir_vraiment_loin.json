@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.courir_vraiment_loin.title>",
+  "icon": "minecraft:sugar",
+  "description": [
+    "<lang key=cmh.quest.exploration.courir_vraiment_loin.description>"
+  ],
+  "x": 2,
+  "y": -9.75,
+  "deps": {
+    "all": [
+      "exploration/la_route_se_mesure"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:sprint_one_cm",
+      "min": 500000,
+      "title": "<lang key=cmh.quest.exploration.courir_vraiment_loin.objective.0>"
+    }
+  ]
+}

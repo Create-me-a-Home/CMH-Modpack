@@ -1,4 +1,7 @@
-"""Move CMH advancement and Questlog text into Minecraft language resources."""
+"""Move CMH advancement text into Minecraft language resources.
+
+Quest text has been keyed since QuestLog; Ember's Questing quests (beta.4) reference those keys.
+"""
 from __future__ import annotations
 
 import json
@@ -6,7 +9,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ADV_ROOT = ROOT / "kubejs" / "data" / "cmh" / "advancements"
-QUEST_ROOT = ROOT / "config" / "questlog"
 LANG_ROOT = ROOT / "resourcepacks" / "Create Me a Home Overrides" / "assets" / "cmh" / "lang"
 
 
@@ -40,43 +42,6 @@ def localize_advancements(values: dict[str, str]):
         write(path, data)
 
 
-def localize_quests(values: dict[str, str]):
-    for path in (QUEST_ROOT / "quests").rglob("*.json"):
-        data = read(path)
-        prefix = f"cmh.quest.{key_part(path, QUEST_ROOT / 'quests')}"
-        changed = False
-        for field in ("title", "description", "description_completed", "description_failed"):
-            value = data.get(field)
-            if not isinstance(value, str):
-                continue
-            values[f"{prefix}.{field}"] = value
-            data[field] = f"{prefix}.{field}"
-            changed = True
-        if changed:
-            data["translatable"] = True
-        for index, objective in enumerate(data.get("objectives", [])):
-            if not isinstance(objective, dict) or not isinstance(objective.get("name"), str):
-                continue
-            key = f"{prefix}.objective.{index}"
-            values[key] = objective["name"]
-            objective["name"] = key
-            objective["translatable"] = True
-            changed = True
-        if changed:
-            write(path, data)
-
-    for path in (QUEST_ROOT / "chapters").glob("*.json"):
-        data = read(path)
-        value = data.get("name")
-        if not isinstance(value, str):
-            continue
-        key = f"cmh.chapter.{path.stem}"
-        values[key] = value
-        data["name"] = key
-        data["translatable"] = True
-        write(path, data)
-
-
 def write_lang(values: dict[str, str], locale: str):
     # French is the canonical source for this migration. English and Spanish
     # receive the complete key set so translators can work without touching
@@ -90,7 +55,6 @@ def write_lang(values: dict[str, str], locale: str):
 def main():
     values: dict[str, str] = {}
     localize_advancements(values)
-    localize_quests(values)
     values.update({
         "cmh.chapter.main": "Journal",
         "cmh.chapter.community": "Community",

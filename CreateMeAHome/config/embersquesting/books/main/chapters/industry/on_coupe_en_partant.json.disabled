@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.on_coupe_en_partant.title>",
+  "icon": "create:redstone_link",
+  "description": [
+    "<lang key=cmh.quest.industry.on_coupe_en_partant.description>"
+  ],
+  "x": 10,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "industry/un_vrai_interrupteur_mecanique",
+      "industry/rien_ne_tourne_pour_rien"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.on_coupe_en_partant.objective.0>"
+    }
+  ]
+}

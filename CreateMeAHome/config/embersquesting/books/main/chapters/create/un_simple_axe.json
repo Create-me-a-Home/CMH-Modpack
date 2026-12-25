@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.un_simple_axe.title>",
+  "icon": "create:shaft",
+  "description": [
+    "<lang key=cmh.quest.create.un_simple_axe.description>"
+  ],
+  "x": 4,
+  "y": 3.0,
+  "deps": {
+    "all": [
+      "create/premier_alliage"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:shaft",
+      "count": 4,
+      "title": "<lang key=cmh.quest.create.un_simple_axe.objective.0>"
+    }
+  ]
+}

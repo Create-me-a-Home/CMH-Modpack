@@ -1,0 +1,30 @@
+{
+  "title": "<lang key=cmh.quest.community.depenser_pas_seulement_accumuler.title>",
+  "icon": "numismatic-overhaul:bronze_coin",
+  "description": [
+    "<lang key=cmh.quest.community.depenser_pas_seulement_accumuler.description>"
+  ],
+  "x": 4,
+  "y": -6.0,
+  "deps": {
+    "all": [
+      "community/la_premiere_piece"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.depenser_pas_seulement_accumuler.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:paper",
+      "count": 8
+    }
+  ]
+}

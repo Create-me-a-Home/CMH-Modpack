@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.community.le_depot_commun.title>",
+  "icon": "minecraft:barrel",
+  "description": [
+    "<lang key=cmh.quest.community.le_depot_commun.description>"
+  ],
+  "x": 14,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "community/la_premiere_ligne_publique",
+      "community/le_stockage_n_a_pas_besoin_d_etre_au_salon"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.le_depot_commun.objective.0>"
+    }
+  ]
+}

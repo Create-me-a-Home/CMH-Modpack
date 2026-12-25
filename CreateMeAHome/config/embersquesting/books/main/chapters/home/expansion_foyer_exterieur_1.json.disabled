@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.expansion_foyer_exterieur_1.title>",
+  "icon": "minecraft:campfire",
+  "description": [
+    "<lang key=cmh.quest.home.expansion_foyer_exterieur_1.description>"
+  ],
+  "x": 6,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "home/des_livres_a_portee_de_main"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.expansion_foyer_exterieur_1.objective.0>"
+    }
+  ]
+}

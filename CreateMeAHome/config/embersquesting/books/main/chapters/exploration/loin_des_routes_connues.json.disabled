@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.exploration.loin_des_routes_connues.title>",
+  "icon": "minecraft:lodestone",
+  "description": [
+    "<lang key=cmh.quest.exploration.loin_des_routes_connues.description>"
+  ],
+  "x": 0,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "home/un_endroit_a_soi"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.loin_des_routes_connues.objective.0>"
+    }
+  ]
+}

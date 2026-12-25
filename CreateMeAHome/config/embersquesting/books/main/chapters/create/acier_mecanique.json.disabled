@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.create.acier_mecanique.title>",
+  "icon": "create_ironworks:steel_ingot",
+  "description": [
+    "<lang key=cmh.quest.create.acier_mecanique.description>"
+  ],
+  "x": 22,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "create/une_chaleur_captive",
+      "create/la_precision_demande_du_temps"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create_ironworks:steel_ingot",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.acier_mecanique.objective.0>"
+    }
+  ]
+}

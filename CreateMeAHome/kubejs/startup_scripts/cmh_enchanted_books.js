@@ -53,9 +53,6 @@ const CMH_BOOK_VALUES = {
   'deeperdarker:sculk_smite': 0.0495,
   'farmersdelight:backstabbing': 0.0505,
   'minecraft:lunge': 0.0515,
-  'obscure_api:distance': 0.0525,
-  'obscure_api:fast_spin': 0.0535,
-  'obscure_api:mirror': 0.0545,
   'supplementaries:stasis': 0.0555,
   'things:retribution': 0.0565
 }

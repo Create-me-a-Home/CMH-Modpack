@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.habiller_la_mecanique.title>",
+  "icon": "create:andesite_casing",
+  "description": [
+    "<lang key=cmh.quest.create.habiller_la_mecanique.description>"
+  ],
+  "x": 4,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "create/premier_alliage"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:andesite_casing",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.habiller_la_mecanique.objective.0>"
+    }
+  ]
+}

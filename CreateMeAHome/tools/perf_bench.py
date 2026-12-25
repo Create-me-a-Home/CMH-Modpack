@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Client FPS benchmark: same world, same spot, same time and weather; one pack variant per pass.
 
+Profile and server: CMH_TEST_PROFILE, CMH_TEST_SERVER (ports read from its server.properties).
 Prerequisite: the test server runs with RCON (run-client-server-smoke.ps1 -EnableBenchmarkRcon -KeepRunning)
 and the test profile was synced from the pack. Variants only touch the test profile and are reverted after
 each pass. A KubeJS client probe logs the FPS every second; optionally spark saves a local profile.
@@ -21,7 +22,11 @@ from pathlib import Path
 
 PACK = Path(__file__).resolve().parents[1]
 PROFILE = Path(os.environ.get('CMH_TEST_PROFILE', Path(os.environ['APPDATA']) / 'ModrinthApp' / 'profiles' / 'cmh-benchmark-smoke'))
-SERVER = PACK / 'test-profiles' / 'server-current'
+SERVER = Path(os.environ.get('CMH_TEST_SERVER', PACK / 'test-profiles' / 'server-current'))
+PROPS = dict(l.split('=', 1) for l in (SERVER / 'server.properties').read_text(encoding='utf-8').splitlines()
+             if '=' in l and not l.startswith('#')) if (SERVER / 'server.properties').exists() else {}
+SERVER_PORT = int(PROPS.get('server-port', 25565))
+RCON_PORT = int(PROPS.get('rcon.port', 25575))
 PLAYER = os.environ.get('CMH_PLAYER', 'Peyrlac')  # Minecraft name of the test account
 PROBE = PROFILE / 'kubejs' / 'client_scripts' / 'zz_cmh_perf_probe.js'
 DISABLED = '.cmhbench-disabled'
@@ -43,12 +48,17 @@ SHADER_MEDIUM = {'SHADOW_QUALITY': '2', 'shadowDistance': '128.0', 'LIGHTSHAFT_Q
 VARIANTS = {
     'baseline': {},
     'shaders_off': {'shaders': False},
-    'makeup': {'shader_pack': 'MakeUp-UltraFast-9.6a.zip'},
+    'makeup': {'shader_pack': 'MakeUp-UltraFast-9.6b.zip'},
     'no_rp': {'shaders': False, 'resource_packs': False},
     'no_emf': {'shaders': False, 'disable': ENTITY_MODELS},
     'no_ambience': {'shaders': False, 'disable': AMBIENCE},
     'lean': {'shaders': False, 'resource_packs': False, 'disable': ENTITY_MODELS + AMBIENCE},
     'ambience_client': {'shaders': False, 'disable': AMBIENCE_CLIENT},
+    # Interactive Foliage costs about 7 % of FPS with shaders, mostly on the GPU (spark, 2026-12-24/25).
+    'no_foliage': {'disable': ['mc2_interactivefoliage']},
+    # Its "adaptive" distance moves foliage of 5 chunks around (render distance 12); "performance" only 2.
+    # The pack ships "performance" in config/yosbr since 1.2.0-beta.4.
+    'foliage_performance': {'json': {'config/mc2_interactivefoliage.json': {'gpuDistance': 'performance'}}},
     'fa_core': {'shaders': False, 'drop_packs': FA_EXTRAS},
     # CIT Resewn attaches a cache to every ItemStack (about 1.6 GB of a 6 GB heap in this pack).
     'no_cit': {'disable': ['citresewn']},
@@ -65,7 +75,7 @@ VARIANTS = {
 }
 
 
-def rcon(cmd, password, port=25575):
+def rcon(cmd, password, port=RCON_PORT):
     with socket.create_connection(('127.0.0.1', port), timeout=15) as s:
         def send(req_id, kind, body):
             data = struct.pack('<ii', req_id, kind) + body.encode('utf-8') + b'\x00\x00'
@@ -99,7 +109,7 @@ def apply_variant(v, args, saved, renamed):
     opts = PROFILE / 'options.txt'
     backup(opts, saved)
     text = opts.read_text(encoding='utf-8')
-    for key, value in [('maxFps', '260'), ('enableVsync', 'false'), ('fullscreen', 'false'),
+    for key, value in [('maxFps', '260'), ('enableVsync', 'false'), ('fullscreen', str(args.borderless).lower()),
                        ('renderDistance', str(args.render_distance)), ('pauseOnLostFocus', 'false')]:
         text = set_option(text, key, value)
     opts.write_text(text, encoding='utf-8')
@@ -184,7 +194,7 @@ let cmhPerfSpark = false
 ClientEvents.tick(event => {{
   if (!Client.player) return
   cmhPerfTicks++
-  if (cmhPerfTicks % 20 === 0) console.info(`CMHPERF fps=${{Client.getFps()}}`){spark}
+  if (cmhPerfTicks % 20 === 0) console.info(`CMHPERF fps=${{Client.getFps()}} focus=${{Client.isWindowActive()}}`){spark}
 }})
 ''', encoding='utf-8')
 
@@ -217,11 +227,11 @@ def probe_samples(since):
         return []
     out = []
     for line in log.read_text(encoding='utf-8', errors='replace').splitlines():
-        m = re.match(r'\[(\d\d):(\d\d):(\d\d)\].*CMHPERF fps=(\d+)', line)
+        m = re.match(r'\[(\d\d):(\d\d):(\d\d)\].*CMHPERF fps=(\d+)(?: focus=(\w+))?', line)
         if m:
             t = since.replace(hour=int(m[1]), minute=int(m[2]), second=int(m[3]), microsecond=0)
             if t >= since:
-                out.append((t, int(m[4])))
+                out.append((t, int(m[4]), m[5] != 'false'))
     return out
 
 
@@ -242,10 +252,11 @@ def run_variant(name, args):
         start = datetime.now()
         subprocess.run(['powershell', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File',
                         str(PACK / 'scripts' / 'launch-client-direct.ps1'), '-ProfileName', PROFILE.name,
-                        '-Server', '127.0.0.1:25565', '-Width', str(args.width), '-Height', str(args.height),
+                        '-Server', f'127.0.0.1:{SERVER_PORT}', '-Width', str(args.width), '-Height', str(args.height),
                         '-MemoryMb', str(args.client_memory)],
                        capture_output=True, text=True, timeout=120,
-                       env={**os.environ, 'CMH_JVM_ARGS': args.client_jvm_args})
+                       env={**os.environ, 'CMH_JVM_ARGS': args.client_jvm_args,
+                            'CMH_GAME_ARGS': '--borderless' if args.borderless else ''})
         deadline = time.time() + args.join_timeout
         while time.time() < deadline and PLAYER not in rcon('list', args.rcon_password):
             if not client_alive():
@@ -261,7 +272,10 @@ def run_variant(name, args):
         time.sleep(args.warmup + args.measure + 5)
         t0 = joined + timedelta(seconds=args.warmup)
         t1 = t0 + timedelta(seconds=args.measure)
-        fps = [f for t, f in probe_samples(start) if t0 <= t < t1]
+        window = [(f, focus) for t, f, focus in probe_samples(start) if t0 <= t < t1]
+        fps = [f for f, _ in window]
+        # In borderless or windowed mode the window can lose focus to other apps (drivers may cap background FPS).
+        focused = [f for f, focus in window if focus]
         if args.spark or args.heap:
             deadline = time.time() + 180
             pattern = '*.sparkheap' if args.heap else '*.sparkprofile'
@@ -273,7 +287,8 @@ def run_variant(name, args):
         fps_sorted = sorted(fps)
         return {'variant': name, 'samples': len(fps), 'avg': round(statistics.mean(fps), 1),
                 'median': statistics.median(fps), 'p5': fps_sorted[max(0, len(fps) // 20 - 1)],
-                'min': fps_sorted[0], 'series': fps}
+                'min': fps_sorted[0], 'focused_share': round(len(focused) / len(fps), 2),
+                'focused_avg': round(statistics.mean(focused), 1) if focused else None, 'series': fps}
     finally:
         stop_client(args.rcon_password)
         restore(saved, renamed)
@@ -319,6 +334,8 @@ def main():
     ap.add_argument('--width', type=int, default=1920)
     ap.add_argument('--height', type=int, default=1080)
     ap.add_argument('--render-distance', type=int, default=12)
+    ap.add_argument('--borderless', action='store_true',
+                    help='borderless fullscreen (Cubes Without Borders) instead of a --width x --height window')
     ap.add_argument('--join-timeout', type=int, default=420)
     ap.add_argument('--rcon-password', default='cmh-local-benchmark')
     ap.add_argument('--spark', action='store_true', help='save a local spark client profile of the measure window')
@@ -335,7 +352,7 @@ def main():
         for name in args.variants:
             result = run_variant(name, args)
             result.update(run=i + 1, at=datetime.now().isoformat(timespec='seconds'), spark=args.spark,
-                          width=args.width, height=args.height, render_distance=args.render_distance,
+                          width=args.width, height=args.height, borderless=args.borderless, render_distance=args.render_distance,
                           client_memory=args.client_memory, client_jvm_args=args.client_jvm_args)
             print(json.dumps(result, ensure_ascii=False), flush=True)
             with args.out.open('a', encoding='utf-8') as f:

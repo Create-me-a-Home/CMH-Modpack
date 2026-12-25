@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.food.la_vie_se_multiplie.title>",
+  "icon": "minecraft:wheat",
+  "description": [
+    "<lang key=cmh.quest.food.la_vie_se_multiplie.description>"
+  ],
+  "x": 10,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "food/un_vrai_champ"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:animals_bred",
+      "min": 1,
+      "title": "<lang key=cmh.quest.food.la_vie_se_multiplie.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.une_ligne_plusieurs_produits.title>",
+  "icon": "create:brass_funnel",
+  "description": [
+    "<lang key=cmh.quest.industry.une_ligne_plusieurs_produits.description>"
+  ],
+  "x": 18,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "industry/un_item_une_destination",
+      "industry/produire_a_la_demande"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.une_ligne_plusieurs_produits.objective.0>"
+    }
+  ]
+}

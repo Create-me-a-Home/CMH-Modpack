@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.industry.laisser_le_temps.title>",
+  "icon": "create:pulse_extender",
+  "description": [
+    "<lang key=cmh.quest.industry.laisser_le_temps.description>"
+  ],
+  "x": 4,
+  "y": -2.25,
+  "deps": {
+    "all": [
+      "industry/une_impulsion_suffit"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:pulse_extender",
+      "count": 1,
+      "title": "<lang key=cmh.quest.industry.laisser_le_temps.objective.0>"
+    }
+  ]
+}

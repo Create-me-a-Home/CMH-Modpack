@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.un_site_peut_dormir.title>",
+  "icon": "create:clutch",
+  "description": [
+    "<lang key=cmh.quest.industry.un_site_peut_dormir.description>"
+  ],
+  "x": 12,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "industry/on_coupe_en_partant",
+      "industry/un_atelier_loin_de_l_atelier"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.un_site_peut_dormir.objective.0>"
+    }
+  ]
+}

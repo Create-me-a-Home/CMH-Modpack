@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.des_rails_sous_terre.title>",
+  "icon": "minecraft:rail",
+  "description": [
+    "<lang key=cmh.quest.exploration.des_rails_sous_terre.description>"
+  ],
+  "x": 0,
+  "y": -22.5,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "structure": "minecraft:mineshaft",
+      "title": "<lang key=cmh.quest.exploration.des_rails_sous_terre.objective.0>"
+    }
+  ]
+}

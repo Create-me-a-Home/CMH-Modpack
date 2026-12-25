@@ -1,0 +1,35 @@
+{
+  "title": "<lang key=cmh.quest.rail.le_depot.title>",
+  "icon": "create:track_station",
+  "description": [
+    "<lang key=cmh.quest.rail.le_depot.description>"
+  ],
+  "x": 24,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "rail/une_vraie_ligne_publique"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.le_depot.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track_station",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.le_depot.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:controls",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.le_depot.objective.2>"
+    }
+  ]
+}

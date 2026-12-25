@@ -1,11 +1,11 @@
 name = "Improved Sign Editing"
-filename = "improvedsignediting-1.20.1-1.7.jar"
+filename = "improvedsignediting-1.20.1-2.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/EWQifKYI/versions/bfXj7jAJ/improvedsignediting-1.20.1-1.7.jar"
+url = "https://cdn.modrinth.com/data/EWQifKYI/versions/qyOB8eTG/improvedsignediting-1.20.1-2.0.jar"
 hash-format = "sha512"
-hash = "e66cd1559312fc6fea69d1e5eefe5ca3b1f03951637ed7fe99697f99de7c2f163ca84243b82a80896debe1f951b9a1df45fb5a78adf4aebe7fab337a0a5f7e1e"
+hash = "9c711e1baab6b89f3f82f09ab87dc6e6eb9f924fdf7d41e4a460525037ebc7dda92b85d7e92f7f8e15079eafeee8417a67ead286b9cbd9068bbd904fb70823ac"
 
 [update]
 [update.curseforge]
@@ -13,4 +13,4 @@ file-id = 9033858
 project-id = 952629
 [update.modrinth]
 mod-id = "EWQifKYI"
-version = "bfXj7jAJ"
+version = "qyOB8eTG"

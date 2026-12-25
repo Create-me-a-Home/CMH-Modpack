@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.forger_la_suite.title>",
+  "icon": "minecraft:smithing_table",
+  "description": [
+    "<lang key=cmh.quest.home.forger_la_suite.description>"
+  ],
+  "x": 20,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "home/un_atelier_qui_vit"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:interact_with_smithing_table",
+      "min": 1,
+      "title": "<lang key=cmh.quest.home.forger_la_suite.objective.0>"
+    }
+  ]
+}

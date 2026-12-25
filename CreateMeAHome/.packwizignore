@@ -96,3 +96,7 @@ shaderpacks-disabled/
 shaderpacks/*.txt
 /datapacks-disabled/
 /config-disabled/
+# FancyMenu reporte en 1.2.0-beta.5 : preparation gardee hors du pack.
+# Au retour, remplacer /config/fancymenu/ par /config/fancymenu/profiles/ et /config/fancymenu/layout_editor/
+/config/fancymenu/
+/fancymenu_data/

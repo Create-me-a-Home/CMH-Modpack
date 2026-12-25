@@ -1,16 +1,16 @@
 name = "Sodium Options API"
-filename = "sodiumoptionsapi-fabric-1.0.10-1.20.1.jar"
+filename = "sodium_options_api-2.2.0+1.20.1-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Es5v4eyq/versions/nww69hqs/sodiumoptionsapi-fabric-1.0.10-1.20.1.jar"
+url = "https://cdn.modrinth.com/data/Es5v4eyq/versions/bRCBPhql/sodium_options_api-2.2.0%2B1.20.1-fabric.jar"
 hash-format = "sha512"
-hash = "0e14428925aa6dfe6539d59c1181b73904c83dd17e67965df331a429a5dfe7a0df415d40e2f88971d6cda12f76bf2948447805adac45c3de0c671daaca2b905b"
+hash = "a91382cc5f60c8ca01989d00ceb13ea7dbc6a271a1c61e7e0b7fdfa51caed5e634b12ecef805b21a15e75eb1c4996d63d7480457f049ee075cc10b9c9f1ee16f"
 
 [update]
 [update.modrinth]
 mod-id = "Es5v4eyq"
-version = "nww69hqs"
+version = "bRCBPhql"
 
 [update.curseforge]
 project-id = 1103431

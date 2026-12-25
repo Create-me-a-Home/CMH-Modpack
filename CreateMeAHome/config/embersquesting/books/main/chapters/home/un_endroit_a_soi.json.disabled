@@ -1,0 +1,31 @@
+{
+  "title": "<lang key=cmh.quest.home.un_endroit_a_soi.title>",
+  "icon": "minecraft:oak_door",
+  "description": [
+    "<lang key=cmh.quest.home.un_endroit_a_soi.description>"
+  ],
+  "x": 16,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "home/dormir_quelque_part"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:home/first_shelter",
+      "title": "<lang key=cmh.quest.home.un_endroit_a_soi.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 2
+    }
+  ]
+}

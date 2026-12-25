@@ -1,16 +1,16 @@
 name = "No Chat Reports"
-filename = "NoChatReports-FABRIC-1.20.1-v2.2.3.jar"
+filename = "NoChatReports-FABRIC-MC1.20.1-v2.2.6.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/qQyHxfxd/versions/nBoj6rD0/NoChatReports-FABRIC-1.20.1-v2.2.3.jar"
+url = "https://cdn.modrinth.com/data/qQyHxfxd/versions/Qg7Ovjuy/NoChatReports-FABRIC-MC1.20.1-v2.2.6.jar"
 hash-format = "sha512"
-hash = "38e492a0acf2f7e74af8e73f96c0281b23f041cd19c681acd52aae0a7cfc63a36b09fbcfb95df5e05a8ed8bab5c1e5574388776ceaa87b2ca9052e3f2c576e71"
+hash = "b0a298b1b0b7eb01c7996678f99d3275605bca5eaffc12e43c916b6e77d712428bc2f147b3d85573c6099256c041524e532766718278393ceace0e5108ee4492"
 
 [update]
 [update.modrinth]
 mod-id = "qQyHxfxd"
-version = "nBoj6rD0"
+version = "Qg7Ovjuy"
 
 [update.curseforge]
 project-id = 634062

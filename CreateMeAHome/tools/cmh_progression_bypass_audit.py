@@ -114,8 +114,8 @@ def quest_rewards(data):
 
 
 def severity_for_quest_reward(path, data, item):
-    requirements = json.dumps(data.get("requirements", []), ensure_ascii=False)
-    chapter = str(data.get("chapter", ""))
+    requirements = json.dumps(data.get("deps", {}), ensure_ascii=False)
+    chapter = path.parent.name
     if item in {"minecraft:blaze_powder", "minecraft:blaze_rod"} and (
         "dimensions/" in requirements or "biplane" in path.name or "create/" in requirements
     ):
@@ -171,7 +171,9 @@ def scan_aircraft_recipes(pack, findings):
 
 
 def scan_quest_rewards(pack, findings):
-    for path in sorted((pack / "config/questlog/quests").rglob("*.json")):
+    for path in sorted((pack / "config/embersquesting/books/main/chapters").rglob("*.json")):
+        if path.name == "chapter.json":
+            continue
         data = load_json(path)
         if not data:
             continue

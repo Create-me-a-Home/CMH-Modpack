@@ -1,0 +1,7 @@
+{
+  "title": "<lang key=cmh.chapter.transport>",
+  "icon": "create:track_station",
+  "order": 50,
+  "scope": "solo",
+  "visibility": "always_hidden"
+}

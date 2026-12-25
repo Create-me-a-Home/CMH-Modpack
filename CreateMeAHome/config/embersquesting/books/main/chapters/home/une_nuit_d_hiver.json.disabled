@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.une_nuit_d_hiver.title>",
+  "icon": "minecraft:snow_block",
+  "description": [
+    "<lang key=cmh.quest.home.une_nuit_d_hiver.description>"
+  ],
+  "x": 6,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "home/enfin_une_vraie_nuit"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.une_nuit_d_hiver.objective.0>"
+    }
+  ]
+}

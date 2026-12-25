@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.sous_le_sable.title>",
+  "icon": "minecraft:chiseled_sandstone",
+  "description": [
+    "<lang key=cmh.quest.exploration.sous_le_sable.description>"
+  ],
+  "x": 0,
+  "y": 12.0,
+  "deps": {
+    "all": [
+      "home/ouvrir_sur_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "structure": "minecraft:desert_pyramid",
+      "title": "<lang key=cmh.quest.exploration.sous_le_sable.objective.0>"
+    }
+  ]
+}

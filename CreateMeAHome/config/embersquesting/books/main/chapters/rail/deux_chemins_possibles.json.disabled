@@ -1,0 +1,35 @@
+{
+  "title": "<lang key=cmh.quest.rail.deux_chemins_possibles.title>",
+  "icon": "create:track",
+  "description": [
+    "<lang key=cmh.quest.rail.deux_chemins_possibles.description>"
+  ],
+  "x": 4,
+  "y": -2.25,
+  "deps": {
+    "all": [
+      "rail/tracer_une_ligne"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.deux_chemins_possibles.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.deux_chemins_possibles.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track_signal",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.deux_chemins_possibles.objective.2>"
+    }
+  ]
+}

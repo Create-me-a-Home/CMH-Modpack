@@ -1,16 +1,16 @@
 name = "Achievements Optimizer"
-filename = "AchievementOptimizer-fabric-1.20.1-1.0.1.jar"
+filename = "AchievementOptimizer-fabric-1.20.1-3.0.0.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/SvXrP8rT/versions/za09U0fF/AchievementOptimizer-fabric-1.20.1-1.0.1.jar"
+url = "https://cdn.modrinth.com/data/SvXrP8rT/versions/QiLGu4V9/AchievementOptimizer-fabric-1.20.1-3.0.0.jar"
 hash-format = "sha512"
-hash = "e46ee73fa4ade84ff3725125e3d015396df445ebb365001c599ee9831b719079888fbfc447a5941f7a2ef65e87051657eb8f50ae43b58c1575768b1ba716935a"
+hash = "eef4e7fbc5a3c2b624bf1f5058a32329a9024d56b33601dd78adb85d5c4ae7cdd6b8fcf5c2f900f60a3be422160d026fdc49bd6b65aee04cb50271e540f613de"
 
 [update]
 [update.modrinth]
 mod-id = "SvXrP8rT"
-version = "za09U0fF"
+version = "QiLGu4V9"
 
 [update.curseforge]
 project-id = 912788

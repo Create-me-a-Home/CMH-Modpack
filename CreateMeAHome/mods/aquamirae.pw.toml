@@ -1,16 +1,16 @@
 name = "Aquamirae"
-filename = "Aquamirae-6.jar"
+filename = "aquamirae-fabric-1.20.1-7.1.14.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/k23mNPhZ/versions/ouUaC54p/Aquamirae-6.jar"
+url = "https://cdn.modrinth.com/data/k23mNPhZ/versions/NOuOAVhC/aquamirae-fabric-1.20.1-7.1.14.jar"
 hash-format = "sha512"
-hash = "c047063fb7b54cf107554992a9341470c622c178a89a1135c9204b347034bf9dfc757f09f1f96fcc20852868c0c11fb18ca7151ec0e2b87556f516011b0f59b1"
+hash = "f7462b0dbb0020ef7383534ce6ff485eed0cac3cf83fd896ef571e6e3bb78e857b511cbb5d4b3cfbf5d80301af3c4a066fd069e3582059b61ceb601da2641eb3"
 
 [update]
 [update.modrinth]
 mod-id = "k23mNPhZ"
-version = "ouUaC54p"
+version = "NOuOAVhC"
 
 [update.curseforge]
 project-id = 891257

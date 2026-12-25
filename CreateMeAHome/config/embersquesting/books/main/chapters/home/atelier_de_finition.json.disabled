@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.home.atelier_de_finition.title>",
+  "icon": "chipped:carpenters_table",
+  "description": [
+    "<lang key=cmh.quest.home.atelier_de_finition.description>"
+  ],
+  "x": 20,
+  "y": -4.5,
+  "deps": {
+    "all": [
+      "home/un_atelier_qui_vit",
+      "create/premier_alliage"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "chipped:carpenters_table",
+      "count": 1,
+      "title": "<lang key=cmh.quest.home.atelier_de_finition.objective.0>"
+    }
+  ]
+}

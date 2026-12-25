@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.create.le_premier_traitement.title>",
+  "icon": "create:millstone",
+  "description": [
+    "<lang key=cmh.quest.create.le_premier_traitement.description>"
+  ],
+  "x": 12,
+  "y": 5.25,
+  "deps": {
+    "all": [
+      "create/reduire_en_poudre"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.le_premier_traitement.objective.0>"
+    }
+  ]
+}

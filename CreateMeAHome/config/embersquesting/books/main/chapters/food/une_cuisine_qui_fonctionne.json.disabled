@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.food.une_cuisine_qui_fonctionne.title>",
+  "icon": "farmersdelight:cooking_pot",
+  "description": [
+    "<lang key=cmh.quest.food.une_cuisine_qui_fonctionne.description>"
+  ],
+  "x": 18,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "food/decouper_proprement",
+      "food/manger_correctement",
+      "food/le_garde_manger"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.une_cuisine_qui_fonctionne.objective.0>"
+    }
+  ]
+}

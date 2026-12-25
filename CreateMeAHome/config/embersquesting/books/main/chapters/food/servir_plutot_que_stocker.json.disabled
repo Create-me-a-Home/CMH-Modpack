@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.food.servir_plutot_que_stocker.title>",
+  "icon": "minecraft:bell",
+  "description": [
+    "<lang key=cmh.quest.food.servir_plutot_que_stocker.description>"
+  ],
+  "x": 20,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "food/une_cuisine_qui_fonctionne"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.servir_plutot_que_stocker.objective.0>"
+    }
+  ]
+}

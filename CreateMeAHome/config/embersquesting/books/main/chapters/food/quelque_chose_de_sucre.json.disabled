@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.quelque_chose_de_sucre.title>",
+  "icon": "minecraft:cookie",
+  "description": [
+    "<lang key=cmh.quest.food.quelque_chose_de_sucre.description>"
+  ],
+  "x": 14,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "food/un_vrai_plat"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.quelque_chose_de_sucre.objective.0>"
+    }
+  ]
+}

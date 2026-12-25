@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.repousser_la_nuit.title>",
+  "icon": "minecraft:torch",
+  "description": [
+    "<lang key=cmh.quest.home.repousser_la_nuit.description>"
+  ],
+  "x": 12,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "home/un_feu_qui_dure"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:torch",
+      "count": 4,
+      "title": "<lang key=cmh.quest.home.repousser_la_nuit.objective.0>"
+    }
+  ]
+}

@@ -1,16 +1,16 @@
 name = "Bottled Air"
-filename = "bottledair-1.20.1-2.6.jar"
+filename = "bottledair-1.20.1-2.7.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hvrrNux3/versions/v96bm660/bottledair-1.20.1-2.6.jar"
+url = "https://cdn.modrinth.com/data/hvrrNux3/versions/NqnF8EMx/bottledair-1.20.1-2.7.jar"
 hash-format = "sha512"
-hash = "c47a740782b79067f324c37eb3ad4d91549cbe95891a9941a794fdd1feeea4c77973c61698772b2172e31fc29d229a5fc35030597b9773762ae8d18edaae48fd"
+hash = "5436c9c052742f8e1fb29d7f83e5ad7a1800490bbf9fd90a3817b304843ddeff08576707e78b64df5a30b72d4666cedd66d911c31efe34554205f40809123086"
 
 [update]
 [update.modrinth]
 mod-id = "hvrrNux3"
-version = "v96bm660"
+version = "NqnF8EMx"
 
 [update.curseforge]
 project-id = 514444

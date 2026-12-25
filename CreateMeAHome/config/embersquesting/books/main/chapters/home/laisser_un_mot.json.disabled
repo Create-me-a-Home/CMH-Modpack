@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.laisser_un_mot.title>",
+  "icon": "minecraft:oak_sign",
+  "description": [
+    "<lang key=cmh.quest.home.laisser_un_mot.description>"
+  ],
+  "x": 4,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "home/habiter_le_foyer"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "use_item",
+      "tag": "minecraft:signs",
+      "count": 1,
+      "title": "<lang key=cmh.quest.home.laisser_un_mot.objective.0>"
+    }
+  ]
+}

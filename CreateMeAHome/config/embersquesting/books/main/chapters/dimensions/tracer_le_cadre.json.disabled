@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.tracer_le_cadre.title>",
+  "icon": "minecraft:flint_and_steel",
+  "description": [
+    "<lang key=cmh.quest.dimensions.tracer_le_cadre.description>"
+  ],
+  "x": 2,
+  "y": 1.5,
+  "deps": {
+    "all": [
+      "dimensions/une_pierre_qui_ne_brule_pas"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.tracer_le_cadre.objective.0>"
+    }
+  ]
+}

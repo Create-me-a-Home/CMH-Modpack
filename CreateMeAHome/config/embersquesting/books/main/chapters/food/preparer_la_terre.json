@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.food.preparer_la_terre.title>",
+  "icon": "minecraft:wooden_hoe",
+  "description": [
+    "<lang key=cmh.quest.food.preparer_la_terre.description>"
+  ],
+  "x": 2,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "food/des_graines_pour_demain"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:food/till_soil",
+      "title": "<lang key=cmh.quest.food.preparer_la_terre.objective.0>"
+    }
+  ]
+}

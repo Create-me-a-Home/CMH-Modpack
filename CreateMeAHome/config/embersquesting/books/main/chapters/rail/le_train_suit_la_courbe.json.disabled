@@ -1,0 +1,30 @@
+{
+  "title": "<lang key=cmh.quest.rail.le_train_suit_la_courbe.title>",
+  "icon": "create:track",
+  "description": [
+    "<lang key=cmh.quest.rail.le_train_suit_la_courbe.description>"
+  ],
+  "x": 4,
+  "y": -0.75,
+  "deps": {
+    "all": [
+      "rail/tracer_une_ligne"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.le_train_suit_la_courbe.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.le_train_suit_la_courbe.objective.1>"
+    }
+  ]
+}

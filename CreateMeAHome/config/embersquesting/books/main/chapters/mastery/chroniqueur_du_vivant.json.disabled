@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.mastery.chroniqueur_du_vivant.title>",
+  "icon": "minecraft:writable_book",
+  "description": [
+    "<lang key=cmh.quest.mastery.chroniqueur_du_vivant.description>"
+  ],
+  "x": 0,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "life/naturaliste",
+      "life/une_soiree_qui_n_avance_pas_la_tech",
+      "life/le_monde_a_une_histoire"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.mastery.chroniqueur_du_vivant.objective.0>"
+    }
+  ]
+}

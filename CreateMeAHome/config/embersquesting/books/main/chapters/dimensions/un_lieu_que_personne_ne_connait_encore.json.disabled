@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.un_lieu_que_personne_ne_connait_encore.title>",
+  "icon": "minecraft:compass",
+  "description": [
+    "<lang key=cmh.quest.dimensions.un_lieu_que_personne_ne_connait_encore.description>"
+  ],
+  "x": 16,
+  "y": -2.25,
+  "deps": {
+    "all": [
+      "dimensions/de_l_autre_cote_des_profondeurs"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.un_lieu_que_personne_ne_connait_encore.objective.0>"
+    }
+  ]
+}

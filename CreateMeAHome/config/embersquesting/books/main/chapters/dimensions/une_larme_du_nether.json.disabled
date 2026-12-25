@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.une_larme_du_nether.title>",
+  "icon": "minecraft:ghast_tear",
+  "description": [
+    "<lang key=cmh.quest.dimensions.une_larme_du_nether.description>"
+  ],
+  "x": 12,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "dimensions/faire_taire_le_cri"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:ghast_tear",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.dimensions.une_larme_du_nether.objective.0>"
+    }
+  ]
+}

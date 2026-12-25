@@ -1,11 +1,11 @@
 name = "CreativeCore"
-filename = "CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar"
+filename = "CreativeCore_FABRIC_v2.12.44_mc1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/6RGWec5b/CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar"
+url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/OVgTcJfi/CreativeCore_FABRIC_v2.12.44_mc1.20.1.jar"
 hash-format = "sha512"
-hash = "ddc1838c3e5ccb102b8f3744911009404e03fa3d4341278cc4038d7e3f2c99d60e2c9f15db9afd5b6f6f8e8960b9caebf7da83fc922884cc60ddac62eabfc6d5"
+hash = "e95cd5cb8cd34494562bf1687a9c844fa5665c3265bd3f1151c9063a7eb4da59b295401fc3a7ade79ff6234b8af19cc834a546c1b2e91682b01fc8e628e7ada8"
 
 [update]
 [update.curseforge]
@@ -13,4 +13,4 @@ file-id = 9542662
 project-id = 257814
 [update.modrinth]
 mod-id = "OsZiaDHq"
-version = "6RGWec5b"
+version = "OVgTcJfi"

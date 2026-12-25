@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.create.faire_monter_la_temperature.title>",
+  "icon": "create:blaze_burner",
+  "description": [
+    "<lang key=cmh.quest.create.faire_monter_la_temperature.description>"
+  ],
+  "x": 14,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "create/une_chaleur_captive",
+      "create/tout_dans_le_bassin"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.faire_monter_la_temperature.objective.0>"
+    }
+  ]
+}

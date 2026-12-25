@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.exploration.explorateur_de_ruines.title>",
+  "icon": "minecraft:compass",
+  "description": [
+    "<lang key=cmh.quest.exploration.explorateur_de_ruines.description>"
+  ],
+  "x": 0,
+  "y": -16.5,
+  "deps": {
+    "all": [
+      "home/un_endroit_a_soi"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.explorateur_de_ruines.objective.0>"
+    }
+  ]
+}

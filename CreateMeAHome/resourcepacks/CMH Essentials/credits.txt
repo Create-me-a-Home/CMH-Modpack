@@ -1,0 +1,37 @@
+CMH Essentials - the resource pack of Create Me a Home
+https://modrinth.com/modpack/create-me-a-home
+
+It holds the modpack's base tweaks, starting with a selection of Vanilla Tweaks
+resource packs. It is loaded first, under every other resource pack of the
+modpack, so their own textures and models always win. Its counterpart,
+Create Me a Home Overrides, is loaded last.
+
+Credits:
+Vanilla Tweaks: https://vanillatweaks.net/
+
+Vanilla Tweaks team: André (web), rx (data packs), Stridey and ioblackshaw
+(resource packs). With thanks to former members: Xisumavoid (original creator),
+MSpaceDev, RockyAvalon, tr33c, Upperjeans, Pollie (pack development),
+Rick South (web design) and Grant (data packs).
+
+Vanilla Tweaks selection: downloaded from vanillatweaks.net for Minecraft 1.20
+(build r992585), then merged into this pack.
+  3D Ladders, 3D Iron Bars, Accurate Scaffolding, Accurate Spyglass,
+  Better Bedrock, Brown Leather, Circle Log Tops, Compass Lodestone,
+  Directional Hoppers, Flint Tipped Arrows, Golden Crown,
+  Moss Carpet Overhang, Ping Color Indicator, Sideways Nuggets,
+  Variated Bricks, Variated Cobblestone, Variated Grass, Variated Gravel,
+  Variated Planks, Variated Stone, Variated Villagers, Visual Honey,
+  Visual Sapling Growth.
+
+Changes made for Create Me a Home:
+  - Removed the textures that other resource packs of the modpack replace
+    anyway: Fresh Animations keeps its ravager, pig and strider saddle,
+    weaponsmith and desert villager textures; Create Utility keeps its
+    fletching table; Create Enhanced Display keeps its pumpkin overlay
+    (so Transparent Pumpkin is left out).
+  - Removed the 1.20.2+ GUI sprites and overlay, which Minecraft 1.20.1
+    does not load.
+  - Not included, because the blocks or items do not exist in 1.20.1:
+    Unique Painting Items, Offset Bushes, Offset Red Shrubs,
+    Copper Tool Oxidization.

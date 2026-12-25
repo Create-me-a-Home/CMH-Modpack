@@ -1,11 +1,11 @@
 name = "Double Doors"
-filename = "doubledoors-1.20.1-7.5.jar"
+filename = "doubledoors-1.20.1-7.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/JrvR9OHr/versions/C5MJRKmD/doubledoors-1.20.1-7.5.jar"
+url = "https://cdn.modrinth.com/data/JrvR9OHr/versions/GCfOcLRt/doubledoors-1.20.1-7.6.jar"
 hash-format = "sha512"
-hash = "5d69ec0a44991955920ab918631aab9d26250119f6acd63e3c93a532ac9316b6e42826912488ef18bc417f59168e7eef0e1d4823e1808686b0aab981d2779f6f"
+hash = "3f01406530c94b17fc3e9dd9bbbe0e8920390b18c6bbdf58b8b6cc3dcf9ceb03ec9e65a9048b88e96eb17c67410c5407b9d7fe0ae58af139a2e7a05523b4b37f"
 
 [update]
 [update.curseforge]
@@ -13,4 +13,4 @@ file-id = 9255517
 project-id = 348831
 [update.modrinth]
 mod-id = "JrvR9OHr"
-version = "C5MJRKmD"
+version = "GCfOcLRt"

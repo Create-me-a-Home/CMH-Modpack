@@ -138,6 +138,10 @@ https://modrinth.com/mod/emi-loot
 https://modrinth.com/mod/emi-ores
 https://modrinth.com/mod/emitrades
 https://modrinth.com/mod/emojiful
+https://modrinth.com/mod/embers-atlas
+https://modrinth.com/mod/embers-questing
+https://modrinth.com/mod/embers-restrictions-lib
+https://modrinth.com/mod/embers-teams-and-claims
 https://modrinth.com/mod/enchanter-fix
 https://modrinth.com/mod/enchantment-descriptions
 https://modrinth.com/mod/enders-delight
@@ -154,6 +158,7 @@ https://modrinth.com/mod/extreme_sound_muffler
 https://modrinth.com/mod/fabric-api
 https://modrinth.com/mod/fabrishot
 https://modrinth.com/mod/fadeless
+# hors pack (reporte en 1.2.0-beta.5 : menu principal, FancyMenu 3.9.1 epingle, 3.9.6+ exige WaterMedia 3) https://modrinth.com/mod/fancymenu
 https://modrinth.com/mod/farmers-cutting-oh-the-biomes-weve-gone
 https://modrinth.com/mod/farmers-cutting-regions-unexplored
 https://modrinth.com/mod/farmers-cutting-the-aether
@@ -180,6 +185,7 @@ https://modrinth.com/mod/genshin-instruments
 https://modrinth.com/mod/gliders
 https://modrinth.com/mod/globalpacks
 https://modrinth.com/mod/golem-overhaul
+https://modrinth.com/mod/golem-patrol
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/gone-fishing
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/grass-seeds
 https://modrinth.com/mod/grind-enchantments
@@ -260,7 +266,7 @@ https://modrinth.com/mod/manure
 https://modrinth.com/mod/mavapi
 https://modrinth.com/mod/mavm
 # hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/mcpitanlibarch
-# hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/melody
+# hors pack (reporte en 1.2.0-beta.5 avec FancyMenu, dont il est la dependance) https://modrinth.com/mod/melody
 https://modrinth.com/mod/memoryleakfix
 # hors pack (1.2.0-beta.1: addon d'Enhanced Celestials 1, version EC2 absente de Modrinth pour 1.20.1) https://modrinth.com/mod/miners-moon
 https://modrinth.com/mod/mixin-conflict-helper
@@ -300,7 +306,7 @@ https://modrinth.com/mod/notenoughrecipebook
 https://modrinth.com/mod/nuit
 https://modrinth.com/mod/nuit-interop
 https://modrinth.com/mod/nutritious-milk
-https://modrinth.com/mod/obscure-api
+# hors pack (1.2.0-beta.5: plus requis par Aquamirae 7, qui passe a Fragmentum) https://modrinth.com/mod/obscure-api
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/obsidian-equipment
 https://modrinth.com/mod/oceans-delight
 https://modrinth.com/mod/octo-lib
@@ -335,13 +341,14 @@ https://modrinth.com/mod/puddles-floods
 https://modrinth.com/mod/puzzle
 https://modrinth.com/mod/puzzles-lib
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/quest-plaques
+# hors pack (1.2.0-beta.5: remplace par Ember's Questing) https://modrinth.com/mod/questlog
 https://modrinth.com/mod/radiant-gear
 https://modrinth.com/mod/rain-be-gone-ritual
 https://modrinth.com/mod/random-village-names
 https://modrinth.com/mod/realistic-bees
 https://modrinth.com/mod/rebind-narrator
 https://modrinth.com/mod/recipe-generator
-https://modrinth.com/mod/reeses-sodium-options
+# hors pack (1.2.0-beta.5: plus requis par Sodium Options API 2.x, qui a son propre ecran de reglages) https://modrinth.com/mod/reeses-sodium-options
 https://modrinth.com/mod/regions-unexplored
 https://modrinth.com/mod/repurposed-structures-fabric
 https://modrinth.com/mod/resourceful-config
@@ -365,6 +372,7 @@ https://modrinth.com/mod/skeleton-horse-spawn
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/skeleton-uprising
 https://modrinth.com/mod/slice-and-dice
 https://modrinth.com/mod/smarter-farmers-farmers-replant
+https://modrinth.com/mod/snow-imprints
 https://modrinth.com/mod/sodium
 https://modrinth.com/mod/sodium-extra
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/sodium-extras
@@ -400,7 +408,7 @@ https://modrinth.com/mod/travelers-titles
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/trotting-wagons
 https://modrinth.com/mod/trowel
 https://modrinth.com/mod/twigs
-https://modrinth.com/mod/txnilib
+# hors pack (apres 1.2.0-beta.4: plus requis depuis Sodium Options Mod Compat 2.0) https://modrinth.com/mod/txnilib
 https://modrinth.com/mod/unilib
 https://modrinth.com/mod/universal-bone-meal
 https://modrinth.com/mod/vanillabackport
@@ -418,8 +426,8 @@ https://modrinth.com/mod/what-are-they-up-to
 https://modrinth.com/mod/why-stacks-of-16
 https://modrinth.com/mod/wirelessredstone
 https://modrinth.com/mod/wool-tweaks
-https://modrinth.com/mod/xaeros-minimap
-https://modrinth.com/mod/xaeros-world-map
+# hors pack (1.2.0-beta.5: remplace par Ember's Atlas) https://modrinth.com/mod/xaeros-minimap
+# hors pack (1.2.0-beta.5: remplace par Ember's Atlas) https://modrinth.com/mod/xaeros-world-map
 https://modrinth.com/mod/yacl
 https://modrinth.com/mod/yosbr
 https://modrinth.com/mod/you-shall-not-spawn
@@ -440,7 +448,7 @@ https://modrinth.com/plugin/simple-voice-chat
 https://modrinth.com/mod/simple-datapacks
 https://modrinth.com/mod/cinematic-respawn
 https://modrinth.com/mod/immersive-panoramas
-https://modrinth.com/mod/smooth-loading-screen
+# hors pack (1.2.0-beta.5: remplace par le fondu d'entree de CMH Tweaks, Immersive Panoramas garde le panorama du menu) https://modrinth.com/mod/smooth-loading-screen
 https://modrinth.com/mod/respackopts
 https://modrinth.com/mod/libjf
 https://modrinth.com/mod/hybrid-api

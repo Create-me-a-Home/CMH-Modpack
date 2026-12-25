@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.du_bois_entre_les_mains.title>",
+  "icon": "minecraft:oak_planks",
+  "description": [
+    "<lang key=cmh.quest.home.du_bois_entre_les_mains.description>"
+  ],
+  "x": 4,
+  "y": 7.5,
+  "deps": {
+    "all": [
+      "home/poser_les_fondations"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "tag": "minecraft:planks",
+      "count": 16,
+      "title": "<lang key=cmh.quest.home.du_bois_entre_les_mains.objective.0>"
+    }
+  ]
+}

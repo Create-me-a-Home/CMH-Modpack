@@ -1,0 +1,42 @@
+{
+  "title": "<lang key=cmh.quest.industry.transporter_plutot_que_dupliquer.title>",
+  "icon": "create:track",
+  "description": [
+    "<lang key=cmh.quest.industry.transporter_plutot_que_dupliquer.description>"
+  ],
+  "x": 12,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "industry/deux_sites_deux_roles",
+      "industry/livrer_plutot_qu_entasser"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.transporter_plutot_que_dupliquer.objective.0>"
+    },
+    {
+      "type": "craft",
+      "item": "niftycarts:oak_supply_cart",
+      "count": 1,
+      "title": "<lang key=cmh.quest.industry.transporter_plutot_que_dupliquer.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track",
+      "count": 1,
+      "title": "<lang key=cmh.quest.industry.transporter_plutot_que_dupliquer.objective.2>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:portable_storage_interface",
+      "count": 1,
+      "title": "<lang key=cmh.quest.industry.transporter_plutot_que_dupliquer.objective.3>"
+    }
+  ]
+}

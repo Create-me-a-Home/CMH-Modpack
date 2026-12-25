@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.industry.observer_sans_toucher.title>",
+  "icon": "create:content_observer",
+  "description": [
+    "<lang key=cmh.quest.industry.observer_sans_toucher.description>"
+  ],
+  "x": 0,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "create/l_age_du_laiton"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:content_observer",
+      "count": 1,
+      "title": "<lang key=cmh.quest.industry.observer_sans_toucher.objective.0>"
+    }
+  ]
+}

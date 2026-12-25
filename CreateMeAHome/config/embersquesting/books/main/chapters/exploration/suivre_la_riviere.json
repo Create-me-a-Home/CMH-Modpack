@@ -1,0 +1,37 @@
+{
+  "title": "<lang key=cmh.quest.exploration.suivre_la_riviere.title>",
+  "icon": "minecraft:oak_boat",
+  "description": [
+    "<lang key=cmh.quest.exploration.suivre_la_riviere.description>"
+  ],
+  "x": 2,
+  "y": 0.75,
+  "deps": {
+    "all": [
+      "exploration/la_route_se_mesure"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:boat_one_cm",
+      "min": 100000,
+      "title": "<lang key=cmh.quest.exploration.suivre_la_riviere.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "minecraft:map",
+      "count": 1
+    }
+  ]
+}

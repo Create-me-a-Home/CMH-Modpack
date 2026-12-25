@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.food.cuisine_locale.title>",
+  "icon": "numismatic-overhaul:bronze_coin",
+  "description": [
+    "<lang key=cmh.quest.food.cuisine_locale.description>"
+  ],
+  "x": 22,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "food/servir_plutot_que_stocker"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.cuisine_locale.objective.0>"
+    }
+  ]
+}

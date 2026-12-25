@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.life.un_monde_sous_la_surface.title>",
+  "icon": "minecraft:pufferfish",
+  "description": [
+    "<lang key=cmh.quest.life.un_monde_sous_la_surface.description>"
+  ],
+  "x": 0,
+  "y": 7.5,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:life/aquatic_variety",
+      "title": "<lang key=cmh.quest.life.un_monde_sous_la_surface.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 2
+    }
+  ]
+}

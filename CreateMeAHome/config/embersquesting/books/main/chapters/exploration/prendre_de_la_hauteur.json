@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.exploration.prendre_de_la_hauteur.title>",
+  "icon": "minecraft:ladder",
+  "description": [
+    "<lang key=cmh.quest.exploration.prendre_de_la_hauteur.description>"
+  ],
+  "x": 2,
+  "y": -2.25,
+  "deps": {
+    "all": [
+      "exploration/la_route_se_mesure"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:climb_one_cm",
+      "min": 10000,
+      "title": "<lang key=cmh.quest.exploration.prendre_de_la_hauteur.objective.0>"
+    }
+  ]
+}

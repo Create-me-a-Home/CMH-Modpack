@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.life.quelle_saison_sommes_nous.title>",
+  "icon": "minecraft:clock",
+  "description": [
+    "<lang key=cmh.quest.life.quelle_saison_sommes_nous.description>"
+  ],
+  "x": 0,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "home/faire_vivre_le_quotidien"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.quelle_saison_sommes_nous.objective.0>"
+    }
+  ]
+}

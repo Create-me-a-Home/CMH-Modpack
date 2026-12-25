@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.faire_tourner_une_structure.title>",
+  "icon": "create:mechanical_bearing",
+  "description": [
+    "<lang key=cmh.quest.create.faire_tourner_une_structure.description>"
+  ],
+  "x": 10,
+  "y": -7.5,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:mechanical_bearing",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.faire_tourner_une_structure.objective.0>"
+    }
+  ]
+}

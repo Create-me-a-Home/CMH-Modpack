@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.create.une_machine_sur_rail_interne.title>",
+  "icon": "create:gantry_carriage",
+  "description": [
+    "<lang key=cmh.quest.create.une_machine_sur_rail_interne.description>"
+  ],
+  "x": 12,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "create/pousser_mecaniquement"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.une_machine_sur_rail_interne.objective.0>"
+    }
+  ]
+}

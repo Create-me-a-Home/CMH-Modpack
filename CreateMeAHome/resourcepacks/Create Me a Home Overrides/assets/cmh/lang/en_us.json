@@ -3171,5 +3171,10 @@
   "item.cmh.ferryman_ring": "Ferryman's Ring",
   "tooltip.cmh.ferryman_ring": "Ring: swim faster in rivers and seas",
   "item.cmh.builder_gloves": "Builder's Gloves",
-  "tooltip.cmh.builder_gloves": "Hand: mine and build a little faster"
+  "tooltip.cmh.builder_gloves": "Hand: mine and build a little faster",
+  "cmh.questlog_import.done": "Your QuestLog progress has been carried over to the quest book: %s quests completed, %s in progress.",
+  "cmh.menu.discord": "Discord",
+  "cmh.menu.modrinth": "Modrinth",
+  "cmh.menu.github": "GitHub",
+  "cmh.menu.host_server": "Host a server"
 }

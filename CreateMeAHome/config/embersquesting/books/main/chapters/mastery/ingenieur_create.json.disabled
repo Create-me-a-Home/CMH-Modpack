@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.mastery.ingenieur_create.title>",
+  "icon": "create:precision_mechanism",
+  "description": [
+    "<lang key=cmh.quest.mastery.ingenieur_create.description>"
+  ],
+  "x": 0,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "create/ingenierie_de_precision",
+      "create/transmettre_avec_intention",
+      "create/la_mecanique_se_deplace"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.mastery.ingenieur_create.objective.0>"
+    }
+  ]
+}

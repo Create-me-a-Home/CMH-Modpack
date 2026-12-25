@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.faire_taire_le_cri.title>",
+  "icon": "minecraft:ghast_tear",
+  "description": [
+    "<lang key=cmh.quest.dimensions.faire_taire_le_cri.description>"
+  ],
+  "x": 10,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "dimensions/pas_cette_fois"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:ghast",
+      "count": 1,
+      "title": "<lang key=cmh.quest.dimensions.faire_taire_le_cri.objective.0>"
+    }
+  ]
+}

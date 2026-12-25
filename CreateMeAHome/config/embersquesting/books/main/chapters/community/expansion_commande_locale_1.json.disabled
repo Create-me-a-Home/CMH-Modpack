@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.community.expansion_commande_locale_1.title>",
+  "icon": "minecraft:paper",
+  "description": [
+    "<lang key=cmh.quest.community.expansion_commande_locale_1.description>"
+  ],
+  "x": 8,
+  "y": -3.0,
+  "deps": {
+    "all": [
+      "community/expansion_identite_de_quartier_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:paper",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.community.expansion_commande_locale_1.objective.0>"
+    }
+  ]
+}

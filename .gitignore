@@ -26,7 +26,6 @@ CreateMeAHome/docs/
 !CreateMeAHome/mods/cmh-book-piles-*.jar
 !CreateMeAHome/mods/cmh-tweaks-*.jar
 !CreateMeAHome/mods/cmh-dishes-*.jar
-!CreateMeAHome/resourcepacks/cmh-minimap-icons-*.zip
 
 # Editors and agents
 .vscode/

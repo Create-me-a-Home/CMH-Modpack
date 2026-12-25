@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.reduire_en_poudre.title>",
+  "icon": "create:millstone",
+  "description": [
+    "<lang key=cmh.quest.create.reduire_en_poudre.description>"
+  ],
+  "x": 10,
+  "y": 6.0,
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:millstone",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.reduire_en_poudre.objective.0>"
+    }
+  ]
+}

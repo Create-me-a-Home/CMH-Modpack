@@ -1,6 +1,6 @@
 # Create Me a Home
 
-**Create Me a Home 1.2 is in beta!** Dishes you serve on the table, 3D food and plants, minimap icons for the pack's creatures, new emotes and a new look for menus. The current stable version is 1.1. You can leave your feedback here. Thanks!
+**Create Me a Home 1.2 is in beta!** Dishes you serve on the table, 3D food and plants, a new map with Ember's Atlas, team claims, new emotes and a new look for menus. The current stable version is 1.1. You can leave your feedback here. Thanks!
 
 Create Me a Home is a cozy, long-term multiplayer modpack built around Create, exploration, creativity and community.
 
@@ -22,10 +22,12 @@ Create Me a Home also ships its own content:
 
 - **CMH Served Dishes**: about 115 dishes from the food mods can be served on a table as a 3D meal and eaten there, portion by portion.
 - **CMH Enchanted Book Piles**: enchanted books on shelves and in piles show the colours of their enchantment.
-- **CMH Minimap Icons**: 199 creatures from the pack's mods have their own icon on Xaero's Minimap.
 - **CMH Tweaks**: client fixes for faster startup and correct armour rendering with shaders.
 - Enchanted books that show their enchantment, including those added by mods.
 - Emotes and AFK Camera shots made for the pack.
+- **CMH Essentials**: the pack's base resource pack, with a selection of [Vanilla Tweaks](https://vanillatweaks.net/) (3D ladders and iron bars, varied stone, planks and grass, round log tops, sapling and honey stages...).
+
+Credits: Vanilla Tweaks: https://vanillatweaks.net/
 
 ## Built around Create
 
@@ -59,7 +61,7 @@ Create Me a Home is first designed for a long-term server between friends. Share
 
 ## Requirements
 
-- Minecraft 1.20.1 with Fabric Loader 0.19.5
+- Minecraft 1.20.1 with Fabric Loader 0.20.1
 - A launcher that installs Modrinth packs, such as the Modrinth App
 - Client memory: 12 GB allocated for 1.1. From 1.2, the pack runs smoothly with the Modrinth App default of 6 GB.
 - Server memory: 6 GB allocated for a small group, 8 GB or more for larger servers
@@ -70,7 +72,7 @@ These are allocated amounts: the computer needs more RAM for the system and othe
 ## Getting started
 
 1. Create or join a world with your friends.
-2. Open the Questlog to see your first objectives.
+2. Open the quest book (K key) to see your first objectives.
 3. Settle down and build a home.
 4. Follow discoveries naturally instead of trying to complete everything at once.
 5. Use Create to automate, connect and improve your settlements.

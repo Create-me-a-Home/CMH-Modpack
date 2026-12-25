@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.un_ciel_qui_est_un_monde.title>",
+  "icon": "minecraft:white_wool",
+  "description": [
+    "<lang key=cmh.quest.dimensions.un_ciel_qui_est_un_monde.description>"
+  ],
+  "x": 20,
+  "y": 0.0,
+  "deps": {
+    "all": [
+      "dimensions/tomber_vers_le_haut"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.un_ciel_qui_est_un_monde.objective.0>"
+    }
+  ]
+}

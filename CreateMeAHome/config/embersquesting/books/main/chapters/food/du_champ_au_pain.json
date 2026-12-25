@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.food.du_champ_au_pain.title>",
+  "icon": "minecraft:bread",
+  "description": [
+    "<lang key=cmh.quest.food.du_champ_au_pain.description>"
+  ],
+  "x": 8,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "food/premiere_recolte"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:bread",
+      "count": 1,
+      "title": "<lang key=cmh.quest.food.du_champ_au_pain.objective.0>"
+    }
+  ]
+}

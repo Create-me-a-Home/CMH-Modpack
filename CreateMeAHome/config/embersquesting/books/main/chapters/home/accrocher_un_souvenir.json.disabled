@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.home.accrocher_un_souvenir.title>",
+  "icon": "minecraft:item_frame",
+  "description": [
+    "<lang key=cmh.quest.home.accrocher_un_souvenir.description>"
+  ],
+  "x": 4,
+  "y": -9.0,
+  "deps": {
+    "all": [
+      "home/habiter_le_foyer"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:home/wall_memory",
+      "title": "<lang key=cmh.quest.home.accrocher_un_souvenir.objective.0>"
+    }
+  ]
+}

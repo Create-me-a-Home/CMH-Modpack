@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=cmh.quest.create.la_machine_devient_un_objet.title>",
+  "icon": "create:mechanical_bearing",
+  "description": [
+    "<lang key=cmh.quest.create.la_machine_devient_un_objet.description>"
+  ],
+  "x": 12,
+  "y": -12.75,
+  "deps": {
+    "all": [
+      "create/faire_tourner_une_structure"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.la_machine_devient_un_objet.objective.0>"
+    }
+  ]
+}

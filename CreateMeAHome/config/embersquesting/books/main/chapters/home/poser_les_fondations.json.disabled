@@ -1,0 +1,33 @@
+{
+  "title": "<lang key=cmh.quest.home.fondations_du_foyer.title>",
+  "icon": "minecraft:oak_log",
+  "description": [
+    "<lang key=cmh.quest.home.fondations_du_foyer.description>"
+  ],
+  "x": 2,
+  "y": 2.25,
+  "deps": {
+    "all": [
+      "home/le_monde_est_grand"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "tag": "minecraft:logs",
+      "count": 8,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.home.fondations_du_foyer.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 1
+    }
+  ]
+}
