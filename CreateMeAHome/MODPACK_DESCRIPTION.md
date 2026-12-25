@@ -25,7 +25,7 @@ Create Me a Home also ships its own content:
 - **CMH Tweaks**: client fixes for faster startup and correct armour rendering with shaders.
 - Enchanted books that show their enchantment, including those added by mods.
 - Emotes and AFK Camera shots made for the pack.
-- **CMH Essentials**: the pack's base resource pack, with a selection of [Vanilla Tweaks](https://vanillatweaks.net/) (3D ladders and iron bars, varied stone, planks and grass, round log tops, sapling and honey stages...).
+- **CMH Essentials**: the pack's base resource pack, with a selection of [Vanilla Tweaks](https://vanillatweaks.net/) (3D ladders and iron bars, varied stone, planks, grass and dirt, round log tops, sapling and honey stages...).
 
 Credits: Vanilla Tweaks: https://vanillatweaks.net/
 

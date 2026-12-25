@@ -15,14 +15,16 @@ MSpaceDev, RockyAvalon, tr33c, Upperjeans, Pollie (pack development),
 Rick South (web design) and Grant (data packs).
 
 Vanilla Tweaks selection: downloaded from vanillatweaks.net for Minecraft 1.20
-(build r992585), then merged into this pack.
+(build r992585), then merged into this pack. Variated Dirt (dirt and
+coarse dirt) and Variated Mycelium were added on 2026-12-25, downloaded
+the same way.
   3D Ladders, 3D Iron Bars, Accurate Scaffolding, Accurate Spyglass,
   Better Bedrock, Brown Leather, Circle Log Tops, Compass Lodestone,
   Directional Hoppers, Flint Tipped Arrows, Golden Crown,
   Moss Carpet Overhang, Ping Color Indicator, Sideways Nuggets,
-  Variated Bricks, Variated Cobblestone, Variated Grass, Variated Gravel,
-  Variated Planks, Variated Stone, Variated Villagers, Visual Honey,
-  Visual Sapling Growth.
+  Variated Bricks, Variated Cobblestone, Variated Dirt, Variated Grass,
+  Variated Gravel, Variated Mycelium, Variated Planks, Variated Stone,
+  Variated Villagers, Visual Honey, Visual Sapling Growth.
 
 Changes made for Create Me a Home:
   - Removed the textures that other resource packs of the modpack replace

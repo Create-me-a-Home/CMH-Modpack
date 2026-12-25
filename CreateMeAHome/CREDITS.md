@@ -55,7 +55,7 @@ AI assistants were first used to automate Create Me a Home: the build, release a
 
 - Enchanted book textures from [Even Better Enchants](https://modrinth.com/resourcepack/even-better-enchants) by Mythitorium (Apache-2.0), shown without CIT Resewn. The original pack is downloaded from its official page with the pack but stays disabled, because it needs CIT Resewn.
 
-- 23 resource pack tweaks from [Vanilla Tweaks](https://vanillatweaks.net/), merged into CMH Essentials, the pack's base resource pack, loaded under all the others. The textures that other packs of the modpack replace anyway were left out; the full list and changes are in `resourcepacks/CMH Essentials/credits.txt`.
+- 25 resource pack tweaks from [Vanilla Tweaks](https://vanillatweaks.net/), merged into CMH Essentials, the pack's base resource pack, loaded under all the others. The textures that other packs of the modpack replace anyway were left out; the full list and changes are in `resourcepacks/CMH Essentials/credits.txt`.
 
 ## Made for the pack
 

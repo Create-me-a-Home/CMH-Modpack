@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CREDITS.md"
-hash = "abf4752d0c3615a1151248d3d774aa5c8b98d0025e616623900989e00417c3b0"
+hash = "d7cbf025dcd3c584f5d4bdfec51144a0fa31380b1a5832af1e55f4d10fdef20b"
 
 [[files]]
 file = "config/accessories.json5"
@@ -9009,6 +9009,10 @@ file = "resourcepacks/CMH Essentials/assets/minecraft/blockstates/cherry_stairs.
 hash = "64bd32fa60d1a2b2c3e658b041388702975225c17f60ec19e4813ff65db38b9c"
 
 [[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/blockstates/coarse_dirt.json"
+hash = "a3fca4c36207d878b348f5850e93068a2120acb4ec106e84a3c0e0848375385f"
+
+[[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/blockstates/cobblestone.json"
 hash = "cf6c0cb7561662cc336e05d2f25c62c4697fe9c8fab7a6bd7045d5fb0fdaa956"
 
@@ -9049,6 +9053,10 @@ file = "resourcepacks/CMH Essentials/assets/minecraft/blockstates/dark_oak_stair
 hash = "fa13b887c8fb0f8fcc76a7d31d968807f1833625f8cf0ef62600ef668caa827c"
 
 [[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/blockstates/dirt.json"
+hash = "af43d1ff2a6ffccbe0d96ee93a2c1a584c342213bc4fc4d305dc2b350b1f4478"
+
+[[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/blockstates/grass_block.json"
 hash = "6b57e11618d2f6f2b3211d172bc837c4a5263211bb12fb0814f363ad627be7ac"
 
@@ -9087,6 +9095,10 @@ hash = "267f09726f20f8317c34ef24ce9fefe4ba94dc449d29b3fa852ac435ac9afd5d"
 [[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/blockstates/mangrove_stairs.json"
 hash = "f0f300a93589183ef6e4fe223039453bfbc57edc88ad5ca1a8f547dfc2f47595"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/blockstates/mycelium.json"
+hash = "86e6d39d3081e2ab4252215a673cf155ac79e4c4992232209a5c9ac373bcd288"
 
 [[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/blockstates/oak_planks.json"
@@ -9657,6 +9669,70 @@ file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/cherry_stairs
 hash = "139a6b0d7ed4e4f124d32fa483f25256c5785e05c1f6ab62cace5455fca95f21"
 
 [[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/0.json"
+hash = "6bafd84215df27e9fbef736ceb4a59464070cbdecf4f5ef76b72c48fb0f9163a"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/1.json"
+hash = "c89b506ddbcfbc86c3192bbf04909d129fdcd4941d2bc2dd82a40e47df4a5e77"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/10.json"
+hash = "153748dc96f4038a3f5c53286b6633e1571f1b527d31f7b071cadaeecb403395"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/11.json"
+hash = "a4d3bc7802c35343ddeb617e4c462ed1e56bc76a28577e3ef2372c40e4508902"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/12.json"
+hash = "8b0a9d263ec83684b545b8c703ac126398682039f91965be8667466673552841"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/13.json"
+hash = "55af4630bd2e712f2a4549c290e639c3961f95f80618b26faec00fe768e17512"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/14.json"
+hash = "1de73f997359be90c3a5f1a715f90e956709d94aeba414b979f524666e8f4b10"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/15.json"
+hash = "78e40084b511b0fa3f214006fdff5eef1a60a5f1975ff99185317c86625c8f47"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/2.json"
+hash = "7e919456106d2a221b192d9aa14691867af8caf2f99bd6d246dfa60085724d62"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/3.json"
+hash = "10c2a66b36ce8a1c04731d9d208e68e4add1641b78b8055a9bcbff9243fcad88"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/4.json"
+hash = "fb0698158a6c42677222e7dc1da7026e7abbff0556875bd2cce05c4d87f34516"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/5.json"
+hash = "ce2321806b56475e6bc922a427098025c93455c0c652bc14ed41960932995e14"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/6.json"
+hash = "e70a5db40bc1c547a1dfc83c6d1cf2605d7e3b2f92552248e2a756d15bb07a44"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/7.json"
+hash = "c008fe6e271867b948df7fdafd220eca4baa6ba4605639fcc04dabcaaa3579b6"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/8.json"
+hash = "53abcc427d7c3bc97427db4929241341ee33d9ad71efc1755add572d130ea55a"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/coarse_dirt/block/9.json"
+hash = "2b771d1a196f146befaa196f83637b7f00853d8b839e7185bfdeb092748bef4d"
+
+[[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/cobblestone/block/0.json"
 hash = "5fedee907b151db0c4812383051b88aba589f40a032af1ac883628a88fb690bf"
 
@@ -10113,6 +10189,70 @@ file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dark_oak_stai
 hash = "76469c5ac049f52f3f3adc53d6a351e99d3104116a284c2c204bfe23d70a331e"
 
 [[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/0.json"
+hash = "c2e9ae4c174f4998f650600bcb04d857ecaec4a835dfe6c87f325b29ec15705e"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/1.json"
+hash = "317591e6bff935622719811f701e5f0959225fb0d7056da7d0340ec06cb96ee6"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/10.json"
+hash = "816d9f48072c3d53b80a74d746db50601a4c0d051b82528c755441c5789b3af1"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/11.json"
+hash = "154b4d4aa0506e7ab1f07503a70d307f02079f406990bdd5b817ecc4967872fa"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/12.json"
+hash = "3858f9db0adb4aa1661ac289daeeaf3824f02d9f9e0daab16330683872f9ad17"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/13.json"
+hash = "ec8c2ca18a61e4c75fb1e007fdebb5b930d5b3372ceafd2520012b32ee5806ee"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/14.json"
+hash = "02ebb4b8df23d5c4916334c0215dc263514bc3025ee7bd0943ccef763f4353be"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/15.json"
+hash = "207c31158970b25451a5cbc87c8ecfbd3446b132f44839a3fc35f52ac3b6b62c"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/2.json"
+hash = "d6fc658f119973ad0c0cea65d0f26fe1e696ae57502b218389abac396311c87f"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/3.json"
+hash = "e25f963a9a1bd8e4b4470055fc390cb0a2980246d7cde78c2633cfd1ae271567"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/4.json"
+hash = "df753b3ca61b5aff1c14f032f0270c0fe8f033bfd2e209dd119916e96ddd83b9"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/5.json"
+hash = "2601b80427d808cedf2230bcfa8c4f7c6d25ba48d56be0d35474b51ee380e23d"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/6.json"
+hash = "8b188c5d2a784303469ca2056bcb1e45559f743b40d032b69e2bde46ee18f51b"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/7.json"
+hash = "486f46a2ca7eefb4f5d9d43e596575b23c2d68568c85648626a7b8e3b8ba13ff"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/8.json"
+hash = "4ed2317fc2ce3eead69b6e52d1f772d4bd8ad93364a815e76174990cf5851c42"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/dirt/block/9.json"
+hash = "fed78164b920f5357ee23ceab7459498155d7f64b0c61dd7fb1e4e0387955358"
+
+[[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/hopper_side.json"
 hash = "295f82fdbb7ca16a94ed701fa7a89189ec14d9cd9b121522f841c33fd1218628"
 
@@ -10423,6 +10563,70 @@ hash = "70457608ad883c04406c807263b1a1d1c67a5054ccf51601da532300f43d3b20"
 [[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/moss_carpet.json"
 hash = "2f2b105cd98662b8d4fdaf909d9595f645d08d3020323327ea24f3438fc61fa5"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_1.json"
+hash = "fd1b8c5fc67ca9110f32ecfcd454619df58bc668a74e528bf186ae47d1f0768a"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_10.json"
+hash = "850db0978f0512401c286b6c5d78cadbc935342e6b158be5d886ade2d6c7d258"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_11.json"
+hash = "8ef7b7fc8fb833d39e4c0100e569dbdcabd414fedc8b1a8957360c444c5af56a"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_12.json"
+hash = "53651834392280b75c8d5de6380dd000706ee3123c9487adbe9c4a5c4cd478a6"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_13.json"
+hash = "c1af94bf55f89c690beaaaf4b170a7cbb99150251feae6a90228379af1e76006"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_14.json"
+hash = "a9858f4b90060784c505a86b7c783b91a356d2371d410a00a64fb2b82b6a340e"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_15.json"
+hash = "011bcc6131ad8fd8704f62d8fc8868a2e168aee254d16e8bd6546e2381d9c489"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_16.json"
+hash = "d497ec6e9438fca194f8c68c16ba85283c780efa6040b949a30bc599e2caf223"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_2.json"
+hash = "682edcb39a0f7d628cf9805e10cd1e13b97523fdb4c4dde525db492a03e3faeb"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_3.json"
+hash = "8593a0f9acd590845e5bb9c6fd70ad32941fd58160d2f183f996e1401d057b17"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_4.json"
+hash = "21c776c8e0369dafce0c87279bade2f4e3c4dc90562ea87141d88347239bb798"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_5.json"
+hash = "720687575151891a574c33f6c448fdb331e6ace4453371ecc60845efe9f4c3e2"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_6.json"
+hash = "39341a6bc318360d9fc3c1a648271ca449fc4acd38ffe20e948b123cc95d2bde"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_7.json"
+hash = "bdd544fbf0873f0eaa23d4419de4daeaf3d501a4f6124887bc5f429dd012250b"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_8.json"
+hash = "74b35f6dc638fc4f7c39680cb3f24db5e3adf7117a8c2e57c0a35ae908c8e714"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/mycelium_9.json"
+hash = "3745b56727bfd9e884df475f3056b6db846c95fb7a9ac01a6426766f7e422557"
 
 [[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/models/block/oak_planks_01.json"
@@ -11805,6 +12009,70 @@ file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/moss_side_o
 hash = "ea616d03bb9279d2c40dce277d374ecb29dfdfa6124c3dd3c51f7cbe1812ca3d"
 
 [[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_1.png"
+hash = "db8260163bb2b42b5c86782b3b8e54c5462ff7c6d75a9e4824d76d504168cf1f"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_10.png"
+hash = "0a2c1c859e7f10cd0e324b99f0111ee3d404ad8ceb8f920fdafaea8191c9fabc"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_11.png"
+hash = "c6c26e5ba6782c672b3ff614ce6b4c03108a45f74f559e9c77d74a0695268e5d"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_12.png"
+hash = "ebcf86f0b47e53d733f07aae11f137e920d1fca1b449cda02efc7983644edacb"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_13.png"
+hash = "c6d4b9c046a03a4a8d53e2b00231808dfe3308b9929000936cd3b10be6c68d2a"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_14.png"
+hash = "405570aa59d0aaefac57dc88a8569840591bf9eef83128532e486bad7246301c"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_15.png"
+hash = "0c8f93eae939e31bd9c2a512fe2245de7250bef7aaa1cfc4a3f26d23b0db0a20"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_16.png"
+hash = "60f435d1f105107d9680c99154b779f8df3453d77c014d469ef47e04d6c5b413"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_2.png"
+hash = "05a6a9869c5abe2ef9334667999d7de9cb06d62e7899ce35bb78c7836d13847a"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_3.png"
+hash = "a6dec3e7eeccab5ff8e7ad5424985a84be7fd6ce747a785bbd881c5c4de49cc6"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_4.png"
+hash = "7945fda72ac55e6366b3b21046e5f9b99f66a1d7c4c1a7e7527e68257052c9aa"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_5.png"
+hash = "a226e0869a4fefe52127d3d996047badd126baa407e18b2d2d6dce33c2a839c8"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_6.png"
+hash = "48155dfd7ef9ef49d93c2580a45170057d812ae0d7277ec97e250d700fe137b5"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_7.png"
+hash = "d7c6473605ac0a703a6a84a3c3fafd3246f8f1f3a73a2a79c36d04cd7eb2eecc"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_8.png"
+hash = "39d403c92b049244d82d29e095f0ef8539fae05bcdfaf43a1cb34351710ab036"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/mycelium_top_9.png"
+hash = "8e972f3733074e41dcd75c12b1ecc0e1e202b880366b7184f14c051ee71a5390"
+
+[[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/oak_log_top.png"
 hash = "75a28ca6091d51b4d4e8b75013adb3507c2265508f36a3330262d76876cae0c2"
 
@@ -11931,6 +12199,134 @@ hash = "5cf68878f8d77004baefc154b1a1dfe1576756a1b3844bd4711999165ff7968d"
 [[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/bricks/bricks_07.png"
 hash = "5c506670c27a899304af4da7863c8958f198c2422a41b0b43fb50686be7aa6c1"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/0.png"
+hash = "d6f82b4eb26ec7fc3e0b427993dab5c2fc70c2f1aa225641aea8d8ab03858ebc"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/1.png"
+hash = "935af31da3339f9446172d781cd753e4cc93b7240eb306ea1b8747ff51781815"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/10.png"
+hash = "5b79f3cdf9d2807552915b79f9ae57099b5b905a5c3acc14482ccd218170e163"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/11.png"
+hash = "141e3c4dcd06cb1ac9c3ea819eb7f461c4b66186d2925f560e9250d15a2402bd"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/12.png"
+hash = "a35b696083e057b9cc0826a1ea454f028d84295bbf63c8339368ea11138698a6"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/13.png"
+hash = "e26fcfa03e7b20a016736f13ddcb9dc03d687d851af8d55bbe03a59b306a5bad"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/14.png"
+hash = "7d2c6f7a84c7bdb786f0c02aa876957504edd029f14aa166c81d0a5c5af0aba3"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/15.png"
+hash = "8b4f3f27ae36b123312923ac6c3f805f165f7b92d356d97750bc33b980859dbc"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/2.png"
+hash = "b0f3125f636f58fa70b87e46b9bd413911a56962de0248641ade3df1e347ff4d"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/3.png"
+hash = "6c3044375edfdfd291df1c3a0f5667346c57a3f8b958d71044177d9c956f9cd7"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/4.png"
+hash = "65d4ca99a68492e989e7fce7f975f720f65bbd951c8823fd800c040856e8f9ac"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/5.png"
+hash = "3e24c24bbef80170ff8c11776deb1dfc90ac17394d0b9e1cc8049f1c3a6c4398"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/6.png"
+hash = "5aa2c333e98f96b0e58ffd4efd007cc1d04286860d6d9a047e825b319cb5c9b0"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/7.png"
+hash = "9d3a00e1c8b4d47fff2abf74b6826c1a0716feb75b6154de66aa979d70c33eab"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/8.png"
+hash = "662ecbf46b71f4ce8215e8d73f8ecc11af557ddfff61ce533852e3620a16e238"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/coarse_dirt/9.png"
+hash = "6c55e9fbbfb5594afff5eb424fce5411ed4a2adfe823b8e21caed51794c64a35"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/0.png"
+hash = "56c05a9c6c11ec986b25f83d4417671e12e02f157fda0ef4dd70549cb1daf8b7"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/1.png"
+hash = "43138f6edad38da42fe5ebbe4043b971da2f03d72be51066187ae494ddb6c0a2"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/10.png"
+hash = "129b70354f99bd34a8901346b1e1d396b876b670f446f5b2259d9bd687d45f50"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/11.png"
+hash = "8a72f21096e96ebb4c432866c57548606e856b0c6cb435b31f572a64fa221c99"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/12.png"
+hash = "fe64d277e4ed6f69b0ba19bca6077760625a5f669e71ebb3847f2e10cbb967eb"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/13.png"
+hash = "81f4ad106526112a1c67023664f5e7335d422d9d172379e51e4dd4aa2473eaa5"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/14.png"
+hash = "35989d2a687f46efd29a5288d018edc78d7db936b16492f1c0bb449299292bf5"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/15.png"
+hash = "e41f497f2de8b3deff2efe893133f434bef4f894838f3f789b93f67742d082b0"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/2.png"
+hash = "bc44a1ea0be9d4626c92db93d6f9d2fe9ba91996144f7db7e6c6af494ca58ce8"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/3.png"
+hash = "9b5cb38c7ca549e95fd6cebcb6f63f1f6d8b2cba3eb616bb6feeed6973c4cf82"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/4.png"
+hash = "87c23da1b19f50292d6def640ba34839143fb48a328d9b7cba003260ff33fb1d"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/5.png"
+hash = "d45c8a151c0c0dfe5b30ee8861296e715e23a1a1e1dde384ab41d43971c211b1"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/6.png"
+hash = "f7ec487f2fd22bd6f1ad6b63d50a41d3089109c48f64174cb2ee9cf579c6637d"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/7.png"
+hash = "5f1f2ab91ea33317642892661734d8d1e1c1a35deff3067610473142924c9c32"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/8.png"
+hash = "79e06abc802cf606069015d861f71cbe92c675cf610181ea2489c91562e62c54"
+
+[[files]]
+file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/dirt/9.png"
+hash = "42f05d78ef176f4183a0f8add4e0bbeecf284f1d25f86a0c51cc0d11aed55440"
 
 [[files]]
 file = "resourcepacks/CMH Essentials/assets/minecraft/textures/block/variated/grass_block/grass_block_top_01.png"
@@ -12258,7 +12654,7 @@ hash = "142bee2dabb9b0559ad5771e875c5a3021ca99ebe1a4981ab5a6b81e4069c0d0"
 
 [[files]]
 file = "resourcepacks/CMH Essentials/credits.txt"
-hash = "e65d3075ed76b978ebe390bf8eac7bb0db925c9498cede9e6c381edf00e83e59"
+hash = "26d1f6cbf0b9080e031a49831e62b5619f4a2c026d44b9883481dc9747261b83"
 
 [[files]]
 file = "resourcepacks/CMH Essentials/pack.mcmeta"
