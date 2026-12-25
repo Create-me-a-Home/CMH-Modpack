@@ -94,7 +94,7 @@ hash = "d824c14c75ce7da4a7ef5b32139062a1b1e5b5291d5fe122e5e61cc180454cfd"
 
 [[files]]
 file = "config/embersatlas/client-defaults.json"
-hash = "5f51f1b2a48052326e68bd5eb14e21f78d70c918046c27c6ce8e19f8b58caac1"
+hash = "757b1a62ac459d45a6b444cb5d53324b7519967bfa069b968db5db662b9a21d8"
 
 [[files]]
 file = "config/embersquesting/books/main/book.json"

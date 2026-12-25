@@ -63,7 +63,7 @@ Create Me a Home is first designed for a long-term server between friends. Share
 
 - Minecraft 1.20.1 with Fabric Loader 0.20.1
 - A launcher that installs Modrinth packs, such as the Modrinth App
-- Client memory: 12 GB allocated for 1.1. From 1.2, the pack runs smoothly with the Modrinth App default of 6 GB.
+- Client memory: 12 GB allocated for 1.1. From 1.2, 6 GB at least (the Modrinth App default), 8 GB recommended with shaders.
 - Server memory: 6 GB allocated for a small group, 8 GB or more for larger servers
 - The same pack version on the client and the server
 
