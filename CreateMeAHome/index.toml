@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CREDITS.md"
-hash = "c363bd33673320fdab2c15c3c26bca13d4bed936bdeadd8069b830231dfba3c8"
+hash = "9b7751408a146d600a5bdc54cd0b556bdcac69a61f3193b477130f51ab04e27b"
 
 [[files]]
 file = "config/accessories.json5"
@@ -6375,7 +6375,7 @@ hash = "00a41f8b191fa657087bae2581240850fbc1578df47f01f57570502d227fbb3b"
 
 [[files]]
 file = "kubejs/server_scripts/cmh_ember_check.js"
-hash = "532136c85bc37e84431823da135f46b5b6db769c633a7b4c90495081ff151db7"
+hash = "ff41e5d1157e7d774d635f30e9b0296991e973492075a852454466f7ae67c85f"
 
 [[files]]
 file = "kubejs/server_scripts/cmh_kubejs_replacements.js"
@@ -12793,15 +12793,15 @@ hash = "d042b21cc8702d67df640ee8a7e6e21febfa9f440d600177fd4889d71e0b2b3c"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/lang/en_us.json"
-hash = "884a5a5c3bf64f1e635032fcbb187dcd1cae2bd20aaf9e4c2ba84b056d8b0ea1"
+hash = "4d416bbcb10d0f268b4a0f147159b55b7bab49b916456fa81f16adf947e9dcfc"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/lang/es_es.json"
-hash = "57ad53c26d3884059aa60b933713f85c2d5c7251c34b3d0f35221397d67d5ccc"
+hash = "d6fbc472a72f9e13bcc5196acb3f0575f33b85afc6f66d4b1851353c7548246f"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/lang/fr_fr.json"
-hash = "06aae24e7a1ffddd6c0660b54d8584d6264d757fca300c860d94a2abd4b76eca"
+hash = "94b9b4fcbbc97314f71915a0a83f1df6145b8777ed13bb95bd012d97d100ce66"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/quest_styles/amethyst.json"

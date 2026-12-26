@@ -301,7 +301,7 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 - Update the client and the server together to `1.2.0-beta.4`.
 - To get the new key layout, grouped by family, click Reset Keys in Options > Controls: your existing controls are kept until then. Reset Keys also undoes keys you changed yourself.
 - Server owners: Ember's mods are not in the server zip, as their licence forbids it. Before the first start, download them with the commands in `DOWNLOAD-EMBER-MODS.txt`, at the root of the zip.
-- Server owners: if any of Ember's mods is missing, the server says so in its log at startup, and operators get a message with the Modrinth links when they join. A world that already ran with Ember's mods can lose data if it starts without them, at least its Atlas items: back up the world first.
+- Server owners: if any of Ember's mods is missing, the server warns in its log at startup. Until they are installed, players are disconnected shortly after joining, and that join drops the Ember's Questing data saved in their player file: back up the world before starting it without them.
 - Keep the Xaero's folders until everyone has played once: Ember's Atlas imports your waypoints on first launch and, on a server, the map you explored the first time you enter each dimension.
 - In single player, only your waypoints carry over: Ember's Atlas cannot read the map Xaero's World Map saved for a single player world, so the map fills in again as you explore.
 - The first time each player joins, the quests they completed in QuestLog are completed in the book, and objectives in progress keep their count. Their rewards can be claimed in the book, even if they were already claimed in QuestLog.
