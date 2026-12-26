@@ -86,7 +86,7 @@ hash = "9dc83e463345236f402cc682fc8788b8fe75e101f3d8cef39d62569d9a8d226b"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "c7f55555278789d08e7d9cdf4c13936b79945ae2676b405d1b913c169dd1d5b7"
+hash = "ce51d6d36f550a060bd29dcdb8171ca808624037c46766916e59760d0f91f799"
 
 [[files]]
 file = "config/dynamic_fps.json"
@@ -7798,6 +7798,16 @@ metafile = true
 [[files]]
 file = "mods/kambrik.pw.toml"
 hash = "89e10aa2f536a87fe1e7bac83813571f83b06af5e126d319ce0294af16664c13"
+metafile = true
+
+[[files]]
+file = "mods/keybind-atlas.pw.toml"
+hash = "4ab4bcbd578877853a5f3adf804c14bbd4b686a5a10dc4dc985038bec7d27d63"
+metafile = true
+
+[[files]]
+file = "mods/keybind-fix.pw.toml"
+hash = "d4bec8fbdd1d60036b5820db43f02d2df3ca80b4fbf70c3025bef748014b00aa"
 metafile = true
 
 [[files]]

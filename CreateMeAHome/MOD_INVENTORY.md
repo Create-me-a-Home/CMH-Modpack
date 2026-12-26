@@ -1,8 +1,8 @@
 ﻿# Create Me a Home - inventaire des mods
 
-- Mis a jour: 2026-12-26 17:11:41
+- Mis a jour: 2026-12-26 17:17:11
 - Palier valide indique: non precise
-- Actifs: 456
+- Actifs: 458
 - Desactives: 0
 - CSV: `test-reports/mod-inventory.csv`
 
@@ -231,6 +231,8 @@
 - `just-hammers` [both] Just Hammers
 - `just-outdoor-stuffs` [both] Just Outdoor Stuffs
 - `kambrik` [both] Kambrik
+- `keybind-atlas` [client] Keybind Atlas
+- `keybind-fix` [client] Keybind Fix
 - `kiss-a-friend` [both] Kiss a Friend!
 - `kiwi` [both] Kiwi 🥝
 - `knight-lib` [both] Knight Lib

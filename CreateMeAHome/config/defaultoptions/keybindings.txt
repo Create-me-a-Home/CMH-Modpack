@@ -1,14 +1,14 @@
-# Create Me a Home: one in-world action per physical key. Default Options makes these the defaults, so Reset Keys comes back here.
+# Create Me a Home key layout. Default Options makes these the defaults, so Reset Keys comes back here. Keybind Fix lets a key run several actions: share one only between contexts that never overlap (boost X: aircraft or soul elytra; R: aircraft, ship helm or cart).
 key_key.simplevoicedistance.cycle:key.keyboard.unknown
 key_key.simplevoicedistance.cycle_back:key.keyboard.unknown
 key_key.simplevoicedistance.toggle_hud:key.keyboard.unknown
 key_key.trashslot.toggle:key.keyboard.unknown
 key_options.narrator:key.keyboard.unknown
-key_key.emotecraft.fastchoose:key.keyboard.unknown
+key_key.emotecraft.fastchoose:key.keyboard.o
 key_key.biomeparticleweather.config:key.keyboard.unknown
 key_key.toms_storage.open_terminal:key.keyboard.unknown
 key_key.embersatlas.new_marker:key.keyboard.unknown
-key_key.embersatlas.ping:key.keyboard.unknown
+key_key.embersatlas.ping:key.mouse.5
 key_key.saveToolbarActivator:key.keyboard.unknown
 key_key.loadToolbarActivator:key.keyboard.unknown
 key_keybind.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
@@ -35,13 +35,13 @@ key_key.fetzisdisplays.scale_step:key.keyboard.unknown
 key_key.aether.invisibility_toggle.desc:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.f7
 key_key.immersive_aircraft.boost:key.keyboard.x
-key_key.deeperdarker.boost:key.keyboard.c
+key_key.deeperdarker.boost:key.keyboard.x
 key_zoomify.key.zoom:key.keyboard.z
 key_key.embersatlas.enlarge_minimap:key.keyboard.0
 key_keys.armourers_workshop.undo:key.keyboard.backspace
-key_key.smallships.ship_sail:key.keyboard.semicolon
-key_key.niftycarts.action:key.keyboard.apostrophe
-key_key.niftycarts.slow:key.keyboard.backslash
+key_key.smallships.ship_sail:key.keyboard.r
+key_key.niftycarts.action:key.keyboard.r
+key_key.niftycarts.slow:key.keyboard.c
 key_key.golemoverhaul.netherite_golem_summon:key.keyboard.left.bracket
 key_key.deeperdarker.transmit:key.keyboard.right.bracket
 key_supplementaries.keybind.quiver:key.keyboard.y
@@ -50,3 +50,13 @@ key_key.embersquesting.preview_missing:key.keyboard.home
 key_key.horsingaround.swap_shoulder:key.keyboard.f4
 key_genshinstrument.keymaps.transpose_down_modifier:key.keyboard.right.control
 key_key.push_to_talk:key.mouse.4
+key_key.immersive_aircraft.dismount:key.keyboard.r
+key_zoomify.key.zoom.secondary:key.keyboard.unknown
+key_iris.keybind.shaderPackSelection:key.keyboard.f6
+key_key.modmenu.open_menu:key.keyboard.f8
+key_key.livingwind.open_settings:key.keyboard.unknown
+key_key.presencefootsteps.settings:key.keyboard.unknown
+key_key.keybindatlas.open_keyboard:key.keyboard.f10
+key_key.keybindatlas.cycle_sets:key.keyboard.unknown
+key_key.fabricskyboxes.toggle.debug_hud:key.keyboard.unknown
+key_key.jade.config:key.keyboard.unknown

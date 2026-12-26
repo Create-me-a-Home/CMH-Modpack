@@ -299,7 +299,7 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 ### Upgrading from 1.2.0-beta.3
 
 - Update the client and the server together to `1.2.0-beta.4`.
-- To get the new key layout, where each key does one thing, click Reset Keys in Options > Controls: your existing controls are kept until then. Reset Keys also undoes keys you changed yourself.
+- To get the new key layout, grouped by family, click Reset Keys in Options > Controls: your existing controls are kept until then. Reset Keys also undoes keys you changed yourself.
 - Server owners: Ember's mods are not in the server zip, as their licence forbids it. Before the first start, download them with the commands in `DOWNLOAD-EMBER-MODS.txt`, at the root of the zip.
 - Server owners: if any of Ember's mods is missing, the server says so in its log at startup, and operators get a message with the Modrinth links when they join. A world that already ran with Ember's mods can lose data if it starts without them, at least its Atlas items: back up the world first.
 - Keep the Xaero's folders until everyone has played once: Ember's Atlas imports your waypoints on first launch and, on a server, the map you explored the first time you enter each dimension.
@@ -312,6 +312,8 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 - **Soft Imprints** `2.8.0` (client-side): players and mobs leave footprints in snow and sand.
 - **Golem Patrol** `1.0.1`: iron golems patrol past the village doors by day, stand watch at night, walk villagers home at dusk and come running when a bell rings.
 - **Default Options** `18.0.6` (client-side): the pack's keys become the default of each key, instead of a file copied on the first start. They now reach installs whose launcher writes the options file before the game starts, which kept them from Modrinth App installs, and Reset Keys in Options > Controls brings them back.
+- **Keybind Fix** `1.0.0` (client-side): a key runs every action bound to it, instead of only one. The pack uses it to share a key between actions you never need at the same time, like the aircraft and soul elytra boosts.
+- **Keybind Atlas** `3.0.0` (client-side), on F10: a map of your keyboard and mouse with the action of every key, drawn for your keyboard layout (AZERTY, QWERTY, QWERTZ and others, in its settings). Search an action or a mod, and rebind keys from the map.
 - **CMH Essentials**, a new resource pack made for the pack, loaded under all the others, with 25 tweaks from [**Vanilla Tweaks**](https://vanillatweaks.net/): 3D ladders and iron bars, varied stone, cobblestone, bricks, planks, grass, gravel, dirt, coarse dirt and mycelium, round log tops, visible sapling growth and honey levels, hoppers that show their direction, flint-tipped arrows, a golden crown and more. **Fresh Animations**, **Create Utility** and **Create Enhanced Display** keep their own textures where they overlap.
 - **Ember's Atlas** `1.2.1` replaces Xaero's Minimap and World Map: a minimap and a world map in parchment or antique styles, the structures you reach marked on the map, in multiplayer too, and creature faces on the minimap. The map opens in the parchment style, and it also shows the land your team has explored. The minimap is smaller than the mod's default: about a quarter of the screen height with the automatic interface scale (instead of half), and about half when enlarged (instead of most of the screen). On first launch it imports your Xaero's waypoints, in single player and on servers. On a server, the map you explored with Xaero's World Map is imported the first time you enter each dimension. A structure goes on the map only once you reach it, within 16 blocks (the mod's default marks it as soon as you see it from 160 blocks away). The keys to place a marker and to ping are unbound on new installs, so they do not clash with the backpack key and with pick block.
 - **Ember's Teams and Claims** `2.1.0` and **Ember's Restrictions Lib** `1.0.3`: create a team, claim chunks to protect your builds, and choose who may build there. Each player can claim 16 chunks by default. Force loading chunks is left to operators, with `/forceload`; they can give a player some with `/claims admin bonus <player> forceloads <n>`. Chunks are sold and rented for **Numismatic Overhaul** silver coins, the pack's money, instead of emeralds: take the coins out of your purse to pay, and sales and refunds come back as silver coins. In a claim, players cannot fight each other unless the team allows it, and teammates never hurt each other. Visitors can still buy from Numismatic Overhaul and Spud's Shops shops and sit on stairs, slabs and seats. `/party home` is turned off, as the pack has no teleportation. Their licence forbids shipping Ember's mods in a server pack: server owners download them with the commands in `DOWNLOAD-EMBER-MODS.txt`, at the root of the server zip, before the first start.
@@ -345,20 +347,21 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 - **Streams Reflowing** settings now come from a config pack, `config/streamsreflowing/packs/create-me-a-home.properties`, listed under **Config packs** in its settings screen. Your own settings, in `config/reflowing.properties`, always win; your old settings file is imported on first start. The server plans its own streams: helping it would send players the world seed.
 - On new installs, swimming upstream is easier: in the config pack, **Streams Reflowing** currents push players a little less than vanilla water (0.8 instead of 1.2) and mobs like vanilla (1.0 instead of 1.2). Ducks, geese, penguins, otters, beavers, capybaras, hippos and turtles swim against the current instead of drifting with it.
 - The **Farmer's Delight** advancement "Crops of the Wild" is no longer announced in chat: the starter kit gives it to every new player on their first join.
-- Each key now does one thing on new installs. Some keys were shared by up to five actions, and Minecraft only passes a key to one of them, so the others could do nothing: the voice chat menu (V), the accessories screen (H), the claim map (N), the quest book (K) or getting out of an aircraft (R), for example. These keep their key. Moved:
-  - shaders on and off (**Iris**) to F7;
-  - **Simple Voice Chat** push to talk to mouse button 4 (the back side button; without one, pick voice activation in the V menu): it had no key, so in push-to-talk mode you could not speak;
-  - aircraft boost to X and soul elytra boost to C, and **Zoomify** zoom to Z;
-  - minimap enlarge to 0, next to the minimap zoom keys;
-  - quiver to Y;
-  - **Small Ships** sail to `;`, and **Nifty Carts** attach and slow to `'` and `\`;
-  - netherite golem summon to `[` and sculk transmitter to `]`;
-  - **Armourer's Workshop** undo to Backspace;
-  - **Ember's Questing** build preview rotation and missing blocks to End and Home;
-  - **Horsing Around** camera shoulder to F4;
-  - **Genshin Instruments** transpose down to Right Ctrl, so freelook while riding works with Left Alt.
+- Keys are laid out by family on new installs. Some keys were shared by up to five actions, and Minecraft only passed a key to one of them, so the others could do nothing: the voice chat menu (V), the accessories screen (H), the claim map (N), the quest book (K) or getting out of an aircraft (R), for example. These keep their key. **Keybind Fix** now lets a key run all its actions, and the pack only shares a key between actions you never need at the same time:
+  - boost on X: the rocket boost of an aircraft you fly, the soul elytra boost while you glide;
+  - vehicle action on R: get out of an aircraft, raise or lower a **Small Ships** sail at the helm, attach or detach a **Nifty Carts** cart; slowing a cart goes on C, next to the boost;
+  - **Zoomify** zoom on Z;
+  - **Simple Voice Chat** push to talk on mouse button 4 (the back side button; without one, pick voice activation in the V menu): it had no key, so in push-to-talk mode you could not speak;
+  - **Ember's Atlas** ping on mouse button 5 (the front side button), and minimap enlarge on 0, next to the minimap zoom keys;
+  - the emote wheel (**Emotecraft**) on O;
+  - technical keys on the F keys: shader packs (**Iris**) on F6 and shaders on and off on F7, **Mod Menu**, with the settings of every mod, on F8, and **Keybind Atlas** on F10; the riding camera shoulder (**Horsing Around**) on F4, next to the camera view on F5;
+  - quiver on Y;
+  - netherite golem summon on `[` and sculk transmitter on `]`;
+  - **Armourer's Workshop** undo on Backspace;
+  - **Ember's Questing** build preview rotation and missing blocks on End and Home;
+  - **Genshin Instruments** transpose down on Right Ctrl, so freelook while riding works with Left Alt.
 
-  Unbound: voice chat group and disable (both are in the V menu), the second backpack upgrade toggle (like the first), petting animals (**Clutter**), the **Immersive Machinery** horn, two **Fetzi's Displays** keys and the **Aether** invisibility toggle. Keys are named after their place on a QWERTY keyboard; on AZERTY, `;` `'` `\` `[` `]` are M, ù, *, ^ and $, 0 is à and Z is W. **Default Options** makes this layout the default of each key, so Reset Keys in Options > Controls comes back to it. Existing installs keep their controls until you click Reset Keys.
+  Unbound: voice chat group and disable (both are in the V menu), the second backpack upgrade toggle (like the first), petting animals (**Clutter**), the **Immersive Machinery** horn, two **Fetzi's Displays** keys, the **Aether** invisibility toggle, the second **Zoomify** zoom, the **FabricSkyboxes** debug overlay and the keys that opened the settings of **Living Wind**, **Presence Footsteps** and **Jade**, which are in Mod Menu (F8). Keys are named after their place on a QWERTY keyboard: they stay at that place on every keyboard, only the letter shown changes. On AZERTY, `[` and `]` are ^ and $, 0 is à and Z is W; on QWERTZ, Z is Y. **Keybind Atlas** (F10) draws your own keyboard with every action on it. **Default Options** makes this layout the default of each key, so Reset Keys in Options > Controls comes back to it. Existing installs keep their controls until you click Reset Keys.
 
 ### Fixes
 

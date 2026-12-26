@@ -1,0 +1,13 @@
+name = "Keybind Atlas"
+filename = "KeybindAtlas-v3.0.0-mc1.20.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fokFjwwh/versions/mIvirE6T/KeybindAtlas-v3.0.0-mc1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "1db6deea617724b83e7640088c68a28082346b4af2bc9c695e8f033bec57d364cbca0375db6d6086630c119e1e20d737b3f43861fdb4b287c0d0d773cf082184"
+
+[update]
+[update.modrinth]
+mod-id = "fokFjwwh"
+version = "mIvirE6T"

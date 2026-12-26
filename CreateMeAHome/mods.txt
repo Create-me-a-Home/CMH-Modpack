@@ -228,6 +228,8 @@ https://modrinth.com/mod/just-enough-effect-descriptions-jeed
 https://modrinth.com/mod/just-hammers
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/just-mob-heads
 https://modrinth.com/mod/just-outdoor-stuffs
+https://modrinth.com/mod/keybind-atlas
+https://modrinth.com/mod/keybind-fix
 https://modrinth.com/mod/kiwi
 https://modrinth.com/mod/knight-quest
 https://modrinth.com/mod/konkrete
