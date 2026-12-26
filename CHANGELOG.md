@@ -366,6 +366,7 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 ### Fixes
 
 - About one wolf in five from the **Vanilla Backport** variants no longer looks like a pile of dogs. This affected wild and baby wolves from forests, snowy and old growth taigas, jungles, groves, savannas and badlands, and angry snowy wolves. **Better Dogs** has no plain texture for these variants, so they were drawn with every breed of its model at once. They now always get one of its breeds. A tamed forest wolf can still look like this in rare cases.
+- Loading screen tips: apostrophes and accents are back in French, and the English and Spanish tips are rewritten, with mod names left untranslated.
 
 ## 1.2.0-beta.3
 
