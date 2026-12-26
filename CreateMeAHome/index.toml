@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CREDITS.md"
-hash = "d7cbf025dcd3c584f5d4bdfec51144a0fa31380b1a5832af1e55f4d10fdef20b"
+hash = "c363bd33673320fdab2c15c3c26bca13d4bed936bdeadd8069b830231dfba3c8"
 
 [[files]]
 file = "config/accessories.json5"
@@ -7296,8 +7296,8 @@ hash = "cd13f940ec7f57bd8c11d28ad7697ec4351450beb19985d9dc81f651619b4a97"
 metafile = true
 
 [[files]]
-file = "mods/emi-chipped-1.0.0.jar"
-hash = "5a13cd7c3fbfc72973d46c9a8227259382cacc692ddb71fb5a7432b283a82803"
+file = "mods/emi-chipped-1.1.0.jar"
+hash = "e286d58850fdc97fa0488952043883c1ff89c80ea7ec46d5a17081ad72bab565"
 
 [[files]]
 file = "mods/emi-create-schematics.pw.toml"

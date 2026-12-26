@@ -30,7 +30,7 @@ The pack's own mods and resource packs have their own repositories:
 - [CMH Tweaks](https://github.com/Create-me-a-Home/cmh-tweaks)
 - [CMH Served Dishes](https://github.com/Create-me-a-Home/cmh-dishes)
 - [CMH Minimap Icons](https://github.com/Create-me-a-Home/cmh-minimap-icons)
-- [EMI Chipped Integration, Java 17 rebuild](https://github.com/peyrlac/emi-chipped-integration-minecraft-mod-java-17)
+- [EMI Chipped Integration, Java 17 rebuild](https://github.com/Create-me-a-Home/CMH-Emi-Chipped)
 
 ## Building the pack
 

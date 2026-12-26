@@ -22,7 +22,7 @@ CreateMeAHome/docs/
 **/*.zip
 !CreateMeAHome/config/paxi/datapacks/creative-dimension-v1.2.3-cmh-patched.zip
 **/*.jar
-!CreateMeAHome/mods/emi-chipped-1.0.0.jar
+!CreateMeAHome/mods/emi-chipped-*.jar
 !CreateMeAHome/mods/cmh-book-piles-*.jar
 !CreateMeAHome/mods/cmh-tweaks-*.jar
 !CreateMeAHome/mods/cmh-dishes-*.jar

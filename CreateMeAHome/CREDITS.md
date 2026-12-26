@@ -13,7 +13,7 @@ AI assistants were first used to automate Create Me a Home: the build, release a
 | AFK Camera | playsi_, mrlemonhog | CC BY-ND 4.0 | https://modrinth.com/mod/afk-camera |
 | AutomaticMemories | abscosmos, MSKatKing | GPL-3.0 | https://modrinth.com/mod/automaticmemories (source: https://github.com/BlackNinja745-Studios/AutomaticMemories) |
 | Boids | Tomate0613 | MIT | https://modrinth.com/mod/boids |
-| EMI Chipped Integration | RaneKun (Java 17 rebuild by Peyrlac) | MIT | https://github.com/RaneKun/emi-chipped-integration (rebuild: https://github.com/peyrlac/emi-chipped-integration-minecraft-mod-java-17) |
+| EMI Chipped Integration | RaneKun (Java 17 rebuild by Peyrlac) | MIT | https://github.com/RaneKun/emi-chipped-integration (rebuild: https://github.com/Create-me-a-Home/CMH-Emi-Chipped) |
 | Kiss a Friend! | slonkazoid | Apache-2.0 | https://modrinth.com/mod/kiss-a-friend |
 | Loading Protection | nullifyac (LoadingProtection Team) | MIT | https://www.curseforge.com/minecraft/mc-mods/loading-protection |
 | Spud's shops | Spudacious5705, janko1902, kinggreen | MIT | https://modrinth.com/mod/spuds-shops |
