@@ -332,6 +332,7 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 
 - **Living Wind** now comes from Modrinth instead of being carried in the pack, and moves to `1.5.1`: confetti, balloons that float against ceilings instead of popping, and smaller falling leaves closer to the vanilla style. Its new settings are translated into French and Spanish.
 - Fewer chat messages when you start the game or join a world: the **Crash Assistant** greeting, the **Stellarity** credits, the glass count from **Weather Glass** and the **Ember's Teams and Claims** key hint no longer show. **Simple Voice Chat**'s "Press V to set up" shows again.
+- **Loading Protection** now keeps you safe for 30 seconds after you join a world, up from 20, so slower computers finish loading before mobs can reach you.
 - The **Numismatic Overhaul** pawn shop, new in `0.2.19`, needs Create brass like the shop: two brass sheets, a silver coin, planks and a chest.
 - The new **Joy of Painting** canvas sizes, from 3×2 to 4×4, can also be made in mechanical crafters, with one canvas per block of the painting. The deployer now makes long canvases from a canvas and a wooden slab: with a stick, it only ever made tall canvases.
 - **Aquamirae** `7` no longer replaces the title screen panorama on new installs (option "Themed Main Menu").

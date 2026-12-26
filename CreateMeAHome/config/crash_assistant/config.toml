@@ -1,4 +1,8 @@
-# Create Me a Home: only the greeting is set here; Crash Assistant fills in every other option with its default.
+# Create Me a Home: only these options are set here; Crash Assistant fills in every other option with its default.
 # The "Thanks for installing Crash Assistant" chat greeting is meant for modpack authors, not players.
+# It shows while shown_greeting is false, so it ships as true.
 [greeting]
-	shown_greeting = false
+	shown_greeting = true
+
+[text]
+	modpack_name = "Create Me a Home"
