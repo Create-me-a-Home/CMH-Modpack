@@ -5,6 +5,7 @@ Profile and server: CMH_TEST_PROFILE, CMH_TEST_SERVER (ports read from its serve
 Prerequisite: the test server runs with RCON (run-client-server-smoke.ps1 -EnableBenchmarkRcon -KeepRunning)
 and the test profile was synced from the pack. Variants only touch the test profile and are reverted after
 each pass. A KubeJS client probe logs the FPS every second; optionally spark saves a local profile.
+--scene selects a gameplay workload; --mspt records server tick durations via spark.
 """
 import argparse
 import json
@@ -30,6 +31,7 @@ RCON_PORT = int(PROPS.get('rcon.port', 25575))
 PLAYER = os.environ.get('CMH_PLAYER', 'Peyrlac')  # Minecraft name of the test account
 PROBE = PROFILE / 'kubejs' / 'client_scripts' / 'zz_cmh_perf_probe.js'
 DISABLED = '.cmhbench-disabled'
+LAST_FLIGHT_X = 0
 
 # Mods that change behaviour when the window is unfocused or idle: always off while benchmarking.
 ALWAYS_OFF = ['dynamic-fps', 'dynamic_fps', 'AFKcamera']
@@ -235,10 +237,99 @@ def probe_samples(since):
     return out
 
 
+def clean_text(text):
+    return re.sub(r'§.', '', text)
+
+
+def parse_locate(text):
+    m = re.search(r'The nearest minecraft:village_plains is at \[(-?\d+),\s*~,\s*(-?\d+)\]', clean_text(text))
+    return (int(m[1]), int(m[2])) if m else None
+
+
+def parse_spark(text):
+    clean = clean_text(text)
+    number = r'\*?(\d+(?:\.\d+)?)'
+    tps = re.search(r'TPS from last 5s,\s*10s,\s*1m,\s*5m,\s*15m:\s*' +
+                    r'\s*,\s*'.join([number] * 5), clean)
+    durations = re.search(r'Tick durations \(min/med/95%ile/max ms\) from last 10s,\s*1m:\s*' +
+                          r'\s*/\s*'.join([number] * 4) + r'\s*;\s*' +
+                          r'\s*/\s*'.join([number] * 4), clean)
+    if not tps or not durations:
+        return {'mspt_raw': text[:500]}
+    values = list(map(float, durations.groups()))
+    return {'tps': list(map(float, tps.groups())),
+            'mspt': {period: dict(zip(('min', 'med', 'p95', 'max'), values[i:i + 4]))
+                     for period, i in [('10s', 0), ('1m', 4)]}}
+
+
+def scene_setup(scene, password, state, flight_speed):
+    global LAST_FLIGHT_X
+    for cmd in ['gamerule doDaylightCycle false', 'gamerule doWeatherCycle false', 'time set 6000',
+                'weather clear', f'tp {PLAYER} ~ ~ ~ 0 10']:
+        rcon(cmd, password)
+    if scene == 'flight':
+        x = max(200000 + 8192 * (int(time.time() // 60) % 3000), LAST_FLIGHT_X + 8192)
+        LAST_FLIGHT_X = x
+        state.update(start=[x, 180, 0], flight_speed=flight_speed)
+        rcon(f'tp {PLAYER} {x} 180 0 -90 15', password)
+    elif scene == 'storm':
+        rcon('weather thunder', password)
+    elif scene == 'village_night':
+        pos = parse_locate(rcon('locate structure minecraft:village_plains', password))
+        if pos is None:
+            raise ValueError('village introuvable')
+        difficulty = re.search(r'The difficulty is\s+(peaceful|easy|normal|hard)',
+                               clean_text(rcon('difficulty', password)), re.I)
+        if not difficulty:
+            raise ValueError('difficulte illisible')
+        state.update(start=[pos[0], 110, pos[1]], difficulty=difficulty[1].lower())
+        rcon(f'tp {PLAYER} {pos[0]} 110 {pos[1]} 0 30', password)
+        rcon('time set 18000', password)
+        rcon('difficulty normal', password)
+        time.sleep(5)  # the heightmap below needs the village chunks loaded
+        for mob, count in [('zombie', 6), ('skeleton', 4), ('spider', 4)]:
+            for i in range(count):
+                rcon(f'execute positioned {pos[0] + i - count // 2} 0 {pos[1] + 4} '
+                     'positioned over motion_blocking_no_leaves run summon '
+                     f'minecraft:{mob} ~ ~ ~ ' '{Tags:["cmhbench"],PersistenceRequired:1b}', password)
+    elif scene == 'create_factory':
+        state['start'] = [-2984, 130, -2916]
+        state['built'] = True
+        rcon(f'tp {PLAYER} -2984 130 -2916 0 50', password)
+        time.sleep(5)
+        rcon('fill -3000 99 -3000 -2968 99 -2832 minecraft:stone', password)
+        for row in range(8):
+            z = -3000 + 24 * row
+            # Blockstates match Create 6.0.8 assets; the drive train itself is untested in game.
+            rcon(f'setblock -3000 100 {z} create:creative_motor[facing=east]', password)
+            rcon(f'fill -2999 100 {z} -2968 100 {z} create:shaft[axis=x]', password)
+            for n in range(4, 33, 4):
+                rcon(f'setblock {-3000 + n} 100 {z} create:cogwheel[axis=x]', password)
+            # Presses sit in the shaft line (axis along facing), between cogwheels.
+            for n in range(6, 33, 8):
+                rcon(f'setblock {-3000 + n} 100 {z} create:mechanical_press[facing=east]', password)
+
+
+def scene_step(state, password, elapsed):
+    x, y, z = state['start']
+    rcon(f'tp {PLAYER} {x + state["flight_speed"] * elapsed:.2f} {y} {z} -90 15', password)
+
+
+def scene_teardown(scene, password, state):
+    if scene == 'village_night' and 'difficulty' in state:
+        try:
+            rcon('kill @e[tag=cmhbench]', password)
+        finally:
+            rcon(f'difficulty {state["difficulty"]}', password)
+    elif scene == 'create_factory' and state.get('built'):
+        rcon('fill -3000 99 -3000 -2968 101 -2832 minecraft:air', password)
+
+
 def run_variant(name, args):
     v = VARIANTS[name]
     saved, renamed = {}, []
     spark_jar = None
+    result = {'variant': name, 'scene': args.scene, 'scene_parameters': {}}
     try:
         apply_variant(v, args, saved, renamed)
         spark_ticks = 0
@@ -260,17 +351,37 @@ def run_variant(name, args):
         deadline = time.time() + args.join_timeout
         while time.time() < deadline and PLAYER not in rcon('list', args.rcon_password):
             if not client_alive():
-                return {'variant': name, 'error': 'client arrete avant le join'}
+                result['error'] = 'client arrete avant le join'
+                return result
             time.sleep(5)
         if PLAYER not in rcon('list', args.rcon_password):
-            return {'variant': name, 'error': 'pas de join avant le timeout'}
+            result['error'] = 'pas de join avant le timeout'
+            return result
         time.sleep(5)
         joined = datetime.now()
-        for cmd in ['gamerule doDaylightCycle false', 'gamerule doWeatherCycle false', 'time set 6000',
-                    'weather clear', f'tp {PLAYER} ~ ~ ~ 0 10']:
-            rcon(cmd, args.rcon_password)
-        time.sleep(args.warmup + args.measure + 5)
-        t0 = joined + timedelta(seconds=args.warmup)
+        try:
+            scene_setup(args.scene, args.rcon_password, result['scene_parameters'], args.flight_speed)
+        except ValueError as exc:
+            result['error'] = str(exc)
+            return result
+        scene_ready = datetime.now() if args.scene != 'default' else joined
+        if args.scene == 'flight':
+            measure_start = time.monotonic() + args.warmup
+            for step in range(1, args.measure * 2 + 1):
+                target = measure_start + step * 0.5
+                time.sleep(max(0, target - time.monotonic()))
+                scene_step(result['scene_parameters'], args.rcon_password, step * 0.5)
+            if args.mspt:
+                result.update(parse_spark(rcon('spark tps', args.rcon_password)))
+            time.sleep(5)
+        else:
+            if args.mspt:
+                time.sleep(args.warmup + args.measure)
+                result.update(parse_spark(rcon('spark tps', args.rcon_password)))
+                time.sleep(5)
+            else:
+                time.sleep(args.warmup + args.measure + 5)
+        t0 = scene_ready + timedelta(seconds=args.warmup)
         t1 = t0 + timedelta(seconds=args.measure)
         window = [(f, focus) for t, f, focus in probe_samples(start) if t0 <= t < t1]
         fps = [f for f, _ in window]
@@ -283,13 +394,19 @@ def run_variant(name, args):
                                                      for f in PROFILE.rglob(pattern)):
                 time.sleep(5)
         if not fps:
-            return {'variant': name, 'error': 'fenetre de mesure vide'}
+            result['error'] = 'fenetre de mesure vide'
+            return result
         fps_sorted = sorted(fps)
-        return {'variant': name, 'samples': len(fps), 'avg': round(statistics.mean(fps), 1),
+        result.update({'samples': len(fps), 'avg': round(statistics.mean(fps), 1),
                 'median': statistics.median(fps), 'p5': fps_sorted[max(0, len(fps) // 20 - 1)],
                 'min': fps_sorted[0], 'focused_share': round(len(focused) / len(fps), 2),
-                'focused_avg': round(statistics.mean(focused), 1) if focused else None, 'series': fps}
+                'focused_avg': round(statistics.mean(focused), 1) if focused else None, 'series': fps})
+        return result
     finally:
+        try:
+            scene_teardown(args.scene, args.rcon_password, result['scene_parameters'])
+        except BaseException as exc:
+            result['teardown_error'] = str(exc)
         stop_client(args.rcon_password)
         restore(saved, renamed)
         if spark_jar:
@@ -331,6 +448,9 @@ def main():
     ap.add_argument('--repeat', type=int, default=1)
     ap.add_argument("--warmup", type=int, default=90)
     ap.add_argument('--measure', type=int, default=60)
+    ap.add_argument('--scene', choices=['default', 'flight', 'village_night', 'storm', 'create_factory'], default='default')
+    ap.add_argument('--flight-speed', type=float, default=20)
+    ap.add_argument('--mspt', action='store_true')
     ap.add_argument('--width', type=int, default=1920)
     ap.add_argument('--height', type=int, default=1080)
     ap.add_argument('--render-distance', type=int, default=12)
