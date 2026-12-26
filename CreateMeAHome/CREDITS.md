@@ -57,6 +57,8 @@ AI assistants were first used to automate Create Me a Home: the build, release a
 
 - 25 resource pack tweaks from [Vanilla Tweaks](https://vanillatweaks.net/), merged into CMH Essentials, the pack's base resource pack, loaded under all the others. The textures that other packs of the modpack replace anyway were left out; the full list and changes are in `resourcepacks/CMH Essentials/credits.txt`.
 
+- The Forest Homestead title screen panorama from the [FancyMenu documentation](https://docs.fancymenu.net/docs/en-US/panoramas) by Keksuccino, free to use in modpacks, unmodified, in `config/fancymenu/panoramas/forest_homestead/`.
+
 ## Made for the pack
 
 - CMH Enchanted Book Piles, CMH Served Dishes and CMH Tweaks by Peyrlac (GPL-3.0 with additional terms).

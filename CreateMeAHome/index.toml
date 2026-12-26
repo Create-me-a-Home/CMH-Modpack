@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CREDITS.md"
-hash = "9b7751408a146d600a5bdc54cd0b556bdcac69a61f3193b477130f51ab04e27b"
+hash = "1abf023e776aaed50e92ea47bfe086bf233600b342020c1e128462c5027c0a76"
 
 [[files]]
 file = "config/accessories.json5"
@@ -2313,6 +2313,46 @@ file = "config/entityculling.json"
 hash = "189d135274393ecb9ff17e8908309cf3d198325e9931c0255aeafc3400f94a69"
 
 [[files]]
+file = "config/fancymenu/assets/cmh_logo.png"
+hash = "33ada1ded2e04f6c39c00c3019e4bc3327fe8aa74de1a46a9685860a02cfdbb4"
+
+[[files]]
+file = "config/fancymenu/panoramas/forest_homestead/README.txt"
+hash = "07a8afa61b9146152d4e2719ae2d67b728aae839474711a81a4ce8fc861d84e7"
+
+[[files]]
+file = "config/fancymenu/panoramas/forest_homestead/overlay.png"
+hash = "d1ca0de671a1199f46e34f71cc3e99b7fa58ec6d2950e93ad855f6e493f3d2ad"
+
+[[files]]
+file = "config/fancymenu/panoramas/forest_homestead/panorama/panorama_0.png"
+hash = "896032f40db828141e6e5e33934544390b30b1eff4cee5f9656e104135a13ec5"
+
+[[files]]
+file = "config/fancymenu/panoramas/forest_homestead/panorama/panorama_1.png"
+hash = "9f985ba2b08a9b20f75ae144caf9ef9443dba08ee8e25b855dc8a172f5d4e3c1"
+
+[[files]]
+file = "config/fancymenu/panoramas/forest_homestead/panorama/panorama_2.png"
+hash = "6f2b5bf2b6188114034b4a254b42438fe3b5af6df3e24e6d72a44bc618ab8b84"
+
+[[files]]
+file = "config/fancymenu/panoramas/forest_homestead/panorama/panorama_3.png"
+hash = "e9236744b033d9627eda4ad10ac1cf5d684e63e400d95d1edd1840907102a034"
+
+[[files]]
+file = "config/fancymenu/panoramas/forest_homestead/panorama/panorama_4.png"
+hash = "5d666ed5b7772fc288981f54f250a2977bd02fbae3c499311e07058b1aadeea8"
+
+[[files]]
+file = "config/fancymenu/panoramas/forest_homestead/panorama/panorama_5.png"
+hash = "155496dc4910be302a00245170fd88a19d185dca6954753fd8928c1c36c45589"
+
+[[files]]
+file = "config/fancymenu/panoramas/forest_homestead/properties.txt"
+hash = "5404b851d137010b3ea92d7a9cc9454d5de8828cb8827116ed507f8b9cdfebe8"
+
+[[files]]
 file = "config/fastback-github.properties"
 hash = "f1c92750d894ae1d19e55b8d30723129064467b6ba69a11196b8b1af354be835"
 
@@ -2484,6 +2524,10 @@ hash = "672cebf93827229135447f1bcdb837005e7b91331eaae79ed8e4e6152f6ff1f2"
 [[files]]
 file = "config/yosbr/config/iris.properties"
 hash = "8afd01f7a213cc019f77f9c772de2d7b80ccae772bc19803986f9576c17811c7"
+
+[[files]]
+file = "config/yosbr/config/keybindatlas-client.toml"
+hash = "958b44ac2c9b31af4b158de46ed516ea7854e779a1fdb1deaeba1158384c67b4"
 
 [[files]]
 file = "config/yosbr/config/mc2_interactivefoliage.json"
@@ -7481,6 +7525,11 @@ hash = "0202e724c6b4a8b9781b4e67c1b271e94adbaf8079b0aceddd41b22941b7cc0b"
 metafile = true
 
 [[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "1863871e526eced490679582a7d4781ed94dcb16ac65375a155d554d55003e38"
+metafile = true
+
+[[files]]
 file = "mods/farmers-cutting-oh-the-biomes-weve-gone.pw.toml"
 hash = "28a6b94a70908a3af4ff895a4b9266dca397e9dfee4d9aca07b59fd65626f4b7"
 metafile = true
@@ -8018,6 +8067,11 @@ metafile = true
 [[files]]
 file = "mods/mc2-interactive-foliage.pw.toml"
 hash = "c48b6511ef7733080f5f258dc3175ed6c372e2aed397bd1d3d8a90b3a64c271a"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "a387dcfe8d66bcde451407d5608af67e95720dea13d94a20e13ad5340f6bec6e"
 metafile = true
 
 [[files]]

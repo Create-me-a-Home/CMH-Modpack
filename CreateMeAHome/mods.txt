@@ -159,7 +159,7 @@ https://modrinth.com/mod/extreme_sound_muffler
 https://modrinth.com/mod/fabric-api
 https://modrinth.com/mod/fabrishot
 https://modrinth.com/mod/fadeless
-# hors pack (reporte en 1.2.0-beta.5 : menu principal, FancyMenu 3.9.1 epingle, 3.9.6+ exige WaterMedia 3) https://modrinth.com/mod/fancymenu
+https://modrinth.com/mod/fancymenu
 https://modrinth.com/mod/farmers-cutting-oh-the-biomes-weve-gone
 https://modrinth.com/mod/farmers-cutting-regions-unexplored
 https://modrinth.com/mod/farmers-cutting-the-aether
@@ -269,7 +269,7 @@ https://modrinth.com/mod/manure
 https://modrinth.com/mod/mavapi
 https://modrinth.com/mod/mavm
 # hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/mcpitanlibarch
-# hors pack (reporte en 1.2.0-beta.5 avec FancyMenu, dont il est la dependance) https://modrinth.com/mod/melody
+https://modrinth.com/mod/melody
 https://modrinth.com/mod/memoryleakfix
 # hors pack (1.2.0-beta.1: addon d'Enhanced Celestials 1, version EC2 absente de Modrinth pour 1.20.1) https://modrinth.com/mod/miners-moon
 https://modrinth.com/mod/mixin-conflict-helper

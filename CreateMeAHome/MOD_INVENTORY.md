@@ -1,8 +1,8 @@
 ﻿# Create Me a Home - inventaire des mods
 
-- Mis a jour: 2026-12-26 18:00:45
+- Mis a jour: 2026-12-26 18:41:34
 - Palier valide indique: non precise
-- Actifs: 458
+- Actifs: 460
 - Desactives: 0
 - CSV: `test-reports/mod-inventory.csv`
 
@@ -167,6 +167,7 @@
 - `fabrishot` [client] Fabrishot
 - `fadeless` [both] Fadeless
 - `faewulfslib` [both] Faewulf's Lib
+- `fancymenu` [client] FancyMenu
 - `farmers-cutting-oh-the-biomes-weve-gone` [both] Farmer's Cutting: Oh The Biomes We've Gone
 - `farmers-cutting-regions-unexplored` [both] Farmer's Cutting: Regions Unexplored
 - `farmers-cutting-the-aether` [both] Farmer's Cutting: The Aether
@@ -275,6 +276,7 @@
 - `mavapi` [both] More Axolotl Variants API
 - `mavm` [both] More Axolotl Variants Mod
 - `mc2-interactive-foliage` [client] Interactive Foliage
+- `melody` [client] Melody
 - `memoryleakfix` [both] Memory Leak Fix
 - `midnightlib` [both] MidnightLib
 - `mixin-conflict-helper` [both] Mixin Conflict Helper
