@@ -1,8 +1,22 @@
 # Create Me a Home: only these options are set here; Crash Assistant fills in every other option with its default.
 # The "Thanks for installing Crash Assistant" chat greeting is meant for modpack authors, not players.
 # It shows while shown_greeting is false, so it ships as true.
+# The pack has no Discord: the help button opens a new GitHub issue, and the GUI wording follows.
+[general]
+	help_link = "https://github.com/Create-me-a-Home/CMH-Modpack/issues/new"
+	formulation_type = "GITHUB"
+	# Logs go to mclo.gs only: no short link or log metadata (with the Minecraft UUID) sent to kostromdan.dev.
+	wrap_link = "mclo.gs"
+	send_uploaded_logs_data_to_kostromdan_dev = false
+
 [greeting]
 	shown_greeting = true
 
 [text]
+	support_name = "Create Me a Home GitHub"
 	modpack_name = "Create Me a Home"
+
+# GitHub issues show no ANSI colours: plain code blocks instead.
+[generated_message]
+	color_message = false
+	ansi_block_pattern = "$PREFIX$$HEADER$\n```\n$CONTENT$\n```"

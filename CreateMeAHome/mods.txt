@@ -112,6 +112,7 @@ https://modrinth.com/mod/cycle-paintings
 https://modrinth.com/mod/debugify
 # hors pack (1.2.0-beta.1: compteur de morts integre au pack) https://modrinth.com/mod/death-count
 https://modrinth.com/mod/deeperdarker
+https://modrinth.com/mod/default-options
 https://modrinth.com/mod/deimos
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/delightful-creators
 https://modrinth.com/mod/despawning-eggs-hatch

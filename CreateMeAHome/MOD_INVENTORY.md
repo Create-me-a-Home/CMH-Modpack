@@ -1,8 +1,8 @@
 ﻿# Create Me a Home - inventaire des mods
 
-- Mis a jour: 2026-12-26 12:30:50
+- Mis a jour: 2026-12-26 16:57:02
 - Palier valide indique: non precise
-- Actifs: 455
+- Actifs: 456
 - Desactives: 0
 - CSV: `test-reports/mod-inventory.csv`
 
@@ -112,6 +112,7 @@
 - `data-anchor` [both] Data Anchor
 - `debugify` [server] Debugify
 - `deeperdarker` [both] Deeper and Darker
+- `default-options` [client] Default Options
 - `deimos` [both] Deimos
 - `deltaboxlib` [both] Deltabox Lib
 - `despawning-eggs-hatch` [server] Despawning Eggs Hatch

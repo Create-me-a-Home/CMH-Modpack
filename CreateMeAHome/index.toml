@@ -70,7 +70,7 @@ hash = "93113769902d489ed3821acf7d9dd72df7704aaae4be49d9e061cf5ad9c9c839"
 
 [[files]]
 file = "config/crash_assistant/config.toml"
-hash = "1f3f7721bd3af970d35a73f75031c95dc1c8a7b6c85d341ffda6c2dec250214d"
+hash = "97e34802c95c4809e3d90809c9bb9ce617a683987044fe79022c4d11d5bbde86"
 
 [[files]]
 file = "config/create-server.toml"
@@ -85,6 +85,10 @@ file = "config/deeperdarker.json5"
 hash = "9dc83e463345236f402cc682fc8788b8fe75e101f3d8cef39d62569d9a8d226b"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "eac408a89de915fb344ddf847023ac784ccc662609b3d7704d08466f3e2f7341"
+
+[[files]]
 file = "config/dynamic_fps.json"
 hash = "28ad3a145271db4550954cc97cf936fb6fe453fe28d4d84fd90d9812681f8179"
 
@@ -95,6 +99,10 @@ hash = "d824c14c75ce7da4a7ef5b32139062a1b1e5b5291d5fe122e5e61cc180454cfd"
 [[files]]
 file = "config/embersatlas/client-defaults.json"
 hash = "757b1a62ac459d45a6b444cb5d53324b7519967bfa069b968db5db662b9a21d8"
+
+[[files]]
+file = "config/embersatlas/rules.json"
+hash = "4f8c5b7f7430e49ff424e3621fcc9a8d8abf67dcd945ebcd59c524b6ba317629"
 
 [[files]]
 file = "config/embersquesting/books/main/book.json"
@@ -2278,7 +2286,7 @@ hash = "730928dda4e411d9470bd796f69c454e3f9351c65ab9269fe56163bf73b88e1f"
 
 [[files]]
 file = "config/embersteamsandclaims-common.toml"
-hash = "ca2a09bdd3b9865e00ff95c60bd7a2870489a02dde5e748ba63eb303c150da31"
+hash = "20b66ebfeceed6daaed97adb83ece9e8a70fe544f1eca3665c32ac2905769b6b"
 
 [[files]]
 file = "config/endrem.json"
@@ -2314,7 +2322,7 @@ hash = "3e2a771f6b2f1b4ddc3ad502e91e113704916c0f958b4c628864ecb110a00b3b"
 
 [[files]]
 file = "config/fokuso/cmh-clean-startup.filters"
-hash = "a66d4a8d2dd07ec720eeefe69efa3666b71b1d4f0f62732cb2101d3d9efdf4fc"
+hash = "35e9ecccf67d24064c14fcfbbb4ffa163f0054381f339bdceae92b511467df85"
 
 [[files]]
 file = "config/global_packs.toml"
@@ -2338,7 +2346,7 @@ hash = "8be1d03e917661e3f872a0483e66a70bb808f449b3994dfeb7dfb5e949239e63"
 
 [[files]]
 file = "config/loadingprotection.json"
-hash = "394366800c35be5e1c6f173a6f26de014377cba357d275a704b94b2d0f9740bc"
+hash = "adb7de79eea8e777a7d690c5b87d558b6c1febbea180c988b862823b8570ada5"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
@@ -2411,7 +2419,7 @@ hash = "9558ce97f1faf4c5f2ead3afe50c5de82c426ed99f96119a056306d215805b46"
 
 [[files]]
 file = "config/streamsreflowing/packs/create-me-a-home.properties"
-hash = "559f639192cf8e56987744a82328aef658ca307004d41468dc4de7f85b199979"
+hash = "791dced3dd2aa8b38b8dda65fcb45476047bef536bd9428fc3d1dd8e3e8defc3"
 
 [[files]]
 file = "config/styled-chat.json"
@@ -2495,7 +2503,7 @@ hash = "7674776f35d321910da76cd079058083ea97c38d910900165bd742277f703ed5"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "fdb40b1ea15a1ff91f6c09cd826e7f26883017fce316cbc957bc663805ccb250"
+hash = "f1f1e62ac3c8e1f365b72a7f0be3184ddf149ae10754e3ecb6479169d1b11be5"
 
 [[files]]
 file = "defaultconfigs/aether-server.toml"
@@ -6362,6 +6370,10 @@ file = "kubejs/data/stellarity/functions/utils/main.mcfunction"
 hash = "00a41f8b191fa657087bae2581240850fbc1578df47f01f57570502d227fbb3b"
 
 [[files]]
+file = "kubejs/server_scripts/cmh_ember_check.js"
+hash = "532136c85bc37e84431823da135f46b5b6db769c633a7b4c90495081ff151db7"
+
+[[files]]
 file = "kubejs/server_scripts/cmh_kubejs_replacements.js"
 hash = "a301c6c870d68972ea68c68940e9f915e6e24135e52ea48a0dcc1b9c09e28fd6"
 
@@ -7183,6 +7195,11 @@ metafile = true
 [[files]]
 file = "mods/deeperdarker.pw.toml"
 hash = "d1af879fa4669932f8ab4b4f43f2acc33b1d966f9e8c7b36254cb1c715cccb61"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "f373d061b212b65b3e4ec314862f1fbc8639c7662c37724bdca943308d9afaaf"
 metafile = true
 
 [[files]]
@@ -12762,15 +12779,15 @@ hash = "d042b21cc8702d67df640ee8a7e6e21febfa9f440d600177fd4889d71e0b2b3c"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/lang/en_us.json"
-hash = "f2367afc6978fa22453dcc42abd0226e5bd05c52ae87f64d5ddad4261e425392"
+hash = "e9f1ec93d76718b44c9b70efa60245b9737b74e330f5fda85f3a4ccc72765863"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/lang/es_es.json"
-hash = "484dbec822113e43dd07623ff480c1499b63c361ad8704526347a88d61d29b89"
+hash = "e035fc359788ec3e6a843e1dd5b86a0607a1e74d84dd6223ac616bcf2617267e"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/lang/fr_fr.json"
-hash = "8bf9bc8e830c985ef1b6af5b1b1bd17e0875d506b9b893cc3ef20731a1b8c73a"
+hash = "d3c9536c2d81cff774c434c9139c63d129a0c5a7e84cdaeede845ed0b9725ad5"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh_tips/lang/en_us.json"

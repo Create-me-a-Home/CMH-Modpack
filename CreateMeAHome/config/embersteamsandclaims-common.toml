@@ -48,7 +48,8 @@
 	#Force loaded chunks each player contributes to their team's limit
 	# Default: 4
 	# Range: 0 ~ 100000
-	base_per_player = 4
+	#Create Me a Home: 0, force loading is left to operators (vanilla /forceload, or /claims admin bonus to grant a player some)
+	base_per_player = 0
 	#Hard cap per team after bonuses, 0 for none
 	# Default: 0
 	# Range: 0 ~ 1000000
@@ -345,7 +346,8 @@
 	# Range: 0.0 ~ 10000.0
 	growth_percent = 0.0
 	#Currency for selling chunks with /claims sell: money:1 or item:<id> or item:#<tag>. Empty turns chunk sales off
-	market = "item:minecraft:emerald"
+	#Create Me a Home: the pack's money is Numismatic Overhaul, so chunks sell and rent for silver coins, taken out of the purse to pay
+	market = "item:numismatic-overhaul:silver_coin"
 	#Percent of every chunk sale or lease that goes to nobody, rounded up
 	# Default: 0
 	# Range: 0 ~ 100

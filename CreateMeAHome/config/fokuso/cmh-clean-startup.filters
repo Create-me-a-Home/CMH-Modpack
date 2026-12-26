@@ -8,3 +8,6 @@ Be sure to check the Wiki.*Fetzi's (Asian Decoration|Displays)
 
 # Weather Glass lists the glass it found in other mods on first launch; it has no option to turn this off.
 ^\[Weather Glass\] found \d+ kinds of glass from other mods: .*$
+
+# Streams Reflowing 3.0.0-pre218 shows its welcome notice even with welcomeMessage=false in the config pack and the player's file.
+Rivers and streams are now weaving across your world
