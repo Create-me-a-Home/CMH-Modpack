@@ -12,6 +12,8 @@ function Add-Error([string]$Message) {
 
 function Read-Json($RelativePath) {
     $path = Join-Path $PackDir $RelativePath
+    # Quests set aside until a later beta are renamed .json.disabled: keep checking them for their return.
+    if (-not (Test-Path -LiteralPath $path) -and (Test-Path -LiteralPath "$path.disabled")) { $path = "$path.disabled" }
     if (-not (Test-Path -LiteralPath $path)) {
         Add-Error "Fichier manquant: $RelativePath"
         return $null
