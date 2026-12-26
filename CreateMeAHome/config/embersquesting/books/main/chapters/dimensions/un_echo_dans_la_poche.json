@@ -4,8 +4,9 @@
   "description": [
     "<lang key=cmh.quest.dimensions.un_echo_dans_la_poche.description>"
   ],
-  "x": 4,
+  "x": 7.5,
   "y": 0.0,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "dimensions/une_ville_sans_habitants"

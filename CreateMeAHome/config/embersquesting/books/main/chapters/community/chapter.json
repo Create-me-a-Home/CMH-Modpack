@@ -2,5 +2,13 @@
   "title": "<lang key=cmh.chapter.community>",
   "icon": "minecraft:bell",
   "order": 90,
-  "scope": "solo"
+  "scope": "solo",
+  "group": "ensemble",
+  "links": [
+    {
+      "quest": "exploration/charger_la_cale",
+      "x": 0.0,
+      "y": 0.0
+    }
+  ]
 }

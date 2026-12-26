@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.home.fermer_les_volets.description>"
   ],
-  "x": 6,
-  "y": 1.5,
+  "x": 9.25,
+  "y": -1.5,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "home/voir_dehors"

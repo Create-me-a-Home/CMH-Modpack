@@ -4,8 +4,11 @@
   "description": [
     "<lang key=cmh.quest.home.prendre_le_temps_de_s_asseoir.description>"
   ],
-  "x": 4,
-  "y": -1.5,
+  "x": 5.0,
+  "y": 3.0,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
   "deps": {
     "all": [
       "home/habiter_le_foyer"

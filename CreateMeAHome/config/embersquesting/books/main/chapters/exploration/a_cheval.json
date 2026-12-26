@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.exploration.a_cheval.description>"
   ],
-  "x": 2,
-  "y": -11.25,
+  "x": 2.5,
+  "y": -5.25,
+  "size": 1.25,
+  "shape": "star",
   "deps": {
     "all": [
       "exploration/la_route_se_mesure"

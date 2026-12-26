@@ -4,8 +4,11 @@
   "description": [
     "<lang key=cmh.quest.exploration.entre_les_mangroves.description>"
   ],
-  "x": 0,
-  "y": -18.0,
+  "x": 4.25,
+  "y": 3.0,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
   "deps": {
     "all": [
       "home/ouvrir_sur_le_monde"

@@ -1,11 +1,13 @@
 {
   "title": "<lang key=cmh.quest.create.et_pourtant_elle_tourne.title>",
-  "icon": "create:cogwheel",
+  "icon": "create:hand_crank",
   "description": [
     "<lang key=cmh.quest.create.et_pourtant_elle_tourne.description>"
   ],
-  "x": 8,
-  "y": -0.75,
+  "x": 10.0,
+  "y": -1.0,
+  "size": 1.25,
+  "shape": "star",
   "deps": {
     "all": [
       "create/la_riviere_travaille"

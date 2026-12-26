@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.create.presser_le_monde.description>"
   ],
-  "x": 10,
+  "x": 12.5,
   "y": 4.5,
+  "shape": "rsquare",
+  "lines_in": "hover",
   "deps": {
     "all": [
       "create/et_pourtant_elle_tourne"

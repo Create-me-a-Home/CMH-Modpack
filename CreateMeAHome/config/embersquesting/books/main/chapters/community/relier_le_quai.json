@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.community.relier_le_quai.description>"
   ],
-  "x": 0,
-  "y": 0.75,
+  "x": 2.5,
+  "y": 0.0,
+  "size": 1.5,
+  "shape": "hexagon",
   "deps": {
     "all": [
       "exploration/charger_la_cale"

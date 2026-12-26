@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.life.combien_de_jours_deja.description>"
   ],
-  "x": 0,
-  "y": -10.5,
+  "x": 2.5,
+  "y": -0.75,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "home/faire_vivre_le_quotidien"

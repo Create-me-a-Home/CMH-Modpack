@@ -1,3 +1,25 @@
 {
-  "title": "<lang key=cmh.chapter.main>"
+  "title": "<lang key=cmh.chapter.main>",
+  "groups": {
+    "vivre": {
+      "title": "<lang key=cmh.group.vivre>",
+      "icon": "minecraft:campfire",
+      "order": 10
+    },
+    "batir": {
+      "title": "<lang key=cmh.group.batir>",
+      "icon": "create:cogwheel",
+      "order": 30
+    },
+    "explorer": {
+      "title": "<lang key=cmh.group.explorer>",
+      "icon": "minecraft:filled_map",
+      "order": 60
+    },
+    "ensemble": {
+      "title": "<lang key=cmh.group.ensemble>",
+      "icon": "minecraft:bell",
+      "order": 90
+    }
+  }
 }

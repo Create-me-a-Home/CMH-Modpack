@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.home.sous_la_pierre.description>"
   ],
-  "x": 8,
-  "y": 1.5,
+  "x": 11.75,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "home/une_table_pour_commencer"

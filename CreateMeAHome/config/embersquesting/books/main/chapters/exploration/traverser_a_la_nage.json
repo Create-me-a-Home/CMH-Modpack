@@ -4,8 +4,9 @@
   "description": [
     "<lang key=cmh.quest.exploration.traverser_a_la_nage.description>"
   ],
-  "x": 4,
-  "y": -1.5,
+  "x": 12.0,
+  "y": -2.25,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "exploration/suivre_la_riviere"

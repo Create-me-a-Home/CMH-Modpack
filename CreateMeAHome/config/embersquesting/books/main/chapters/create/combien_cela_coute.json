@@ -4,8 +4,11 @@
   "description": [
     "<lang key=cmh.quest.create.combien_cela_coute.description>"
   ],
-  "x": 10,
-  "y": -9.0,
+  "x": 14.25,
+  "y": -0.75,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
   "deps": {
     "all": [
       "create/et_pourtant_elle_tourne"

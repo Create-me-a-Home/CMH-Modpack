@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.exploration.premier_planeur.description>"
   ],
-  "x": 2,
-  "y": -3.75,
+  "x": 2.5,
+  "y": 3.75,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "exploration/la_route_se_mesure"

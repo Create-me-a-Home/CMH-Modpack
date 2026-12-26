@@ -1,11 +1,12 @@
 {
   "title": "<lang key=cmh.quest.create.l_eau_comme_moteur.title>",
-  "icon": "create:water_wheel",
+  "icon": "minecraft:water_bucket",
   "description": [
     "<lang key=cmh.quest.create.l_eau_comme_moteur.description>"
   ],
-  "x": 4,
-  "y": -1.5,
+  "x": 5.0,
+  "y": -3.0,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "create/premier_alliage"

@@ -3,5 +3,6 @@
   "icon": "create:stockpile_switch",
   "order": 40,
   "scope": "solo",
-  "visibility": "always_hidden"
+  "visibility": "always_hidden",
+  "group": "batir"
 }

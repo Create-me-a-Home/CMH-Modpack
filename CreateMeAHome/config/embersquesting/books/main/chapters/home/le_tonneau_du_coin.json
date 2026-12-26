@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.home.le_tonneau_du_coin.description>"
   ],
-  "x": 6,
-  "y": 3.0,
+  "x": 9.25,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "home/ce_qui_nous_appartient"

@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.food.le_bon_outil.description>"
   ],
-  "x": 14,
-  "y": 0.75,
+  "x": 17.5,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "food/une_planche_pour_preparer"

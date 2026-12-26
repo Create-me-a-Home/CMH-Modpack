@@ -4,8 +4,9 @@
   "description": [
     "<lang key=cmh.quest.life.pecher_pour_de_vrai.description>"
   ],
-  "x": 0,
-  "y": 3.0,
+  "x": 2.5,
+  "y": -3.75,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "exploration/suivre_la_riviere"

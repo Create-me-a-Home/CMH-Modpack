@@ -1,0 +1,225 @@
+{
+  "title": "<lang key=cmh.chapter.voyage>",
+  "icon": "minecraft:compass",
+  "order": 0,
+  "scope": "solo",
+  "links": [
+    {
+      "quest": "home/le_monde_est_grand",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "quest": "home/faire_vivre_le_quotidien",
+      "x": 1.75,
+      "y": 0.0
+    },
+    {
+      "quest": "home/habiter_le_foyer",
+      "x": 3.5,
+      "y": 0.0
+    },
+    {
+      "quest": "home/ouvrir_sur_le_monde",
+      "x": 5.25,
+      "y": 0.0
+    },
+    {
+      "quest": "home/poser_les_fondations",
+      "x": 7.0,
+      "y": 0.0
+    },
+    {
+      "quest": "home/un_endroit_a_soi",
+      "x": 8.75,
+      "y": 0.0
+    },
+    {
+      "quest": "food/des_graines_pour_demain",
+      "x": 0.0,
+      "y": 3.0
+    },
+    {
+      "quest": "life/un_monde_sous_la_surface",
+      "x": 0.0,
+      "y": 6.0
+    },
+    {
+      "quest": "create/l_andesite_devient_utile",
+      "x": 11.75,
+      "y": 0.0
+    },
+    {
+      "quest": "create/et_pourtant_elle_tourne",
+      "x": 13.5,
+      "y": 0.0
+    },
+    {
+      "quest": "create/premier_alliage",
+      "x": 15.25,
+      "y": 0.0
+    },
+    {
+      "quest": "exploration/la_route_se_mesure",
+      "x": 19.75,
+      "y": 0.0
+    },
+    {
+      "quest": "exploration/a_cheval",
+      "x": 21.5,
+      "y": 0.0
+    },
+    {
+      "quest": "exploration/charger_la_cale",
+      "x": 23.25,
+      "y": 0.0
+    },
+    {
+      "quest": "exploration/suivre_la_riviere",
+      "x": 25.0,
+      "y": 0.0
+    },
+    {
+      "quest": "dimensions/sous_le_silence",
+      "x": 19.75,
+      "y": 3.0
+    },
+    {
+      "quest": "community/relier_le_quai",
+      "x": 28.0,
+      "y": 0.0
+    },
+    {
+      "quest": "community/une_route_commerciale",
+      "x": 29.75,
+      "y": 0.0
+    }
+  ],
+  "decorations": [
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.group.vivre>",
+        "scale": 1.5,
+        "align": "left"
+      },
+      "x": 0.0,
+      "y": -2.5,
+      "width": 8,
+      "height": 1
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.chapter.home>",
+        "align": "left"
+      },
+      "x": 0.0,
+      "y": -1.25,
+      "width": 6,
+      "height": 1
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.chapter.farming>",
+        "align": "left"
+      },
+      "x": 0.0,
+      "y": 1.75,
+      "width": 6,
+      "height": 1
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.chapter.life>",
+        "align": "left"
+      },
+      "x": 0.0,
+      "y": 4.75,
+      "width": 6,
+      "height": 1
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.group.batir>",
+        "scale": 1.5,
+        "align": "left"
+      },
+      "x": 11.75,
+      "y": -2.5,
+      "width": 8,
+      "height": 1
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.chapter.engineering>",
+        "align": "left"
+      },
+      "x": 11.75,
+      "y": -1.25,
+      "width": 6,
+      "height": 1
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.group.explorer>",
+        "scale": 1.5,
+        "align": "left"
+      },
+      "x": 19.75,
+      "y": -2.5,
+      "width": 8,
+      "height": 1
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.chapter.exploration>",
+        "align": "left"
+      },
+      "x": 19.75,
+      "y": -1.25,
+      "width": 6,
+      "height": 1
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.chapter.dimensions>",
+        "align": "left"
+      },
+      "x": 19.75,
+      "y": 1.75,
+      "width": 6,
+      "height": 1
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.group.ensemble>",
+        "scale": 1.5,
+        "align": "left"
+      },
+      "x": 28.0,
+      "y": -2.5,
+      "width": 8,
+      "height": 1
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "<lang key=cmh.chapter.community>",
+        "align": "left"
+      },
+      "x": 28.0,
+      "y": -1.25,
+      "width": 6,
+      "height": 1
+    }
+  ]
+}

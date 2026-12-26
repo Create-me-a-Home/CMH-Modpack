@@ -1,11 +1,13 @@
 {
   "title": "<lang key=cmh.quest.food.decouper_proprement.title>",
-  "icon": "farmersdelight:cutting_board",
+  "icon": "farmersdelight:flint_knife",
   "description": [
     "<lang key=cmh.quest.food.decouper_proprement.description>"
   ],
-  "x": 16,
-  "y": -0.75,
+  "x": 20.0,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "food/une_planche_pour_preparer",

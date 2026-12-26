@@ -4,8 +4,9 @@
   "description": [
     "<lang key=cmh.quest.create.couper_sans_casser.description>"
   ],
-  "x": 12,
-  "y": 8.25,
+  "x": 16.75,
+  "y": -1.5,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "create/faire_voyager_la_rotation"

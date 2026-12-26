@@ -49,3 +49,4 @@ key_key.embersquesting.rotate_preview:key.keyboard.end
 key_key.embersquesting.preview_missing:key.keyboard.home
 key_key.horsingaround.swap_shoulder:key.keyboard.f4
 key_genshinstrument.keymaps.transpose_down_modifier:key.keyboard.right.control
+key_key.push_to_talk:key.mouse.4

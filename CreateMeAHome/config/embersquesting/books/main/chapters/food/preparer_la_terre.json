@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.food.preparer_la_terre.description>"
   ],
-  "x": 2,
+  "x": 2.5,
   "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "food/des_graines_pour_demain"

@@ -4,8 +4,9 @@
   "description": [
     "<lang key=cmh.quest.exploration.courir_vraiment_loin.description>"
   ],
-  "x": 2,
-  "y": -9.75,
+  "x": 2.5,
+  "y": -3.25,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "exploration/la_route_se_mesure"

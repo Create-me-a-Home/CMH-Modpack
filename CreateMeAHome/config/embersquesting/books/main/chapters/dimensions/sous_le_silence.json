@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.dimensions.sous_le_silence.description>"
   ],
-  "x": 0,
-  "y": -0.75,
+  "x": 2.5,
+  "y": -1.0,
+  "size": 1.5,
+  "shape": "hexagon",
   "deps": {
     "all": [
       "exploration/le_silence_du_sculk"

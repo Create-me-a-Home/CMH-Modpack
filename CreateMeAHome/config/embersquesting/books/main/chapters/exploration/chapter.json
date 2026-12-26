@@ -2,5 +2,18 @@
   "title": "<lang key=cmh.chapter.exploration>",
   "icon": "minecraft:filled_map",
   "order": 60,
-  "scope": "solo"
+  "scope": "solo",
+  "group": "explorer",
+  "links": [
+    {
+      "quest": "home/ouvrir_sur_le_monde",
+      "x": 0.0,
+      "y": 0.25
+    },
+    {
+      "quest": "home/un_endroit_a_soi",
+      "x": 0.0,
+      "y": 1.75
+    }
+  ]
 }

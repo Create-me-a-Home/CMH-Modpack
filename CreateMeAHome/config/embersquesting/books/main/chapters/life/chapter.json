@@ -2,5 +2,18 @@
   "title": "<lang key=cmh.chapter.life>",
   "icon": "minecraft:clock",
   "order": 80,
-  "scope": "solo"
+  "scope": "solo",
+  "group": "vivre",
+  "links": [
+    {
+      "quest": "exploration/suivre_la_riviere",
+      "x": 0.0,
+      "y": -1.75
+    },
+    {
+      "quest": "home/faire_vivre_le_quotidien",
+      "x": 0.0,
+      "y": -0.25
+    }
+  ]
 }

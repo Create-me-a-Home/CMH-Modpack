@@ -4,8 +4,9 @@
   "description": [
     "<lang key=cmh.quest.food.la_cuisine_prend_forme.description>"
   ],
-  "x": 10,
-  "y": -3.0,
+  "x": 12.5,
+  "y": 0.0,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "food/du_champ_au_pain"

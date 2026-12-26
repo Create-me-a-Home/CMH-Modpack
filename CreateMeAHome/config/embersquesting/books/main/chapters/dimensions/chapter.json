@@ -2,5 +2,18 @@
   "title": "<lang key=cmh.chapter.dimensions>",
   "icon": "minecraft:ender_eye",
   "order": 70,
-  "scope": "solo"
+  "scope": "solo",
+  "group": "explorer",
+  "links": [
+    {
+      "quest": "exploration/le_silence_du_sculk",
+      "x": 0.0,
+      "y": -0.75
+    },
+    {
+      "quest": "home/un_endroit_a_soi",
+      "x": 0.0,
+      "y": 0.75
+    }
+  ]
 }

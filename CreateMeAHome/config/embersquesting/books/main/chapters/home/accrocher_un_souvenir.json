@@ -4,8 +4,11 @@
   "description": [
     "<lang key=cmh.quest.home.accrocher_un_souvenir.description>"
   ],
-  "x": 4,
-  "y": -9.0,
+  "x": 5.0,
+  "y": -4.5,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
   "deps": {
     "all": [
       "home/habiter_le_foyer"

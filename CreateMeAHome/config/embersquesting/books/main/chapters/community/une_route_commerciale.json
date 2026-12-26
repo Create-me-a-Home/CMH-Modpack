@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.community.une_route_commerciale.description>"
   ],
-  "x": 2,
+  "x": 5.0,
   "y": 0.0,
+  "size": 1.25,
+  "shape": "star",
   "deps": {
     "all": [
       "community/relier_le_quai"

@@ -4,8 +4,9 @@
   "description": [
     "<lang key=cmh.quest.exploration.le_monument.description>"
   ],
-  "x": 0,
-  "y": -9.0,
+  "x": 2.5,
+  "y": 0.75,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "home/un_endroit_a_soi"

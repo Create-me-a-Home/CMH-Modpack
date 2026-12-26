@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.food.des_graines_pour_demain.description>"
   ],
-  "x": 0,
+  "x": 0.0,
   "y": 0.0,
+  "size": 1.5,
+  "shape": "hexagon",
   "notify": {
     "unlock": "popup"
   },

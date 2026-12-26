@@ -4,8 +4,11 @@
   "description": [
     "<lang key=cmh.quest.exploration.le_froid_des_coniferes.description>"
   ],
-  "x": 0,
-  "y": -10.5,
+  "x": 6.0,
+  "y": -3.0,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
   "deps": {
     "all": [
       "home/ouvrir_sur_le_monde"

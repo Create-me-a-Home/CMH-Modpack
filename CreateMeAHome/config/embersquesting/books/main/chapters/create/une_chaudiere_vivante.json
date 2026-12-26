@@ -1,11 +1,12 @@
 {
   "title": "<lang key=cmh.quest.create.une_chaudiere_vivante.title>",
-  "icon": "create:steam_engine",
+  "icon": "create:fluid_tank",
   "description": [
     "<lang key=cmh.quest.create.une_chaudiere_vivante.description>"
   ],
-  "x": 12,
-  "y": -5.25,
+  "x": 16.75,
+  "y": -4.5,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "create/la_vapeur_attend_son_heure"

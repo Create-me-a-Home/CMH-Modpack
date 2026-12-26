@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.home.du_bois_entre_les_mains.description>"
   ],
-  "x": 4,
-  "y": 7.5,
+  "x": 6.75,
+  "y": 1.5,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "home/poser_les_fondations"

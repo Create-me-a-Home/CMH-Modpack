@@ -4,8 +4,11 @@
   "description": [
     "<lang key=cmh.quest.exploration.le_silence_du_sculk.description>"
   ],
-  "x": 0,
-  "y": -6.0,
+  "x": 6.0,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
   "deps": {
     "all": [
       "home/ouvrir_sur_le_monde"

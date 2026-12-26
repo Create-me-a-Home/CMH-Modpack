@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.create.les_dents_s_emboitent.description>"
   ],
-  "x": 6,
-  "y": 1.5,
+  "x": 7.5,
+  "y": 0.75,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "create/un_simple_axe"

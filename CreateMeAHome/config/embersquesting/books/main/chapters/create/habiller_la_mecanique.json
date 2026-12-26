@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.create.habiller_la_mecanique.description>"
   ],
-  "x": 4,
-  "y": -3.0,
+  "x": 5.0,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "create/premier_alliage"

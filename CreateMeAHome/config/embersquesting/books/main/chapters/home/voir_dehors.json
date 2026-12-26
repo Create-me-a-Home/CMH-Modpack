@@ -4,8 +4,11 @@
   "description": [
     "<lang key=cmh.quest.home.voir_dehors.description>"
   ],
-  "x": 4,
-  "y": 3.0,
+  "x": 6.75,
+  "y": -3.0,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
   "deps": {
     "all": [
       "home/habiter_le_foyer"

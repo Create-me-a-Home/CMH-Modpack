@@ -1,11 +1,13 @@
 {
   "title": "<lang key=cmh.quest.food.planter_soi_meme.title>",
-  "icon": "minecraft:wheat_seeds",
+  "icon": "minecraft:wooden_hoe",
   "description": [
     "<lang key=cmh.quest.food.planter_soi_meme.description>"
   ],
-  "x": 4,
+  "x": 5.0,
   "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "food/preparer_la_terre"

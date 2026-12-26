@@ -4,8 +4,9 @@
   "description": [
     "<lang key=cmh.quest.dimensions.une_ville_sans_habitants.description>"
   ],
-  "x": 2,
+  "x": 5.0,
   "y": 0.0,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "dimensions/sous_le_silence"

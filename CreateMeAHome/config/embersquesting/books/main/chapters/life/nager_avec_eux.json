@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.life.nager_avec_eux.description>"
   ],
-  "x": 2,
-  "y": 9.75,
+  "x": 2.5,
+  "y": 2.25,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "life/un_monde_sous_la_surface"

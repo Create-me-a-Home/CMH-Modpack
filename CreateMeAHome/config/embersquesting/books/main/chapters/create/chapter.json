@@ -2,5 +2,13 @@
   "title": "<lang key=cmh.chapter.engineering>",
   "icon": "create:cogwheel",
   "order": 30,
-  "scope": "solo"
+  "scope": "solo",
+  "group": "batir",
+  "links": [
+    {
+      "quest": "home/sous_la_pierre",
+      "x": 0.0,
+      "y": 1.0
+    }
+  ]
 }

@@ -4,8 +4,11 @@
   "description": [
     "<lang key=cmh.quest.exploration.des_pointes_partout.description>"
   ],
-  "x": 0,
-  "y": -24.0,
+  "x": 4.25,
+  "y": -1.5,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
   "deps": {
     "all": [
       "home/ouvrir_sur_le_monde"

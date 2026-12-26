@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.exploration.prendre_de_la_hauteur.description>"
   ],
-  "x": 2,
-  "y": -2.25,
+  "x": 2.5,
+  "y": 5.25,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "exploration/la_route_se_mesure"

@@ -4,8 +4,9 @@
   "description": [
     "<lang key=cmh.quest.create.une_machine_sur_rail_interne.description>"
   ],
-  "x": 12,
-  "y": 2.25,
+  "x": 16.75,
+  "y": -3.0,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "create/pousser_mecaniquement"

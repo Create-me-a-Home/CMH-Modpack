@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.home.une_lumiere_accueillante.description>"
   ],
-  "x": 4,
-  "y": 9.0,
+  "x": 6.75,
+  "y": 3.0,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "home/poser_les_fondations"

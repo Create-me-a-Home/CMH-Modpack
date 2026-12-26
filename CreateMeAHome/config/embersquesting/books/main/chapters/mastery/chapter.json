@@ -3,5 +3,6 @@
   "icon": "minecraft:dragon_egg",
   "order": 100,
   "scope": "solo",
-  "visibility": "always_hidden"
+  "visibility": "always_hidden",
+  "group": "ensemble"
 }

@@ -4,8 +4,9 @@
   "description": [
     "<lang key=cmh.quest.create.regarder_la_machine.description>"
   ],
-  "x": 4,
-  "y": 1.5,
+  "x": 5.0,
+  "y": -1.5,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "create/premier_alliage"

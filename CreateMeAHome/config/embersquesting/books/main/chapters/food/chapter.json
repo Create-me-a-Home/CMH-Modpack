@@ -2,5 +2,6 @@
   "title": "<lang key=cmh.chapter.farming>",
   "icon": "farmersdelight:cooking_pot",
   "order": 20,
-  "scope": "solo"
+  "scope": "solo",
+  "group": "vivre"
 }

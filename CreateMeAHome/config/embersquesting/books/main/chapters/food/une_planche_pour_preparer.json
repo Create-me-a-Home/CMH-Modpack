@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.food.une_planche_pour_preparer.description>"
   ],
-  "x": 12,
-  "y": -6.75,
+  "x": 15.0,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "food/la_cuisine_prend_forme"

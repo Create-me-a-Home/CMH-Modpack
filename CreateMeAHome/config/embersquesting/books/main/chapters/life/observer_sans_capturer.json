@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.life.observer_sans_capturer.description>"
   ],
-  "x": 0,
-  "y": 0.0,
+  "x": 2.5,
+  "y": 0.75,
+  "size": 0.75,
+  "shape": "circle",
   "deps": {
     "all": [
       "home/faire_vivre_le_quotidien"

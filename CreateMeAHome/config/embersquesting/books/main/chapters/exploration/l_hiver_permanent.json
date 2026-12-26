@@ -1,11 +1,14 @@
 {
   "title": "<lang key=cmh.quest.exploration.l_hiver_permanent.title>",
-  "icon": "minecraft:snow_block",
+  "icon": "minecraft:snowball",
   "description": [
     "<lang key=cmh.quest.exploration.l_hiver_permanent.description>"
   ],
-  "x": 0,
-  "y": -13.5,
+  "x": 6.0,
+  "y": -4.5,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
   "deps": {
     "all": [
       "home/ouvrir_sur_le_monde"

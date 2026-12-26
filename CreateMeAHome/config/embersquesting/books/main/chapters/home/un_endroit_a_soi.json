@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.home.un_endroit_a_soi.description>"
   ],
-  "x": 16,
+  "x": 21.75,
   "y": 0.0,
+  "size": 1.25,
+  "shape": "star",
   "deps": {
     "all": [
       "home/dormir_quelque_part"

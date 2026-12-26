@@ -1,11 +1,12 @@
 {
   "title": "<lang key=cmh.quest.home.dormir_quelque_part.title>",
-  "icon": "minecraft:red_bed",
+  "icon": "minecraft:white_bed",
   "description": [
     "<lang key=cmh.quest.home.dormir_quelque_part.description>"
   ],
-  "x": 14,
+  "x": 19.25,
   "y": 0.0,
+  "shape": "rsquare",
   "deps": {
     "all": [
       "home/repousser_la_nuit"

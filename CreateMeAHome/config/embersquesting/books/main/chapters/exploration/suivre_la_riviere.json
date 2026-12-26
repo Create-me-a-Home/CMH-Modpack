@@ -4,8 +4,10 @@
   "description": [
     "<lang key=cmh.quest.exploration.suivre_la_riviere.description>"
   ],
-  "x": 2,
-  "y": 0.75,
+  "x": 2.5,
+  "y": -1.25,
+  "size": 1.25,
+  "shape": "star",
   "deps": {
     "all": [
       "exploration/la_route_se_mesure"
