@@ -7,7 +7,7 @@ key_options.narrator:key.keyboard.unknown
 key_key.emotecraft.fastchoose:key.keyboard.o
 key_key.biomeparticleweather.config:key.keyboard.unknown
 key_key.toms_storage.open_terminal:key.keyboard.unknown
-key_key.embersatlas.new_marker:key.keyboard.unknown
+key_key.embersatlas.new_marker:key.keyboard.t
 key_key.embersatlas.ping:key.mouse.5
 key_key.saveToolbarActivator:key.keyboard.unknown
 key_key.loadToolbarActivator:key.keyboard.unknown
@@ -60,3 +60,6 @@ key_key.keybindatlas.open_keyboard:key.keyboard.f10
 key_key.keybindatlas.cycle_sets:key.keyboard.unknown
 key_key.fabricskyboxes.toggle.debug_hud:key.keyboard.unknown
 key_key.jade.config:key.keyboard.unknown
+key_key.chat:key.keyboard.enter
+key_key.command:key.keyboard.period
+key_key.fetzisdisplays.switch_item_mode:key.keyboard.apostrophe
