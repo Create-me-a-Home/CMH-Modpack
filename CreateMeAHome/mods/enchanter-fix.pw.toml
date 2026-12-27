@@ -1,6 +1,6 @@
 name = "Enchanter Fix"
 filename = "enchanter_fix-1.8+mc1.20-1.21.11.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/vNE5j3Te/versions/q98qlPBf/enchanter_fix-1.8%2Bmc1.20-1.21.11.jar"

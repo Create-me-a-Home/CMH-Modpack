@@ -1,6 +1,6 @@
 name = "Jade 🔍"
 filename = "Jade-1.20-Fabric-11.13.3.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/ahavHbAT/Jade-1.20-Fabric-11.13.3.jar"

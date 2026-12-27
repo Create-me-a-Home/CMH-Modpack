@@ -268,6 +268,10 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - Fixed the server entity broadcast range: 1.1.0 used a setting name Minecraft ignores, so servers ran at 100% instead of 75%.
 - Fixed **Connected Rocks** options not being saved.
 - The server pack contains exactly what the Modrinth pack installs on a server, plus the Fabric server launcher.
+- Mods are now installed on the side their authors ask for: client, server or both. **Camerapture** is now installed on servers too, so pictures and albums work there.
+  - 32 mods that only ran on servers now also work in single player, where the server runs inside the game: **RightClickHarvest**, **Universal Graves**, **Polymorph** (choosing between recipes), **Leaf Me Alone**, **Crops Love Rain**, **Experienced Crops**, **Despawning Eggs Hatch**, **Fire Spread Tweaks**, **Hoe Tweaks**, **Flower Tweaks**, **Immersive Snow**, **Accelerated Decay**, **Sensible Sleepiness**, **You Shall Not Spawn!**, **Wiretap** and others, and **Paxi**, which loads the **Trek** structures. Redstone in single player now follows **Alternate Current**, as on servers. **Areas**, which shows the names of **Random Village Names** villages, is now on clients too, as its author requires.
+  - 7 mods that were only installed on clients now also run on servers: **EMI Ores**, which turns itself off without the server, **EMI Loot**, which reads loot tables from the server, **AppleSkin** (exact saturation values), **Jade** and its addons, **Emojiful**, and **EMI**, which the two EMI add-ons need.
+  - 18 visual and menu mods are no longer installed on servers, where they did nothing: **Particle Rain**, **Mod Menu**, **Nuit**, **Fadeless**, **Enhanced Block Entities** and others.
 
 ### Breaking changes
 
@@ -290,6 +294,7 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
   - **Beautify** `2.0.0`: `3.x` duplicates the **Every Compat** wood decorations.
   - **VillagersPlus** `3.1`, **TerraBlender** `3.0.1.10` and **WaterMedia** `2.1.37`.
 - The **Every Compat** mahogany shrub from **Oh The Biomes We've Gone** shows a missing texture.
+- The **Super Duper Grabber** works in single player only: it crashes dedicated servers at startup, so it is not installed on them.
 
 ## 1.2.0-beta.4
 
@@ -370,6 +375,10 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 - About one wolf in five from the **Vanilla Backport** variants no longer looks like a pile of dogs. This affected wild and baby wolves from forests, snowy and old growth taigas, jungles, groves, savannas and badlands, and angry snowy wolves. **Better Dogs** has no plain texture for these variants, so they were drawn with every breed of its model at once. They now always get one of its breeds. A tamed forest wolf can still look like this in rare cases.
 - Loading screen tips: apostrophes and accents are back in French, and the English and Spanish tips are rewritten, with mod names left untranslated.
 - **Camerapture** is now installed on servers too. It was only installed on clients, so cameras and albums did not exist on servers: pictures can now be taken, shown to other players, hung on walls and collected in albums there.
+- Mods are now installed on the side their authors ask for: client, server or both.
+  - 32 mods that only ran on servers now also work in single player, where the server runs inside the game: **RightClickHarvest**, **Universal Graves**, **Polymorph** (choosing between recipes), **Leaf Me Alone**, **Crops Love Rain**, **Experienced Crops**, **Despawning Eggs Hatch**, **Fire Spread Tweaks**, **Hoe Tweaks**, **Flower Tweaks**, **Immersive Snow**, **Accelerated Decay**, **Sensible Sleepiness**, **You Shall Not Spawn!**, **Wiretap** and others, and **Paxi**, which loads the **Trek** structures. Redstone in single player now follows **Alternate Current**, as on servers. **Areas**, which shows the names of **Random Village Names** villages, is now on clients too, as its author requires.
+  - 7 mods that were only installed on clients now also run on servers: **EMI Ores**, which turns itself off without the server, **EMI Loot**, which reads loot tables from the server, **AppleSkin** (exact saturation values), **Jade** and its addons, **Emojiful**, and **EMI**, which the two EMI add-ons need.
+  - 18 visual and menu mods are no longer installed on servers, where they did nothing: **Particle Rain**, **Mod Menu**, **Nuit**, **Fadeless**, **Enhanced Block Entities** and others.
 
 ## 1.2.0-beta.3
 

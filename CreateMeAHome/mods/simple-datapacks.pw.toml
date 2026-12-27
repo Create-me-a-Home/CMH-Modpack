@@ -1,6 +1,6 @@
 name = "Simple Datapacks"
 filename = "simple-datapacks-2.9.1-fabric+1.20.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/Re6xQ62Z/versions/q1KhAGpx/simple-datapacks-2.9.1-fabric%2B1.20.jar"

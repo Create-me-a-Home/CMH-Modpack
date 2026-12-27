@@ -1,6 +1,6 @@
 name = "Leaf Me Alone"
 filename = "leafmealone-1.0.1.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/ppMUvsIg/versions/NjQdo38w/leafmealone-1.0.1.jar"

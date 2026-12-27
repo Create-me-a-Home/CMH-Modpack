@@ -283,6 +283,11 @@ for ($i = 0; $i -lt $lines.Count; $i++) {
         continue
     }
 
+    if ($line -match '(?i)Mod experienced_crops provides a broken implementation of ModMenuApi') {
+        $findings += New-Finding "info" "experienced-crops-modmenu-entrypoint" "Experienced Crops declare un ecran de reglages Mod Menu dont la classe manque dans son jar." $lineNumber $line "Non bloquant: Mod Menu n'affiche pas de bouton de reglages pour Experienced Crops, le mod fonctionne."
+        continue
+    }
+
     if ($line -match '(?i)FileAlreadyExistsException: .*\\resourcepacks\\') {
         $findings += New-Finding "info" "resourcepack-existing-file" "Le client direct rencontre un resource pack deja present pendant la preparation du profil." $lineNumber $line "Non bloquant si les packs attendus sont presents et que le client rejoint le serveur."
         continue

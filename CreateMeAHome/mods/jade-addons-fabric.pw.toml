@@ -1,6 +1,6 @@
 name = "Jade Addons (Fabric)"
 filename = "JadeAddons-1.20.1-Fabric-5.5.2.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/fThnVRli/versions/rVVb4MNE/JadeAddons-1.20.1-Fabric-5.5.2.jar"

@@ -1,6 +1,6 @@
 name = "Sensible Sleepiness"
 filename = "sensible-sleepiness-0.0.3-1.20+.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/R0CH8YWl/versions/9coMF2sE/sensible-sleepiness-0.0.3-1.20%2B.jar"

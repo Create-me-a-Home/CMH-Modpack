@@ -1,6 +1,6 @@
 name = "Cool Rain"
 filename = "coolrain-1.4.0-1.20.1.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/iDyqnQLT/versions/WE57O4zN/coolrain-1.4.0-1.20.1.jar"

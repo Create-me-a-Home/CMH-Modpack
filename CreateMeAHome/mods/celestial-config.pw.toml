@@ -1,6 +1,6 @@
 name = "Sun and Moon Celestial Configuration"
 filename = "celesteconfig-fabric-1.20.1-1.1.2.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/C5tEOKu9/versions/PudROtuJ/celesteconfig-fabric-1.20.1-1.1.2.jar"

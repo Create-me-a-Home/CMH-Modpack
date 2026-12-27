@@ -1,6 +1,6 @@
 name = "Accelerated Decay"
 filename = "accelerated-decay-fabric-20.1.1.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/laX5CckD/versions/2LeThW3L/accelerated-decay-fabric-20.1.1.jar"

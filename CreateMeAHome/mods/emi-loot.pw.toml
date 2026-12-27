@@ -1,6 +1,6 @@
 name = "EMI Loot"
 filename = "emi_loot-0.7.10+1.20.1+fabric.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/qbbO7Jns/versions/ReMcDZZO/emi_loot-0.7.10%2B1.20.1%2Bfabric.jar"

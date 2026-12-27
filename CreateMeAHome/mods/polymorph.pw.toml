@@ -1,6 +1,6 @@
 name = "Polymorph"
 filename = "polymorph-fabric-0.49.11+1.20.1.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/tagwiZkJ/versions/YGcahGOD/polymorph-fabric-0.49.11%2B1.20.1.jar"
