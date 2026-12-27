@@ -1,7 +1,7 @@
 # Create Me a Home: only these options are set here; Crash Assistant fills in every other option with its default.
 # The "Thanks for installing Crash Assistant" chat greeting is meant for modpack authors, not players.
 # It shows while shown_greeting is false, so it ships as true.
-# The pack has no Discord: the help button opens a new GitHub issue, and the GUI wording follows.
+# The help button opens a new GitHub issue, not the pack's Discord, so crash reports stay in one place; the GUI wording follows.
 [general]
 	help_link = "https://github.com/Create-me-a-Home/CMH-Modpack/issues/new"
 	formulation_type = "GITHUB"
