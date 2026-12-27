@@ -8,319 +8,1429 @@
       "predicate": {
         "cmh:enchanted_book": 0.001
       },
-      "model": "cmh:item/enchanted_book/multiple"
+      "model": "cmh:item/enchanted_book/alexscaves/arrow_inducting_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.002
       },
-      "model": "cmh:item/enchanted_book/aqua_affinity"
+      "model": "cmh:item/enchanted_book/alexscaves/astral_transferring_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.003
       },
-      "model": "cmh:item/enchanted_book/bane_of_arthropods"
+      "model": "cmh:item/enchanted_book/alexscaves/bonking_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.004
       },
-      "model": "cmh:item/enchanted_book/binding_curse"
+      "model": "cmh:item/enchanted_book/alexscaves/bouncing_bolt_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.005
       },
-      "model": "cmh:item/enchanted_book/blast_protection"
+      "model": "cmh:item/enchanted_book/alexscaves/bouncy_ball_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.006
       },
-      "model": "cmh:item/enchanted_book/channeling"
+      "model": "cmh:item/enchanted_book/alexscaves/bouncy_ball_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.007
       },
-      "model": "cmh:item/enchanted_book/depth_strider"
+      "model": "cmh:item/enchanted_book/alexscaves/bouncy_ball_3"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.008
       },
-      "model": "cmh:item/enchanted_book/efficiency"
+      "model": "cmh:item/enchanted_book/alexscaves/charting_call_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.009
       },
-      "model": "cmh:item/enchanted_book/feather_falling"
+      "model": "cmh:item/enchanted_book/alexscaves/charting_call_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.01
       },
-      "model": "cmh:item/enchanted_book/fire_aspect"
+      "model": "cmh:item/enchanted_book/alexscaves/charting_call_3"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.011
       },
-      "model": "cmh:item/enchanted_book/fire_protection"
+      "model": "cmh:item/enchanted_book/alexscaves/charting_call_4"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.012
       },
-      "model": "cmh:item/enchanted_book/flame"
+      "model": "cmh:item/enchanted_book/alexscaves/chomping_spirit_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.013
       },
-      "model": "cmh:item/enchanted_book/fortune"
+      "model": "cmh:item/enchanted_book/alexscaves/chomping_spirit_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.014
       },
-      "model": "cmh:item/enchanted_book/frost_walker"
+      "model": "cmh:item/enchanted_book/alexscaves/crystallization_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.015
       },
-      "model": "cmh:item/enchanted_book/impaling"
+      "model": "cmh:item/enchanted_book/alexscaves/dark_nock_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.016
       },
-      "model": "cmh:item/enchanted_book/infinity"
+      "model": "cmh:item/enchanted_book/alexscaves/dark_nock_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.017
       },
-      "model": "cmh:item/enchanted_book/knockback"
+      "model": "cmh:item/enchanted_book/alexscaves/dark_nock_3"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.018
       },
-      "model": "cmh:item/enchanted_book/looting"
+      "model": "cmh:item/enchanted_book/alexscaves/dazing_sweep_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.019
       },
-      "model": "cmh:item/enchanted_book/loyalty"
+      "model": "cmh:item/enchanted_book/alexscaves/dazing_sweep_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.02
       },
-      "model": "cmh:item/enchanted_book/luck_of_the_sea"
+      "model": "cmh:item/enchanted_book/alexscaves/detonating_death_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.021
       },
-      "model": "cmh:item/enchanted_book/lure"
+      "model": "cmh:item/enchanted_book/alexscaves/double_stab_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.022
       },
-      "model": "cmh:item/enchanted_book/mending"
+      "model": "cmh:item/enchanted_book/alexscaves/energy_efficiency_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.023
       },
-      "model": "cmh:item/enchanted_book/multishot"
+      "model": "cmh:item/enchanted_book/alexscaves/energy_efficiency_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.024
       },
-      "model": "cmh:item/enchanted_book/piercing"
+      "model": "cmh:item/enchanted_book/alexscaves/energy_efficiency_3"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.025
       },
-      "model": "cmh:item/enchanted_book/power"
+      "model": "cmh:item/enchanted_book/alexscaves/enveloping_bubble_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.026
       },
-      "model": "cmh:item/enchanted_book/projectile_protection"
+      "model": "cmh:item/enchanted_book/alexscaves/explosive_flavor_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.027
       },
-      "model": "cmh:item/enchanted_book/protection"
+      "model": "cmh:item/enchanted_book/alexscaves/far_flung_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.028
       },
-      "model": "cmh:item/enchanted_book/punch"
+      "model": "cmh:item/enchanted_book/alexscaves/far_flung_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.029
       },
-      "model": "cmh:item/enchanted_book/quick_charge"
+      "model": "cmh:item/enchanted_book/alexscaves/far_flung_3"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.03
       },
-      "model": "cmh:item/enchanted_book/respiration"
+      "model": "cmh:item/enchanted_book/alexscaves/ferrous_haste_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.031
       },
-      "model": "cmh:item/enchanted_book/riptide"
+      "model": "cmh:item/enchanted_book/alexscaves/field_extension_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.032
       },
-      "model": "cmh:item/enchanted_book/sharpness"
+      "model": "cmh:item/enchanted_book/alexscaves/field_extension_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.033
       },
-      "model": "cmh:item/enchanted_book/silk_touch"
+      "model": "cmh:item/enchanted_book/alexscaves/field_extension_3"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.034
       },
-      "model": "cmh:item/enchanted_book/smite"
+      "model": "cmh:item/enchanted_book/alexscaves/field_extension_4"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.035
       },
-      "model": "cmh:item/enchanted_book/soul_speed"
+      "model": "cmh:item/enchanted_book/alexscaves/flinging_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.036
       },
-      "model": "cmh:item/enchanted_book/sweeping"
+      "model": "cmh:item/enchanted_book/alexscaves/flinging_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.037
       },
-      "model": "cmh:item/enchanted_book/swift_sneak"
+      "model": "cmh:item/enchanted_book/alexscaves/flinging_3"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.038
       },
-      "model": "cmh:item/enchanted_book/thorns"
+      "model": "cmh:item/enchanted_book/alexscaves/gamma_ray_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.039
       },
-      "model": "cmh:item/enchanted_book/unbreaking"
+      "model": "cmh:item/enchanted_book/alexscaves/heavy_slam_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.04
       },
-      "model": "cmh:item/enchanted_book/vanishing_curse"
+      "model": "cmh:item/enchanted_book/alexscaves/heavy_slam_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.041
       },
-      "model": "cmh:item/enchanted_book/betterarcheology/penetrating_strike"
+      "model": "cmh:item/enchanted_book/alexscaves/heavy_slam_3"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.042
       },
-      "model": "cmh:item/enchanted_book/betterarcheology/soaring_winds"
+      "model": "cmh:item/enchanted_book/alexscaves/herd_phalanx_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.043
       },
-      "model": "cmh:item/enchanted_book/betterarcheology/tunneling"
+      "model": "cmh:item/enchanted_book/alexscaves/herd_phalanx_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.044
       },
-      "model": "cmh:item/enchanted_book/clutter/greed"
+      "model": "cmh:item/enchanted_book/alexscaves/herd_phalanx_3"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.045
       },
-      "model": "cmh:item/enchanted_book/clutter/necrosis"
+      "model": "cmh:item/enchanted_book/alexscaves/humungous_hex_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.046
       },
-      "model": "cmh:item/enchanted_book/create/capacity"
+      "model": "cmh:item/enchanted_book/alexscaves/humungous_hex_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.047
       },
-      "model": "cmh:item/enchanted_book/create/potato_recovery"
+      "model": "cmh:item/enchanted_book/alexscaves/impending_stab_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.048
       },
-      "model": "cmh:item/enchanted_book/deeperdarker/catalysis"
+      "model": "cmh:item/enchanted_book/alexscaves/impending_stab_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.049
       },
-      "model": "cmh:item/enchanted_book/deeperdarker/sculk_smite"
+      "model": "cmh:item/enchanted_book/alexscaves/impending_stab_3"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.05
       },
-      "model": "cmh:item/enchanted_book/farmersdelight/backstabbing"
+      "model": "cmh:item/enchanted_book/alexscaves/lasting_morale_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.051
       },
-      "model": "cmh:item/enchanted_book/lunge"
+      "model": "cmh:item/enchanted_book/alexscaves/lasting_morale_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.052
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/lasting_morale_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.053
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/multiple_mint_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.054
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/multiple_mint_2"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.055
       },
-      "model": "cmh:item/enchanted_book/supplementaries/stasis"
+      "model": "cmh:item/enchanted_book/alexscaves/peppermint_punting_1"
     },
     {
       "predicate": {
         "cmh:enchanted_book": 0.056
       },
-      "model": "cmh:item/enchanted_book/things/retribution"
+      "model": "cmh:item/enchanted_book/alexscaves/plummeting_flight_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.057
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/plummeting_flight_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.058
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/plummeting_flight_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.059
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/precise_volley_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.06
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/rapid_possession_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.061
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/rapid_possession_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.062
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/rapid_possession_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.063
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/relentless_darkness_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.064
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/sated_blade_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.065
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/sated_blade_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.066
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/sea_swing_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.067
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/seapairing_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.068
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/second_wave_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.069
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/seekcandy_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.07
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/shaded_respite_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.071
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/sharp_cane_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.072
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/sharp_cane_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.073
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/sightless_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.074
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/soak_seeking_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.075
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/soak_seeking_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.076
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/soak_seeking_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.077
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/solar_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.078
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/spell_lasting_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.079
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/spell_lasting_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.08
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/spell_lasting_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.081
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/straight_hook_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.082
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/swiftwood_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.083
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/swiftwood_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.084
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/swiftwood_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.085
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/targeted_ricochet_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.086
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/taxing_bellow_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.087
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/triple_splash_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.088
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/triple_split_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.089
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/tsunami_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.09
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/twilight_perfection_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.091
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/twilight_perfection_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.092
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/twilight_perfection_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.093
+      },
+      "model": "cmh:item/enchanted_book/alexscaves/x_ray_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.094
+      },
+      "model": "cmh:item/enchanted_book/betterarcheology/penetrating_strike_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.095
+      },
+      "model": "cmh:item/enchanted_book/betterarcheology/soaring_winds_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.096
+      },
+      "model": "cmh:item/enchanted_book/betterarcheology/tunneling_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.097
+      },
+      "model": "cmh:item/enchanted_book/clutter/greed_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.098
+      },
+      "model": "cmh:item/enchanted_book/clutter/greed_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.099
+      },
+      "model": "cmh:item/enchanted_book/clutter/greed_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.1
+      },
+      "model": "cmh:item/enchanted_book/clutter/necrosis_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.101
+      },
+      "model": "cmh:item/enchanted_book/clutter/necrosis_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.102
+      },
+      "model": "cmh:item/enchanted_book/clutter/necrosis_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.103
+      },
+      "model": "cmh:item/enchanted_book/clutter/necrosis_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.104
+      },
+      "model": "cmh:item/enchanted_book/create/capacity_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.105
+      },
+      "model": "cmh:item/enchanted_book/create/capacity_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.106
+      },
+      "model": "cmh:item/enchanted_book/create/capacity_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.107
+      },
+      "model": "cmh:item/enchanted_book/create/potato_recovery_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.108
+      },
+      "model": "cmh:item/enchanted_book/create/potato_recovery_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.109
+      },
+      "model": "cmh:item/enchanted_book/create/potato_recovery_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.11
+      },
+      "model": "cmh:item/enchanted_book/deeperdarker/catalysis_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.111
+      },
+      "model": "cmh:item/enchanted_book/deeperdarker/catalysis_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.112
+      },
+      "model": "cmh:item/enchanted_book/deeperdarker/catalysis_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.113
+      },
+      "model": "cmh:item/enchanted_book/deeperdarker/sculk_smite_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.114
+      },
+      "model": "cmh:item/enchanted_book/deeperdarker/sculk_smite_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.115
+      },
+      "model": "cmh:item/enchanted_book/deeperdarker/sculk_smite_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.116
+      },
+      "model": "cmh:item/enchanted_book/deeperdarker/sculk_smite_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.117
+      },
+      "model": "cmh:item/enchanted_book/deeperdarker/sculk_smite_5"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.118
+      },
+      "model": "cmh:item/enchanted_book/farmersdelight/backstabbing_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.119
+      },
+      "model": "cmh:item/enchanted_book/farmersdelight/backstabbing_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.12
+      },
+      "model": "cmh:item/enchanted_book/farmersdelight/backstabbing_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.121
+      },
+      "model": "cmh:item/enchanted_book/aqua_affinity_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.122
+      },
+      "model": "cmh:item/enchanted_book/bane_of_arthropods_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.123
+      },
+      "model": "cmh:item/enchanted_book/bane_of_arthropods_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.124
+      },
+      "model": "cmh:item/enchanted_book/bane_of_arthropods_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.125
+      },
+      "model": "cmh:item/enchanted_book/bane_of_arthropods_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.126
+      },
+      "model": "cmh:item/enchanted_book/bane_of_arthropods_5"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.127
+      },
+      "model": "cmh:item/enchanted_book/binding_curse_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.128
+      },
+      "model": "cmh:item/enchanted_book/blast_protection_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.129
+      },
+      "model": "cmh:item/enchanted_book/blast_protection_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.13
+      },
+      "model": "cmh:item/enchanted_book/blast_protection_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.131
+      },
+      "model": "cmh:item/enchanted_book/blast_protection_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.132
+      },
+      "model": "cmh:item/enchanted_book/channeling_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.133
+      },
+      "model": "cmh:item/enchanted_book/depth_strider_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.134
+      },
+      "model": "cmh:item/enchanted_book/depth_strider_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.135
+      },
+      "model": "cmh:item/enchanted_book/depth_strider_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.136
+      },
+      "model": "cmh:item/enchanted_book/efficiency_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.137
+      },
+      "model": "cmh:item/enchanted_book/efficiency_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.138
+      },
+      "model": "cmh:item/enchanted_book/efficiency_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.139
+      },
+      "model": "cmh:item/enchanted_book/efficiency_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.14
+      },
+      "model": "cmh:item/enchanted_book/efficiency_5"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.141
+      },
+      "model": "cmh:item/enchanted_book/feather_falling_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.142
+      },
+      "model": "cmh:item/enchanted_book/feather_falling_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.143
+      },
+      "model": "cmh:item/enchanted_book/feather_falling_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.144
+      },
+      "model": "cmh:item/enchanted_book/feather_falling_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.145
+      },
+      "model": "cmh:item/enchanted_book/fire_aspect_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.146
+      },
+      "model": "cmh:item/enchanted_book/fire_aspect_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.147
+      },
+      "model": "cmh:item/enchanted_book/fire_protection_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.148
+      },
+      "model": "cmh:item/enchanted_book/fire_protection_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.149
+      },
+      "model": "cmh:item/enchanted_book/fire_protection_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.15
+      },
+      "model": "cmh:item/enchanted_book/fire_protection_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.151
+      },
+      "model": "cmh:item/enchanted_book/flame_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.152
+      },
+      "model": "cmh:item/enchanted_book/fortune_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.153
+      },
+      "model": "cmh:item/enchanted_book/fortune_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.154
+      },
+      "model": "cmh:item/enchanted_book/fortune_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.155
+      },
+      "model": "cmh:item/enchanted_book/frost_walker_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.156
+      },
+      "model": "cmh:item/enchanted_book/frost_walker_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.157
+      },
+      "model": "cmh:item/enchanted_book/impaling_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.158
+      },
+      "model": "cmh:item/enchanted_book/impaling_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.159
+      },
+      "model": "cmh:item/enchanted_book/impaling_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.16
+      },
+      "model": "cmh:item/enchanted_book/impaling_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.161
+      },
+      "model": "cmh:item/enchanted_book/impaling_5"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.162
+      },
+      "model": "cmh:item/enchanted_book/infinity_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.163
+      },
+      "model": "cmh:item/enchanted_book/knockback_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.164
+      },
+      "model": "cmh:item/enchanted_book/knockback_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.165
+      },
+      "model": "cmh:item/enchanted_book/looting_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.166
+      },
+      "model": "cmh:item/enchanted_book/looting_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.167
+      },
+      "model": "cmh:item/enchanted_book/looting_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.168
+      },
+      "model": "cmh:item/enchanted_book/loyalty_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.169
+      },
+      "model": "cmh:item/enchanted_book/loyalty_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.17
+      },
+      "model": "cmh:item/enchanted_book/loyalty_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.171
+      },
+      "model": "cmh:item/enchanted_book/luck_of_the_sea_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.172
+      },
+      "model": "cmh:item/enchanted_book/luck_of_the_sea_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.173
+      },
+      "model": "cmh:item/enchanted_book/luck_of_the_sea_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.174
+      },
+      "model": "cmh:item/enchanted_book/lunge_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.175
+      },
+      "model": "cmh:item/enchanted_book/lunge_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.176
+      },
+      "model": "cmh:item/enchanted_book/lunge_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.177
+      },
+      "model": "cmh:item/enchanted_book/lure_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.178
+      },
+      "model": "cmh:item/enchanted_book/lure_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.179
+      },
+      "model": "cmh:item/enchanted_book/lure_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.18
+      },
+      "model": "cmh:item/enchanted_book/mending_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.181
+      },
+      "model": "cmh:item/enchanted_book/multishot_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.182
+      },
+      "model": "cmh:item/enchanted_book/piercing_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.183
+      },
+      "model": "cmh:item/enchanted_book/piercing_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.184
+      },
+      "model": "cmh:item/enchanted_book/piercing_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.185
+      },
+      "model": "cmh:item/enchanted_book/piercing_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.186
+      },
+      "model": "cmh:item/enchanted_book/power_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.187
+      },
+      "model": "cmh:item/enchanted_book/power_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.188
+      },
+      "model": "cmh:item/enchanted_book/power_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.189
+      },
+      "model": "cmh:item/enchanted_book/power_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.19
+      },
+      "model": "cmh:item/enchanted_book/power_5"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.191
+      },
+      "model": "cmh:item/enchanted_book/projectile_protection_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.192
+      },
+      "model": "cmh:item/enchanted_book/projectile_protection_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.193
+      },
+      "model": "cmh:item/enchanted_book/projectile_protection_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.194
+      },
+      "model": "cmh:item/enchanted_book/projectile_protection_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.195
+      },
+      "model": "cmh:item/enchanted_book/protection_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.196
+      },
+      "model": "cmh:item/enchanted_book/protection_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.197
+      },
+      "model": "cmh:item/enchanted_book/protection_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.198
+      },
+      "model": "cmh:item/enchanted_book/protection_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.199
+      },
+      "model": "cmh:item/enchanted_book/punch_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.2
+      },
+      "model": "cmh:item/enchanted_book/punch_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.201
+      },
+      "model": "cmh:item/enchanted_book/quick_charge_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.202
+      },
+      "model": "cmh:item/enchanted_book/quick_charge_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.203
+      },
+      "model": "cmh:item/enchanted_book/quick_charge_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.204
+      },
+      "model": "cmh:item/enchanted_book/respiration_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.205
+      },
+      "model": "cmh:item/enchanted_book/respiration_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.206
+      },
+      "model": "cmh:item/enchanted_book/respiration_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.207
+      },
+      "model": "cmh:item/enchanted_book/riptide_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.208
+      },
+      "model": "cmh:item/enchanted_book/riptide_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.209
+      },
+      "model": "cmh:item/enchanted_book/riptide_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.21
+      },
+      "model": "cmh:item/enchanted_book/sharpness_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.211
+      },
+      "model": "cmh:item/enchanted_book/sharpness_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.212
+      },
+      "model": "cmh:item/enchanted_book/sharpness_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.213
+      },
+      "model": "cmh:item/enchanted_book/sharpness_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.214
+      },
+      "model": "cmh:item/enchanted_book/sharpness_5"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.215
+      },
+      "model": "cmh:item/enchanted_book/silk_touch_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.216
+      },
+      "model": "cmh:item/enchanted_book/smite_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.217
+      },
+      "model": "cmh:item/enchanted_book/smite_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.218
+      },
+      "model": "cmh:item/enchanted_book/smite_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.219
+      },
+      "model": "cmh:item/enchanted_book/smite_4"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.22
+      },
+      "model": "cmh:item/enchanted_book/smite_5"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.221
+      },
+      "model": "cmh:item/enchanted_book/soul_speed_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.222
+      },
+      "model": "cmh:item/enchanted_book/soul_speed_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.223
+      },
+      "model": "cmh:item/enchanted_book/soul_speed_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.224
+      },
+      "model": "cmh:item/enchanted_book/sweeping_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.225
+      },
+      "model": "cmh:item/enchanted_book/sweeping_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.226
+      },
+      "model": "cmh:item/enchanted_book/sweeping_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.227
+      },
+      "model": "cmh:item/enchanted_book/swift_sneak_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.228
+      },
+      "model": "cmh:item/enchanted_book/swift_sneak_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.229
+      },
+      "model": "cmh:item/enchanted_book/swift_sneak_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.23
+      },
+      "model": "cmh:item/enchanted_book/thorns_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.231
+      },
+      "model": "cmh:item/enchanted_book/thorns_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.232
+      },
+      "model": "cmh:item/enchanted_book/thorns_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.233
+      },
+      "model": "cmh:item/enchanted_book/unbreaking_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.234
+      },
+      "model": "cmh:item/enchanted_book/unbreaking_2"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.235
+      },
+      "model": "cmh:item/enchanted_book/unbreaking_3"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.236
+      },
+      "model": "cmh:item/enchanted_book/vanishing_curse_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.237
+      },
+      "model": "cmh:item/enchanted_book/supplementaries/stasis_1"
+    },
+    {
+      "predicate": {
+        "cmh:enchanted_book": 0.238
+      },
+      "model": "cmh:item/enchanted_book/things/retribution_1"
     }
   ]
 }

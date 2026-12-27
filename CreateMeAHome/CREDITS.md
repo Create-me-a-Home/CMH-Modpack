@@ -53,8 +53,6 @@ AI assistants were first used to automate Create Me a Home: the build, release a
 
 - The leaf model from [Goose's Leaves](https://modrinth.com/resourcepack/gooses-leaves) by absolutehonker (MIT), moved to its own name so leaves from other mods keep their vanilla model.
 
-- Enchanted book textures from [Even Better Enchants](https://modrinth.com/resourcepack/even-better-enchants) by Mythitorium, an edit and continuation of [Better Enchant Books](https://www.planetminecraft.com/texture-pack/yomny-pack-better-enchanted-book/) by Yomna. License: Apache-2.0 according to Modrinth; the pack's own file says "All rights reserved"; its author allows use in modpacks with credit. `kubejs/assets/cmh/textures/item/enchanted_book` reuses 39 of its textures unchanged, shown without CIT Resewn, and the pack's own books for modded enchantments (and for Lunge and for books with several enchantments) are drawn on its book. The original pack is downloaded from its official page with the pack but stays disabled, because it needs CIT Resewn.
-
 - 25 resource pack tweaks from [Vanilla Tweaks](https://vanillatweaks.net/), merged into CMH Essentials, the pack's base resource pack, loaded under all the others. The textures that other packs of the modpack replace anyway were left out; the full list and changes are in `resourcepacks/CMH Essentials/credits.txt`.
 
 - The Forest Homestead title screen panorama from the [FancyMenu documentation](https://docs.fancymenu.net/docs/en-US/panoramas) by Keksuccino, free to use in modpacks, unmodified, in `config/fancymenu/panoramas/forest_homestead/`.
@@ -63,5 +61,6 @@ AI assistants were first used to automate Create Me a Home: the build, release a
 
 - CMH Enchanted Book Piles, CMH Served Dishes and CMH Tweaks by Peyrlac (GPL-3.0 with additional terms).
 - The pack's quests, recipes, scripts, translations, emotes and AFK Camera shots.
+- The enchanted book icons, and the book piles and bookshelf spines of CMH Enchanted Book Piles, are drawn by code for the pack on the silhouette and page shading of Minecraft's book texture by Mojang Studios. Their style is inspired by [Even Better Enchants](https://modrinth.com/resourcepack/even-better-enchants) by Mythitorium and [Better Enchant Books](https://www.planetminecraft.com/texture-pack/yomny-pack-better-enchanted-book/) by Yomna, and their level ribbons by [Asa's Enchanted Books](https://modrinth.com/resourcepack/asas-enchanted-books); no texture or symbol from these packs is used.
 
 If you are the author of one of these projects and want it credited differently or removed, open an issue on the pack's repository or contact Peyrlac.

@@ -309,7 +309,7 @@ https://modrinth.com/mod/notenoughrecipebook
 https://modrinth.com/mod/nuit
 https://modrinth.com/mod/nuit-interop
 https://modrinth.com/mod/nutritious-milk
-# hors pack (1.2.0-beta.5: plus requis par Aquamirae 7, qui passe a Fragmentum) https://modrinth.com/mod/obscure-api
+# hors pack (1.2.0-beta.4: plus requis par Aquamirae 7, qui passe a Fragmentum) https://modrinth.com/mod/obscure-api
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/obsidian-equipment
 https://modrinth.com/mod/oceans-delight
 https://modrinth.com/mod/octo-lib
@@ -344,14 +344,14 @@ https://modrinth.com/mod/puddles-floods
 https://modrinth.com/mod/puzzle
 https://modrinth.com/mod/puzzles-lib
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/quest-plaques
-# hors pack (1.2.0-beta.5: remplace par Ember's Questing) https://modrinth.com/mod/questlog
+# hors pack (1.2.0-beta.4: remplace par Ember's Questing) https://modrinth.com/mod/questlog
 https://modrinth.com/mod/radiant-gear
 https://modrinth.com/mod/rain-be-gone-ritual
 https://modrinth.com/mod/random-village-names
 https://modrinth.com/mod/realistic-bees
 https://modrinth.com/mod/rebind-narrator
 https://modrinth.com/mod/recipe-generator
-# hors pack (1.2.0-beta.5: plus requis par Sodium Options API 2.x, qui a son propre ecran de reglages) https://modrinth.com/mod/reeses-sodium-options
+# hors pack (1.2.0-beta.4: plus requis par Sodium Options API 2.x, qui a son propre ecran de reglages) https://modrinth.com/mod/reeses-sodium-options
 https://modrinth.com/mod/regions-unexplored
 https://modrinth.com/mod/repurposed-structures-fabric
 https://modrinth.com/mod/resourceful-config
@@ -429,8 +429,8 @@ https://modrinth.com/mod/what-are-they-up-to
 https://modrinth.com/mod/why-stacks-of-16
 https://modrinth.com/mod/wirelessredstone
 https://modrinth.com/mod/wool-tweaks
-# hors pack (1.2.0-beta.5: remplace par Ember's Atlas) https://modrinth.com/mod/xaeros-minimap
-# hors pack (1.2.0-beta.5: remplace par Ember's Atlas) https://modrinth.com/mod/xaeros-world-map
+# hors pack (1.2.0-beta.4: remplace par Ember's Atlas) https://modrinth.com/mod/xaeros-minimap
+# hors pack (1.2.0-beta.4: remplace par Ember's Atlas) https://modrinth.com/mod/xaeros-world-map
 https://modrinth.com/mod/yacl
 https://modrinth.com/mod/yosbr
 https://modrinth.com/mod/you-shall-not-spawn
@@ -451,7 +451,7 @@ https://modrinth.com/plugin/simple-voice-chat
 https://modrinth.com/mod/simple-datapacks
 https://modrinth.com/mod/cinematic-respawn
 https://modrinth.com/mod/immersive-panoramas
-# hors pack (1.2.0-beta.5: remplace par le fondu d'entree de CMH Tweaks, Immersive Panoramas garde le panorama du menu) https://modrinth.com/mod/smooth-loading-screen
+# hors pack (1.2.0-beta.4: remplace par le fondu d'entree de CMH Tweaks, Immersive Panoramas garde le panorama du menu) https://modrinth.com/mod/smooth-loading-screen
 https://modrinth.com/mod/respackopts
 https://modrinth.com/mod/libjf
 https://modrinth.com/mod/hybrid-api

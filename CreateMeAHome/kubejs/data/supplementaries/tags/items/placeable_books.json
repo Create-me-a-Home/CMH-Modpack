@@ -1,0 +1,52 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:writable_book",
+    "minecraft:written_book",
+    "minecraft:knowledge_book",
+    {
+      "id": "aether:book_of_lore",
+      "required": false
+    },
+    {
+      "id": "alexscaves:cave_book",
+      "required": false
+    },
+    {
+      "id": "alexscaves:cave_codex",
+      "required": false
+    },
+    {
+      "id": "aquamirae:logbook",
+      "required": false
+    },
+    {
+      "id": "camerapture:album",
+      "required": false
+    },
+    {
+      "id": "clutter:clutter_recipe_book",
+      "required": false
+    },
+    {
+      "id": "hexalia:verdant_grimoire",
+      "required": false
+    },
+    {
+      "id": "lavender:dynamic_book",
+      "required": false
+    },
+    {
+      "id": "patchouli:guide_book",
+      "required": false
+    },
+    {
+      "id": "things:displacement_tome",
+      "required": false
+    },
+    {
+      "id": "things:things_almanac",
+      "required": false
+    }
+  ]
+}

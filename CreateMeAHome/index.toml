@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CREDITS.md"
-hash = "1abf023e776aaed50e92ea47bfe086bf233600b342020c1e128462c5027c0a76"
+hash = "10c5ee0c57cf53afb3faf97625362bd12cb4d45856470b86572521995ce850fa"
 
 [[files]]
 file = "config/accessories.json5"
@@ -2618,216 +2618,956 @@ file = "kubejs/assets/cmh/models/block/aerogel_wall_side_tall.json"
 hash = "f1500218e8958faf217e9726cc4c892d7976ded0e35f5ca549c146198ae2a22a"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/aqua_affinity.json"
-hash = "3d268c38ed53531f3732e10292f087367155a36fb39475cab6524f0265d65d6f"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/arrow_inducting_1.json"
+hash = "734611f274214a514fec42f9a8e640ab3f4ee0441d98cca1e92d9337710ac7b4"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/bane_of_arthropods.json"
-hash = "5f551db5b08f88e74c2124cff8aa251fbbf504be2585e5fe900106673f855691"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/astral_transferring_1.json"
+hash = "3c23dc85fe9a75b4e9aec1953d881d0d85475b18c25c58198f5a9f00451fef51"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/betterarcheology/penetrating_strike.json"
-hash = "7aa32c213dc202a18e714a4e82c9bd59267dd30e774e4043be9079a91a5824bb"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/bonking_1.json"
+hash = "a636ff7cc66f485e3236ceac06b7f1e2ae628bb4507b8d0645142c45c03463a2"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/betterarcheology/soaring_winds.json"
-hash = "45fc72db87e25db9b8553160e5e0e28c0db2598dd452bb6fbafe9809d0f147fa"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/bouncing_bolt_1.json"
+hash = "ee0e8fea6f436ab75717ac3f43e09960f445895bbc37fd9a788d2d5113fe3f3c"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/betterarcheology/tunneling.json"
-hash = "5e0adce67c16354639b60e78a25f8ad2f31fc6cab448c1d6330b258acf760993"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/bouncy_ball_1.json"
+hash = "42c68818c19cbba3e26657c43dc382df8e7123f2feafc644867f228710f9842f"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/binding_curse.json"
-hash = "6fa1d2972c98a48c8a56ee2a1140ff2a3902a1477a56e2215a96fb9a88f4cfb6"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/bouncy_ball_2.json"
+hash = "a11a71a569745abafa2337f0953580a3e265d19c4d0fb00832a95cd6065ba98b"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/blast_protection.json"
-hash = "8cbdcc568b98723f66777b820d66486f13788141933b6baedb369ae70cc9e3ea"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/bouncy_ball_3.json"
+hash = "85edd49300e5718db3e1db9f6521b2f87427160d2005ad15fd63e07174fbbb8f"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/channeling.json"
-hash = "9cfd0f57ad0e65d5c4303a6b5854e98737758e6a93b048465773e2f2a06d45ef"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/charting_call_1.json"
+hash = "039453c1fe318bf860bc58f7ccd3b1c94851c41d8142d29b5e8aaef6ae4b0b31"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/clutter/greed.json"
-hash = "3ebb2c59d0a084e7059a51d633daa0bfcb05dc06747cb853ed18a55616ce209b"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/charting_call_2.json"
+hash = "270e71320a2deca864ad4e02504886033bc71149c7e7bb9803af9fc439e352a9"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/clutter/necrosis.json"
-hash = "ee89043a62fdd120b58bdb4601c82ed442cd899b3c31203add553f093cb724dc"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/charting_call_3.json"
+hash = "47c228dd1b0947c54d7ee78bd1ae368dd0d76ffc79b5535d6e3e282b89d81cd8"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/create/capacity.json"
-hash = "3128ca83b31b62fa055939d5536cddca13af8ee5af5aa0feabd954d6d78dbd47"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/charting_call_4.json"
+hash = "fb637fc9f6df542235091d1d30e46d366f7702d9ea96cf209e5b002c34ab4a95"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/create/potato_recovery.json"
-hash = "1290b44f4f384c61d68d4e05a77887ea5102a1c555641ca70ff10c688374ea50"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/chomping_spirit_1.json"
+hash = "912c947a7e801959be87445f293a1ba97f063e831cb1c8f8043ee425df8f12b4"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/deeperdarker/catalysis.json"
-hash = "3ef3746565a5c7fcbc7a96d6f1ef4ebb065b5457e0ea9840f6f4fd0394106e73"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/chomping_spirit_2.json"
+hash = "055416b2540b9f044abff90cabfd271417f85dfda5e6aa674e89d6975311e2f1"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/deeperdarker/sculk_smite.json"
-hash = "c6a560831708efcfd0a38014b5f1c6454140ea2aa32ab783f2361cfa00f37a8f"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/crystallization_1.json"
+hash = "d445e03f66fdea0d1fcb042e5610e41565e9f1aa0176bce83b145aa9a05a7577"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/depth_strider.json"
-hash = "f1100dd5fa1634035dfd23c1f91b7fa0d3dca39f4fc644318beaeed66cf02117"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/dark_nock_1.json"
+hash = "a65d10f62b38bd854035878a13cce2b991234b4534e2f6796e21fe4db83d4ac0"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/efficiency.json"
-hash = "34d2a08876490fbef6472e7f4b83771d585ee5acc01d24c2ba97bbc0f68320ab"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/dark_nock_2.json"
+hash = "356918a6c06eaebcf1c7b219e485225a87cdca56ebfe7cb38a4d1b4d8c8ca9d9"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/farmersdelight/backstabbing.json"
-hash = "47aa6444d72a0fea1a00e25e7409a800ca6a69c1c025b02c198f8ef2771ecc1f"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/dark_nock_3.json"
+hash = "ee4d5ae3d84922c8a443643a161692241e2aff267d40bcaca269de016e9f6b96"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/feather_falling.json"
-hash = "dc7b5821457a583e3585f00328b9bcc59fb60821d9cb616be0eda87aefbf029a"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/dazing_sweep_1.json"
+hash = "14a12a600da03693a05b2db2c7f4060e8f1b557e1e17aaf2be0d2b05fc1706bd"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/fire_aspect.json"
-hash = "d71b54eae312088672e0cf13b6c0550c972b1c55e88afc4d84bc729bb855d25e"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/dazing_sweep_2.json"
+hash = "ce1a4bcfbbfaec6e08e01804d45fe9181ab30c3860469113a88ab3e311962097"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/fire_protection.json"
-hash = "72a0f8000da1754f705e94dfda1b2834b15b9f6d11c567f44749843a7c7429e3"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/detonating_death_1.json"
+hash = "89c316e950077e4bd5e45e5880a1a8964856a9ddca817b0e10e51b47ba7cee1e"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/flame.json"
-hash = "3d1d6140427860e2464a3f18e4fa70d55148f464a28107f45075065b7fe27dfe"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/double_stab_1.json"
+hash = "9c1f4d10a63f6c31a01368fc15c77067d85f9752a36e3bca8a3ababd4e5c7718"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/fortune.json"
-hash = "970bca93afbc3ecf44975a4e3c139f7a1d40f562dbc141e5e7980a61a011563f"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/energy_efficiency_1.json"
+hash = "2010088387527ae25b30b704f95bb1e64cec9c9f7f5892af6ad1eac425949ad2"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/frost_walker.json"
-hash = "b82c390c2b4a9c1f0c9ee087d33e5cdd52904119f99ea8acc4d6a5688a44a7c0"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/energy_efficiency_2.json"
+hash = "c74fa15db99dfd46646a399710fc2fd8eb9889ab23d9ebfafe75d51915e25708"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/impaling.json"
-hash = "251c2717211f4eed078c1fbbdcb1ee31c0b998bd683a16d87f3aa297a6196b3e"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/energy_efficiency_3.json"
+hash = "30bc3276d3f8dab2774de4bac652c7d7c26afecf07a18c35932efe7c875f4029"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/infinity.json"
-hash = "e62396c7e18260d6f6a2f14d766ca19742f73e2a815aa1f5484ada93da45dde1"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/enveloping_bubble_1.json"
+hash = "363bc727eb5c034e1c2e54cd3c5d9f3737cc1c0e62fb352cfdd72f07cf723ff8"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/knockback.json"
-hash = "1367fc9d1257c1962b6a5f2611e6299b571de2d99a5bc8161556546dbc749ab8"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/explosive_flavor_1.json"
+hash = "1d2ebf19d9b9d21bace0c8deb219d3c6cdfa975eba67a74195162f7a55524fc1"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/looting.json"
-hash = "061c6322dcfc827182a937b98c1a5bc72c411567b97ff8dcb36113621d960ca1"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/far_flung_1.json"
+hash = "a3f53cfbbdf52711d9cf8970b1943e078feef61d041a0bd99068b3908655add4"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/loyalty.json"
-hash = "0432e2c8f2daa91481c9b6a6056fbbe63df39905e778f0b73918a219e6c36be9"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/far_flung_2.json"
+hash = "9964940ff5d2f824ae1af785bd9888e3f4cfc6e6c3b40cb226d9fbf1d60b934c"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/luck_of_the_sea.json"
-hash = "6545a0b590bb755b2e6fadd3eb75310ed85fdb4aef2064b342a5fab2f6541ddb"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/far_flung_3.json"
+hash = "755bb60c1c86a5f1ac0aac6d95e89ee31e0d7da600bbfee14c99724b9d24dc43"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/lunge.json"
-hash = "d43236d165980aaf3c20b32816754eee908c9680cb5f061df3242fb7e8140288"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/ferrous_haste_1.json"
+hash = "edd667502b66df6052da75b5b29158f6934caa70b0b34c7b6a2bd93c9f3ea063"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/lure.json"
-hash = "e89862559bd2fb2d838ab3b5169208cec88f0265d1e31799924a195c43444963"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/field_extension_1.json"
+hash = "14a1875c20bee7c378764da86621e66392a8185d829b5449c898402b905b04d2"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/mending.json"
-hash = "422c402d697ae3ad0f8b3ff874454638128ce7f1c985917994f43e3ad56fcb24"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/field_extension_2.json"
+hash = "46355591f167e1cb8a180421902164520b190e8c08ef5bcda665780004577eb4"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/multiple.json"
-hash = "fd52f5c6e3dd4c3f1ad448035c9a05d79aef79a552245b8b5ffd4e40a1a6a96d"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/field_extension_3.json"
+hash = "2d660586b4a7e8d082a2307e4c1e967ff6cd47a81181db9f5c47398ea9dcdd0f"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/multishot.json"
-hash = "f6841d00ae0d7983e00fb0211b4fb4641f4aa9c502ea12d22099b84fdd3ab133"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/field_extension_4.json"
+hash = "e4bb2e4db51dd6871c196d2cebc0ed7a96054ee3a6953cb0dceb0b84ebda36b9"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/piercing.json"
-hash = "d223f91560c2800f619a44ca98cb4fad74bf96e8b8c34bd398c9543a98eb3879"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/flinging_1.json"
+hash = "c48835fd744dc3cb4dfea3e5823a443dcd5ff9ed77865271427961ff39a30c0b"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/power.json"
-hash = "d78cafe3740342185bd6397940d9a9698177454aefb286ac508a7be8f51e227f"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/flinging_2.json"
+hash = "91666cb60927d7b1aa04bbedd54875eb842c43a94991765da6f7d49acf914dfb"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/projectile_protection.json"
-hash = "e01c652f4c89d10aaa75c20d276625679693278a369fcfc95daf0b6a5bec2f3f"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/flinging_3.json"
+hash = "bee25be32a27b933e5e7779cdbced00df06f6565c80e3e5049250f1d87d47597"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/protection.json"
-hash = "6aa6ff7a5b723d5c5683775873f0430dc193991c6e8e0deeb6a597044239feaa"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/gamma_ray_1.json"
+hash = "57dac43b6c6d5624bb1750daa10d921ca77866fd16b8d1db0fe4ebde4e48fc0f"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/punch.json"
-hash = "f75b31b8527e2340802c1f769f05c1336c38e8be8a027a720b76285dbc36083d"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/heavy_slam_1.json"
+hash = "824b12b143e36867099c62df325f7ad358d41b3409a59f468481d39bcd680c6d"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/quick_charge.json"
-hash = "db5ba1c5e89735ed93febe43d089d533da05447739f8296e34be091c4ad488ee"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/heavy_slam_2.json"
+hash = "338b298c44e942656137be49df46c09ed81ad72126a8e5e757129d8805a143da"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/respiration.json"
-hash = "615a70001eb4f5e3568374b76fd2c807bd2550b2dd6d3b1073f527e4d1ce70ca"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/heavy_slam_3.json"
+hash = "728f71511bc1b6a6e428c05e2f26914ad52fd6a65d3d4284d61d371a1b4f5d1c"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/riptide.json"
-hash = "91d06d4adcede3b0be1e547f2a199538b4ff2e2fa0d99c99fb0da2b4eb9f039d"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/herd_phalanx_1.json"
+hash = "070f84558506f90ec08f3755cf5e60a2cb0fc07dc570ae8685093169616ae2d1"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/sharpness.json"
-hash = "0a1dfc57e6d29f5e91f23b993b600e3412d6a80472ac6e7a985b348d8824a90e"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/herd_phalanx_2.json"
+hash = "089d4f0d5e679ef1f541c4b539e2e0ce7b3c819bcddf820a453ea1981672207e"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/silk_touch.json"
-hash = "4eeee236e9b9554a2a360525a75795ae6a5c76eb78deff5f0b51811774db54a1"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/herd_phalanx_3.json"
+hash = "321d90b27fb9f310dad27e600c66324990edc65b6fe0825a16a1a6267af46cee"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/smite.json"
-hash = "22e80cc2cd34159484c66efff35ae60c3b13bccea2a3bb47401389ac425f278b"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/humungous_hex_1.json"
+hash = "b7bc97dc94722cca84ae3ab43ad379410a914ca10274c49d197510530ef408b0"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/soul_speed.json"
-hash = "08d25548c09e04225d03714734fc4ea32053f6ce66a8d97411dd9579e12a161f"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/humungous_hex_2.json"
+hash = "ee9298749ce70d273936857d7b656853e86db8e13dd2054fe3305aaa9f0c4b9b"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/supplementaries/stasis.json"
-hash = "de9a0ec865cd27d98652e8532ef167fc7a62f23a81d7f647fcbf87be0d0dd2d8"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/impending_stab_1.json"
+hash = "0dc1ac09de8d94517052e5892c599ec2b40584818520e2f08f1ab116fdbdbd9a"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/sweeping.json"
-hash = "b6f731e4ab89ca8f3eda150ede1fb9d701bc814da8f21f69f9bf0c4d40a63dda"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/impending_stab_2.json"
+hash = "383eb52ebced12087013c915811adbd4b21a3c211e00eea2c5baa11a40bab96e"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/swift_sneak.json"
-hash = "df04a167adcb13fee3ec6cc5b96cd6d21f403b1e20f0bf62d9cbde4d9ed66392"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/impending_stab_3.json"
+hash = "a6000e3fda5d0279f53ab2d21bd2076f2b09859f42dc6f1154d9f9f0ac77bbc3"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/things/retribution.json"
-hash = "6dafb709d2030ce36c3fd751b6249581d60f2a4615c7570e4c5d01b33d4b99ae"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/lasting_morale_1.json"
+hash = "d314459bd4311969e094fcc4e2798c7600a0b8d1105796f5c61a4d36d3a1f241"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/thorns.json"
-hash = "783bd1ff0cc834eb10e78486259b174d82fd2856d3d7aa864ad2669d31daf920"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/lasting_morale_2.json"
+hash = "e574762b679fc3a5eaa000e558f7b13fbc84d20bd3d4d9fe61f417ba7e36dc14"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/unbreaking.json"
-hash = "e33b315e705e96f23f5ec656523a31d4c3dc4c0d84665f40003b210d5cbbb34d"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/lasting_morale_3.json"
+hash = "2d00959c9c0d9b939ea2ce92141b8d84808de0cb0156dcdb797f9d708298fd3a"
 
 [[files]]
-file = "kubejs/assets/cmh/models/item/enchanted_book/vanishing_curse.json"
-hash = "7e2cf2e7e54ac2fa2837753ed472625ce54acc5c3e9596cb273dc53d35a042ff"
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/multiple_mint_1.json"
+hash = "c7b4514fcba8af20540327cbe4ad06c285dc27ec7174d2223ebeb123ae72a37d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/multiple_mint_2.json"
+hash = "4aa26d6842d50dc85996737cdffbe56877d8ef1ccfcf1b04faefc321ccb5305d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/peppermint_punting_1.json"
+hash = "7368e38f06464d74772c7cae508f4d069d6f500f9f7812800ae998ea2050613d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/plummeting_flight_1.json"
+hash = "9b7c766c9afd110fbeb46d2678d6b90acebcb9fd18cee77ee344d86437187a85"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/plummeting_flight_2.json"
+hash = "11df9feceb59201d76dc0129577c679550a3d43e15d46ff923dc96e9f2bcbb0d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/plummeting_flight_3.json"
+hash = "52bd1ed673369699dfe3ad387628c34dbe5578bf60e0bfc682ec836878435608"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/precise_volley_1.json"
+hash = "34aed4113129dbaf86e9cac826b227cd1ed5d60cd579a2ed09d52c6b07798adb"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/rapid_possession_1.json"
+hash = "28f7f566a73e4ae2814d52949f67dc417719fe379183f5092fc509417c498075"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/rapid_possession_2.json"
+hash = "ea5d8bcb24e78d20a8aa128b9f32f82de3315e81eabe5a0114b50fd02d67047f"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/rapid_possession_3.json"
+hash = "350ad51ce55a6b5dc41ad8094b11caa1a80c77ae5db0753cabd2c4a5619a16e3"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/relentless_darkness_1.json"
+hash = "f0b833fd59cf71f463ca2a56bf789477dc1bf6eb52b17d6cdd71bf51ae0bfce8"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/sated_blade_1.json"
+hash = "05d6162f13aa70f0d3e9356f0275e8e91473b900e354a265b752b6b330102ff1"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/sated_blade_2.json"
+hash = "163174cc02b5b82e14609033a51540e5dc6cfba03d15b877bf1581f33c7f8e93"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/sea_swing_1.json"
+hash = "2a083bad49d7dcebfddaa01db0eb23d5eb9de38e520ee4ef66e094fa309ab5eb"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/seapairing_1.json"
+hash = "41d79fef380e9fe28a70069fa9848264c18e167336366b0b944175a8128a602e"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/second_wave_1.json"
+hash = "57079fe3c64a2dea1e8e6981f13fb7dc1d6e421bc9ddef77483dfb3149973168"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/seekcandy_1.json"
+hash = "7ec4008eca5444524d7244621eee465f28f593edaf10fab67e33d3bb083dd400"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/shaded_respite_1.json"
+hash = "7ff51ab176a843fb9c265aeac92eecf69ea67aa50ffb60ee1dab87d3fe5fb89c"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/sharp_cane_1.json"
+hash = "17a81a41157105f35eb2cf2d4f29ccac66a566c5d7b4bbb2963f29ada743dac5"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/sharp_cane_2.json"
+hash = "2c8a256fad996fa90fe92e43adb4f78cd14b978e68fd2986e591ed40aa6e1652"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/sightless_1.json"
+hash = "929461e5a781b8c0e67b17df99d3e1e91381ffbc7011f066583572593f4793a4"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/soak_seeking_1.json"
+hash = "deb59df46de0264d1714baeb6866bee60392532b9ff7973d51c94bf757d0e7a8"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/soak_seeking_2.json"
+hash = "c2eff49b8be1f1e510c7eba770d4c0d4ce355002b1c0972b9428cb16e0eeaed6"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/soak_seeking_3.json"
+hash = "0546e087e9cdd26576c812d06cadd47190287b75be68b4ee0467c5bfc850d67f"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/solar_1.json"
+hash = "ab753c184f0454f813193a75cd922872aba1ef959aa4a4271cde2c8814af3619"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/spell_lasting_1.json"
+hash = "623491a858c90244a27f51e098bc163d086e971f37af1f957eafe286a303d34e"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/spell_lasting_2.json"
+hash = "65a97e9f6d037b063ac2e5522ad7db0d9a5182150c980abc71db7b5fa7830138"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/spell_lasting_3.json"
+hash = "40044e5be2068e813ad69271284f76dff0dede1245ecf346f7a2efaf2d332a88"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/straight_hook_1.json"
+hash = "6673d8e5933521fbc3aa8fa224a2d6ae28ffadf635626ab3b30749a9d247881f"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/swiftwood_1.json"
+hash = "1951e652c4093a99dd795cba0098bfc1aa0a0e48d3b45bf289bf6016cd8f2a5f"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/swiftwood_2.json"
+hash = "a32fcdd01c42265cd310f7526ba44fab4e84338b6305cc4002fb65ef77f5205b"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/swiftwood_3.json"
+hash = "ebd58bcea524b0136e99d594ba35bc819708ed769d648d6ab2b313bfcca0768e"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/targeted_ricochet_1.json"
+hash = "c3bec9922a4f797bcd27f3a6aed97b412c9af322ece50a73f07a992bd3f9dfdd"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/taxing_bellow_1.json"
+hash = "539b593d4826bc6374275978536ecbd48026c44a92185885668de8e2c5453746"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/triple_splash_1.json"
+hash = "b8c3cfe4fe31a486164193715a39c3463d87602b02f9e41c9e9a6ca0156aea47"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/triple_split_1.json"
+hash = "2677a1fb23d067218fd4878e690e19b8826041cc9bd9cb9518f2968d1fb448b4"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/tsunami_1.json"
+hash = "064d95ae6e706bd3f408b25dc5c380ba62f86088673f6b3bf891381652b2ea77"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/twilight_perfection_1.json"
+hash = "822e85f742b7a2bf8bdfb60f59cf3eb0dbbe6cad192f1fad42188f8a36f0cf9b"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/twilight_perfection_2.json"
+hash = "1588975e9950c5986e4f3293e5c0077a7f01b4c46e52e3abb0f79044778ddca9"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/twilight_perfection_3.json"
+hash = "224851c62ad1b6ee808f2e42017b192fe5b3f153458d9d8e593be8203285122e"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/alexscaves/x_ray_1.json"
+hash = "08e2cbbf3970a30f27147804f3bdb8d78e54e1c798d83b6dc4ce6aae8e436ed6"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/aqua_affinity_1.json"
+hash = "ef7924996a4006bff272abb9a67ebb4c909db84fd852441d15b709ba93d99bf1"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/bane_of_arthropods_1.json"
+hash = "b377615a9405543b5b7e0d414e9e1c1ff9d074de0f98768c999fc142675a0e48"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/bane_of_arthropods_2.json"
+hash = "65c4ee529b5decd6a3a20ba29ba2715693117e09e7078d795a50fe75935961c6"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/bane_of_arthropods_3.json"
+hash = "4f7d9b1edcfa00ad40dacf98ab9d3189b7f1e56e3f00a1233c974c9d9202a013"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/bane_of_arthropods_4.json"
+hash = "32b942c68f2ed0f5530ea4f2d854695ba28f4bf82d4f1533303c127cf5e2ff34"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/bane_of_arthropods_5.json"
+hash = "db7b2c6cc44eab0009e9aee30ca0456cb2e4fc372355db6dc75c988f33c30d33"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/betterarcheology/penetrating_strike_1.json"
+hash = "ea26f5bba9735fddd57a307a11e4b58a52b5a5c648eccf8e8cb4e3483bbf856d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/betterarcheology/soaring_winds_1.json"
+hash = "eab43b4213b7eb4ab8216cacbaf9a295767013675d413b339ef2e35c3f03ed85"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/betterarcheology/tunneling_1.json"
+hash = "f28371658bc777748ad580cb02494f93250941d4482c08a7bede1f1bf1d789b2"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/binding_curse_1.json"
+hash = "592aaa0bc24a88f7fd0a88d54c2b2e2dbe3fa24616ae07a0b88376b3cd63d879"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/blast_protection_1.json"
+hash = "d93e6357a3b48c57e98ea92cd599fa5154846752526fd8f1d2173f3b1fc82bb9"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/blast_protection_2.json"
+hash = "b3749c0d71a5db1be815f369f327ba94b5ae648c583b6327c5b78ee487255268"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/blast_protection_3.json"
+hash = "0140c35937e51a8656acfeebd6164026af7457ca6e298e8de78b3daff167b359"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/blast_protection_4.json"
+hash = "ba66a8c33ad333bad3403899dc4608104343363968de8e224f9f2364740f8fdc"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/channeling_1.json"
+hash = "7e9273fb87e7705be54fa70b47e7962499b2c4060efbde94848b15fe71ac5925"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/clutter/greed_1.json"
+hash = "367c607710ea39e9d6490bbd3d9633d144e44c3c0beb08447afb62a3dd40754d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/clutter/greed_2.json"
+hash = "7d342141c0a642cc6cdf47f95bdf6e952bd45b8c36c656165727d166e5b85065"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/clutter/greed_3.json"
+hash = "fd354df614408b441dc9d67bd0e8ea80fcf1157abbc68f4fef6202c1dbf9b67f"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/clutter/necrosis_1.json"
+hash = "d30db8cd31c8e188545ee7b4073eccaf1a727a4101d58ae6447dba86ab12b631"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/clutter/necrosis_2.json"
+hash = "970e12a2adc7b428948467647ab2ee943bb00828323505b929502499a8a69e81"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/clutter/necrosis_3.json"
+hash = "770b83da09804564c9cde773b654e921e5e2300e647f0aa4b26bdb22b163ec31"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/clutter/necrosis_4.json"
+hash = "3e328242d14827793610be940b12343fcb6108b694762fd1ead2b81cc06dfcb6"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/create/capacity_1.json"
+hash = "64e4d4cf5d27e1eae09a6df54c66f6be4bfddfb869d08b7f7499fd72755043e8"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/create/capacity_2.json"
+hash = "311885ef8b2be8bfc9deadc3de6e05288dd04d01ac8441a342be5a00fbf482d3"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/create/capacity_3.json"
+hash = "4d751dab41207eb79dd14b686d6a5bbf6ce46c9bb4e8ab877e696ede5ec752d9"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/create/potato_recovery_1.json"
+hash = "906f5a29b7c9f9f3d1c7e81213863203c886b1b4ac72d9a0d3ee94621dc0fd5f"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/create/potato_recovery_2.json"
+hash = "7be850eb6564344f54fa96e684a500887fc30a74198424b7c10b671671596b6b"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/create/potato_recovery_3.json"
+hash = "e428c42b91a164f9ce157a5c86a5c88566a266ce350da505de942b7e8e2ac470"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/deeperdarker/catalysis_1.json"
+hash = "6ea01cea3603e5dd8d4f6d3bf3ba514ce9988be27b126626490d9a077319c269"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/deeperdarker/catalysis_2.json"
+hash = "ddbf77b7988e12a2186ea4e66c2048ed837952d4bae5c743ca71add5d476057d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/deeperdarker/catalysis_3.json"
+hash = "5d71dfc87e1e33d61aa1090db76a858eb749daefe2dfff2500d5939daac5f880"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/deeperdarker/sculk_smite_1.json"
+hash = "84d0eb32872c4c17d86f2d3462c7d749c307ad2b2be36c064f5d82ba1df3ef06"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/deeperdarker/sculk_smite_2.json"
+hash = "91acff1386462c8c4508e11dab262341d807e1a44e468813cdceebffacaee595"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/deeperdarker/sculk_smite_3.json"
+hash = "db028288e40640889114009bd4b61bf058ba96faaa1c4991753bc27d302ea859"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/deeperdarker/sculk_smite_4.json"
+hash = "b41b0528405cb9f2d350f55d465401b8b5e96c4f96797f9f3353cd50b651a91a"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/deeperdarker/sculk_smite_5.json"
+hash = "a5cb24ac1db192cad9617e60a603876d1fe8243af43f32fb1d980416d65d3a4b"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/depth_strider_1.json"
+hash = "33433026265160f7b5285aa0f83cf6e14ab612a06e44699fab2451e79c7d1916"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/depth_strider_2.json"
+hash = "2cf7ff05152d1015581094eea61d838bf4fbbb65103969d40505f65eb7f01271"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/depth_strider_3.json"
+hash = "fbf1b9d25ddd7625bf2071f59d0f81d4648de7d28d7db9a68511ba14179a0d14"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/efficiency_1.json"
+hash = "f4c554692c7da17d09a9260f733fe4fbe2bf334e53a9f3985a57ae728612b8a6"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/efficiency_2.json"
+hash = "9913baa0dbed5e89f80692d4888caeb0e396712ca486d918591af8beef5ae344"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/efficiency_3.json"
+hash = "f308d10286d59d3c3c8d44666618b9b175ed97b636eb4f72b46c3e1594acf159"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/efficiency_4.json"
+hash = "f6ebe04e5ea79df2e7e2a3349dd6e3994d406830325f3008533603ac23a15719"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/efficiency_5.json"
+hash = "773e97ed665901b9fdf7028aae2c1bb2a33a6768da2ac2c6a2716a82a37d52d9"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/farmersdelight/backstabbing_1.json"
+hash = "f312a6b056e7f6d043066912bacf4de8ff4db242158ead2e8ba4f42700914043"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/farmersdelight/backstabbing_2.json"
+hash = "2e2e98301ea2c598eaa73bcfb73f72a1a5cf11298e2695152cfcb0e0b51b9dd6"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/farmersdelight/backstabbing_3.json"
+hash = "2c9a3c59ef63ba1fb943a97cf56a78e5574c72d5fa1f5f06e6b4ae09ab44dd94"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/feather_falling_1.json"
+hash = "ac27d65e49b6dffd24838979c64b5e59c81d0b399b61b63563d7fd8f05d164ce"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/feather_falling_2.json"
+hash = "97695cec4ee21f252c160451cb05778057d8b5efadff5d16b21834bbcd6a0817"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/feather_falling_3.json"
+hash = "312b273ff9941010ae4ef83e42fac26749817acbea24892ac3028c02fafe173a"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/feather_falling_4.json"
+hash = "690f7246bdb6af8eacbebdd714d227df699c07d31e0975ea4e1c54f9809485d7"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/fire_aspect_1.json"
+hash = "77f5abd0680b1546da194b8df67b0e777daef144994bba4303e30471964ff62e"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/fire_aspect_2.json"
+hash = "28fcc1916399f0022125a49cc330e031f6d3b03ee0bb197c39f988f4034d471f"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/fire_protection_1.json"
+hash = "7725ae859004cf6d50646094ad7339133688562fec1979d24d3a823b6ae2c773"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/fire_protection_2.json"
+hash = "63c52016a666e8bded6789fcd6dce37061d0c4d8819dba4d35cbebf7946ff8b3"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/fire_protection_3.json"
+hash = "7e2564fa7904565f4c9fbf791fe640b252fd0970e392fb615af4529c480fa671"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/fire_protection_4.json"
+hash = "f2d880bc19055c414b157b3d3bdf087f35d81618863639c103e34e2ce94ea537"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/flame_1.json"
+hash = "09c26792a496ca3db115971a16c214071c5689abd6ce8db3c7d34ad5cebde057"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/fortune_1.json"
+hash = "4841835e0048c09a06510220beeaaba6ada30a0b377d4a83040b81865ab1c437"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/fortune_2.json"
+hash = "33031cacc3ce47a2ebd543dfbcc8035d5faab2e4e2252a16fd5b4c1cd17bbd2d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/fortune_3.json"
+hash = "4e610ae49a694637299485fd80240ac6a88b9cad552fc9ca78198b745ec8f2f7"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/frost_walker_1.json"
+hash = "7648688ecb160eff35fa694e5d13998a8ffe084e2274264d3b654fe19188222e"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/frost_walker_2.json"
+hash = "425d9905087dfdb97717e22a12274e4fc521d1fde83b1efa0c6acca6c271ed97"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/impaling_1.json"
+hash = "f260c3e90b89f730d0f9bfd8e1cf8716cb7add15c5f03d27aacbd2966840ecff"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/impaling_2.json"
+hash = "465e7fc7999fa1809f933eab629906d2703298b9df3997c07f198d9092d48a79"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/impaling_3.json"
+hash = "2f65a440957bb77819ef84da7f557fa38a0e8059cee816972554dff4aa84d9f4"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/impaling_4.json"
+hash = "c326497b87aff29f7761b94f409a407dff84d26f60b575ffaa3895f9fda5a7a1"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/impaling_5.json"
+hash = "8bfae0c007149f247cd279c1f20896e8855e1aa8309575175dda0ae8634f2b51"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/infinity_1.json"
+hash = "6263543d838fab461649be21e1033c6707c4194024b805697b0fec5b60ba4400"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/knockback_1.json"
+hash = "33155235bea2f2126973e9b3b62b580a634965334b18f4089f25cdc0f8492a53"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/knockback_2.json"
+hash = "7089acfc07700b88184cfd7221b40e895b2cb3603efc545591491dc016bf0c20"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/looting_1.json"
+hash = "05aa1547cadad1f59b0799d87a4320bcf5199d9a636296fc7e2f0029cbf7d039"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/looting_2.json"
+hash = "91aabba45eb10e49352435d4455e77f27c100cd851300277aef8ba125926a6b5"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/looting_3.json"
+hash = "4ead90bf61fcff0682f444e67657d99ad1ad8aa7e358890582c77b5a6d7d80d9"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/loyalty_1.json"
+hash = "5a88db1ea2f35c085cce8963623738bd8e98a8ed79dc992978b5591ec3fcdbbc"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/loyalty_2.json"
+hash = "baaa877c29880156d33b82c7c878e82e647f3aa48a92d98cc59d1d029881605d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/loyalty_3.json"
+hash = "48ea4a66698bdd40ae2b17b756b61e609101848a88801a83b323e30471f01344"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/luck_of_the_sea_1.json"
+hash = "59240b67b6fadae98d537d452696d3eeee7f9dfcf8ff1ffb2bfcea7937478b46"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/luck_of_the_sea_2.json"
+hash = "63228a78ff2a6e70c12c2b8bef602292e65dd633ae62aaa490bb5cd090cd9147"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/luck_of_the_sea_3.json"
+hash = "8ddc6bd9331cddb7710b5578b360d69498d8158356e95de6742cf4d4379627c8"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/lunge_1.json"
+hash = "39778794d8e502126f7490a0b18c7ce65150b2449574b09297bde9db55072ab9"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/lunge_2.json"
+hash = "709b64888d4a554e429078de59cfb90d240614b50d12607bba3ae96b273073e0"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/lunge_3.json"
+hash = "fb00a2cce1a10374a8da6423fbf6969d7a337f7d9d051ac541f868169f3be6d8"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/lure_1.json"
+hash = "687c61cb681898ab71b3cef6ef155c22c8ff07309fcb9cf86f9b6a3fb360b6a0"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/lure_2.json"
+hash = "e4ade5766b48742502b348eaaae425c4dd4bd6a9a2b954db9b6e53b1b8a0a8ca"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/lure_3.json"
+hash = "bc60e436f29e3b3a3e4ae325370b001d28a4ffa8d5513978ce25ec6f6fc772f1"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/mending_1.json"
+hash = "0208d93904936f397784da79792756731e51704313eb2e3db96ee38e930de932"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/multishot_1.json"
+hash = "38c38d999c6909833f20fd4b5781adb156a0e9bba66f2c369fac19ab2a243dde"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/piercing_1.json"
+hash = "30ba0ce60df4a1326c5a5fb7e68888e17e2a8846d6e9522eb235f3188fbd60a6"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/piercing_2.json"
+hash = "5c877b5853c134cd6eb4b9e95bd8e365a8ddabbd382aa08d1521494a98f5860d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/piercing_3.json"
+hash = "2483c4c86997365a3ef1eb112311a06ce92b976d560517787cbbca77ece99788"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/piercing_4.json"
+hash = "98df1f1344bc65c537f5a9e761dd0e607a47d9104b73b427452214c4fe22d5ef"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/power_1.json"
+hash = "9c6b113cd3d74bc3af54378dcb7525f6b35e93875dca32ac5b0b9c1f81c8a717"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/power_2.json"
+hash = "acfe1995ddaabafae37bb07eab36831bef88ea25dcd5ad516492283ec4da7a45"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/power_3.json"
+hash = "aa6717502c5cd86cdcb1572d460672dcceb15a32cc53fd237a75323c60c2e23b"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/power_4.json"
+hash = "72880edf5ce34202c3507dfeeaebf7a5011033eea5d9981c1b6687d6dcc0729a"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/power_5.json"
+hash = "dd10e94b29a6e328007c97f24b1c95379a7e0e379d571c8186ed21d049a8df26"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/projectile_protection_1.json"
+hash = "461a9c889e14a734eb4ad0bc0b8ca15d2ad178208d4383617daba4676ef90567"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/projectile_protection_2.json"
+hash = "b5c1afcf25bf1299dd061dd1b75030925e29ffe89cbe2a40670db84f64a95921"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/projectile_protection_3.json"
+hash = "53fc167231daaa5f2b6b5979d383c883e1a756e4c905d1cc5b47f331798a9b2e"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/projectile_protection_4.json"
+hash = "1e81be2ab0d7c764d04b0f01bbff9961d8921c2977f7c15222c60920803b8f18"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/protection_1.json"
+hash = "d268f151bd1619c9a082aeb8b8c4c5e0a4c9592b10f1055cf252aed2af4b0300"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/protection_2.json"
+hash = "8aeb4f44cc0d93d5006ad9ab220b1b37fa81768abc3839594181e158061e0337"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/protection_3.json"
+hash = "37fa53a0e81ea62c5dcac9788d732c4da3619b3d2a237ef0ee2ab7ecbab217e3"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/protection_4.json"
+hash = "b396495289dfb8e1e3345c4107cde74d3cf4091b78d64eea24a5245261b4bac7"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/punch_1.json"
+hash = "dab0fade17771c4906dded1162110b55e81085f02092a48dea3d085ef983497a"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/punch_2.json"
+hash = "2a276c0fc75d2adbab05270fe10f6daf8c4b67e5146654842f2a353d8b5fc9bf"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/quick_charge_1.json"
+hash = "3226eac71b16516041bd1d4be4dfccc22be5b735d1ba6aecc69d5ad5a6b9ede2"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/quick_charge_2.json"
+hash = "9ba23547909a2776397b1405d86ce14b2ecd03eafa4295a1077c01befc09700d"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/quick_charge_3.json"
+hash = "c9cef5f093aff8727b7d0891f58e38258315deb05aa0eda661604f3906af2371"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/respiration_1.json"
+hash = "99b24c8bc5c4409301bfa910261c611fc1cbb188ec72dd0f98061a144723ab85"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/respiration_2.json"
+hash = "a4b7c360ded646c827988f9a2295c1e251b684759b2cfaa92cfcd2272e81e1b8"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/respiration_3.json"
+hash = "eca6165bd2748dbe625cdde86fc6174ea3a39bfb9be406f291872b2ab1b378e4"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/riptide_1.json"
+hash = "621557188da01b93181985730a1628e51d4c38e52d1f717e5259d63f89a21ee3"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/riptide_2.json"
+hash = "8737aa41f012aa9192a6f9184e7923696f7a6284b4faac900896dc5aeb825a9b"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/riptide_3.json"
+hash = "d15311fa8c71d718d52c16d97b9f4761cf00912bf2e0a9d5eec8281d09b30f0e"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/sharpness_1.json"
+hash = "718c5bcf65e19e4a50b598623e6f5a050339d0b19eff76266e1072140a7ff598"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/sharpness_2.json"
+hash = "b805e13fdfd9c73b7effd9586bb7b34ccd1de25eea02cf729081ed9855f7dcc4"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/sharpness_3.json"
+hash = "90759f658c04ede17c68ad8aac76f9692fb9ce58959b8e324d0039dd4c7179a3"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/sharpness_4.json"
+hash = "1b4df3babee70ef06dbcbc05983945d55930627da6986548152548641ab791fc"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/sharpness_5.json"
+hash = "5b92e8639730a220224d9b7469612b7a38b66111606f4e2a97d9d1ae6040898a"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/silk_touch_1.json"
+hash = "0645688357f06667f3be840a6b20f6aa8e2a4fc8ac1db48f768e0e040cfdefc4"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/smite_1.json"
+hash = "a0c412e0769f864fd053df92d62cb7ec0d57f1b1bf515aef61ad660088f64237"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/smite_2.json"
+hash = "027c7543723c311114e385fe4f6e5d591ebbf6a203a31870be2fe6284dd5c167"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/smite_3.json"
+hash = "00cc62129cc0ac7be34e39226b6c23c7fcd7dc61d23d1686b6906d27b432ccbf"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/smite_4.json"
+hash = "808e1d760f5b46e95eddbcdb716a1cd92b5e2cf035f40783a3eb2aafa9113fb6"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/smite_5.json"
+hash = "f130336bdbc5e652349aed280bcdf415d6d971316cc7c22f5c2ea44fe2d88292"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/soul_speed_1.json"
+hash = "3c041a3ddf6ae26385883eb045dffd338b7e803e097bc5d09f465d51d4e4265b"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/soul_speed_2.json"
+hash = "2e8b74803c989422c55153730da542290d3127803ea403384ca04ddb7739d4c7"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/soul_speed_3.json"
+hash = "f5f168b802fa1720435e39bf3e619e7010196937fef4d09eabaebe801e21774c"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/supplementaries/stasis_1.json"
+hash = "3bd6953521a2606d6db889db616e210beeb9c3bd5728668be361faffd93d7e39"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/sweeping_1.json"
+hash = "6be3816a1350d8130d59d561e347b77c0e5a0eca43e66a989df8c7cc9cfd4e3c"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/sweeping_2.json"
+hash = "c08de76a4395bb484e315958547f90e0f3d64810454cd958c892e45153c007e7"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/sweeping_3.json"
+hash = "ff49731e4629aa5b71cf4e900592c6e876a3c5cfd624d99c630527413615fef6"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/swift_sneak_1.json"
+hash = "770915c8b1eef2b0e81a2204812b29eea2c8a417ef03f17ba9f180c289abaf0e"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/swift_sneak_2.json"
+hash = "bceaf042fe61227ea59d940f26f4f6b11dc3d3a9b7014d9403c395fc13f9f9bb"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/swift_sneak_3.json"
+hash = "00c4033906879099c42b3582152d2c0d0095d608abf6d8c4bb13336e4a322802"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/things/retribution_1.json"
+hash = "586a2783a17a6dfc89578f6c0bd5177329fa01dd6afbe56dbe64a6aeb8f79a48"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/thorns_1.json"
+hash = "a044bd563d49cec3d2058cf8cf1dfdbef2a59511968deeea78763928df8f0f40"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/thorns_2.json"
+hash = "db0db92c8ad38e0ccd18a075004c242e289ef58ef016d4740f36a32fa34edc30"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/thorns_3.json"
+hash = "4a051cfc16a298488180833f801479bea2b5d234407fe56b5644f75c0a0adf50"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/unbreaking_1.json"
+hash = "71765439fa16f284efc889046d68e9dba536d47fbc025b96cc48374f7161db08"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/unbreaking_2.json"
+hash = "46671dcafe5ccb49103dc9561bafafe9232bdc95529fbd738e343a0500f852ac"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/unbreaking_3.json"
+hash = "8107e432b70c9db3c1e2f54fc2f8999d93f861b4a6c6572ca7d3fb129a100597"
+
+[[files]]
+file = "kubejs/assets/cmh/models/item/enchanted_book/vanishing_curse_1.json"
+hash = "cf4e15e890cc1c2ac4f8f1e5774af631f809ce795eeee1e82d226fa20ce23951"
 
 [[files]]
 file = "kubejs/assets/cmh/models/item/trinket_bauble.json"
@@ -2842,216 +3582,1368 @@ file = "kubejs/assets/cmh/textures/item/dreamcatcher.png"
 hash = "fc76a72459d8e09d789d32e3d90d3cf9f363fe6d315864a33e1404c56bb3f21c"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/aqua_affinity.png"
-hash = "2db4c626177fb41b6e70cf429d9b2e747ada333be1c018eb554d650497034932"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/arrow_inducting_1.png"
+hash = "b7910361c2637f24f7ddfb13a5b0a49534145009f61aa1cadc70e8722d94898a"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/bane_of_arthropods.png"
-hash = "c4a1701499563aa64fb040d234e19974e130731ffe0f890bd7fddaa77fe96c5c"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/arrow_inducting_1.png.mcmeta"
+hash = "4916464f45fe48606d919de1e48192a4ec0dac3cdc440dc300d5adf02a6dd23e"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/betterarcheology/penetrating_strike.png"
-hash = "f9a0300f0a096630a710a8be43bc8814bce9dddbe064f7a7afe0b9d53d46233c"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/astral_transferring_1.png"
+hash = "d870699ca526e3b6c8d824840582ea44d67fb7644e98a651bf00ce4a4f1315a7"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/betterarcheology/soaring_winds.png"
-hash = "801a77ae8657eda3b1fd70e6e732a265451f333eec1a0de335124f0a889f217f"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/astral_transferring_1.png.mcmeta"
+hash = "a9128d3ddd1f7660aa41e1a2e5eb6b49cc9392c345d077bfa05c42126ce2a788"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/betterarcheology/tunneling.png"
-hash = "3d115a87334a4a2e90b3f899b401a1ebb59b7ed45ab576e166a7bf362c1c245a"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/bonking_1.png"
+hash = "db5d9ec5fce4f1cbc43133e8c7da0d09fe634f26d867bcab90c41cd61f8ca3be"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/binding_curse.png"
-hash = "da256f350273ec0093760339f67330a558ac18aff8bf5209580a2264c0202290"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/bonking_1.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/blast_protection.png"
-hash = "40d72fb05584669ae3ed8a351455a2e0d5e2b4c44c55277a327338132487e558"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/bouncing_bolt_1.png"
+hash = "033986563a867520425057ff145f502bfd197bc1add262f31752286b5f2c43f9"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/channeling.png"
-hash = "20eed9e144e82791af4f073f20e32bf8f59dcbf415a9da16a67a644394e59d6b"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/bouncing_bolt_1.png.mcmeta"
+hash = "e93f6b44a93466ae3b7fda844593e33c6ed1131594932625e1111824ac52d7d2"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/greed.png"
-hash = "c02bc50e717d02b103972b585fbbdd67f992065ad774437fbf595f1f6db99034"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/bouncy_ball_1.png"
+hash = "ce723e6e149c6cfa5f0131ea47dfe2183c86d8d214dbe66a83d85457daa1a46d"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/necrosis.png"
-hash = "c471f33ef71345825e66b5dd06ac7974b78e79908baf990ee44e213b95e0ed59"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/bouncy_ball_2.png"
+hash = "b39fd8ca7dfe7430216701904e5eed786492f96d2ed361a453a6a8cb5897760e"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/create/capacity.png"
-hash = "18055ca11560e5d4d8fee812eac931ea777582ba478c5f1b36249105eb5dd09b"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/bouncy_ball_3.png"
+hash = "8f5257481467d290374efc1fc1f239baa151a992422cc6ad8a2e078436a4ce73"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/create/potato_recovery.png"
-hash = "ad9a60ccb47f69f13346d04ead2d4434daf8c47066f1bddefc5f1748a288ff07"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/bouncy_ball_3.png.mcmeta"
+hash = "08c82ca5894258678244106b13bd35de2225d402aee10e296961dbbb7ded4452"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/catalysis.png"
-hash = "12176e5ceb7935866672766d3e8d98123d7bb8bdeda229ef8b3c1e2ceddbcb34"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/charting_call_1.png"
+hash = "b0a7ee5d752f7fe9745f1a0fdccaa0dc4626ebb2c852ff1a1dadb0f39f80117d"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/sculk_smite.png"
-hash = "7d77610801446db50f621ca94be43d6ecc66e8d4eca30e26cfd04c4c446d9e79"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/charting_call_2.png"
+hash = "83d19def39f7d50bcbaed72100a2cfd5be9c8ffd1623f28dc1b6cdc20bdffb1a"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/depth_strider.png"
-hash = "5f777c2fc6954bbfaddad9b6713a30eb7bc8cefc295f2c432b54d57a8f977246"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/charting_call_3.png"
+hash = "1b0fa8983cd76ada79d8b769020e909f078cf5bcfa2a671e5e52c35393f7ef44"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/efficiency.png"
-hash = "d15bd97425726ea4a3d1a8f40366462949f09bdc94347d3149d4b498303dd5ad"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/charting_call_4.png"
+hash = "3237942864b716a565449ee1081e3a76db61324e41289c6904b63a191f889c9e"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/farmersdelight/backstabbing.png"
-hash = "8394466db41c63f292fa08ef2227992711364c85e0a67e035fd0d28a4b7b87ed"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/charting_call_4.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/feather_falling.png"
-hash = "550324895682fb00a2e09b39f1520619d689447c79af449d1926b4eaa5da9f39"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/chomping_spirit_1.png"
+hash = "16ac21c29e61696a20bf3cd65464abc1220698680ad4d0254f5ee642bf46ac0b"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/fire_aspect.png"
-hash = "924f6bd504fa024c69a0181d396d0f899d83443d3052539918001a008d992723"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/chomping_spirit_2.png"
+hash = "b02ef2acd19a318c553960af2d76c4f5b1aa0487d237b79929f68a15532e6b1d"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/fire_protection.png"
-hash = "6fa1e7f1d9b105b618601fd3ed64a378f83cf857df06c8f2fafdd1701fd646f4"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/chomping_spirit_2.png.mcmeta"
+hash = "0ec3f50257fa7197499dce4ccddeb7258a6950ea4136110d093293764e99f145"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/flame.png"
-hash = "d02ca829fac67e45dff21466a9270c423bb5dee0dcd66078e4c28a61d126944e"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/crystallization_1.png"
+hash = "49415cbd569f93c7a5d594327eb3ac95b8a9f83fd377639c5a360e53a66a87ac"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/fortune.png"
-hash = "026fe6d5c80da951b8d4fc8079f5827c396d6a7f3a2834142c262b68949e001b"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/crystallization_1.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/frost_walker.png"
-hash = "407483e75dffbbab9050b03001c19ddcb28ad4a974b848556d719a70aa3e3c44"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/dark_nock_1.png"
+hash = "cf1a5943214e569ca7b7b1ec66cda15ba7a2da33f13ad35647a0066cb18a2b02"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/impaling.png"
-hash = "14ad5d49a335a0b8f388596dbd2743377e19285a08cf9800fc033c15887dacb9"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/dark_nock_2.png"
+hash = "dec923fdcab6a1318f5fb1baccbaa4a55707096b08d6da81aeff6e171725e4c9"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/infinity.png"
-hash = "12dfcac625a54ff208e68c12753842b59b234c2114b5e844291037000fc8071b"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/dark_nock_3.png"
+hash = "f4268d8d09ccbe012549142b1c2f78c1cd63778c9fba308a5f837793e92624da"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/knockback.png"
-hash = "fdae7ddf170c8b8e8c5cc79fac273bf7c5a353f5f13c2d7ef00d016b253fe07a"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/dark_nock_3.png.mcmeta"
+hash = "a9128d3ddd1f7660aa41e1a2e5eb6b49cc9392c345d077bfa05c42126ce2a788"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/looting.png"
-hash = "629b84b26d7b74629243c254939a34b8054c1b4e363d022d4af9048206d8e84c"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/dazing_sweep_1.png"
+hash = "cd71830afce18024be7f9aca0cce863fe5b2fa1dff7b62a810983bc86b5d08d1"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/loyalty.png"
-hash = "23db44bf6292acc426a860a33f46043e022f4166d34d424d4b4a8e675a42487f"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/dazing_sweep_2.png"
+hash = "36011c3673f2f0f15147fbffa525a534cd478c42fef9da7d6ff44e3dbf1f8f38"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/luck_of_the_sea.png"
-hash = "3e8c28d036de2ca2b6613e4001e05bfa65bbbc071ed5c61a4a2cc134f891c042"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/dazing_sweep_2.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/lunge.png"
-hash = "52e3baaf16e1b4b094e0f08c305115059cc2d9c67dd18cbe88bed41686efdea0"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/detonating_death_1.png"
+hash = "3c7db5d932e3ef384cc8900fecaae95c7ecd926db4a4c2150787e7db688dd5e9"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/lure.png"
-hash = "07d60e0d5c6cfe5862ae179052cf2b595587660eb1dc51d4358b6baeceb32487"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/detonating_death_1.png.mcmeta"
+hash = "08c82ca5894258678244106b13bd35de2225d402aee10e296961dbbb7ded4452"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/mending.png"
-hash = "82157400757fc7e5c4446c1e647112f434daf384354e40232b95ba3823749c9a"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/double_stab_1.png"
+hash = "d92031a91ca24aa91aaf2ac15787e45a26dda432616f5e68e799efb05334ced0"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/multiple.png"
-hash = "803b9a615f6865080314e2f0b267a3b46e1059ce4b248bbd19ec3c64fb1b4d6e"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/double_stab_1.png.mcmeta"
+hash = "08c82ca5894258678244106b13bd35de2225d402aee10e296961dbbb7ded4452"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/multishot.png"
-hash = "737062b89dc9993dcf160975aca0e42cb6f12a6739e976819738c2bd2b6a155a"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/energy_efficiency_1.png"
+hash = "e50d4e866f72693c1940d20617277999b417325134bd40c7ed470c4471f4b648"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/piercing.png"
-hash = "f8714294c576947800dab01e0caffc23a3956cf2246a1fd57496ec8b9e3bca89"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/energy_efficiency_2.png"
+hash = "1fcd258c58ae5e8d6f341bbe06214cc715f498c2e4740d66545a3690a3ce4a27"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/power.png"
-hash = "91842fdc876c6393853bfd775fc55733edf052030dcaa42d7562d0d3aeaef3e2"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/energy_efficiency_3.png"
+hash = "7463c34cd3a31067b4178ae441cbeb6c3f1549ab50dba2daf7b741c817e9616d"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/projectile_protection.png"
-hash = "2469bdf149a63fe1bb5be0db02745fd082c812fecee0429e3c013cc3e3ac155e"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/energy_efficiency_3.png.mcmeta"
+hash = "9453ac845d885c15d382a86b3cb1a5d545bdb6475c3feabad2830aa632e3094b"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/protection.png"
-hash = "93793b151b95177e7d5cb6280fed8f62f6c5d0514301bd89cf5da8aea5f49305"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/enveloping_bubble_1.png"
+hash = "5dd7d0100f980c9b881f0143a229cc13696925a84369e744ad6af2bd851fbe49"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/punch.png"
-hash = "006a71a4fde773d90f73cf5eecff5d55a0e563b1bf53284484bff4889345b5c6"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/enveloping_bubble_1.png.mcmeta"
+hash = "e93f6b44a93466ae3b7fda844593e33c6ed1131594932625e1111824ac52d7d2"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/quick_charge.png"
-hash = "f1ca2f874ed2dfe39370eabb41eeda7b384851964afbd729ae29a40c8d0a3f90"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/explosive_flavor_1.png"
+hash = "7e7418ca9d12521ab4cf7c50ff78faafb745ec30491c8a62931582e886dffc0f"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/respiration.png"
-hash = "8b4bba0c51bb5ec00c3a83c9bb9be2dfccf1ad1d93f545924f9cf0beaf1244f0"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/explosive_flavor_1.png.mcmeta"
+hash = "d70384d02694888d5778696fc29efbdf710b69e447e7fe6118b308610a780218"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/riptide.png"
-hash = "c65081bdcc3ac122e0bb1ac5f08692d7f911d3c7a98dd1df54e2865bf4f20a32"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/far_flung_1.png"
+hash = "f2c721e62b1fc84d5001044807bd8366a004d1afced5326446b13ed8ff8fcfa5"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/sharpness.png"
-hash = "72f89c049ef8427164e5b9a2a92e27aafc2dab64fbe45086ce324b903dcd28c3"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/far_flung_2.png"
+hash = "900d234d6e36878d182325d27a918d75417e73e291ece9ec0dddbfa3c964e9ec"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/silk_touch.png"
-hash = "aa8d5a863547019f9ff988a753ba4804fd8da6ace9a0344e2cd53c87822342d1"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/far_flung_3.png"
+hash = "2af6b39ee3e4f0d7074d6353d2d141615d45eab4adf5266d5b5cb2a19ff44b2f"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/smite.png"
-hash = "39562a483284878e92a2a3afae17241bbb5a7c394ea9118f7c985b397b0a5fc8"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/far_flung_3.png.mcmeta"
+hash = "4916464f45fe48606d919de1e48192a4ec0dac3cdc440dc300d5adf02a6dd23e"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/soul_speed.png"
-hash = "36511f25227510acf7713544d73cbae622f482e04987328a15dd6607cd6f6427"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/ferrous_haste_1.png"
+hash = "795408c68110a5058864710caddc5c0f0cf9d2259e591438478871d5b11c83d5"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/supplementaries/stasis.png"
-hash = "c6ac847ca0782e41d1cd31c35b00f9b906fa9f550405ad23a56d0dff0c1fc45b"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/ferrous_haste_1.png.mcmeta"
+hash = "0ec3f50257fa7197499dce4ccddeb7258a6950ea4136110d093293764e99f145"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/sweeping.png"
-hash = "4920f645fa546133bc2d3fc951e9ac1f91e035388831559e7bdd4fbc399ca6ab"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/field_extension_1.png"
+hash = "cfe0e3aeffbd015d78e828108cbd1b2bed16e581cfc784f2b951953893abc1ce"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/swift_sneak.png"
-hash = "bb8a985934fdd66690b712eacaab44627e294504a5109488ff51bcacc99e8e2a"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/field_extension_2.png"
+hash = "2632c93f743341fd9e77175d3c83bab82cfb91561e1ecf087c4f91a12d542ce4"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/things/retribution.png"
-hash = "55d5c1cd57167bed898b27c57f8d53f4bd125157fc62908187c5bead703712ce"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/field_extension_3.png"
+hash = "1f8c62423a90f9feaedc22f60013c2ac5838180dd53c2fb1f7fa7671e807e00c"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/thorns.png"
-hash = "11e0850f3b7ff71b8b1329433d5a1aab212c310aeff63cba3fe73d98ceaebc52"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/field_extension_4.png"
+hash = "a0efc134f02a74afd27a8b76b609e84d1a3f5c5abb2b83344155c27cd9cd55e4"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/unbreaking.png"
-hash = "5e36117be5aee7be5fd3b5565b6404f8b38eab9c7d69c4ddf9d11ac55430c895"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/field_extension_4.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
 
 [[files]]
-file = "kubejs/assets/cmh/textures/item/enchanted_book/vanishing_curse.png"
-hash = "469cfa8332dbea54e9a717e52ce796cde7d50e6ae5c15952948c8135944deb37"
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/flinging_1.png"
+hash = "721e198409a9338595bfdb7fdd93e44049a2db4b62c68b1d359ba7fdb2d8eef1"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/flinging_2.png"
+hash = "5a40a309f83c028f316433e8b78757009c587f5a54416b6b9b170dd4d98ee3a9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/flinging_3.png"
+hash = "f4cd8284880c7b782ec3298e30e7153b9c98fcb815cf7a613058250a7071f8f6"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/flinging_3.png.mcmeta"
+hash = "a2639f199c3d0dcb66f26cfea6b8137b4c7b130b75874c14c4d5412c6771beed"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/gamma_ray_1.png"
+hash = "57cc2872c40a5050c6578b145c4ed1f5ecd6516ca766e756405453aa52faa6cf"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/gamma_ray_1.png.mcmeta"
+hash = "9453ac845d885c15d382a86b3cb1a5d545bdb6475c3feabad2830aa632e3094b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/heavy_slam_1.png"
+hash = "42b83975fe1bf84706a3c0a34071fba95d7a8554b7ba2fbb4611e88a2b4e75e7"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/heavy_slam_2.png"
+hash = "ae496c5713fd94566ebc6de6a1fbb75207f34b3505b89fcbcf43d21aeb85d182"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/heavy_slam_3.png"
+hash = "ec777bc603ad5ff24ee9aee01c5bcb4d62ea3d70cfe87c848903685861df0265"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/heavy_slam_3.png.mcmeta"
+hash = "1525b230e9defce6dad231108b40541df4fb174743968462a53898de1f9a6c48"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/herd_phalanx_1.png"
+hash = "b7712628ada79b5016d9bef13a314aa0429bf88151a2aeb19af45361dab3ecb1"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/herd_phalanx_2.png"
+hash = "89139b62640453497134db57189b3bea0c59d8bb75b46994b38c3d0c9142e300"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/herd_phalanx_3.png"
+hash = "e942eae84eadbba8cdfb57b58392e5107b88b4b187f96271718a4172c48fe680"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/herd_phalanx_3.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/humungous_hex_1.png"
+hash = "0ec3997b60da71ef6aa3fb439ade4afbb7fc363f87219175580c140ebad687be"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/humungous_hex_2.png"
+hash = "9473976bf46f6cb237b9733ae74d3f711d37abc1b019c152e3e6b3100849e7dc"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/humungous_hex_2.png.mcmeta"
+hash = "f539163775714a415cc571439539199e6f64e785c8e28e8eacccc39b96cfaba6"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/impending_stab_1.png"
+hash = "a8e46f9515f618939703f22f625ff6b2f6ccfeba2e022ae775f32fab19f31814"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/impending_stab_2.png"
+hash = "f8fd8c64c5f1ea5f04436d8168f88ce47c6d9d723eccb2777a12a981a647b200"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/impending_stab_3.png"
+hash = "ac90b10e44e44d1e13a5e3d4931710145f4726daccc334d879fd3032a28a3704"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/impending_stab_3.png.mcmeta"
+hash = "a9128d3ddd1f7660aa41e1a2e5eb6b49cc9392c345d077bfa05c42126ce2a788"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/lasting_morale_1.png"
+hash = "b98f930e8fa2262291d2b647f9be84e61eca1812a4aa391a1417d44373883e72"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/lasting_morale_2.png"
+hash = "574d3dad3ec7a609fd54994616777eacc0c2779c78cdaaa0e19434b9dde004c3"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/lasting_morale_3.png"
+hash = "17f977e2b77a59617183795b7496f5975bbd8de4df1c12c198fd3f9f8636628d"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/lasting_morale_3.png.mcmeta"
+hash = "a72b5e2025d3503181106737d87d8e2735368dd6499ff1e38a9199b8475c3fc4"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/multiple_mint_1.png"
+hash = "673a7163f5633ae5510dd0f0b6438ae2cb658e9b1d29df41e45e6f5b585ad20c"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/multiple_mint_2.png"
+hash = "828cda22956dada5371699af0478e0517fbf8744ca25e192f18dd02e91b411b9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/multiple_mint_2.png.mcmeta"
+hash = "9453ac845d885c15d382a86b3cb1a5d545bdb6475c3feabad2830aa632e3094b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/peppermint_punting_1.png"
+hash = "70fe0169bcfb769a10785f7bbbb14d824cb0b86f492be2b24b74ce70f5fa3ef9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/peppermint_punting_1.png.mcmeta"
+hash = "08c82ca5894258678244106b13bd35de2225d402aee10e296961dbbb7ded4452"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/plummeting_flight_1.png"
+hash = "a6bc5cf204c2b92d2e160cc1c0ecc93411797c5dddae2f104c5b6e439e1b59a3"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/plummeting_flight_2.png"
+hash = "a5003ec79fa62a40dbae006206baf49f6eaa6affc8109a672df1a8430740194e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/plummeting_flight_3.png"
+hash = "bc59d40cf16c60aca580fe813469e78e32ede1ccf7d08d4d315218b2b623c569"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/plummeting_flight_3.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/precise_volley_1.png"
+hash = "64ca2800306eb9dd83f62cc8c006c3014a4466a9bf0f16e4cda115cc8618d86f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/precise_volley_1.png.mcmeta"
+hash = "76b4c992e8be6660ab440a31cddf962489465e9a5f599c427c91ad08ad42278b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/rapid_possession_1.png"
+hash = "3954eecf50018c23ab82066b0a69b868e9e933192f3715f9bff56cc62b8bd407"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/rapid_possession_2.png"
+hash = "09aee61d7ba342c4d94e36a54b76109a64f368579d9d2e5c5212bc958240edb9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/rapid_possession_3.png"
+hash = "52f86ba655ea93a999f4dc30b43a94a48e2958d3644fa32cfba7c3b9974c2e28"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/rapid_possession_3.png.mcmeta"
+hash = "76b4c992e8be6660ab440a31cddf962489465e9a5f599c427c91ad08ad42278b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/relentless_darkness_1.png"
+hash = "5ee140d6d00547f56c6786ae8007baf0c3ea799ad1eb14c72e2597cb73fc2a80"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/relentless_darkness_1.png.mcmeta"
+hash = "76b4c992e8be6660ab440a31cddf962489465e9a5f599c427c91ad08ad42278b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/sated_blade_1.png"
+hash = "d28c85ecb422637637af5d77960a40b48e9e132c54095d7f5a90f69abcb646c0"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/sated_blade_2.png"
+hash = "ab6134e95918825618a738cfdad6e5f88255b417fe966e650de1e7c43a655691"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/sated_blade_2.png.mcmeta"
+hash = "f539163775714a415cc571439539199e6f64e785c8e28e8eacccc39b96cfaba6"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/sea_swing_1.png"
+hash = "dd671deb5e6c765943ffdc9b62550663b93fcc2f83bf7b3bade6a57ef01ce913"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/sea_swing_1.png.mcmeta"
+hash = "fe776a35fdd7d0fcb7ee35c12a7134c775610963dfebbd2f75290b8461487f0f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/seapairing_1.png"
+hash = "9d1ee0535fffa83c19cbb2e03ae24ec1910345cce5bbb441a56cfe755c46d4ed"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/seapairing_1.png.mcmeta"
+hash = "9453ac845d885c15d382a86b3cb1a5d545bdb6475c3feabad2830aa632e3094b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/second_wave_1.png"
+hash = "f9194fd0ec0619529f714c9c7711b3ade48af3c87587cc6fa3301c8833db016f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/second_wave_1.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/seekcandy_1.png"
+hash = "933d4d1e677c448a74a3bc7776c4a6198c1f346b8f46fb29271bce81fb9785ef"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/seekcandy_1.png.mcmeta"
+hash = "fe776a35fdd7d0fcb7ee35c12a7134c775610963dfebbd2f75290b8461487f0f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/shaded_respite_1.png"
+hash = "cbbe7ef84ef56a12d4c58bb8a4bf713ec43397cfc5bf72fee1923834c90dae47"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/shaded_respite_1.png.mcmeta"
+hash = "a9128d3ddd1f7660aa41e1a2e5eb6b49cc9392c345d077bfa05c42126ce2a788"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/sharp_cane_1.png"
+hash = "5bb81697fb89242f2d58fc42b9dada2894bffa826d98fb34b3986a2939f8044c"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/sharp_cane_2.png"
+hash = "688d11b7b9fbaf1eac8671af529e9f1f9f8aa98c3dea242f94c78d56260280f2"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/sharp_cane_2.png.mcmeta"
+hash = "1752d097abf3303f92b0c5efd73eb5f8bfa26378706cd98160a14aa81ea131a8"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/sightless_1.png"
+hash = "e600c5d4f05fae2be79a212b120aad6c1a5b1c0479a069c106110436481975d9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/sightless_1.png.mcmeta"
+hash = "1752d097abf3303f92b0c5efd73eb5f8bfa26378706cd98160a14aa81ea131a8"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/soak_seeking_1.png"
+hash = "1b42fe41b85233f6e25c6a2c2c4eab41a8d8fffc94042f0cc3346e39d8406ee3"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/soak_seeking_2.png"
+hash = "d10bbafd15820d80eb51d146854e349d986f34d6ebddbfb0ee74c0e02360c8ae"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/soak_seeking_3.png"
+hash = "44070228c505397dafdbac6ed63edcd86b589116354ae3d9d8b8b2f3697478cf"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/soak_seeking_3.png.mcmeta"
+hash = "08c82ca5894258678244106b13bd35de2225d402aee10e296961dbbb7ded4452"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/solar_1.png"
+hash = "5810639878c01fa9ca0bfed883d6e090bafbbe628a624ce7b51f572c02b267ec"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/solar_1.png.mcmeta"
+hash = "f539163775714a415cc571439539199e6f64e785c8e28e8eacccc39b96cfaba6"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/spell_lasting_1.png"
+hash = "482edbd139f03994bd94ceb8f562e1478d09e8ddfa97f3d9505c06f18112a34f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/spell_lasting_2.png"
+hash = "eeaee3dfbd585adcbdce03389c6fc144529f3a89f381bad9ceacdb66e96b9f0d"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/spell_lasting_3.png"
+hash = "33f013c9c9f91c471a66d10a83b6463d3673c3c7ae4de1d2bb54142731a05789"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/spell_lasting_3.png.mcmeta"
+hash = "9453ac845d885c15d382a86b3cb1a5d545bdb6475c3feabad2830aa632e3094b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/straight_hook_1.png"
+hash = "9b92e063d5c160840a0955d3efa9002ca223bf8b630e147025aedf43f6a8ee03"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/straight_hook_1.png.mcmeta"
+hash = "9453ac845d885c15d382a86b3cb1a5d545bdb6475c3feabad2830aa632e3094b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/swiftwood_1.png"
+hash = "075f849f95e16489d420928abdaec94d1d4482e11636714b2fea38f78127ab3f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/swiftwood_2.png"
+hash = "28ab3a671214e4c6712e14cf061578592be4641d2b6912b8df474620b3fd6561"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/swiftwood_3.png"
+hash = "665944d5086846377275a9e1ba1824fd3d4955e826c154d89b86a5a137ecd946"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/swiftwood_3.png.mcmeta"
+hash = "303aca7c7314266735fea037b02ec181b8c01c9dd200511ddb2abbc01f49395d"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/targeted_ricochet_1.png"
+hash = "ae2c0f07de5ecb50f0f86b20eacdc8f53945f11340ceb559e66107a1efb18521"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/targeted_ricochet_1.png.mcmeta"
+hash = "4916464f45fe48606d919de1e48192a4ec0dac3cdc440dc300d5adf02a6dd23e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/taxing_bellow_1.png"
+hash = "6e2b2a73626e955320372827fc546d9bd7c002af447ffbfc370c96800972ae37"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/taxing_bellow_1.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/triple_splash_1.png"
+hash = "e5971a4d02b489cabbffec5d8bcb67f93534b4a3a36aa235acc84da497ce88af"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/triple_splash_1.png.mcmeta"
+hash = "d70384d02694888d5778696fc29efbdf710b69e447e7fe6118b308610a780218"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/triple_split_1.png"
+hash = "b65a78383b2d053f3d883b23de0fa86ba31d2f6821c9b8045483446b9af12e60"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/triple_split_1.png.mcmeta"
+hash = "76b4c992e8be6660ab440a31cddf962489465e9a5f599c427c91ad08ad42278b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/tsunami_1.png"
+hash = "253936a33b97e38a68a96a0c61199a788acf30396546a954ed0a12bd4c669cc2"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/tsunami_1.png.mcmeta"
+hash = "af3faf0a18f4272a91430e13207581c944318153dfe46b6037a9e0e2d1767c5a"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/twilight_perfection_1.png"
+hash = "bc1f28cc122e4648271da74859d7bbd76a5f4818b6f703e9e0a084c2fd4f4454"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/twilight_perfection_2.png"
+hash = "5974551a2c8bcf244a7e1f5d2d2db4036449305525b86d663ae3596818ea68b2"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/twilight_perfection_3.png"
+hash = "02312e21969c4051229b113bed09283a2bbc2e341318cd99cf9667d3500216fc"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/twilight_perfection_3.png.mcmeta"
+hash = "1752d097abf3303f92b0c5efd73eb5f8bfa26378706cd98160a14aa81ea131a8"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/x_ray_1.png"
+hash = "e4f292741c1c39326e315091e43a4f6c313aa06a97611bcfed71deb30d9ec750"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/alexscaves/x_ray_1.png.mcmeta"
+hash = "a9128d3ddd1f7660aa41e1a2e5eb6b49cc9392c345d077bfa05c42126ce2a788"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/aqua_affinity_1.png"
+hash = "18d176ca9348057bc16a868c4ba6b9c5e6b54da97c990915f3397786ecb93ae9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/aqua_affinity_1.png.mcmeta"
+hash = "988a680abfd992ae7ac7dc528d5ecbde7c942902643b75bf25adf1aa13630919"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/bane_of_arthropods_1.png"
+hash = "00541d881999a606ce687663912dd9ea8c833a3a76649f3b85c181088606b17d"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/bane_of_arthropods_2.png"
+hash = "55c7ee1245204a162ae91cdc0314e7c22b76709d511a1b6eca5496472916ba19"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/bane_of_arthropods_3.png"
+hash = "ab701bbceeda811f0796f6d39ec5f0d9c477c9f8ef6161fd5c1627193fde8130"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/bane_of_arthropods_4.png"
+hash = "fb833e7551abede69e8f790840b89c467ee87d6d8045a4369c692ef4efe5fdae"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/bane_of_arthropods_5.png"
+hash = "b59374b4f12884ab58b8293fdb60fcb68132069047c56d878a6dab9580af77d0"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/bane_of_arthropods_5.png.mcmeta"
+hash = "4916464f45fe48606d919de1e48192a4ec0dac3cdc440dc300d5adf02a6dd23e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/betterarcheology/penetrating_strike_1.png"
+hash = "98fe9626d6f3d6cb1a71aa5a5536f437b14a51d79c28981199f05dfcdcadd71a"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/betterarcheology/penetrating_strike_1.png.mcmeta"
+hash = "d70384d02694888d5778696fc29efbdf710b69e447e7fe6118b308610a780218"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/betterarcheology/soaring_winds_1.png"
+hash = "110fac03fb6ffad61d9745dcafcaf3e7d7b83dfd9a579c74e8e529d342a74d6d"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/betterarcheology/soaring_winds_1.png.mcmeta"
+hash = "0ec3f50257fa7197499dce4ccddeb7258a6950ea4136110d093293764e99f145"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/betterarcheology/tunneling_1.png"
+hash = "2bf54b507275f9887a4220882177b78df3b5be700bbebb06f160000cc105e8e7"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/betterarcheology/tunneling_1.png.mcmeta"
+hash = "9453ac845d885c15d382a86b3cb1a5d545bdb6475c3feabad2830aa632e3094b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/binding_curse_1.png"
+hash = "4b5c0e801c892d2813617590f046b976bc6e144348714a98119f92bdcec34b8f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/binding_curse_1.png.mcmeta"
+hash = "a6e77b04cbdb213ae98b51568e26351456e50f5419416183090bacb6a737ac0e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/blast_protection_1.png"
+hash = "8c5b16b5910a430cd98e481b0005bb5a5ef3bd82a5d789efc3225dffd2606a55"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/blast_protection_2.png"
+hash = "dc35e0b20df251a56cf106fff85794811e2462e026cbbd8863855c0f03f67baa"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/blast_protection_3.png"
+hash = "d835aa5ab10e49c12740e915c4dbf0e41d54d0b4b02f15dba0705061e3e0216a"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/blast_protection_4.png"
+hash = "1c923ce410c2257bb858dea78fc994ae6577f6b79752652f32684fad3920e4be"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/blast_protection_4.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/channeling_1.png"
+hash = "cb53739b4b472f1c03d80dcdee19a61831fed1cc907ca07595792f779cf0230f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/channeling_1.png.mcmeta"
+hash = "0ec3f50257fa7197499dce4ccddeb7258a6950ea4136110d093293764e99f145"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/greed_1.png"
+hash = "45b884b0be2f0ca8bf01ce9180ceea048b12296b2a63525badc0deee1112c0a6"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/greed_2.png"
+hash = "0ec8ef362b9ee223fedc375ca2ba627ce5f17594ed821a8bdb53a583948a1cfe"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/greed_3.png"
+hash = "d621f12dfb77d7b87fd11d32b0d499b16d200503fc9167d57adb550f081b77ed"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/greed_3.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/necrosis_1.png"
+hash = "f0ebac8b7802b53f74d57ee5c319a9a7ff86bda0148715c8c506a455bbbb0b24"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/necrosis_2.png"
+hash = "282cb7fa5f6bbdddfe9479c3efcf3352afe29c92cdd1a970ffb45882d54669b9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/necrosis_3.png"
+hash = "d5e4dbaa48d04cca4e6b047d58d3282154b56201e35d87d9964868ec09acf582"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/necrosis_4.png"
+hash = "5f019d87230fa68bc93ffa33cf22c4de4919f504f1a4270741c491b2f9a159f5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/clutter/necrosis_4.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/create/capacity_1.png"
+hash = "8568f2328f5730ee4c7a8df22f71c7d91fb86fc131caf9e20009701319be4588"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/create/capacity_2.png"
+hash = "077127d74174d56d17505e85991feccccd7f9775186780233d83c7b71dd8460e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/create/capacity_3.png"
+hash = "d16949350066704947920d9e2c5fd459139f3a1f86738bce9c2a65b8c371d731"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/create/capacity_3.png.mcmeta"
+hash = "a6e77b04cbdb213ae98b51568e26351456e50f5419416183090bacb6a737ac0e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/create/potato_recovery_1.png"
+hash = "271f40b182bbf155d0fe7c45c8a5a434c8476bf7f17c22586def6f20b08aa006"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/create/potato_recovery_2.png"
+hash = "338b474be6166e4ee29e70574f2ff2f7cb0ae83741b28a5b2bb4795a26c26cf4"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/create/potato_recovery_3.png"
+hash = "9329172f82bef6e687773f2e2a1f0f94b8c5b1504f1a7d49ed9d80c675b11c5d"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/create/potato_recovery_3.png.mcmeta"
+hash = "76b4c992e8be6660ab440a31cddf962489465e9a5f599c427c91ad08ad42278b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/catalysis_1.png"
+hash = "3d0fb409f2a23b97e13ca4d9a805872b8632c7c5a613dd752ded290ecb29859c"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/catalysis_2.png"
+hash = "9d4b109d6941bbd9fe377497068d96a084ebc97bc6f9734311fa0ee1d3b0e854"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/catalysis_3.png"
+hash = "151f0f209dd0918612c89af290a310235020f7e71f0a7c8a3500ae1a8d8ab592"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/catalysis_3.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/sculk_smite_1.png"
+hash = "edf24406eb37b4e4c336dc5429b69e82d1e3de6a334e214f2b644ea10749fbc0"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/sculk_smite_2.png"
+hash = "8cb8182ab870285c56cb091c880460fad07c26a97bc4e0745dfa6bc0cb494ad0"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/sculk_smite_3.png"
+hash = "6b6eda344ec022e5644015dc0544656c28275408893e60c4c7e35bb260758f83"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/sculk_smite_4.png"
+hash = "644e763d81f76442d6e0785acc3cb1ddbb5a968eecdf5874259fc9d505015f7c"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/sculk_smite_5.png"
+hash = "615ab3efbfd63bf957444ad28ce820eaa14803d83812f418bd8424353ce1c4f4"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/deeperdarker/sculk_smite_5.png.mcmeta"
+hash = "4916464f45fe48606d919de1e48192a4ec0dac3cdc440dc300d5adf02a6dd23e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/depth_strider_1.png"
+hash = "511115376fa01c128a0bb7d33737f6805adb9e8e15ac4318afc868753bc9a0ec"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/depth_strider_2.png"
+hash = "32b6c6970d3f97a3a1618c2bd5f036d05594636827a331f52690af441f02b45f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/depth_strider_3.png"
+hash = "1154042cc92f091ee3983237b3f3210cc8472871fc4d06a384abc37d76f6e241"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/depth_strider_3.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/efficiency_1.png"
+hash = "7e1f76b8e6a9e728edcf83a49698befa6d7532b7ac720cc5cec854f34432a4c9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/efficiency_2.png"
+hash = "2d395a527f264f988384b1e1053ba3e0e1445cb652f18fd0770407e9be5d8791"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/efficiency_3.png"
+hash = "9d919809fcdd141b6c777d4f8c749616d0197b8c3d3178e4e6472c76eb6e5fd9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/efficiency_4.png"
+hash = "afb5c1ceea0e4e383f65032e9708d46cb216f9c9c1ab896352e75eb6ddcbf7da"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/efficiency_5.png"
+hash = "c9f4ab9f51108b32f7355091999cf75bafde703ae1b6fc6b30e0b786151ce51d"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/efficiency_5.png.mcmeta"
+hash = "4916464f45fe48606d919de1e48192a4ec0dac3cdc440dc300d5adf02a6dd23e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/farmersdelight/backstabbing_1.png"
+hash = "461df3228edc751a428ba0727048538531795a81cdfc18a09640b37dde71a5ea"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/farmersdelight/backstabbing_2.png"
+hash = "13288539b4361fdb9fd6b73b5cb774fe6321c845a193b45bdaa1b1e7760e1bca"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/farmersdelight/backstabbing_3.png"
+hash = "a603f19fa1e142142a3629715259a7b2c0f5941454b00a11a29d7fe71d466a36"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/farmersdelight/backstabbing_3.png.mcmeta"
+hash = "d70384d02694888d5778696fc29efbdf710b69e447e7fe6118b308610a780218"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/feather_falling_1.png"
+hash = "b415140bc39a7884163d64f5c80985f83531b9fe2a0a3275f7856f698b326349"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/feather_falling_2.png"
+hash = "a854ed9b9d6efd6272a9360047775776a1e034374f13555018f705265784ca27"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/feather_falling_3.png"
+hash = "a37303e6c4d6212283b8a3fc298ad0d44b9a47686e4d5d427d2712d1cbcbd0e0"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/feather_falling_4.png"
+hash = "69ef2d2b1a1271779bd840ea83c8cae040f4f63bdbca8fa2e609699094152dfe"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/feather_falling_4.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fire_aspect_1.png"
+hash = "c48cf0ea12146874847a6201ed0bfa095c480c2c66b3713449f37267cd9bee2d"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fire_aspect_2.png"
+hash = "3b80ad5f597213ab96199417b880629ed486b451cf94823394524c4ea895165d"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fire_aspect_2.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fire_protection_1.png"
+hash = "d706f771079dd75b65ac2a7738c39bb21e13aa487e15be579843e3018fd73c98"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fire_protection_2.png"
+hash = "3a8092d0fa0784e85c8efdc7eabb94956316ad9cf57765b6d41335a747225a8e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fire_protection_3.png"
+hash = "77967623075ff45bc0249a5a0ef544da12ef2927031d2b3b4e58541bddc11d58"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fire_protection_4.png"
+hash = "1b4bd9a86c3ef3b8d603520cd05d2e5f5e73235a73ec8e3b21125dd2f4f491f4"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fire_protection_4.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/flame_1.png"
+hash = "2cd1d2de4f0aa592b53beb62bc69b205a8f15f014e5f749cc21d28d593d7fe51"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/flame_1.png.mcmeta"
+hash = "0ec3f50257fa7197499dce4ccddeb7258a6950ea4136110d093293764e99f145"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fortune_1.png"
+hash = "5484b8cf4d2a9fa1ef1738ae83f0645025e8dc9e323d2c4627b6881518c5af23"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fortune_2.png"
+hash = "643ff98679bf1c17fa410e729aac0f8a19579d82e52441e64ca4006e3f8d1d97"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fortune_3.png"
+hash = "a82ec6b618fc69ae1ee7f9548405e4a5ca7b450fd90f7774eb3da8c019ad037e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/fortune_3.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/frost_walker_1.png"
+hash = "1f9c6264b5102f274b0a1c714f3ef71241c237497c0c9d654110aa76d8f2ef91"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/frost_walker_2.png"
+hash = "99ae30cd0bc73b050910c37cede6638fa0e43b8ea917bf43a52b468050762603"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/frost_walker_2.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/impaling_1.png"
+hash = "30dc26158f198a16150f38fd4e8f55c08c772bbfec3135510f71b447fb78d379"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/impaling_2.png"
+hash = "bbd3c00a07519b804b13ef5b7e5cfa06347d68345f6cb67e8d408b016399241c"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/impaling_3.png"
+hash = "48538b055957b2f6c19b3a7c13a5e1ef1cb5c490547868267c03196df0e10fa5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/impaling_4.png"
+hash = "538950835a66ce36f161ae462320f2827ff80d9a0301a876753df07d141c4fab"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/impaling_5.png"
+hash = "0718d44140c0168ade4549f62eeef6052d2310428473b45a948a48e2fd408133"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/impaling_5.png.mcmeta"
+hash = "4916464f45fe48606d919de1e48192a4ec0dac3cdc440dc300d5adf02a6dd23e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/infinity_1.png"
+hash = "cf4506afafb223c9635f4f4469eec950e2b58ed07e55c5fd1d189f3f31ab9333"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/infinity_1.png.mcmeta"
+hash = "639b4855d4c8b24d71b78e3fb96008bbead28c95c7c16c3928cf123372060116"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/knockback_1.png"
+hash = "7f49c1eca2ec32d9164634008bb53a349b8a82e984e40c01dbcd851ddbfed439"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/knockback_2.png"
+hash = "dc16bff126d271c026fde14dc8775a642aca8ef70bb01ded3a82d2dda19cfc41"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/knockback_2.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/looting_1.png"
+hash = "f95bb4b65552adb4e72ce8ff887302df8f97bed8cef851cba5984b1c1733dc1c"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/looting_2.png"
+hash = "0d6fde1274add0152190181214e2ce25581c176e2e32d4e4537d4b07889cc2ee"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/looting_3.png"
+hash = "3b28eea2f8f28db809d921c94a0fabf114ca3c49b921a314b9a984a4c6671834"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/looting_3.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/loyalty_1.png"
+hash = "682fba501fc298591bb0316bfa7e649fca9f807e867dd125f2c1acc4ad380498"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/loyalty_2.png"
+hash = "2fa99cb5f08e641dcc4358146fb058b245c74431ff7b869648a20f1217744984"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/loyalty_3.png"
+hash = "da4dad5603610d619781cba4395fdafae8b3984b92563b9fb4d265ebe00a95d1"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/loyalty_3.png.mcmeta"
+hash = "76b4c992e8be6660ab440a31cddf962489465e9a5f599c427c91ad08ad42278b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/luck_of_the_sea_1.png"
+hash = "3ea7b1edaa8ef8d3fc073ff0c6e90afd1221d485c989cc9dae773e4070ae9f0b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/luck_of_the_sea_2.png"
+hash = "923ea83c4896a1596d7e44e5e420decce8f109c029b5609d143b8a1078628e6f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/luck_of_the_sea_3.png"
+hash = "18cd6796b379ff1045fff6184072dfc724f60d3a7db1b38a01dacaca35bf287b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/luck_of_the_sea_3.png.mcmeta"
+hash = "a9128d3ddd1f7660aa41e1a2e5eb6b49cc9392c345d077bfa05c42126ce2a788"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/lunge_1.png"
+hash = "b8afac49d0c9da025e250acf544f7785fd1ea0847c1094cd77547e7f49bbd1a5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/lunge_2.png"
+hash = "878cc8d7bccbbc8f9a23b93134558011199679f95bfb0216fb2bd928a7ba515e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/lunge_3.png"
+hash = "649c5413de5cd5cd2474a606c9c8ef5788b4fa2865dd07fa8415908dc32a4f34"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/lunge_3.png.mcmeta"
+hash = "0ec3f50257fa7197499dce4ccddeb7258a6950ea4136110d093293764e99f145"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/lure_1.png"
+hash = "3fa277885380e393430e84a22b293d50178aa21a5871db1ccadd1f34404c1a68"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/lure_2.png"
+hash = "e240049b18f6a45316a1cb2394df94ef23aa0a282213c0417115d9f449015d38"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/lure_3.png"
+hash = "a86a2eb717e168ec3115d581e9825b2aead6e70db3683e31a5adfe70e6d30ec0"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/lure_3.png.mcmeta"
+hash = "16387297e7f6aeeba86f1b27033b20bec0f4a1de89a1feb0bfe25249b1a1688b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/mending_1.png"
+hash = "3ea44fe8e30e2a1604b0a03242ab2dc4201582e942a032a43855f10a07a1fdf6"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/mending_1.png.mcmeta"
+hash = "a6e77b04cbdb213ae98b51568e26351456e50f5419416183090bacb6a737ac0e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/multishot_1.png"
+hash = "089474b9630add66f06fa2c5922a851bcd703332104aaa91f5c54e2766e25ebf"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/multishot_1.png.mcmeta"
+hash = "1525b230e9defce6dad231108b40541df4fb174743968462a53898de1f9a6c48"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/piercing_1.png"
+hash = "47bc6622ebc85d5f6f7155511b7807cb564b62fb7184dffbf4b44ceba0186e97"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/piercing_2.png"
+hash = "639b59054cc2a52d0fd99ea0933a3dbede267d9e8e79b601becebc56b276fc80"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/piercing_3.png"
+hash = "93fa11db8725f3a51ff38e17771ec6b17835179c004fcdc154a1414fc9192b46"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/piercing_4.png"
+hash = "43c878f12f80eff9f4c997d404438ae712801b5f75173b3b6ebf8019d2a56a73"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/piercing_4.png.mcmeta"
+hash = "76b4c992e8be6660ab440a31cddf962489465e9a5f599c427c91ad08ad42278b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/power_1.png"
+hash = "b5f0b1c59809bb510c4b92963da963363ba59903476bd338bdc589ec0ec5a6ca"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/power_2.png"
+hash = "d57ee4325025252e9437077e3d42d309d3c0029268e072e15f5122f0a64f521f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/power_3.png"
+hash = "7c31e9a461b7ef52412c6ff9211b71af4856d88d8499d1388e39cb9dc3808817"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/power_4.png"
+hash = "3bf2e8d13a9a2a3ba9fa14b643e43c44fcf1135b07b38832d5a6018d7aca6a71"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/power_5.png"
+hash = "08df203f90bd8b00c4db9b21f33a0b0f78ccd4a2eca23f08182b187bc956f543"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/power_5.png.mcmeta"
+hash = "4916464f45fe48606d919de1e48192a4ec0dac3cdc440dc300d5adf02a6dd23e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/projectile_protection_1.png"
+hash = "0cbab37f824ddde3058cb30cab238f18e59cf22ccaa845cc6fea5cdd119b5197"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/projectile_protection_2.png"
+hash = "009763404b15542ccd0cb801f937fb63407cfb920f225b4c81c1551f31a17ed9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/projectile_protection_3.png"
+hash = "3bf8f530b8825a058834a6c804282865b0ef6abb57196008594a31a70f25ab09"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/projectile_protection_4.png"
+hash = "20d67625084a0242053075d3e4631826ea98c6f4a1c2f5608e0b175eed1ff594"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/projectile_protection_4.png.mcmeta"
+hash = "d70384d02694888d5778696fc29efbdf710b69e447e7fe6118b308610a780218"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/protection_1.png"
+hash = "ec08269a9e3b9e0a5afbaf15e1bd6e4c50f7e8919a6cf1885ba69ba5a7ccae97"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/protection_2.png"
+hash = "2c215d81bed05c32992d98051821378bfb12ee68d2eb6efdb7d76339c5fba8f1"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/protection_3.png"
+hash = "dddd4232093df2eefc633c6071e5787b74a424e3ee35fb485de8e7761b4bb564"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/protection_4.png"
+hash = "95ff050cac65aa1010e9cece0f6c3efedb627e76d21bbce66fe284b2c2ed6072"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/protection_4.png.mcmeta"
+hash = "1525b230e9defce6dad231108b40541df4fb174743968462a53898de1f9a6c48"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/punch_1.png"
+hash = "1f60b1e1722db015763daf0dc7c69257b866645ae763f35ea75d9d73705bd6f0"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/punch_2.png"
+hash = "a27d1a40919fd2ef8b3997cdbb761f238d881f5994b9e405947af0321d5316f7"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/punch_2.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/quick_charge_1.png"
+hash = "07f33c9892346fa73802d880502cbec44606bf1c9bc92091fb519a0c99936dc8"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/quick_charge_2.png"
+hash = "49d00beea5acc85df419ef20bc0d93f179a729f6eec0e7f3e72fdcbb12881875"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/quick_charge_3.png"
+hash = "bb5fa8240182c34534551b38770f11f14cd7159f1bdfa87e089748f8d2a51e30"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/quick_charge_3.png.mcmeta"
+hash = "d70384d02694888d5778696fc29efbdf710b69e447e7fe6118b308610a780218"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/respiration_1.png"
+hash = "481813d5f3010c20a5d66932434418b957e664acd9ba0232b32eca96a89d5154"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/respiration_2.png"
+hash = "2c82d5cdc78928d8d0455a14d85fcc48b8c3f670644af002b25cfb3cef0c36dc"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/respiration_3.png"
+hash = "4e600cb0a3dcb91159a1f1590d59c5c0edc51a76a44b27671a98865c7bb4fc6a"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/respiration_3.png.mcmeta"
+hash = "a72b5e2025d3503181106737d87d8e2735368dd6499ff1e38a9199b8475c3fc4"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/riptide_1.png"
+hash = "001daff5f79c268fae353c57d202153be668dd7972f1466463eb2e0a5783599e"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/riptide_2.png"
+hash = "49676d0e31ada7d3790fe3c366a72b6005c370f3362058eb88db2e2282c29946"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/riptide_3.png"
+hash = "15472eff94b7b8c61ac785726760691ae1658e2a7c9fad59f036c71cb6519259"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/riptide_3.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/sharpness_1.png"
+hash = "bf4094414aeb76cf96ac01b26394dec52f1cc31a4bb80b5c0a18f6e58462b98f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/sharpness_2.png"
+hash = "99c61d869e1b208996b6277d604b4e978356b991f11cd81ed8dfd4643e697ebb"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/sharpness_3.png"
+hash = "167c42475398104b4194ead1d4d038400d1b6fef06b69d716cd679ee02c67777"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/sharpness_4.png"
+hash = "13b059b06c03c435729ddd2e7bc7f9717d7a8426bab2d7d4cc6e887536a3da18"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/sharpness_5.png"
+hash = "fed4cbcef0f002911b573a9a9b757b192b39a286c79fff4376589b5e71208072"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/sharpness_5.png.mcmeta"
+hash = "d70384d02694888d5778696fc29efbdf710b69e447e7fe6118b308610a780218"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/silk_touch_1.png"
+hash = "eed855583b533cb075e7cb3a854c731e93aeeab3b747c2ec95a93b742b4044e3"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/silk_touch_1.png.mcmeta"
+hash = "9453ac845d885c15d382a86b3cb1a5d545bdb6475c3feabad2830aa632e3094b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/smite_1.png"
+hash = "1d0b4b198e82d63cebcc7b1eccecd9e02d91fd83dc51d6125bf01d44f17c26bd"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/smite_2.png"
+hash = "ff179a4f96861aed606f254de0f9e5f2e9df774b52d7c6cf0a8e0c741b22814d"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/smite_3.png"
+hash = "ad5cd56394e1dce5a5f6c5d9faae56ef2fd4e604e81186acc57011f151825d13"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/smite_4.png"
+hash = "387c9b4273a278c7244327a6472f11465a99e5fc96441d118dea56840ba845a8"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/smite_5.png"
+hash = "d5c8cc5cca2344cfde676af3b5cd92ee994a5cd078da53fa62cf11b978a1c23a"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/smite_5.png.mcmeta"
+hash = "76b4c992e8be6660ab440a31cddf962489465e9a5f599c427c91ad08ad42278b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/soul_speed_1.png"
+hash = "b074db46b04e7c287353449cebb97ed0a83cb7e7355b2e443e71f2970f80feeb"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/soul_speed_2.png"
+hash = "c736698f436bce37daae468a6424e7cbc81b9fb2d86b4bda577f4cd7ece9b101"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/soul_speed_3.png"
+hash = "3651e12e74b76492b82bc0a1032d495d27bc1d33648a0131c9f4d116a25cd60b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/soul_speed_3.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/supplementaries/stasis_1.png"
+hash = "0c40c99a21a7a36558f3c077bfbc826871466d4d9a2d8bedd6620e3ae046509a"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/supplementaries/stasis_1.png.mcmeta"
+hash = "9453ac845d885c15d382a86b3cb1a5d545bdb6475c3feabad2830aa632e3094b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/sweeping_1.png"
+hash = "f16206f011c01202d3a3364e7210446e6e274f91728878db94076304a32e905f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/sweeping_2.png"
+hash = "20b0d8901371cfe5c9a425911147540de3989a36f95e02782b82e0bc3329ebcf"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/sweeping_3.png"
+hash = "fc5e65565396d61a03b8d9993d53fe91bd7864efbbeacf1908fde464a3dc89a0"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/sweeping_3.png.mcmeta"
+hash = "e93f6b44a93466ae3b7fda844593e33c6ed1131594932625e1111824ac52d7d2"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/swift_sneak_1.png"
+hash = "acbf561d3e5d42e7cd5c0b18fa715bd4da1472a7082b2ac0fcca666b5813696f"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/swift_sneak_2.png"
+hash = "20462f58c2150aa856792ab826a8b4a19aec323644f20c5c339a851f44729594"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/swift_sneak_3.png"
+hash = "e1579696e04a5e771fd4e1add252ab2a7074d2386dbf4ef42f6445beac583946"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/swift_sneak_3.png.mcmeta"
+hash = "a2639f199c3d0dcb66f26cfea6b8137b4c7b130b75874c14c4d5412c6771beed"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/things/retribution_1.png"
+hash = "be8a1fd31c2a1a1251ade262a19d81dc3b1ceace7c0a7ed75ce7c4ebb4aba81a"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/things/retribution_1.png.mcmeta"
+hash = "1525b230e9defce6dad231108b40541df4fb174743968462a53898de1f9a6c48"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/thorns_1.png"
+hash = "b7b9887667b6bfdaf889e2398d04366fc367cd3767ee4ebb91e8315322577406"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/thorns_2.png"
+hash = "7651c7d302699951f34f1dc745a55bf20996455881d08216c24ed7e293e9a46b"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/thorns_3.png"
+hash = "f5d6a8551044e3a96b2a492fa14d4b1501d096f892fe7e5b6346883ec3e42cc7"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/thorns_3.png.mcmeta"
+hash = "409baece876711bb05a8d11d195fc9b1032e0b04bdb742a4d3321c2fe0e48de5"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/unbreaking_1.png"
+hash = "dd6c8d79be5c953c0ec9d4e5e02f8d6cf3a7fb5e4e976aea091ed898b696caaa"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/unbreaking_2.png"
+hash = "ed1cd14a4fc97f48c2127a4014c690af360bdd9ea84a252ffd59d172867c2b52"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/unbreaking_3.png"
+hash = "f1635902537d529aafe058bd5cdfe44c3904100d11b9a5f3eeab2493cad413e9"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/unbreaking_3.png.mcmeta"
+hash = "1525b230e9defce6dad231108b40541df4fb174743968462a53898de1f9a6c48"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/vanishing_curse_1.png"
+hash = "41836ae9fa1ae13738c4c35b55428af3d775dd8bf7619d518d006ac865a83528"
+
+[[files]]
+file = "kubejs/assets/cmh/textures/item/enchanted_book/vanishing_curse_1.png.mcmeta"
+hash = "57fca73be3894e865ead74dd7e455cc552e44fd8c348c260a496b8eb895c8dcd"
 
 [[files]]
 file = "kubejs/assets/cmh/textures/item/ferryman_ring.png"
@@ -3119,7 +5011,7 @@ hash = "083e1b6cee80cfa457a3a872d448c3b49b656a70a21ca85870a35ccfcf935353"
 
 [[files]]
 file = "kubejs/assets/minecraft/models/item/enchanted_book.json"
-hash = "71f3627b23fe91b519859469a79ca353c7b2c91661fb7e5215dbcd047dd6715d"
+hash = "7b75202ecacfa49ff85c14b455680e460030ba6ce46b0def8b2015171290df02"
 
 [[files]]
 file = "kubejs/data/bountiful/bounty_decrees/cmh/atelier_mobile.json"
@@ -6286,6 +8178,10 @@ file = "kubejs/data/minecraft/tags/functions/load.json"
 hash = "e0a799506483bbbd72ef50246f3915a93cf18416ba1c7941648f11b6be86d85f"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/items/bookshelf_books.json"
+hash = "023b28f2295b0143d06b3c2e84ac3f88ef1498aa1326aa80ada4f06339b93253"
+
+[[files]]
 file = "kubejs/data/sereneseasons/tags/blocks/autumn_crops.json"
 hash = "3d87ff31c9a6f56ea4e1f4382400e980d822564ed32dcfcbe7afb2f35429684b"
 
@@ -6416,6 +8312,10 @@ hash = "eabbb4a1e2d75486754cb2b10c120c53df82619c98fee6997abf2e5d0c83d5b8"
 [[files]]
 file = "kubejs/data/stellarity/functions/utils/main.mcfunction"
 hash = "00a41f8b191fa657087bae2581240850fbc1578df47f01f57570502d227fbb3b"
+
+[[files]]
+file = "kubejs/data/supplementaries/tags/items/placeable_books.json"
+hash = "023b28f2295b0143d06b3c2e84ac3f88ef1498aa1326aa80ada4f06339b93253"
 
 [[files]]
 file = "kubejs/server_scripts/cmh_ember_check.js"
@@ -6691,7 +8591,7 @@ hash = "eeec110486888e29c365af342e1993708c3b2cea22676b4d7212127005b05cde"
 
 [[files]]
 file = "kubejs/startup_scripts/cmh_enchanted_books.js"
-hash = "b4289e1549e83d80dcf169ae854d4805dc0636e80be7ce9671f7dac81a9256b9"
+hash = "8e6f0643cb20402b00a9d305ecea7f75627e66eb8789d6fdea6717afe33d61c0"
 
 [[files]]
 file = "kubejs/startup_scripts/cmh_food_fixes.js"
@@ -6975,7 +8875,7 @@ metafile = true
 
 [[files]]
 file = "mods/camerapture.pw.toml"
-hash = "34f25e1e5b2d7d51a9c68a862895b477f19466dcd9c3c6c22e3b911d2855d574"
+hash = "902cfc62d3babe04b3ebbe251076c931ca95129a809d24eb722412ee3b623f4a"
 metafile = true
 
 [[files]]
@@ -7069,8 +8969,8 @@ hash = "d0793a977f58d3483a35bd0f45c5e8c27bafee1a0d4070a0219d4fda159ad753"
 metafile = true
 
 [[files]]
-file = "mods/cmh-book-piles-1.0.0.jar"
-hash = "9a8b520dcc7348c5362206ca82a1641854ba2c2c8226839fabedf660463055c0"
+file = "mods/cmh-book-piles-1.1.0.jar"
+hash = "dc667b8fab402e43584ab8b32953fab3aea95ce9e6f3dd06070914ed7b0d7874"
 
 [[files]]
 file = "mods/cmh-dishes-1.0.0.jar"
@@ -14872,11 +16772,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/enchant-icons-countxd.pw.toml"
 hash = "00154f7fbbbbac7126ffe531c40d703ab73f90d97d973c008bc88a2193faaa5e"
-metafile = true
-
-[[files]]
-file = "resourcepacks/even-better-enchants.pw.toml"
-hash = "b10eb3e740ff8fb0f1fdd78754f924730c89a9b1d3981c6f11030b5abed7f223"
 metafile = true
 
 [[files]]
