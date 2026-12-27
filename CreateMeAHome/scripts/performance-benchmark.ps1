@@ -28,7 +28,7 @@ param(
     [string]$Weather,
     [string]$TimeOfDay,
     [string]$Shader = "Complementary Reimagined",
-    [string]$ShaderPreset = "ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2",
+    [string]$ShaderPreset = "ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8",
     [int]$RenderDistance = 20,
     [int]$SimulationDistance = 6,
     [int]$EntityDistancePercent = 75,
@@ -161,7 +161,7 @@ function New-TemplateRows {
             weather = if ($scene.scene_id -eq "BENCH-07") { "rain" } else { "clear" }
             time_of_day = if ($scene.scene_id -eq "BENCH-07") { "night" } else { "day" }
             shader = "Complementary Reimagined"
-            shader_preset = "ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2"
+            shader_preset = $ShaderPreset
             render_distance = 20
             simulation_distance = 6
             entity_distance_percent = 75
@@ -790,7 +790,7 @@ function Write-BaselineSnapshot {
     $server = Read-KeyValueFile $serverPropertiesPath "="
 
     $shaderPackName = Get-ValueOrEmpty $iris "shaderPack"
-    $shaderPresetPath = if ($shaderPackName) { Join-Path $PackDir ("shaderpacks\" + $shaderPackName + ".txt") } else { "" }
+    $shaderPresetPath = if ($shaderPackName) { Join-Path $PackDir ("config\cmh_tweaks\shaderpacks\" + $shaderPackName + ".txt") } else { "" }
     $shaderPresetValues = Read-KeyValueFile $shaderPresetPath "="
 
     $checks = New-Object System.Collections.Generic.List[object]
@@ -804,8 +804,9 @@ function Write-BaselineSnapshot {
         }) | Out-Null
     }
 
-    Add-SnapshotCheck "renderDistance" "20" (Get-ValueOrEmpty $yosbr "renderDistance") ((Get-ValueOrEmpty $yosbr "renderDistance") -eq "20") $yosbrPath
-    Add-SnapshotCheck "simulationDistance" "6" (Get-ValueOrEmpty $yosbr "simulationDistance") ((Get-ValueOrEmpty $yosbr "simulationDistance") -eq "6") $yosbrPath
+    # The pack ships 12/8; the protocol raises render distance to 20 in game before measuring (see -RenderDistance).
+    Add-SnapshotCheck "renderDistance" "12" (Get-ValueOrEmpty $yosbr "renderDistance") ((Get-ValueOrEmpty $yosbr "renderDistance") -eq "12") $yosbrPath
+    Add-SnapshotCheck "simulationDistance" "8" (Get-ValueOrEmpty $yosbr "simulationDistance") ((Get-ValueOrEmpty $yosbr "simulationDistance") -eq "8") $yosbrPath
     Add-SnapshotCheck "entityDistanceScaling" "0.75" (Get-ValueOrEmpty $yosbr "entityDistanceScaling") ((Get-ValueOrEmpty $yosbr "entityDistanceScaling") -eq "0.75") $yosbrPath
     Add-SnapshotCheck "graphicsMode" "1/fancy" (Get-ValueOrEmpty $yosbr "graphicsMode") ((Get-ValueOrEmpty $yosbr "graphicsMode") -eq "1") $yosbrPath
     Add-SnapshotCheck "particles" "1/reduced" (Get-ValueOrEmpty $yosbr "particles") ((Get-ValueOrEmpty $yosbr "particles") -eq "1") $yosbrPath
@@ -820,9 +821,8 @@ function Write-BaselineSnapshot {
     Add-SnapshotCheck "server.simulation-distance" "6" (Get-ValueOrEmpty $server "simulation-distance") ((Get-ValueOrEmpty $server "simulation-distance") -eq "6") $serverPropertiesPath
     Add-SnapshotCheck "server.entity-broadcast-range-percentage" "75" (Get-ValueOrEmpty $server "entity-broadcast-range-percentage") ((Get-ValueOrEmpty $server "entity-broadcast-range-percentage") -eq "75") $serverPropertiesPath
     Add-SnapshotCheck "shader.shadowDistance" "128.0" (Get-ValueOrEmpty $shaderPresetValues "shadowDistance") ((Get-ValueOrEmpty $shaderPresetValues "shadowDistance") -eq "128.0") $shaderPresetPath
-    Add-SnapshotCheck "shader.SSAO_QUALI_DEFINE" "0" (Get-ValueOrEmpty $shaderPresetValues "SSAO_QUALI_DEFINE") ((Get-ValueOrEmpty $shaderPresetValues "SSAO_QUALI_DEFINE") -eq "0") $shaderPresetPath
-    Add-SnapshotCheck "shader.LIGHTSHAFT_QUALI_DEFINE" "0" (Get-ValueOrEmpty $shaderPresetValues "LIGHTSHAFT_QUALI_DEFINE") ((Get-ValueOrEmpty $shaderPresetValues "LIGHTSHAFT_QUALI_DEFINE") -eq "0") $shaderPresetPath
-    Add-SnapshotCheck "shader.BLOOM" "false" (Get-ValueOrEmpty $shaderPresetValues "BLOOM") ((Get-ValueOrEmpty $shaderPresetValues "BLOOM") -eq "false") $shaderPresetPath
+    Add-SnapshotCheck "shader.LIGHTSHAFT_QUALI_DEFINE" "1" (Get-ValueOrEmpty $shaderPresetValues "LIGHTSHAFT_QUALI_DEFINE") ((Get-ValueOrEmpty $shaderPresetValues "LIGHTSHAFT_QUALI_DEFINE") -eq "1") $shaderPresetPath
+    Add-SnapshotCheck "shader.BLOCK_REFLECT_QUALITY" "1" (Get-ValueOrEmpty $shaderPresetValues "BLOCK_REFLECT_QUALITY") ((Get-ValueOrEmpty $shaderPresetValues "BLOCK_REFLECT_QUALITY") -eq "1") $shaderPresetPath
 
     $verdict = if (@($checks | Where-Object { $_.status -eq "fail" }).Count -eq 0) { "pass" } else { "fail" }
     [pscustomobject]@{
