@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.industry.produire_a_la_demande.title>",
+  "icon": "create:stockpile_switch",
+  "description": [
+    "<lang key=cmh.quest.industry.produire_a_la_demande.description>"
+  ],
+  "x": 26.0,
+  "y": -0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/suffisant_c_est_suffisant",
+      "industry/module_de_controle"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.produire_a_la_demande.objective.0>"
+    }
+  ]
+}

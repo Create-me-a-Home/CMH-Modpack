@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.la_chaleur_prend_forme.title>",
+  "icon": "minecraft:blaze_rod",
+  "description": [
+    "<lang key=cmh.quest.dimensions.la_chaleur_prend_forme.description>"
+  ],
+  "x": 14.25,
+  "y": -1.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/des_briques_dans_les_flammes"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "observe",
+      "entity": "minecraft:blaze",
+      "title": "<lang key=cmh.quest.dimensions.la_chaleur_prend_forme.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.des_lieux_pas_seulement_des_bases.title>",
+  "icon": "minecraft:map",
+  "description": [
+    "<lang key=cmh.quest.community.des_lieux_pas_seulement_des_bases.description>"
+  ],
+  "x": 22.0,
+  "y": 1.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/des_raisons_de_voyager",
+      "community/donner_un_nom_au_monde"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.des_lieux_pas_seulement_des_bases.objective.0>"
+    }
+  ]
+}

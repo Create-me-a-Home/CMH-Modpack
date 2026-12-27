@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.community.une_region_vivante.title>",
+  "icon": "minecraft:filled_map",
+  "description": [
+    "<lang key=cmh.quest.community.une_region_vivante.description>"
+  ],
+  "x": 33.0,
+  "y": -1.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/construire_un_monde_pas_une_base",
+      "community/la_premiere_ligne_publique",
+      "community/navette_de_village",
+      "community/un_endroit_ou_rester",
+      "community/les_services_ont_une_adresse"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.une_region_vivante.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.industry.rien_a_jeter.title>",
+  "icon": "minecraft:composter",
+  "description": [
+    "<lang key=cmh.quest.industry.rien_a_jeter.description>"
+  ],
+  "x": 31.0,
+  "y": -0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/le_trop_plein_n_est_pas_un_systeme",
+      "industry/une_ligne_plusieurs_produits"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.rien_a_jeter.objective.0>"
+    }
+  ]
+}

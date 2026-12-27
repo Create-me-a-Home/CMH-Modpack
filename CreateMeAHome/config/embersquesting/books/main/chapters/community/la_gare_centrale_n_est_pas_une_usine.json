@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.community.la_gare_centrale_n_est_pas_une_usine.title>",
+  "icon": "create:track_station",
+  "description": [
+    "<lang key=cmh.quest.community.la_gare_centrale_n_est_pas_une_usine.description>"
+  ],
+  "x": 30.5,
+  "y": 0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/la_premiere_ligne_publique"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.la_gare_centrale_n_est_pas_une_usine.objective.0>"
+    }
+  ]
+}

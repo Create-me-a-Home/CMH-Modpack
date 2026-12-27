@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.la_premiere_recette_melangee.title>",
+  "icon": "create:mechanical_mixer",
+  "description": [
+    "<lang key=cmh.quest.create.la_premiere_recette_melangee.description>"
+  ],
+  "x": 22.75,
+  "y": -3.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "create/melanger_mecaniquement",
+      "create/tout_dans_le_bassin"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.la_premiere_recette_melangee.objective.0>"
+    }
+  ]
+}

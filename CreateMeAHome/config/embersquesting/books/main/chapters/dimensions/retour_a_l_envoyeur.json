@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.retour_a_l_envoyeur.title>",
+  "icon": "minecraft:fire_charge",
+  "description": [
+    "<lang key=cmh.quest.dimensions.retour_a_l_envoyeur.description>"
+  ],
+  "x": 14.25,
+  "y": 4.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/quel_etait_ce_bruit"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "minecraft:nether/return_to_sender",
+      "title": "<lang key=cmh.quest.dimensions.retour_a_l_envoyeur.objective.0>"
+    }
+  ]
+}

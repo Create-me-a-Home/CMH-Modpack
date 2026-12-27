@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.vite_mais_pas_trop.title>",
+  "icon": "create:speedometer",
+  "description": [
+    "<lang key=cmh.quest.create.vite_mais_pas_trop.description>"
+  ],
+  "x": 27.0,
+  "y": 0.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "create/changer_le_rythme",
+      "create/lire_la_vitesse"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.vite_mais_pas_trop.objective.0>"
+    }
+  ]
+}

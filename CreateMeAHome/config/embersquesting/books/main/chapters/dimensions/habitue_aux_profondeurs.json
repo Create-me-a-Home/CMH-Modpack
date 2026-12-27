@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.habitue_aux_profondeurs.title>",
+  "icon": "minecraft:sculk_shrieker",
+  "description": [
+    "<lang key=cmh.quest.dimensions.habitue_aux_profondeurs.description>"
+  ],
+  "x": 28.5,
+  "y": -2.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/un_lieu_que_personne_ne_connait_encore"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.habitue_aux_profondeurs.objective.0>"
+    }
+  ]
+}

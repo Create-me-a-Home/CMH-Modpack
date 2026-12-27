@@ -1,0 +1,33 @@
+{
+  "title": "<lang key=cmh.quest.community.expansion_petite_caisse_1.title>",
+  "icon": "numismatic-overhaul:bronze_coin",
+  "description": [
+    "<lang key=cmh.quest.community.expansion_petite_caisse_1.description>"
+  ],
+  "x": 19.5,
+  "y": 4.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "community/expansion_coffre_commun_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.expansion_petite_caisse_1.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 4
+    }
+  ]
+}

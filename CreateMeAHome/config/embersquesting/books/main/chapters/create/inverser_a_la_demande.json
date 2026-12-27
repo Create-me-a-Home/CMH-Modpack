@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.inverser_a_la_demande.description>"
   ],
-  "x": 16.75,
-  "y": 0.0,
+  "x": 18.5,
+  "y": -1.5,
   "shape": "rsquare",
   "deps": {
     "all": [

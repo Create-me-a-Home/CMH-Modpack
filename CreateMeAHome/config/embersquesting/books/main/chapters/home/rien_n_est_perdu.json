@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.rien_n_est_perdu.title>",
+  "icon": "minecraft:chest",
+  "description": [
+    "<lang key=cmh.quest.home.rien_n_est_perdu.description>"
+  ],
+  "x": 9.25,
+  "y": -3.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "home/ca_arrive_a_tout_le_monde"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.rien_n_est_perdu.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.une_piece_qui_raconte_quelque_chose.title>",
+  "icon": "minecraft:painting",
+  "description": [
+    "<lang key=cmh.quest.home.une_piece_qui_raconte_quelque_chose.description>"
+  ],
+  "x": 13.5,
+  "y": -1.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "home/meubler_pour_vivre"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.une_piece_qui_raconte_quelque_chose.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.mastery.batisseur_de_communaute.title>",
+  "icon": "minecraft:bell",
+  "description": [
+    "<lang key=cmh.quest.mastery.batisseur_de_communaute.description>"
+  ],
+  "x": 11.25,
+  "y": -0.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/une_region_vivante",
+      "community/une_economie_qui_circule",
+      "community/la_premiere_ligne_publique"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.mastery.batisseur_de_communaute.objective.0>"
+    }
+  ]
+}

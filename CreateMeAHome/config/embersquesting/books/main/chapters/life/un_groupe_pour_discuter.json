@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.life.un_groupe_pour_discuter.title>",
+  "icon": "minecraft:goat_horn",
+  "description": [
+    "<lang key=cmh.quest.life.un_groupe_pour_discuter.description>"
+  ],
+  "x": 8.5,
+  "y": 5.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "life/on_t_entend"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.un_groupe_pour_discuter.objective.0>"
+    }
+  ]
+}

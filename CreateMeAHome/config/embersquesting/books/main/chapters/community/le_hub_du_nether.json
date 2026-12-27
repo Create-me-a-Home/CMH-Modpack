@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.le_hub_du_nether.title>",
+  "icon": "minecraft:obsidian",
+  "description": [
+    "<lang key=cmh.quest.community.le_hub_du_nether.description>"
+  ],
+  "x": 26.25,
+  "y": 1.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/le_hub_existe",
+      "community/relier_plutot_que_rapprocher"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.le_hub_du_nether.objective.0>"
+    }
+  ]
+}

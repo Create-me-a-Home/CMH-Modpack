@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.mastery.maitre_du_foyer.title>",
+  "icon": "minecraft:campfire",
+  "description": [
+    "<lang key=cmh.quest.mastery.maitre_du_foyer.description>"
+  ],
+  "x": 9.5,
+  "y": -1.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "home/un_foyer_pas_une_base",
+      "home/maison_habitee",
+      "home/le_retour"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.mastery.maitre_du_foyer.objective.0>"
+    }
+  ]
+}

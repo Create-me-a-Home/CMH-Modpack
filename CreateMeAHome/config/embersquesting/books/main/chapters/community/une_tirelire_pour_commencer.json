@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.community.une_tirelire_pour_commencer.title>",
+  "icon": "numismatic-overhaul:piggy_bank",
+  "description": [
+    "<lang key=cmh.quest.community.une_tirelire_pour_commencer.description>"
+  ],
+  "x": 12.75,
+  "y": -0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/la_premiere_piece"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "numismatic-overhaul:piggy_bank",
+      "count": 1,
+      "title": "<lang key=cmh.quest.community.une_tirelire_pour_commencer.objective.0>"
+    }
+  ]
+}

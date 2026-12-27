@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.une_ligne_bien_rangee.description>"
   ],
-  "x": 16.75,
-  "y": 4.5,
+  "x": 20.25,
+  "y": 0.75,
   "size": 0.75,
   "shape": "circle",
   "deps": {

@@ -5,7 +5,7 @@
     "<lang key=cmh.quest.home.des_livres_a_portee_de_main.description>"
   ],
   "x": 6.75,
-  "y": 0.0,
+  "y": 0.75,
   "size": 0.75,
   "shape": "circle",
   "deps": {

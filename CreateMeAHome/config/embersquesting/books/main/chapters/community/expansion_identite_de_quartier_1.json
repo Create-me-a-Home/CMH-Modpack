@@ -1,0 +1,33 @@
+{
+  "title": "<lang key=cmh.quest.community.expansion_identite_de_quartier_1.title>",
+  "icon": "minecraft:white_banner",
+  "description": [
+    "<lang key=cmh.quest.community.expansion_identite_de_quartier_1.description>"
+  ],
+  "x": 17.0,
+  "y": 0.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "community/expansion_regle_visible_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.expansion_identite_de_quartier_1.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 8
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "<lang key=cmh.quest.rail.un_reseau_lisible.title>",
+  "icon": "minecraft:clock",
+  "description": [
+    "<lang key=cmh.quest.rail.un_reseau_lisible.description>"
+  ],
+  "x": 30.0,
+  "y": -2.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/trouver_son_chemin"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.un_reseau_lisible.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:display_board",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.un_reseau_lisible.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track_station",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.un_reseau_lisible.objective.2>"
+    }
+  ]
+}

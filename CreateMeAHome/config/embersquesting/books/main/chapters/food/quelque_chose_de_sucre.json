@@ -1,0 +1,32 @@
+{
+  "title": "<lang key=cmh.quest.food.quelque_chose_de_sucre.title>",
+  "icon": "minecraft:cookie",
+  "description": [
+    "<lang key=cmh.quest.food.quelque_chose_de_sucre.description>"
+  ],
+  "x": 19.25,
+  "y": 4.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "food/un_vrai_plat"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "items": [
+        "farmersdelight:apple_pie",
+        "farmersdelight:sweet_berry_cheesecake",
+        "farmersdelight:chocolate_pie",
+        "minecraft:pumpkin_pie"
+      ],
+      "title": "<lang key=cmh.quest.food.quelque_chose_de_sucre.objective.0>"
+    }
+  ]
+}

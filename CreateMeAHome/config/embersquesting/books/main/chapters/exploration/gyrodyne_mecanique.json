@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.exploration.gyrodyne_mecanique.title>",
+  "icon": "immersive_aircraft:gyrodyne",
+  "description": [
+    "<lang key=cmh.quest.exploration.gyrodyne_mecanique.description>"
+  ],
+  "x": 19.0,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/premier_vol_mecanique",
+      "dimensions/ramener_quelque_chose_du_ciel"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "immersive_aircraft:gyrodyne",
+      "count": 1,
+      "title": "<lang key=cmh.quest.exploration.gyrodyne_mecanique.objective.0>"
+    }
+  ]
+}

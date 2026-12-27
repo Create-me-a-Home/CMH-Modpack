@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.home.un_motif_a_nous.title>",
+  "icon": "minecraft:white_banner",
+  "description": [
+    "<lang key=cmh.quest.home.un_motif_a_nous.description>"
+  ],
+  "x": 31.0,
+  "y": 0.25,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "home/mettre_ses_couleurs"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.un_motif_a_nous.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.peindre_ce_qu_on_a_vu.title>",
+  "icon": "minecraft:painting",
+  "description": [
+    "<lang key=cmh.quest.exploration.peindre_ce_qu_on_a_vu.description>"
+  ],
+  "x": 21.5,
+  "y": -5.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "exploration/le_paysage_merite_aussi_une_place"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.peindre_ce_qu_on_a_vu.objective.0>"
+    }
+  ]
+}

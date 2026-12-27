@@ -1,0 +1,44 @@
+{
+  "title": "<lang key=cmh.quest.rail.reseau_regional.title>",
+  "icon": "minecraft:filled_map",
+  "description": [
+    "<lang key=cmh.quest.rail.reseau_regional.description>"
+  ],
+  "x": 40.0,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/trois_arrets_un_reseau",
+      "rail/des_gens_et_des_caisses",
+      "rail/le_depot"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.reseau_regional.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track_station",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.reseau_regional.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track_signal",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.reseau_regional.objective.2>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:display_board",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.reseau_regional.objective.3>"
+    }
+  ]
+}

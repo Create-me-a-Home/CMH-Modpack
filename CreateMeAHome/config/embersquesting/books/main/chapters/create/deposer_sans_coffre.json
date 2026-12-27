@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.create.deposer_sans_coffre.title>",
+  "icon": "create:depot",
+  "description": [
+    "<lang key=cmh.quest.create.deposer_sans_coffre.description>"
+  ],
+  "x": 24.5,
+  "y": -0.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "create/la_chaine_avance"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "place_block",
+      "block": "create:depot",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.deposer_sans_coffre.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.food.a_plusieurs_autour_de_la_table.title>",
+  "icon": "minecraft:cake",
+  "description": [
+    "<lang key=cmh.quest.food.a_plusieurs_autour_de_la_table.description>"
+  ],
+  "x": 28.5,
+  "y": -2.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "food/une_cuisine_qui_fonctionne",
+      "food/un_repas_partage"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.a_plusieurs_autour_de_la_table.objective.0>"
+    }
+  ]
+}

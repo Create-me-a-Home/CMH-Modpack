@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.module_d_energie.title>",
+  "icon": "create:water_wheel",
+  "description": [
+    "<lang key=cmh.quest.industry.module_d_energie.description>"
+  ],
+  "x": 23.5,
+  "y": -0.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/automatisation_responsable"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.module_d_energie.objective.0>"
+    }
+  ]
+}

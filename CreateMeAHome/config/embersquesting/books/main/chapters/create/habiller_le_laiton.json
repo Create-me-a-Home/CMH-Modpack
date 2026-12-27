@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.create.habiller_le_laiton.title>",
+  "icon": "create:brass_casing",
+  "description": [
+    "<lang key=cmh.quest.create.habiller_le_laiton.description>"
+  ],
+  "x": 29.5,
+  "y": 0.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "create/l_age_du_laiton"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:brass_casing",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.habiller_le_laiton.objective.0>"
+    }
+  ]
+}

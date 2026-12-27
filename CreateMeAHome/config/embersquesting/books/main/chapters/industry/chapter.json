@@ -3,6 +3,77 @@
   "icon": "create:stockpile_switch",
   "order": 40,
   "scope": "solo",
-  "visibility": "always_hidden",
-  "group": "batir"
+  "group": "batir",
+  "links": [
+    {
+      "quest": "create/ca_va_ou_il_faut",
+      "x": 0.0,
+      "y": -4.5
+    },
+    {
+      "quest": "create/couper_sans_casser",
+      "x": 0.0,
+      "y": -3.0
+    },
+    {
+      "quest": "create/ecraser_pour_de_bon",
+      "x": 0.0,
+      "y": -1.5
+    },
+    {
+      "quest": "create/l_age_du_laiton",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "quest": "create/la_chaine_avance",
+      "x": 0.0,
+      "y": 1.5
+    },
+    {
+      "quest": "create/la_limite_du_reseau",
+      "x": 0.0,
+      "y": 3.0
+    },
+    {
+      "quest": "create/la_precision_demande_du_temps",
+      "x": 0.0,
+      "y": 4.5
+    },
+    {
+      "quest": "create/la_premiere_recette_melangee",
+      "x": 1.75,
+      "y": -4.5
+    },
+    {
+      "quest": "create/laisser_tomber_au_bon_endroit",
+      "x": 1.75,
+      "y": -3.0
+    },
+    {
+      "quest": "create/laver_plutot_que_fondre",
+      "x": 1.75,
+      "y": -1.5
+    },
+    {
+      "quest": "create/le_premier_traitement",
+      "x": 1.75,
+      "y": 0.0
+    },
+    {
+      "quest": "create/sous_pression",
+      "x": 1.75,
+      "y": 1.5
+    },
+    {
+      "quest": "create/vite_mais_pas_trop",
+      "x": 1.75,
+      "y": 3.0
+    },
+    {
+      "quest": "home/un_foyer_pas_une_base",
+      "x": 1.75,
+      "y": 4.5
+    }
+  ]
 }

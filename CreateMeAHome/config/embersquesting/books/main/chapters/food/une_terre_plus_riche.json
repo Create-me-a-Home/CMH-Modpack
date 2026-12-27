@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.une_terre_plus_riche.title>",
+  "icon": "minecraft:dirt",
+  "description": [
+    "<lang key=cmh.quest.food.une_terre_plus_riche.description>"
+  ],
+  "x": 12.5,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "food/rien_ne_se_perd"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.une_terre_plus_riche.objective.0>"
+    }
+  ]
+}

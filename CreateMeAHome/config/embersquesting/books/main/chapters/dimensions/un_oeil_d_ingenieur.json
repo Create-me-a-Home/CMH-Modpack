@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.un_oeil_d_ingenieur.title>",
+  "icon": "create:precision_mechanism",
+  "description": [
+    "<lang key=cmh.quest.dimensions.un_oeil_d_ingenieur.description>"
+  ],
+  "x": 28.5,
+  "y": 2.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "dimensions/des_yeux_qui_ne_se_ressemblent_pas",
+      "create/la_precision_demande_du_temps"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "endrem:witch_eye",
+      "count": 1,
+      "title": "<lang key=cmh.quest.dimensions.un_oeil_d_ingenieur.objective.0>"
+    }
+  ]
+}

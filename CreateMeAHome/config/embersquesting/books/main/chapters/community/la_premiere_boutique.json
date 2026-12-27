@@ -1,0 +1,40 @@
+{
+  "title": "<lang key=cmh.quest.community.la_premiere_boutique.title>",
+  "icon": "spudaciousshops:crate_shop",
+  "description": [
+    "<lang key=cmh.quest.community.la_premiere_boutique.description>"
+  ],
+  "x": 11.0,
+  "y": 2.75,
+  "size": 1.25,
+  "shape": "star",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "community/la_premiere_piece",
+      "community/le_premier_batiment_public"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.la_premiere_boutique.objective.0>"
+    },
+    {
+      "type": "craft",
+      "item": "spudaciousshops:crate_shop",
+      "count": 1,
+      "title": "<lang key=cmh.quest.community.la_premiere_boutique.objective.1>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 24
+    }
+  ]
+}

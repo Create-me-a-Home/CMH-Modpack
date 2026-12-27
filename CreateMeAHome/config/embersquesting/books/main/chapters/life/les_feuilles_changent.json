@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.life.les_feuilles_changent.title>",
+  "icon": "minecraft:carved_pumpkin",
+  "description": [
+    "<lang key=cmh.quest.life.les_feuilles_changent.description>"
+  ],
+  "x": 12.0,
+  "y": 0.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "life/quelle_saison_sommes_nous"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.les_feuilles_changent.objective.0>"
+    }
+  ]
+}

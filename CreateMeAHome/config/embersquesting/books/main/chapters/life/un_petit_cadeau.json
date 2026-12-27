@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.life.un_petit_cadeau.title>",
+  "icon": "minecraft:chest",
+  "description": [
+    "<lang key=cmh.quest.life.un_petit_cadeau.description>"
+  ],
+  "x": 10.25,
+  "y": 5.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "life/dire_bonjour_autrement"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.un_petit_cadeau.objective.0>"
+    }
+  ]
+}

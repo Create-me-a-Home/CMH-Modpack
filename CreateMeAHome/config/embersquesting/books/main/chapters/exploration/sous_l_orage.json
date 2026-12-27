@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.exploration.sous_l_orage.title>",
+  "icon": "minecraft:lightning_rod",
+  "description": [
+    "<lang key=cmh.quest.exploration.sous_l_orage.description>"
+  ],
+  "x": 7.75,
+  "y": -3.0,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "exploration/la_route_se_mesure"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.sous_l_orage.objective.0>"
+    }
+  ]
+}

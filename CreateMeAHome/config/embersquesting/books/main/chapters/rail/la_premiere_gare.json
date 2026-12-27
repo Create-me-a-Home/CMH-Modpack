@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.rail.la_premiere_gare.title>",
+  "icon": "create:track_station",
+  "description": [
+    "<lang key=cmh.quest.rail.la_premiere_gare.description>"
+  ],
+  "x": 10.0,
+  "y": -0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/un_lieu_ou_s_arreter"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "place_block",
+      "block": "create:track_station",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.la_premiere_gare.objective.0>"
+    }
+  ]
+}

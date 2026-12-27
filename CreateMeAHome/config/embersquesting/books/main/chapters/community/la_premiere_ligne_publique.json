@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.community.la_premiere_ligne_publique.title>",
+  "icon": "create:track_station",
+  "description": [
+    "<lang key=cmh.quest.community.la_premiere_ligne_publique.description>"
+  ],
+  "x": 26.25,
+  "y": 4.75,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "community/relier_plutot_que_rapprocher",
+      "rail/une_vraie_ligne_publique"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.la_premiere_ligne_publique.objective.0>"
+    }
+  ]
+}

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.des_pierres_dans_la_jungle.description>"
   ],
-  "x": 4.25,
-  "y": -3.0,
+  "x": 7.75,
+  "y": 0.0,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

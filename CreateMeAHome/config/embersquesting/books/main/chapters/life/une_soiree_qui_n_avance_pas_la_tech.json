@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.life.une_soiree_qui_n_avance_pas_la_tech.title>",
+  "icon": "minecraft:jukebox",
+  "description": [
+    "<lang key=cmh.quest.life.une_soiree_qui_n_avance_pas_la_tech.description>"
+  ],
+  "x": 17.0,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "life/des_souvenirs_communs",
+      "life/une_premiere_note",
+      "life/mettre_quelque_chose_sur_toile"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.une_soiree_qui_n_avance_pas_la_tech.objective.0>"
+    }
+  ]
+}

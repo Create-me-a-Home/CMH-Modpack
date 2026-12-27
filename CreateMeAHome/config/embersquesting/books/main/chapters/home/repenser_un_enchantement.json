@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.home.repenser_un_enchantement.title>",
+  "icon": "minecraft:grindstone",
+  "description": [
+    "<lang key=cmh.quest.home.repenser_un_enchantement.description>"
+  ],
+  "x": 31.0,
+  "y": 1.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "home/reparer_plutot_que_jeter"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:interact_with_grindstone",
+      "min": 1,
+      "title": "<lang key=cmh.quest.home.repenser_un_enchantement.objective.0>",
+      "since_start": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.life.un_lieu_a_une_memoire.title>",
+  "icon": "minecraft:lodestone",
+  "description": [
+    "<lang key=cmh.quest.life.un_lieu_a_une_memoire.description>"
+  ],
+  "x": 8.5,
+  "y": -3.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "life/le_serveur_s_en_souvient"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.un_lieu_a_une_memoire.objective.0>"
+    }
+  ]
+}

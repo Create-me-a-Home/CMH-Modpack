@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.le_retour.title>",
+  "icon": "minecraft:compass",
+  "description": [
+    "<lang key=cmh.quest.home.le_retour.description>"
+  ],
+  "x": 33.5,
+  "y": -0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "home/maison_habitee"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.le_retour.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.industry.reconstruire_moins.title>",
+  "icon": "create:wrench",
+  "description": [
+    "<lang key=cmh.quest.industry.reconstruire_moins.description>"
+  ],
+  "x": 26.0,
+  "y": 0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/module_d_energie",
+      "industry/module_de_traitement",
+      "industry/module_logistique",
+      "industry/module_de_controle"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.reconstruire_moins.objective.0>"
+    }
+  ]
+}

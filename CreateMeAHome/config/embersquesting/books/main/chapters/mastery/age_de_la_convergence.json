@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.mastery.age_de_la_convergence.title>",
+  "icon": "minecraft:dragon_egg",
+  "description": [
+    "<lang key=cmh.quest.mastery.age_de_la_convergence.description>"
+  ],
+  "x": 13.75,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/tout_converge_ici",
+      "mastery/marcheur_de_mondes",
+      "community/une_region_vivante"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.mastery.age_de_la_convergence.objective.0>"
+    }
+  ]
+}

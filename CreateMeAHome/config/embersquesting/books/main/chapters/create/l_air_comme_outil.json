@@ -5,8 +5,9 @@
     "<lang key=cmh.quest.create.l_air_comme_outil.description>"
   ],
   "x": 12.5,
-  "y": -3.0,
-  "shape": "rsquare",
+  "y": -3.5,
+  "size": 1.25,
+  "shape": "star",
   "lines_in": "hover",
   "deps": {
     "all": [

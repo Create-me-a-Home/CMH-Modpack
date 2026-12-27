@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.un_herbier_improvise.title>",
+  "icon": "minecraft:oxeye_daisy",
+  "description": [
+    "<lang key=cmh.quest.exploration.un_herbier_improvise.description>"
+  ],
+  "x": 17.25,
+  "y": -1.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "exploration/quitter_la_plaine"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.un_herbier_improvise.objective.0>"
+    }
+  ]
+}

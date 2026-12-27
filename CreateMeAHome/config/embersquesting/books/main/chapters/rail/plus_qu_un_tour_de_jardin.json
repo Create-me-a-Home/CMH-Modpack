@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.rail.plus_qu_un_tour_de_jardin.title>",
+  "icon": "minecraft:compass",
+  "description": [
+    "<lang key=cmh.quest.rail.plus_qu_un_tour_de_jardin.description>"
+  ],
+  "x": 22.5,
+  "y": 0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/voyageur"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:rail/train_500m",
+      "title": "<lang key=cmh.quest.rail.plus_qu_un_tour_de_jardin.objective.0>"
+    }
+  ]
+}

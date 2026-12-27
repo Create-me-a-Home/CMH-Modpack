@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.industry.ingenieur_responsable.title>",
+  "icon": "create:stockpile_switch",
+  "description": [
+    "<lang key=cmh.quest.industry.ingenieur_responsable.description>"
+  ],
+  "x": 36.0,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/industrie_modulaire",
+      "industry/produire_a_la_demande",
+      "industry/rien_a_jeter",
+      "industry/trois_lieux_trois_metiers"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.ingenieur_responsable.objective.0>"
+    }
+  ]
+}

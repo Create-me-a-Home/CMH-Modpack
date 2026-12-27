@@ -1,0 +1,36 @@
+{
+  "title": "<lang key=cmh.quest.rail.une_plateforme_logistique.title>",
+  "icon": "minecraft:barrel",
+  "description": [
+    "<lang key=cmh.quest.rail.une_plateforme_logistique.description>"
+  ],
+  "x": 32.5,
+  "y": 3.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/decharger_a_destination"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.une_plateforme_logistique.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:item_vault",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.une_plateforme_logistique.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:portable_storage_interface",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.une_plateforme_logistique.objective.2>"
+    }
+  ]
+}

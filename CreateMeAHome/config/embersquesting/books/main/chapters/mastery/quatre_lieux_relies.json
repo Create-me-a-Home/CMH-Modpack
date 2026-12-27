@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.mastery.quatre_lieux_relies.title>",
+  "icon": "minecraft:filled_map",
+  "description": [
+    "<lang key=cmh.quest.mastery.quatre_lieux_relies.description>"
+  ],
+  "x": 9.5,
+  "y": 3.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/une_region_vivante",
+      "rail/reseau_regional",
+      "community/construire_un_monde_pas_une_base"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.mastery.quatre_lieux_relies.objective.0>"
+    }
+  ]
+}

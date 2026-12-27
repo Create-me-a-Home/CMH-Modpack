@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.quitter_la_plaine.description>"
   ],
-  "x": 7.75,
-  "y": -3.0,
+  "x": 11.25,
+  "y": 0.0,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

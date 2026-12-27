@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.exploration.expansion_compagnon_de_route_1.title>",
+  "icon": "minecraft:saddle",
+  "description": [
+    "<lang key=cmh.quest.exploration.expansion_compagnon_de_route_1.description>"
+  ],
+  "x": 30.75,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/expansion_depart_par_l_eau_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:saddle",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.exploration.expansion_compagnon_de_route_1.objective.0>"
+    }
+  ]
+}

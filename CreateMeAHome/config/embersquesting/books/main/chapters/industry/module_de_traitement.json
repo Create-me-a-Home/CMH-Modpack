@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.module_de_traitement.title>",
+  "icon": "create:mechanical_press",
+  "description": [
+    "<lang key=cmh.quest.industry.module_de_traitement.description>"
+  ],
+  "x": 23.5,
+  "y": 3.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/automatisation_responsable"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.module_de_traitement.objective.0>"
+    }
+  ]
+}

@@ -6,14 +6,24 @@
   "group": "explorer",
   "links": [
     {
-      "quest": "exploration/le_silence_du_sculk",
+      "quest": "create/la_precision_demande_du_temps",
+      "x": 0.0,
+      "y": -2.25
+    },
+    {
+      "quest": "create/melanger_mecaniquement",
       "x": 0.0,
       "y": -0.75
     },
     {
-      "quest": "home/un_endroit_a_soi",
+      "quest": "exploration/le_silence_du_sculk",
       "x": 0.0,
       "y": 0.75
+    },
+    {
+      "quest": "home/un_endroit_a_soi",
+      "x": 0.0,
+      "y": 2.25
     }
   ]
 }

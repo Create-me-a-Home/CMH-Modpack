@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.life.ecouter_quelqu_un_jouer.title>",
+  "icon": "minecraft:jukebox",
+  "description": [
+    "<lang key=cmh.quest.life.ecouter_quelqu_un_jouer.description>"
+  ],
+  "x": 10.25,
+  "y": 0.5,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "life/une_premiere_note"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.ecouter_quelqu_un_jouer.objective.0>"
+    }
+  ]
+}

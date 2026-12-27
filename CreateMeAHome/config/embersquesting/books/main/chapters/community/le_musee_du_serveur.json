@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.le_musee_du_serveur.title>",
+  "icon": "minecraft:painting",
+  "description": [
+    "<lang key=cmh.quest.community.le_musee_du_serveur.description>"
+  ],
+  "x": 26.25,
+  "y": -1.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/une_place_pour_se_croiser",
+      "life/une_galerie_dans_le_monde"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.le_musee_du_serveur.objective.0>"
+    }
+  ]
+}

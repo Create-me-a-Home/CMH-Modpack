@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.la_chaine_avance.title>",
+  "icon": "create:belt_connector",
+  "description": [
+    "<lang key=cmh.quest.create.la_chaine_avance.description>"
+  ],
+  "x": 18.5,
+  "y": 4.5,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "create/une_courroie_entre_les_postes"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.la_chaine_avance.objective.0>"
+    }
+  ]
+}

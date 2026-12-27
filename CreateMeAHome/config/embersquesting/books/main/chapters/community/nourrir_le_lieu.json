@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.nourrir_le_lieu.title>",
+  "icon": "minecraft:wheat",
+  "description": [
+    "<lang key=cmh.quest.community.nourrir_le_lieu.description>"
+  ],
+  "x": 11.0,
+  "y": -3.75,
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "community/le_premier_batiment_public"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.nourrir_le_lieu.objective.0>"
+    }
+  ]
+}

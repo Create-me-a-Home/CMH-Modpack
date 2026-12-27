@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.les_fluides_aussi_ont_besoin_d_ordre.title>",
+  "icon": "create:fluid_pipe",
+  "description": [
+    "<lang key=cmh.quest.industry.les_fluides_aussi_ont_besoin_d_ordre.description>"
+  ],
+  "x": 23.5,
+  "y": -2.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/automatisation_responsable"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.les_fluides_aussi_ont_besoin_d_ordre.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "<lang key=cmh.quest.rail.decharger_a_destination.title>",
+  "icon": "create:portable_storage_interface",
+  "description": [
+    "<lang key=cmh.quest.rail.decharger_a_destination.description>"
+  ],
+  "x": 30.0,
+  "y": 3.0,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "rail/charger_sans_main_humaine"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.decharger_a_destination.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:portable_storage_interface",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.decharger_a_destination.objective.1>"
+    }
+  ]
+}

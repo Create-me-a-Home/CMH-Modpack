@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.le_quartier_agricole.title>",
+  "icon": "minecraft:wheat",
+  "description": [
+    "<lang key=cmh.quest.community.le_quartier_agricole.description>"
+  ],
+  "x": 22.0,
+  "y": -2.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/des_raisons_de_voyager",
+      "community/nourrir_le_lieu"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.le_quartier_agricole.objective.0>"
+    }
+  ]
+}

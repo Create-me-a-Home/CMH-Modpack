@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.herbes_hautes_et_acacias.description>"
   ],
-  "x": 4.25,
-  "y": 4.5,
+  "x": 9.5,
+  "y": -3.0,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

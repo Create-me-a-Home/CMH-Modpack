@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.exploration.le_paysage_merite_aussi_une_place.title>",
+  "icon": "minecraft:grass_block",
+  "description": [
+    "<lang key=cmh.quest.exploration.le_paysage_merite_aussi_une_place.description>"
+  ],
+  "x": 19.0,
+  "y": -3.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/premier_cliche"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.le_paysage_merite_aussi_une_place.objective.0>"
+    }
+  ]
+}

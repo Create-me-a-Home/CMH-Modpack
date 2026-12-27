@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.ecraser_pour_de_bon.title>",
+  "icon": "create:crushing_wheel",
+  "description": [
+    "<lang key=cmh.quest.create.ecraser_pour_de_bon.description>"
+  ],
+  "x": 22.75,
+  "y": -1.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "create/le_premier_traitement"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:crushing_wheel",
+      "count": 2,
+      "title": "<lang key=cmh.quest.create.ecraser_pour_de_bon.objective.0>"
+    }
+  ]
+}

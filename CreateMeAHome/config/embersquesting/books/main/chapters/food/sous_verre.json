@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.sous_verre.title>",
+  "icon": "minecraft:glass",
+  "description": [
+    "<lang key=cmh.quest.food.sous_verre.description>"
+  ],
+  "x": 15.0,
+  "y": 0.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "food/le_monde_change"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.sous_verre.objective.0>"
+    }
+  ]
+}

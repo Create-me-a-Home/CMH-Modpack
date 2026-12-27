@@ -6,9 +6,14 @@
   "group": "batir",
   "links": [
     {
+      "quest": "dimensions/une_chaleur_pour_l_atelier",
+      "x": 0.0,
+      "y": 0.25
+    },
+    {
       "quest": "home/sous_la_pierre",
       "x": 0.0,
-      "y": 1.0
+      "y": 1.75
     }
   ]
 }

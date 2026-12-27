@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.industry.envoyer_un_signal_plus_loin.title>",
+  "icon": "create:redstone_link",
+  "description": [
+    "<lang key=cmh.quest.industry.envoyer_un_signal_plus_loin.description>"
+  ],
+  "x": 4.25,
+  "y": 0.0,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "create/l_age_du_laiton"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:redstone_link",
+      "count": 2,
+      "title": "<lang key=cmh.quest.industry.envoyer_un_signal_plus_loin.objective.0>"
+    }
+  ]
+}

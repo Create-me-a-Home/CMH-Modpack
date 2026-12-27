@@ -1,0 +1,39 @@
+{
+  "title": "<lang key=cmh.quest.community.navette_de_village.title>",
+  "icon": "niftycarts:oak_supply_cart",
+  "description": [
+    "<lang key=cmh.quest.community.navette_de_village.description>"
+  ],
+  "x": 23.75,
+  "y": -1.0,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "exploration/un_village_sur_la_route",
+      "community/des_routes_entre_les_lieux"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.navette_de_village.objective.0>"
+    },
+    {
+      "type": "craft",
+      "item": "niftycarts:oak_supply_cart",
+      "count": 1,
+      "title": "<lang key=cmh.quest.community.navette_de_village.objective.1>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 12
+    }
+  ]
+}

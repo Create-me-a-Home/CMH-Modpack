@@ -1,0 +1,30 @@
+{
+  "title": "<lang key=cmh.quest.rail.charger_sans_main_humaine.title>",
+  "icon": "create:portable_storage_interface",
+  "description": [
+    "<lang key=cmh.quest.rail.charger_sans_main_humaine.description>"
+  ],
+  "x": 27.5,
+  "y": 1.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/un_wagon_qui_a_un_metier"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.charger_sans_main_humaine.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:portable_storage_interface",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.charger_sans_main_humaine.objective.1>"
+    }
+  ]
+}

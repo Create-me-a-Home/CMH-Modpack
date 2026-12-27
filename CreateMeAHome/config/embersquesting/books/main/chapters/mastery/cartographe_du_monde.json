@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.mastery.cartographe_du_monde.title>",
+  "icon": "minecraft:filled_map",
+  "description": [
+    "<lang key=cmh.quest.mastery.cartographe_du_monde.description>"
+  ],
+  "x": 9.5,
+  "y": -4.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "exploration/connaitre_l_overworld",
+      "exploration/partir_et_revenir",
+      "exploration/premier_cliche"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.mastery.cartographe_du_monde.objective.0>"
+    }
+  ]
+}

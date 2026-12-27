@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.exploration.expansion_depart_par_l_eau_1.title>",
+  "icon": "minecraft:oak_boat",
+  "description": [
+    "<lang key=cmh.quest.exploration.expansion_depart_par_l_eau_1.description>"
+  ],
+  "x": 28.25,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/expansion_carte_locale_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "cmh:exploration/expansion/expansion_depart_par_l_eau_1",
+      "title": "<lang key=cmh.quest.exploration.expansion_depart_par_l_eau_1.objective.0>"
+    }
+  ]
+}

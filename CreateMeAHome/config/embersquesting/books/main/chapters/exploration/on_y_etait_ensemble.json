@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.exploration.on_y_etait_ensemble.title>",
+  "icon": "minecraft:player_head",
+  "description": [
+    "<lang key=cmh.quest.exploration.on_y_etait_ensemble.description>"
+  ],
+  "x": 17.25,
+  "y": -5.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "exploration/premier_cliche"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.on_y_etait_ensemble.objective.0>"
+    }
+  ]
+}

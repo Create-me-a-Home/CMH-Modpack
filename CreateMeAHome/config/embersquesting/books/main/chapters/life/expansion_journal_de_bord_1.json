@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.life.expansion_journal_de_bord_1.title>",
+  "icon": "minecraft:writable_book",
+  "description": [
+    "<lang key=cmh.quest.life.expansion_journal_de_bord_1.description>"
+  ],
+  "x": 10.25,
+  "y": -1.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "life/instantane"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:writable_book",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.life.expansion_journal_de_bord_1.objective.0>"
+    }
+  ]
+}

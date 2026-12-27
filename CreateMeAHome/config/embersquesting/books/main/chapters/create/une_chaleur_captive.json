@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.une_chaleur_captive.title>",
+  "icon": "create:blaze_burner",
+  "description": [
+    "<lang key=cmh.quest.create.une_chaleur_captive.description>"
+  ],
+  "x": 16.75,
+  "y": 3.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/une_chaleur_pour_l_atelier",
+      "create/melanger_mecaniquement"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.une_chaleur_captive.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.la_specialite_du_coin.title>",
+  "icon": "minecraft:pumpkin_pie",
+  "description": [
+    "<lang key=cmh.quest.food.la_specialite_du_coin.description>"
+  ],
+  "x": 31.0,
+  "y": 1.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "food/servir_plutot_que_stocker"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.la_specialite_du_coin.objective.0>"
+    }
+  ]
+}

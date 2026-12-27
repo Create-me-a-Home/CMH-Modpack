@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.mastery.une_economie_adulte.title>",
+  "icon": "numismatic-overhaul:silver_coin",
+  "description": [
+    "<lang key=cmh.quest.mastery.une_economie_adulte.description>"
+  ],
+  "x": 9.5,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/une_economie_qui_circule",
+      "community/la_premiere_boutique",
+      "community/le_marche_industriel"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.mastery.une_economie_adulte.objective.0>"
+    }
+  ]
+}

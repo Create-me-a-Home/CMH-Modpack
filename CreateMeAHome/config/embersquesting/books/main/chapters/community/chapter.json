@@ -6,9 +6,99 @@
   "group": "ensemble",
   "links": [
     {
-      "quest": "exploration/charger_la_cale",
+      "quest": "create/et_pourtant_elle_tourne",
+      "x": 0.0,
+      "y": -4.5
+    },
+    {
+      "quest": "create/l_age_du_laiton",
+      "x": 0.0,
+      "y": -3.0
+    },
+    {
+      "quest": "create/le_coin_mecanique",
+      "x": 0.0,
+      "y": -1.5
+    },
+    {
+      "quest": "dimensions/de_l_autre_cote_des_profondeurs",
       "x": 0.0,
       "y": 0.0
+    },
+    {
+      "quest": "dimensions/le_hub_existe",
+      "x": 0.0,
+      "y": 1.5
+    },
+    {
+      "quest": "dimensions/tomber_vers_le_haut",
+      "x": 0.0,
+      "y": 3.0
+    },
+    {
+      "quest": "dimensions/une_chaleur_pour_l_atelier",
+      "x": 0.0,
+      "y": 4.5
+    },
+    {
+      "quest": "exploration/charger_la_cale",
+      "x": 1.75,
+      "y": -4.5
+    },
+    {
+      "quest": "exploration/un_village_sur_la_route",
+      "x": 1.75,
+      "y": -3.0
+    },
+    {
+      "quest": "food/cuisine_locale",
+      "x": 1.75,
+      "y": -1.5
+    },
+    {
+      "quest": "home/maison_habitee",
+      "x": 1.75,
+      "y": 0.0
+    },
+    {
+      "quest": "home/un_endroit_a_soi",
+      "x": 1.75,
+      "y": 1.5
+    },
+    {
+      "quest": "industry/automatisation_responsable",
+      "x": 1.75,
+      "y": 3.0
+    },
+    {
+      "quest": "industry/industrie_distribuee",
+      "x": 1.75,
+      "y": 4.5
+    },
+    {
+      "quest": "life/une_galerie_dans_le_monde",
+      "x": 3.5,
+      "y": -3.0
+    },
+    {
+      "quest": "life/une_soiree_qui_n_avance_pas_la_tech",
+      "x": 3.5,
+      "y": -1.5
+    },
+    {
+      "quest": "rail/deux_lieux_deviennent_voisins",
+      "x": 3.5,
+      "y": 0.0
+    },
+    {
+      "quest": "rail/la_chaine_traverse_le_monde",
+      "x": 3.5,
+      "y": 1.5
+    },
+    {
+      "quest": "rail/une_vraie_ligne_publique",
+      "x": 3.5,
+      "y": 3.0
     }
   ]
 }

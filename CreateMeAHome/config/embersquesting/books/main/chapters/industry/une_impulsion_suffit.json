@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.industry.une_impulsion_suffit.title>",
+  "icon": "create:pulse_repeater",
+  "description": [
+    "<lang key=cmh.quest.industry.une_impulsion_suffit.description>"
+  ],
+  "x": 8.5,
+  "y": 2.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "industry/envoyer_un_signal_plus_loin"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:pulse_repeater",
+      "count": 1,
+      "title": "<lang key=cmh.quest.industry.une_impulsion_suffit.objective.0>"
+    }
+  ]
+}

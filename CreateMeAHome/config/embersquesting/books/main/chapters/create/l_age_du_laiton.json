@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.create.l_age_du_laiton.title>",
+  "icon": "create:brass_ingot",
+  "description": [
+    "<lang key=cmh.quest.create.l_age_du_laiton.description>"
+  ],
+  "x": 27.0,
+  "y": -1.75,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "create/faire_monter_la_temperature",
+      "create/la_premiere_recette_melangee",
+      "create/un_metal_inattendu"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.l_age_du_laiton.objective.0>"
+    }
+  ]
+}

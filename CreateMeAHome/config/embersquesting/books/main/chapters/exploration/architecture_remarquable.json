@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.exploration.architecture_remarquable.title>",
+  "icon": "minecraft:map",
+  "description": [
+    "<lang key=cmh.quest.exploration.architecture_remarquable.description>"
+  ],
+  "x": 19.0,
+  "y": 1.5,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/premier_cliche",
+      "exploration/des_rails_sous_terre"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.architecture_remarquable.objective.0>"
+    }
+  ]
+}

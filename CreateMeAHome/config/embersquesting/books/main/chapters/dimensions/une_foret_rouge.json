@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.une_foret_rouge.title>",
+  "icon": "minecraft:crimson_nylium",
+  "description": [
+    "<lang key=cmh.quest.dimensions.une_foret_rouge.description>"
+  ],
+  "x": 11.75,
+  "y": 3.75,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "dimensions/de_l_autre_cote"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:crimson_forest",
+      "title": "<lang key=cmh.quest.dimensions.une_foret_rouge.objective.0>"
+    }
+  ]
+}

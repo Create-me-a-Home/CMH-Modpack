@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.industry.module_de_controle.title>",
+  "icon": "create:redstone_link",
+  "description": [
+    "<lang key=cmh.quest.industry.module_de_controle.description>"
+  ],
+  "x": 23.5,
+  "y": 1.5,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "industry/automatisation_responsable"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.module_de_controle.objective.0>"
+    }
+  ]
+}

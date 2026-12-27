@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.le_cercle_est_complet.title>",
+  "icon": "minecraft:end_portal_frame",
+  "description": [
+    "<lang key=cmh.quest.dimensions.le_cercle_est_complet.description>"
+  ],
+  "x": 43.5,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/sous_nos_pieds_depuis_le_debut"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.le_cercle_est_complet.objective.0>"
+    }
+  ]
+}

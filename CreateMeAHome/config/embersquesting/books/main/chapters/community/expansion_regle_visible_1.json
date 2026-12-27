@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.community.expansion_regle_visible_1.title>",
+  "icon": "minecraft:oak_sign",
+  "description": [
+    "<lang key=cmh.quest.community.expansion_regle_visible_1.description>"
+  ],
+  "x": 12.75,
+  "y": 0.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "community/la_premiere_piece"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "tag": "minecraft:signs",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.community.expansion_regle_visible_1.objective.0>"
+    }
+  ]
+}

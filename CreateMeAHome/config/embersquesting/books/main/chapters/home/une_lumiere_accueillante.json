@@ -5,7 +5,7 @@
     "<lang key=cmh.quest.home.une_lumiere_accueillante.description>"
   ],
   "x": 6.75,
-  "y": 3.0,
+  "y": 3.75,
   "size": 0.75,
   "shape": "circle",
   "deps": {

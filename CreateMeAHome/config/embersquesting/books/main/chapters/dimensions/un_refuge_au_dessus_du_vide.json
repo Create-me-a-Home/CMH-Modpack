@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.un_refuge_au_dessus_du_vide.title>",
+  "icon": "minecraft:oak_planks",
+  "description": [
+    "<lang key=cmh.quest.dimensions.un_refuge_au_dessus_du_vide.description>"
+  ],
+  "x": 33.5,
+  "y": 0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/voyager_entre_les_iles"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.un_refuge_au_dessus_du_vide.objective.0>"
+    }
+  ]
+}

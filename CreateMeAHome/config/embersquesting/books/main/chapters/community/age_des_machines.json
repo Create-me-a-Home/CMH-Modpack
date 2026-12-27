@@ -1,0 +1,34 @@
+{
+  "title": "<lang key=cmh.quest.community.age_des_machines.title>",
+  "icon": "create:cogwheel",
+  "description": [
+    "<lang key=cmh.quest.community.age_des_machines.description>"
+  ],
+  "x": 15.25,
+  "y": -5.75,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "create/et_pourtant_elle_tourne",
+      "create/le_coin_mecanique",
+      "community/un_atelier_pour_depanner"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.age_des_machines.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:silver_coin",
+      "count": 2
+    }
+  ]
+}

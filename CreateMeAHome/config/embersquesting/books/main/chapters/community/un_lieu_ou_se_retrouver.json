@@ -1,0 +1,32 @@
+{
+  "title": "<lang key=cmh.quest.community.un_lieu_ou_se_retrouver.title>",
+  "icon": "minecraft:bell",
+  "description": [
+    "<lang key=cmh.quest.community.un_lieu_ou_se_retrouver.description>"
+  ],
+  "x": 6.0,
+  "y": -1.5,
+  "size": 1.5,
+  "shape": "hexagon",
+  "deps": {
+    "all": [
+      "home/maison_habitee"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.un_lieu_ou_se_retrouver.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 4
+    }
+  ]
+}

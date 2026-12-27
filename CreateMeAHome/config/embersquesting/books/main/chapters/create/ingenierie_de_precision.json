@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.ingenierie_de_precision.title>",
+  "icon": "create:precision_mechanism",
+  "description": [
+    "<lang key=cmh.quest.create.ingenierie_de_precision.description>"
+  ],
+  "x": 37.0,
+  "y": -0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "create/la_precision_demande_du_temps",
+      "create/le_bras_de_l_atelier",
+      "create/regler_au_tour_pres"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.ingenierie_de_precision.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "<lang key=cmh.quest.life.un_petit_aquarium.title>",
+  "icon": "minecraft:glass",
+  "description": [
+    "<lang key=cmh.quest.life.un_petit_aquarium.description>"
+  ],
+  "x": 4.25,
+  "y": -5.0,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "life/un_monde_sous_la_surface"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.un_petit_aquarium.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 6
+    },
+    {
+      "type": "item",
+      "item": "minecraft:kelp",
+      "count": 16
+    }
+  ]
+}

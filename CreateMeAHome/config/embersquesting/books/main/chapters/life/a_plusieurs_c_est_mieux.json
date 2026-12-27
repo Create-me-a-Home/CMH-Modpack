@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.life.a_plusieurs_c_est_mieux.title>",
+  "icon": "minecraft:player_head",
+  "description": [
+    "<lang key=cmh.quest.life.a_plusieurs_c_est_mieux.description>"
+  ],
+  "x": 8.5,
+  "y": 0.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "life/dire_bonjour_autrement"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.a_plusieurs_c_est_mieux.objective.0>"
+    }
+  ]
+}

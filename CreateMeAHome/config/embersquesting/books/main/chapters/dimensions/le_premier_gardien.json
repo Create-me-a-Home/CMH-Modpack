@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.le_premier_gardien.title>",
+  "icon": "minecraft:diamond_sword",
+  "description": [
+    "<lang key=cmh.quest.dimensions.le_premier_gardien.description>"
+  ],
+  "x": 33.5,
+  "y": -0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/un_donjon_dans_le_ciel"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "aether:slider",
+      "title": "<lang key=cmh.quest.dimensions.le_premier_gardien.objective.0>"
+    }
+  ]
+}

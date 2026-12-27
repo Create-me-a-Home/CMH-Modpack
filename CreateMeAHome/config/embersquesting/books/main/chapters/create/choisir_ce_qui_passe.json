@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.create.choisir_ce_qui_passe.title>",
+  "icon": "create:brass_funnel",
+  "description": [
+    "<lang key=cmh.quest.create.choisir_ce_qui_passe.description>"
+  ],
+  "x": 29.5,
+  "y": -2.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "create/l_age_du_laiton",
+      "create/laisser_tomber_au_bon_endroit"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:brass_funnel",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.choisir_ce_qui_passe.objective.0>"
+    }
+  ]
+}

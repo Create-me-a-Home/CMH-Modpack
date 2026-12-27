@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.la_faune_des_nuages.title>",
+  "icon": "minecraft:feather",
+  "description": [
+    "<lang key=cmh.quest.dimensions.la_faune_des_nuages.description>"
+  ],
+  "x": 31.0,
+  "y": -3.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/tomber_vers_le_haut"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.la_faune_des_nuages.objective.0>"
+    }
+  ]
+}

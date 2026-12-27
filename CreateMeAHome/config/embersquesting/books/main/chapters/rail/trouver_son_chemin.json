@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.rail.trouver_son_chemin.title>",
+  "icon": "minecraft:compass",
+  "description": [
+    "<lang key=cmh.quest.rail.trouver_son_chemin.description>"
+  ],
+  "x": 27.5,
+  "y": -2.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/une_destination_de_plus"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.trouver_son_chemin.objective.0>"
+    }
+  ]
+}

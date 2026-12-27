@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.le_garde_du_bastion.title>",
+  "icon": "minecraft:golden_axe",
+  "description": [
+    "<lang key=cmh.quest.dimensions.le_garde_du_bastion.description>"
+  ],
+  "x": 16.0,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "dimensions/une_forteresse_doree"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "observe",
+      "entity": "minecraft:piglin_brute",
+      "title": "<lang key=cmh.quest.dimensions.le_garde_du_bastion.objective.0>"
+    }
+  ]
+}

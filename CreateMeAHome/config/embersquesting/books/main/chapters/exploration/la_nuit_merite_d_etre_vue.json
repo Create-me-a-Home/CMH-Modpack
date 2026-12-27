@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.exploration.la_nuit_merite_d_etre_vue.title>",
+  "icon": "minecraft:clock",
+  "description": [
+    "<lang key=cmh.quest.exploration.la_nuit_merite_d_etre_vue.description>"
+  ],
+  "x": 4.25,
+  "y": -1.75,
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "exploration/la_route_se_mesure"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.la_nuit_merite_d_etre_vue.objective.0>"
+    }
+  ]
+}

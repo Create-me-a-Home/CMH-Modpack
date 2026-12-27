@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.create.sous_le_tapis_roulant.title>",
+  "icon": "create:andesite_tunnel",
+  "description": [
+    "<lang key=cmh.quest.create.sous_le_tapis_roulant.description>"
+  ],
+  "x": 24.5,
+  "y": 2.25,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "create/la_chaine_avance"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:andesite_tunnel",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.sous_le_tapis_roulant.objective.0>"
+    }
+  ]
+}

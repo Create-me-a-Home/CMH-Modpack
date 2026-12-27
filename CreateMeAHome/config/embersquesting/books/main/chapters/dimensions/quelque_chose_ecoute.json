@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.quelque_chose_ecoute.title>",
+  "icon": "minecraft:sculk_sensor",
+  "description": [
+    "<lang key=cmh.quest.dimensions.quelque_chose_ecoute.description>"
+  ],
+  "x": 5.0,
+  "y": 1.5,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "dimensions/sous_le_silence"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.quelque_chose_ecoute.objective.0>"
+    }
+  ]
+}

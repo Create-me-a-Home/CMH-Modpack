@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.tout_converge_ici.title>",
+  "icon": "minecraft:dragon_egg",
+  "description": [
+    "<lang key=cmh.quest.dimensions.tout_converge_ici.description>"
+  ],
+  "x": 51.0,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/le_dragon"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.tout_converge_ici.objective.0>"
+    }
+  ]
+}

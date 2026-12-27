@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.exploration.dormir_loin_de_chez_soi.title>",
+  "icon": "minecraft:white_bed",
+  "description": [
+    "<lang key=cmh.quest.exploration.dormir_loin_de_chez_soi.description>"
+  ],
+  "x": 6.0,
+  "y": 2.0,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "exploration/la_route_se_mesure"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.dormir_loin_de_chez_soi.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.une_maison_avec_un_dehors.title>",
+  "icon": "minecraft:grass_block",
+  "description": [
+    "<lang key=cmh.quest.home.une_maison_avec_un_dehors.description>"
+  ],
+  "x": 26.0,
+  "y": 1.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "home/un_endroit_a_soi"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.une_maison_avec_un_dehors.objective.0>"
+    }
+  ]
+}

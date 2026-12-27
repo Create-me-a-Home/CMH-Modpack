@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.le_marche_industriel.title>",
+  "icon": "create:precision_mechanism",
+  "description": [
+    "<lang key=cmh.quest.community.le_marche_industriel.description>"
+  ],
+  "x": 15.25,
+  "y": 5.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/la_premiere_boutique",
+      "industry/industrie_distribuee"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.le_marche_industriel.objective.0>"
+    }
+  ]
+}

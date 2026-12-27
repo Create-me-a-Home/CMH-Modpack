@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.rail.des_roues_sous_le_wagon.title>",
+  "icon": "create:railway_casing",
+  "description": [
+    "<lang key=cmh.quest.rail.des_roues_sous_le_wagon.description>"
+  ],
+  "x": 12.5,
+  "y": 0.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "rail/la_premiere_gare"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.des_roues_sous_le_wagon.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.des_reserves_raisonnables.title>",
+  "icon": "minecraft:barrel",
+  "description": [
+    "<lang key=cmh.quest.food.des_reserves_raisonnables.description>"
+  ],
+  "x": 26.0,
+  "y": 1.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "food/le_garde_manger"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.des_reserves_raisonnables.objective.0>"
+    }
+  ]
+}

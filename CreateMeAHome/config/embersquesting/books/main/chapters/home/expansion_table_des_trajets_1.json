@@ -5,7 +5,7 @@
     "<lang key=cmh.quest.home.expansion_table_des_trajets_1.description>"
   ],
   "x": 9.25,
-  "y": -3.0,
+  "y": 0.0,
   "size": 0.75,
   "shape": "circle",
   "deps": {

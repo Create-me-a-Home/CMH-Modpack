@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.exploration.une_rencontre_rare.title>",
+  "icon": "minecraft:name_tag",
+  "description": [
+    "<lang key=cmh.quest.exploration.une_rencontre_rare.description>"
+  ],
+  "x": 21.5,
+  "y": -2.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "exploration/portrait_sauvage",
+      "dimensions/tomber_vers_le_haut"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "observe",
+      "entity": "aether:aerwhale",
+      "title": "<lang key=cmh.quest.exploration.une_rencontre_rare.objective.0>"
+    }
+  ]
+}

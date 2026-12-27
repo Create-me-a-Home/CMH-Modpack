@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.life.la_photo_de_groupe.title>",
+  "icon": "minecraft:spyglass",
+  "description": [
+    "<lang key=cmh.quest.life.la_photo_de_groupe.description>"
+  ],
+  "x": 8.5,
+  "y": -5.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "exploration/premier_cliche",
+      "life/dire_bonjour_autrement"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.la_photo_de_groupe.objective.0>"
+    }
+  ]
+}

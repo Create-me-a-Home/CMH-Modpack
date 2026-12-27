@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.des_yeux_qui_ne_se_ressemblent_pas.title>",
+  "icon": "minecraft:ender_eye",
+  "description": [
+    "<lang key=cmh.quest.dimensions.des_yeux_qui_ne_se_ressemblent_pas.description>"
+  ],
+  "x": 26.0,
+  "y": -0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/un_oeil_vers_ailleurs"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.des_yeux_qui_ne_se_ressemblent_pas.objective.0>"
+    }
+  ]
+}

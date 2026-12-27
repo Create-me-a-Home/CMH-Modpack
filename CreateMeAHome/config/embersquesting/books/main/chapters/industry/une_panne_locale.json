@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.industry.une_panne_locale.title>",
+  "icon": "create:clutch",
+  "description": [
+    "<lang key=cmh.quest.industry.une_panne_locale.description>"
+  ],
+  "x": 31.0,
+  "y": 0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/module_de_controle",
+      "industry/grandir_sans_tout_casser"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.une_panne_locale.objective.0>"
+    }
+  ]
+}

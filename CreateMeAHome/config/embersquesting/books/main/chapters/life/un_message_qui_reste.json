@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.life.un_message_qui_reste.title>",
+  "icon": "minecraft:book",
+  "description": [
+    "<lang key=cmh.quest.life.un_message_qui_reste.description>"
+  ],
+  "x": 8.5,
+  "y": 2.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "life/le_chat_a_du_style"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.un_message_qui_reste.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.industry.une_entree_reguliere.title>",
+  "icon": "create:andesite_funnel",
+  "description": [
+    "<lang key=cmh.quest.industry.une_entree_reguliere.description>"
+  ],
+  "x": 6.0,
+  "y": 0.0,
+  "size": 1.5,
+  "shape": "hexagon",
+  "deps": {
+    "all": [
+      "create/la_chaine_avance",
+      "create/laisser_tomber_au_bon_endroit"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.une_entree_reguliere.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.home.le_foyer_grandit_avec_nous.title>",
+  "icon": "minecraft:bricks",
+  "description": [
+    "<lang key=cmh.quest.home.le_foyer_grandit_avec_nous.description>"
+  ],
+  "x": 36.0,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "home/maison_habitee",
+      "home/le_retour"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.le_foyer_grandit_avec_nous.objective.0>"
+    }
+  ]
+}

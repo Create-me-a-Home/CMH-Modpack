@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.rail.correspondance.title>",
+  "icon": "minecraft:compass",
+  "description": [
+    "<lang key=cmh.quest.rail.correspondance.description>"
+  ],
+  "x": 32.5,
+  "y": -4.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/trois_arrets_un_reseau",
+      "rail/trouver_son_chemin"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.correspondance.objective.0>"
+    }
+  ]
+}

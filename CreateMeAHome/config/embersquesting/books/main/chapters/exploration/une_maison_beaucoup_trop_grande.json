@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.une_maison_beaucoup_trop_grande.description>"
   ],
-  "x": 9.5,
-  "y": 3.75,
+  "x": 14.75,
+  "y": 0.0,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

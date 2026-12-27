@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.rail.un_signal_vaut_mieux_qu_un_accident.title>",
+  "icon": "create:track_signal",
+  "description": [
+    "<lang key=cmh.quest.rail.un_signal_vaut_mieux_qu_un_accident.description>"
+  ],
+  "x": 27.5,
+  "y": -1.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/une_destination_de_plus"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:track_signal",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.un_signal_vaut_mieux_qu_un_accident.objective.0>"
+    }
+  ]
+}

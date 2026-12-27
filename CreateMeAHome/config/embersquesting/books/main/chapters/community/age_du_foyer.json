@@ -1,0 +1,33 @@
+{
+  "title": "<lang key=cmh.quest.community.age_du_foyer.title>",
+  "icon": "minecraft:campfire",
+  "description": [
+    "<lang key=cmh.quest.community.age_du_foyer.description>"
+  ],
+  "x": 8.5,
+  "y": 0.5,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "home/maison_habitee",
+      "community/un_lieu_ou_se_retrouver"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.age_du_foyer.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:silver_coin",
+      "count": 1
+    }
+  ]
+}

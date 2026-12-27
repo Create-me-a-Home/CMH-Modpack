@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.food.manger_correctement.title>",
+  "icon": "minecraft:cooked_beef",
+  "description": [
+    "<lang key=cmh.quest.food.manger_correctement.description>"
+  ],
+  "x": 19.25,
+  "y": -4.75,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "food/un_vrai_plat"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "eat",
+      "tag": "farmersdelight:meals",
+      "title": "<lang key=cmh.quest.food.manger_correctement.objective.0>"
+    }
+  ]
+}

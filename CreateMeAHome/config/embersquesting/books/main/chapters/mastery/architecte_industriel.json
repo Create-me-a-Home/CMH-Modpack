@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.mastery.architecte_industriel.title>",
+  "icon": "create:stockpile_switch",
+  "description": [
+    "<lang key=cmh.quest.mastery.architecte_industriel.description>"
+  ],
+  "x": 9.5,
+  "y": 1.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/ingenieur_responsable",
+      "industry/industrie_modulaire",
+      "industry/industrie_distribuee"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.mastery.architecte_industriel.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.rail.un_coffre_a_l_echelle_industrielle.title>",
+  "icon": "create:item_vault",
+  "description": [
+    "<lang key=cmh.quest.rail.un_coffre_a_l_echelle_industrielle.description>"
+  ],
+  "x": 22.5,
+  "y": -0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/le_stockage_vient_au_train"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:item_vault",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.un_coffre_a_l_echelle_industrielle.objective.0>"
+    }
+  ]
+}

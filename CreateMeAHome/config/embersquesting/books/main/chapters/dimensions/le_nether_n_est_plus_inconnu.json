@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.le_nether_n_est_plus_inconnu.title>",
+  "icon": "minecraft:nether_star",
+  "description": [
+    "<lang key=cmh.quest.dimensions.le_nether_n_est_plus_inconnu.description>"
+  ],
+  "x": 26.0,
+  "y": 0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/retour_a_l_envoyeur",
+      "dimensions/superheated",
+      "dimensions/une_forteresse_doree",
+      "dimensions/la_lave_devient_une_route",
+      "dimensions/revenir_entier"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.le_nether_n_est_plus_inconnu.objective.0>"
+    }
+  ]
+}

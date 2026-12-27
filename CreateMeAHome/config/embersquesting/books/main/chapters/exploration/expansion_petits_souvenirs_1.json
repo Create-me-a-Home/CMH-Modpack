@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.exploration.expansion_petits_souvenirs_1.title>",
+  "icon": "minecraft:bundle",
+  "description": [
+    "<lang key=cmh.quest.exploration.expansion_petits_souvenirs_1.description>"
+  ],
+  "x": 35.75,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/expansion_ramener_sans_stress_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:bundle",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.exploration.expansion_petits_souvenirs_1.objective.0>"
+    }
+  ]
+}

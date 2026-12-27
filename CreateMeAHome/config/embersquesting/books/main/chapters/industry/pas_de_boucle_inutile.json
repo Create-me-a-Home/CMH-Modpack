@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.pas_de_boucle_inutile.title>",
+  "icon": "create:belt_connector",
+  "description": [
+    "<lang key=cmh.quest.industry.pas_de_boucle_inutile.description>"
+  ],
+  "x": 11.0,
+  "y": 1.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/une_sortie_reguliere"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.pas_de_boucle_inutile.objective.0>"
+    }
+  ]
+}

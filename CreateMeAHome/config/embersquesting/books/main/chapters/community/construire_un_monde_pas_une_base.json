@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.community.construire_un_monde_pas_une_base.title>",
+  "icon": "minecraft:map",
+  "description": [
+    "<lang key=cmh.quest.community.construire_un_monde_pas_une_base.description>"
+  ],
+  "x": 30.5,
+  "y": -2.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/relier_plutot_que_rapprocher",
+      "community/pas_24_7_pour_rien",
+      "community/trois_zones_trois_raisons_d_exister"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.construire_un_monde_pas_une_base.objective.0>"
+    }
+  ]
+}

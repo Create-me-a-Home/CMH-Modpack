@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.industry.pouvoir_reparer.title>",
+  "icon": "create:wrench",
+  "description": [
+    "<lang key=cmh.quest.industry.pouvoir_reparer.description>"
+  ],
+  "x": 13.5,
+  "y": 2.25,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "industry/une_cellule_de_production"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.pouvoir_reparer.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.rail.tracer_une_ligne.title>",
+  "icon": "create:track",
+  "description": [
+    "<lang key=cmh.quest.rail.tracer_une_ligne.description>"
+  ],
+  "x": 5.0,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "rail/poser_la_premiere_traverse"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "place_block",
+      "block": "create:track",
+      "count": 8,
+      "title": "<lang key=cmh.quest.rail.tracer_une_ligne.objective.0>"
+    }
+  ]
+}

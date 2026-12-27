@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.un_village_sur_la_route.description>"
   ],
-  "x": 9.5,
-  "y": -0.75,
+  "x": 13.0,
+  "y": 3.0,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

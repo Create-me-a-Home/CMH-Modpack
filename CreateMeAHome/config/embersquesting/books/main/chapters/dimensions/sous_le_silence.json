@@ -6,8 +6,7 @@
   ],
   "x": 2.5,
   "y": -1.0,
-  "size": 1.5,
-  "shape": "hexagon",
+  "shape": "rsquare",
   "deps": {
     "all": [
       "exploration/le_silence_du_sculk"

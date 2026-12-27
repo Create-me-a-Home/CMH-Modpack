@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.laver_plutot_que_fondre.title>",
+  "icon": "minecraft:water_bucket",
+  "description": [
+    "<lang key=cmh.quest.create.laver_plutot_que_fondre.description>"
+  ],
+  "x": 18.5,
+  "y": 3.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "create/l_air_comme_outil"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.laver_plutot_que_fondre.objective.0>"
+    }
+  ]
+}

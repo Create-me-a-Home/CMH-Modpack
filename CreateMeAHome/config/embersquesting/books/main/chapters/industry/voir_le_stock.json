@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.industry.voir_le_stock.title>",
+  "icon": "create:stockpile_switch",
+  "description": [
+    "<lang key=cmh.quest.industry.voir_le_stock.description>"
+  ],
+  "x": 4.25,
+  "y": 3.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "create/l_age_du_laiton"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.voir_le_stock.objective.0>"
+    }
+  ]
+}

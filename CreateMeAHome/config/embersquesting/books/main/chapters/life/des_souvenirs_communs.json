@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.life.des_souvenirs_communs.title>",
+  "icon": "minecraft:heart_of_the_sea",
+  "description": [
+    "<lang key=cmh.quest.life.des_souvenirs_communs.description>"
+  ],
+  "x": 14.5,
+  "y": 0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "life/a_plusieurs_c_est_mieux",
+      "life/monte_je_t_emmene",
+      "life/on_t_entend",
+      "life/un_petit_cadeau",
+      "life/la_photo_de_groupe"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.des_souvenirs_communs.objective.0>"
+    }
+  ]
+}

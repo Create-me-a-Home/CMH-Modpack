@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.exploration.expansion_nord_partage_2.title>",
+  "icon": "minecraft:compass",
+  "description": [
+    "<lang key=cmh.quest.exploration.expansion_nord_partage_2.description>"
+  ],
+  "x": 65.75,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/expansion_temps_de_retour_2"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.expansion_nord_partage_2.objective.0>"
+    }
+  ]
+}

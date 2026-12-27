@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.exploration.expansion_boussole_de_biome_2.title>",
+  "icon": "naturescompass:naturescompass",
+  "description": [
+    "<lang key=cmh.quest.exploration.expansion_boussole_de_biome_2.description>"
+  ],
+  "x": 45.75,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/expansion_point_fixe_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.expansion_boussole_de_biome_2.objective.0>"
+    }
+  ]
+}

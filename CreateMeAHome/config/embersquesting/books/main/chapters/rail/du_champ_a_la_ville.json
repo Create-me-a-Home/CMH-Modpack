@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.rail.du_champ_a_la_ville.title>",
+  "icon": "minecraft:wheat",
+  "description": [
+    "<lang key=cmh.quest.rail.du_champ_a_la_ville.description>"
+  ],
+  "x": 32.5,
+  "y": 1.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/decharger_a_destination"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.du_champ_a_la_ville.objective.0>"
+    }
+  ]
+}

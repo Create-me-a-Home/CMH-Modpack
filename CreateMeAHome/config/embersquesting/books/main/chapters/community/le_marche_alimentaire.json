@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.le_marche_alimentaire.title>",
+  "icon": "minecraft:bread",
+  "description": [
+    "<lang key=cmh.quest.community.le_marche_alimentaire.description>"
+  ],
+  "x": 15.25,
+  "y": 0.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/la_premiere_boutique",
+      "food/cuisine_locale"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.le_marche_alimentaire.objective.0>"
+    }
+  ]
+}

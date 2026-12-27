@@ -1,0 +1,35 @@
+{
+  "title": "<lang key=cmh.quest.mastery.create_me_a_home.title>",
+  "icon": "minecraft:campfire",
+  "description": [
+    "<lang key=cmh.quest.mastery.create_me_a_home.description>"
+  ],
+  "x": 16.25,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "mastery/maitre_du_foyer",
+      "mastery/maitre_des_cuisines",
+      "mastery/ingenieur_create",
+      "mastery/architecte_industriel",
+      "mastery/ingenieur_ferroviaire",
+      "mastery/cartographe_du_monde",
+      "mastery/marcheur_de_mondes",
+      "mastery/chroniqueur_du_vivant",
+      "mastery/batisseur_de_communaute",
+      "mastery/quatre_lieux_relies",
+      "mastery/une_economie_adulte",
+      "mastery/age_de_la_convergence"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.mastery.create_me_a_home.objective.0>"
+    }
+  ]
+}

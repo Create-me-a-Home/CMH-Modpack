@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.parler_avec_de_l_or.title>",
+  "icon": "minecraft:gold_ingot",
+  "description": [
+    "<lang key=cmh.quest.dimensions.parler_avec_de_l_or.description>"
+  ],
+  "x": 14.25,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/ils_te_regardent_aussi"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "use_on_entity",
+      "item": "minecraft:gold_ingot",
+      "entity": "minecraft:piglin",
+      "title": "<lang key=cmh.quest.dimensions.parler_avec_de_l_or.objective.0>"
+    }
+  ]
+}

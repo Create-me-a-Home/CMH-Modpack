@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.food.la_laine_sans_violence.title>",
+  "icon": "minecraft:shears",
+  "description": [
+    "<lang key=cmh.quest.food.la_laine_sans_violence.description>"
+  ],
+  "x": 16.75,
+  "y": -3.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "food/la_vie_se_multiplie"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "use_on_entity",
+      "item": "minecraft:shears",
+      "entity": "minecraft:sheep",
+      "title": "<lang key=cmh.quest.food.la_laine_sans_violence.objective.0>"
+    }
+  ]
+}

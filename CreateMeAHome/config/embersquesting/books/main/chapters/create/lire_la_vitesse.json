@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.create.lire_la_vitesse.title>",
+  "icon": "create:speedometer",
+  "description": [
+    "<lang key=cmh.quest.create.lire_la_vitesse.description>"
+  ],
+  "x": 22.75,
+  "y": 4.5,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "create/changer_le_rythme"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:speedometer",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.lire_la_vitesse.objective.0>"
+    }
+  ]
+}

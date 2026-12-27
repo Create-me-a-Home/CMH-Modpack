@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.la_limite_du_reseau.title>",
+  "icon": "create:stressometer",
+  "description": [
+    "<lang key=cmh.quest.create.la_limite_du_reseau.description>"
+  ],
+  "x": 16.75,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "create/combien_cela_coute",
+      "create/regarder_la_machine"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.la_limite_du_reseau.objective.0>"
+    }
+  ]
+}

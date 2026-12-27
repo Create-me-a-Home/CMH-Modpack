@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.industry.le_controle_a_distance.title>",
+  "icon": "create:linked_controller",
+  "description": [
+    "<lang key=cmh.quest.industry.le_controle_a_distance.description>"
+  ],
+  "x": 8.5,
+  "y": -0.25,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "industry/envoyer_un_signal_plus_loin"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:linked_controller",
+      "count": 1,
+      "title": "<lang key=cmh.quest.industry.le_controle_a_distance.objective.0>"
+    }
+  ]
+}

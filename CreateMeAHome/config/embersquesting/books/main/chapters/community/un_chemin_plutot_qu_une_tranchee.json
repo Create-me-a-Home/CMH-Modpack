@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.un_chemin_plutot_qu_une_tranchee.title>",
+  "icon": "minecraft:dirt_path",
+  "description": [
+    "<lang key=cmh.quest.community.un_chemin_plutot_qu_une_tranchee.description>"
+  ],
+  "x": 11.0,
+  "y": -0.75,
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "community/le_premier_batiment_public"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.un_chemin_plutot_qu_une_tranchee.objective.0>"
+    }
+  ]
+}

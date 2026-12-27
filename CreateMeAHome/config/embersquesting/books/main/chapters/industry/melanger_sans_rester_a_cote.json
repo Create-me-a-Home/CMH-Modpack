@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.industry.melanger_sans_rester_a_cote.title>",
+  "icon": "create:mechanical_mixer",
+  "description": [
+    "<lang key=cmh.quest.industry.melanger_sans_rester_a_cote.description>"
+  ],
+  "x": 4.25,
+  "y": -3.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "create/la_premiere_recette_melangee",
+      "create/la_chaine_avance"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.melanger_sans_rester_a_cote.objective.0>"
+    }
+  ]
+}

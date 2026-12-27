@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.un_navire_qui_ne_repartira_pas.description>"
   ],
-  "x": 14.5,
-  "y": 1.0,
+  "x": 23.25,
+  "y": 0.0,
   "size": 0.75,
   "shape": "circle",
   "deps": {

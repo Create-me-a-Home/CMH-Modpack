@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.food.cuisine_automatisee.title>",
+  "icon": "farmersdelight:cabbage_rolls",
+  "description": [
+    "<lang key=cmh.quest.food.cuisine_automatisee.description>"
+  ],
+  "x": 28.5,
+  "y": 2.25,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "food/une_cuisine_qui_fonctionne",
+      "create/melanger_mecaniquement"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "farmersdelight:cabbage_rolls",
+      "count": 1,
+      "title": "<lang key=cmh.quest.food.cuisine_automatisee.objective.0>"
+    }
+  ]
+}

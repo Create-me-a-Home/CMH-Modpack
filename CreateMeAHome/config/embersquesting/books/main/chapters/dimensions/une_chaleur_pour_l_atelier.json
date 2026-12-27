@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.une_chaleur_pour_l_atelier.title>",
+  "icon": "create:blaze_burner",
+  "description": [
+    "<lang key=cmh.quest.dimensions.une_chaleur_pour_l_atelier.description>"
+  ],
+  "x": 18.5,
+  "y": 0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/la_chaleur_prend_forme",
+      "create/melanger_mecaniquement"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.une_chaleur_pour_l_atelier.objective.0>"
+    }
+  ]
+}

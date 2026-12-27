@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.life.le_premier_hiver.title>",
+  "icon": "minecraft:snow_block",
+  "description": [
+    "<lang key=cmh.quest.life.le_premier_hiver.description>"
+  ],
+  "x": 10.25,
+  "y": -3.0,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "life/quelle_saison_sommes_nous"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.le_premier_hiver.objective.0>"
+    }
+  ]
+}

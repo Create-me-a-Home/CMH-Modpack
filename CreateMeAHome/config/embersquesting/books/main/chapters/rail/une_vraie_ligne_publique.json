@@ -1,0 +1,37 @@
+{
+  "title": "<lang key=cmh.quest.rail.une_vraie_ligne_publique.title>",
+  "icon": "minecraft:bell",
+  "description": [
+    "<lang key=cmh.quest.rail.une_vraie_ligne_publique.description>"
+  ],
+  "x": 30.0,
+  "y": -0.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/deux_lieux_deviennent_voisins",
+      "rail/attendre_a_l_abri"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.une_vraie_ligne_publique.objective.0>"
+    },
+    {
+      "type": "place_block",
+      "block": "create:track_station",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.une_vraie_ligne_publique.objective.1>"
+    },
+    {
+      "type": "place_block",
+      "block": "minecraft:bell",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.une_vraie_ligne_publique.objective.2>"
+    }
+  ]
+}

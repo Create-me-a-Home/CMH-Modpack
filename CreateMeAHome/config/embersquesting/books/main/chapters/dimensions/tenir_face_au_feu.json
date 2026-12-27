@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.tenir_face_au_feu.title>",
+  "icon": "minecraft:blaze_powder",
+  "description": [
+    "<lang key=cmh.quest.dimensions.tenir_face_au_feu.description>"
+  ],
+  "x": 18.5,
+  "y": -0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/la_chaleur_prend_forme"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:blaze",
+      "count": 1,
+      "title": "<lang key=cmh.quest.dimensions.tenir_face_au_feu.objective.0>"
+    }
+  ]
+}

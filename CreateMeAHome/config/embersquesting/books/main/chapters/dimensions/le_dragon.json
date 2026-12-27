@@ -1,0 +1,33 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.le_dragon.title>",
+  "icon": "minecraft:dragon_head",
+  "description": [
+    "<lang key=cmh.quest.dimensions.le_dragon.description>"
+  ],
+  "x": 48.5,
+  "y": 0.0,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "dimensions/la_fin"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "advancement": "minecraft:end/kill_dragon",
+      "title": "<lang key=cmh.quest.dimensions.le_dragon.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:silver_coin",
+      "count": 6
+    }
+  ]
+}

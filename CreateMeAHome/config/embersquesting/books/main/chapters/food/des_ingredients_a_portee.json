@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.food.des_ingredients_a_portee.title>",
+  "icon": "minecraft:barrel",
+  "description": [
+    "<lang key=cmh.quest.food.des_ingredients_a_portee.description>"
+  ],
+  "x": 19.25,
+  "y": 3.25,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "food/un_vrai_plat"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.des_ingredients_a_portee.objective.0>"
+    }
+  ]
+}

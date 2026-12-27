@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.reserves_d_automne.title>",
+  "icon": "minecraft:carved_pumpkin",
+  "description": [
+    "<lang key=cmh.quest.food.reserves_d_automne.description>"
+  ],
+  "x": 15.0,
+  "y": -1.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "food/le_monde_change"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.reserves_d_automne.objective.0>"
+    }
+  ]
+}

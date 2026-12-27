@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.le_hub_existe.title>",
+  "icon": "minecraft:obsidian",
+  "description": [
+    "<lang key=cmh.quest.dimensions.le_hub_existe.description>"
+  ],
+  "x": 10.0,
+  "y": 0.0,
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "dimensions/de_l_autre_cote"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.dimensions.le_hub_existe.objective.0>"
+    }
+  ]
+}

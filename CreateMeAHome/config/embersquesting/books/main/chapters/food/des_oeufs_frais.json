@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.food.des_oeufs_frais.title>",
+  "icon": "minecraft:egg",
+  "description": [
+    "<lang key=cmh.quest.food.des_oeufs_frais.description>"
+  ],
+  "x": 15.0,
+  "y": 3.25,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "food/la_vie_se_multiplie"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:egg",
+      "count": 4,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.food.des_oeufs_frais.objective.0>"
+    }
+  ]
+}

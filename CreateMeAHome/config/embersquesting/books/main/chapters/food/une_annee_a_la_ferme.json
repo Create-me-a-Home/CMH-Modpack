@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.food.une_annee_a_la_ferme.title>",
+  "icon": "minecraft:hay_block",
+  "description": [
+    "<lang key=cmh.quest.food.une_annee_a_la_ferme.description>"
+  ],
+  "x": 19.25,
+  "y": -1.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "food/recolte_d_ete",
+      "food/reserves_d_automne",
+      "food/sous_verre",
+      "food/le_retour_du_printemps"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.une_annee_a_la_ferme.objective.0>"
+    }
+  ]
+}

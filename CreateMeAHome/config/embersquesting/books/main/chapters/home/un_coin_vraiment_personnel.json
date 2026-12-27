@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.un_coin_vraiment_personnel.title>",
+  "icon": "minecraft:flower_pot",
+  "description": [
+    "<lang key=cmh.quest.home.un_coin_vraiment_personnel.description>"
+  ],
+  "x": 33.5,
+  "y": 0.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "home/maison_habitee"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.un_coin_vraiment_personnel.objective.0>"
+    }
+  ]
+}

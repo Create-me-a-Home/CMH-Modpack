@@ -6,7 +6,17 @@
   "group": "vivre",
   "links": [
     {
+      "quest": "exploration/premier_cliche",
+      "x": 0.0,
+      "y": -4.75
+    },
+    {
       "quest": "exploration/suivre_la_riviere",
+      "x": 0.0,
+      "y": -3.25
+    },
+    {
+      "quest": "home/ca_arrive_a_tout_le_monde",
       "x": 0.0,
       "y": -1.75
     },
@@ -14,6 +24,16 @@
       "quest": "home/faire_vivre_le_quotidien",
       "x": 0.0,
       "y": -0.25
+    },
+    {
+      "quest": "home/un_endroit_a_soi",
+      "x": 0.0,
+      "y": 1.25
+    },
+    {
+      "quest": "home/une_image_dans_la_maison",
+      "x": 0.0,
+      "y": 2.75
     }
   ]
 }

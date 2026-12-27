@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.home.un_foyer_pas_une_base.title>",
+  "icon": "minecraft:campfire",
+  "description": [
+    "<lang key=cmh.quest.home.un_foyer_pas_une_base.description>"
+  ],
+  "x": 38.5,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "home/le_foyer_grandit_avec_nous"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.home.un_foyer_pas_une_base.objective.0>"
+    }
+  ]
+}

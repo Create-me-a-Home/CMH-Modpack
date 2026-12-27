@@ -5,7 +5,7 @@
     "<lang key=cmh.quest.life.pecher_pour_de_vrai.description>"
   ],
   "x": 2.5,
-  "y": -3.75,
+  "y": -4.25,
   "shape": "rsquare",
   "deps": {
     "all": [

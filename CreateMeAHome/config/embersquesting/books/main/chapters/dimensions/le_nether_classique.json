@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.le_nether_classique.title>",
+  "icon": "minecraft:netherrack",
+  "description": [
+    "<lang key=cmh.quest.dimensions.le_nether_classique.description>"
+  ],
+  "x": 11.75,
+  "y": -0.75,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "dimensions/de_l_autre_cote"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:nether_wastes",
+      "title": "<lang key=cmh.quest.dimensions.le_nether_classique.objective.0>"
+    }
+  ]
+}

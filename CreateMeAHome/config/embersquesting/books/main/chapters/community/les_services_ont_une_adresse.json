@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.community.les_services_ont_une_adresse.title>",
+  "icon": "minecraft:enchanting_table",
+  "description": [
+    "<lang key=cmh.quest.community.les_services_ont_une_adresse.description>"
+  ],
+  "x": 11.0,
+  "y": -5.25,
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "community/le_premier_batiment_public"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.les_services_ont_une_adresse.objective.0>"
+    }
+  ]
+}

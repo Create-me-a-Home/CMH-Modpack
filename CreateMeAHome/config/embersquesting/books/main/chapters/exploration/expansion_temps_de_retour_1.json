@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.exploration.expansion_temps_de_retour_1.title>",
+  "icon": "minecraft:clock",
+  "description": [
+    "<lang key=cmh.quest.exploration.expansion_temps_de_retour_1.description>"
+  ],
+  "x": 38.25,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/expansion_petits_souvenirs_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.expansion_temps_de_retour_1.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.create.l_electronique_a_l_ancienne.title>",
+  "icon": "create:electron_tube",
+  "description": [
+    "<lang key=cmh.quest.create.l_electronique_a_l_ancienne.description>"
+  ],
+  "x": 29.5,
+  "y": 2.25,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "create/l_age_du_laiton"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:electron_tube",
+      "count": 1,
+      "title": "<lang key=cmh.quest.create.l_electronique_a_l_ancienne.objective.0>"
+    }
+  ]
+}

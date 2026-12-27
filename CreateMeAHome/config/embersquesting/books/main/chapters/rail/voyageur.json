@@ -1,0 +1,32 @@
+{
+  "title": "<lang key=cmh.quest.rail.voyageur.title>",
+  "icon": "minecraft:minecart",
+  "description": [
+    "<lang key=cmh.quest.rail.voyageur.description>"
+  ],
+  "x": 20.0,
+  "y": 1.75,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "rail/tous_a_bord"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.voyageur.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatic-overhaul:bronze_coin",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.community.client_local.title>",
+  "icon": "numismatic-overhaul:bronze_coin",
+  "description": [
+    "<lang key=cmh.quest.community.client_local.description>"
+  ],
+  "x": 15.25,
+  "y": 1.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "community/la_premiere_boutique"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.client_local.objective.0>"
+    }
+  ]
+}

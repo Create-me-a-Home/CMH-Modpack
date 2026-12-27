@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.des_briques_dans_les_flammes.title>",
+  "icon": "minecraft:nether_bricks",
+  "description": [
+    "<lang key=cmh.quest.dimensions.des_briques_dans_les_flammes.description>"
+  ],
+  "x": 10.0,
+  "y": -3.0,
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "dimensions/de_l_autre_cote"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "structure": "minecraft:fortress",
+      "title": "<lang key=cmh.quest.dimensions.des_briques_dans_les_flammes.objective.0>"
+    }
+  ]
+}

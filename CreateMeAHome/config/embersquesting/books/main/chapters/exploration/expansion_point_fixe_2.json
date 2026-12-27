@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.exploration.expansion_point_fixe_2.title>",
+  "icon": "minecraft:lodestone",
+  "description": [
+    "<lang key=cmh.quest.exploration.expansion_point_fixe_2.description>"
+  ],
+  "x": 68.25,
+  "y": 0.0,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/expansion_nord_partage_2"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.exploration.expansion_point_fixe_2.objective.0>"
+    }
+  ]
+}

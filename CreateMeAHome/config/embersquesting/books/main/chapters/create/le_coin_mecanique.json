@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.create.le_coin_mecanique.title>",
+  "icon": "create:andesite_casing",
+  "description": [
+    "<lang key=cmh.quest.create.le_coin_mecanique.description>"
+  ],
+  "x": 7.5,
+  "y": -1.5,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "create/habiller_la_mecanique",
+      "create/la_cle_de_l_ingenieur"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.le_coin_mecanique.objective.0>"
+    }
+  ]
+}

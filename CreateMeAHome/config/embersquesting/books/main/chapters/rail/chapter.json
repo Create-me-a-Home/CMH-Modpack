@@ -3,6 +3,17 @@
   "icon": "create:track_station",
   "order": 50,
   "scope": "solo",
-  "visibility": "always_hidden",
-  "group": "batir"
+  "group": "batir",
+  "links": [
+    {
+      "quest": "community/le_fleuve_devient_une_place",
+      "x": 0.0,
+      "y": -0.75
+    },
+    {
+      "quest": "create/la_precision_demande_du_temps",
+      "x": 0.0,
+      "y": 0.75
+    }
+  ]
 }

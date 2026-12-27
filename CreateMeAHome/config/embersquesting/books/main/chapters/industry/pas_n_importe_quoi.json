@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.industry.pas_n_importe_quoi.title>",
+  "icon": "create:brass_funnel",
+  "description": [
+    "<lang key=cmh.quest.industry.pas_n_importe_quoi.description>"
+  ],
+  "x": 8.5,
+  "y": -4.25,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "industry/une_entree_reguliere",
+      "create/ca_va_ou_il_faut"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.industry.pas_n_importe_quoi.objective.0>"
+    }
+  ]
+}

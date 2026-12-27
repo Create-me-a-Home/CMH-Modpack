@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.life.les_longues_journees.title>",
+  "icon": "minecraft:sunflower",
+  "description": [
+    "<lang key=cmh.quest.life.les_longues_journees.description>"
+  ],
+  "x": 12.0,
+  "y": 2.25,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "life/quelle_saison_sommes_nous"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.les_longues_journees.objective.0>"
+    }
+  ]
+}

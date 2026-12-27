@@ -1,0 +1,35 @@
+{
+  "title": "<lang key=cmh.quest.community.une_economie_qui_circule.title>",
+  "icon": "numismatic-overhaul:silver_coin",
+  "description": [
+    "<lang key=cmh.quest.community.une_economie_qui_circule.description>"
+  ],
+  "x": 19.5,
+  "y": 2.0,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "community/le_marche_alimentaire",
+      "community/le_marche_industriel",
+      "community/client_local",
+      "community/vendre_son_travail"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.community.une_economie_qui_circule.objective.0>"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:writable_book",
+      "count": 2
+    }
+  ]
+}

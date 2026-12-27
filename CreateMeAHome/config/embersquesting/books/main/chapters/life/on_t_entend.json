@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=cmh.quest.life.on_t_entend.title>",
+  "icon": "minecraft:goat_horn",
+  "description": [
+    "<lang key=cmh.quest.life.on_t_entend.description>"
+  ],
+  "x": 2.5,
+  "y": 3.25,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "home/un_endroit_a_soi"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.life.on_t_entend.objective.0>"
+    }
+  ]
+}

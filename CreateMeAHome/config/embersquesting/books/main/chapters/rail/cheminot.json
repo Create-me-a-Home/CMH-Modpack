@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.rail.cheminot.title>",
+  "icon": "create:track_station",
+  "description": [
+    "<lang key=cmh.quest.rail.cheminot.description>"
+  ],
+  "x": 42.5,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "rail/un_reseau_lisible",
+      "rail/la_chaine_traverse_le_monde",
+      "rail/reseau_regional"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.rail.cheminot.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.food.un_enclos_digne_de_ce_nom.title>",
+  "icon": "minecraft:oak_fence",
+  "description": [
+    "<lang key=cmh.quest.food.un_enclos_digne_de_ce_nom.description>"
+  ],
+  "x": 15.0,
+  "y": -2.75,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "food/la_vie_se_multiplie"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.food.un_enclos_digne_de_ce_nom.objective.0>"
+    }
+  ]
+}

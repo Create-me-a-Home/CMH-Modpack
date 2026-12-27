@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.rail.observer_la_voie.title>",
+  "icon": "create:track_observer",
+  "description": [
+    "<lang key=cmh.quest.rail.observer_la_voie.description>"
+  ],
+  "x": 27.5,
+  "y": 4.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "rail/une_destination_de_plus"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:track_observer",
+      "count": 1,
+      "title": "<lang key=cmh.quest.rail.observer_la_voie.objective.0>"
+    }
+  ]
+}

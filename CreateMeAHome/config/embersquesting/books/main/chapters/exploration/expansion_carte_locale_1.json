@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=cmh.quest.exploration.expansion_carte_locale_1.title>",
+  "icon": "minecraft:filled_map",
+  "description": [
+    "<lang key=cmh.quest.exploration.expansion_carte_locale_1.description>"
+  ],
+  "x": 25.75,
+  "y": 0.75,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "exploration/expansion_observer_avant_d_entrer_1"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:filled_map",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.exploration.expansion_carte_locale_1.objective.0>"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.basalte_et_cendres.title>",
+  "icon": "minecraft:basalt",
+  "description": [
+    "<lang key=cmh.quest.dimensions.basalte_et_cendres.description>"
+  ],
+  "x": 11.75,
+  "y": -2.25,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "dimensions/de_l_autre_cote"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:basalt_deltas",
+      "title": "<lang key=cmh.quest.dimensions.basalte_et_cendres.objective.0>"
+    }
+  ]
+}

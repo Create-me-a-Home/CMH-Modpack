@@ -3,5 +3,12 @@
   "icon": "minecraft:campfire",
   "order": 10,
   "scope": "solo",
-  "group": "vivre"
+  "group": "vivre",
+  "links": [
+    {
+      "quest": "create/premier_alliage",
+      "x": 0.0,
+      "y": -1.0
+    }
+  ]
 }

@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.le_sable_des_ames.title>",
+  "icon": "minecraft:soul_sand",
+  "description": [
+    "<lang key=cmh.quest.dimensions.le_sable_des_ames.description>"
+  ],
+  "x": 11.75,
+  "y": 0.75,
+  "size": 0.75,
+  "shape": "circle",
+  "lines_in": "hover",
+  "deps": {
+    "all": [
+      "dimensions/de_l_autre_cote"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "biome": "minecraft:soul_sand_valley",
+      "title": "<lang key=cmh.quest.dimensions.le_sable_des_ames.objective.0>"
+    }
+  ]
+}

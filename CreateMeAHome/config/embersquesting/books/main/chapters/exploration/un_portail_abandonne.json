@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.un_portail_abandonne.description>"
   ],
-  "x": 9.5,
-  "y": -2.25,
+  "x": 13.0,
+  "y": 1.5,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

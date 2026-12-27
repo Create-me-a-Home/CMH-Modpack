@@ -1,0 +1,24 @@
+{
+  "title": "<lang key=cmh.quest.create.hanter_la_matiere.title>",
+  "icon": "minecraft:soul_campfire",
+  "description": [
+    "<lang key=cmh.quest.create.hanter_la_matiere.description>"
+  ],
+  "x": 16.75,
+  "y": -3.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "create/l_air_comme_outil"
+    ]
+  },
+  "notify": {
+    "unlock": "popup"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.hanter_la_matiere.objective.0>"
+    }
+  ]
+}

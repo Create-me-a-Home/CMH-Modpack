@@ -5,7 +5,7 @@
     "<lang key=cmh.quest.home.le_tonneau_du_coin.description>"
   ],
   "x": 9.25,
-  "y": 0.0,
+  "y": 3.0,
   "size": 0.75,
   "shape": "circle",
   "deps": {

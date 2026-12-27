@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=cmh.quest.create.sous_pression.title>",
+  "icon": "create:mechanical_press",
+  "description": [
+    "<lang key=cmh.quest.create.sous_pression.description>"
+  ],
+  "x": 20.25,
+  "y": 2.25,
+  "size": 0.75,
+  "shape": "circle",
+  "deps": {
+    "all": [
+      "create/presser_le_monde"
+    ]
+  },
+  "optional": true,
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "<lang key=cmh.quest.create.sous_pression.objective.0>"
+    }
+  ]
+}

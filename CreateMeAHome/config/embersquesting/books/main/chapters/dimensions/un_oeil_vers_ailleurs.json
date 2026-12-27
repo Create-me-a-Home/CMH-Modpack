@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=cmh.quest.dimensions.un_oeil_vers_ailleurs.title>",
+  "icon": "minecraft:ender_eye",
+  "description": [
+    "<lang key=cmh.quest.dimensions.un_oeil_vers_ailleurs.description>"
+  ],
+  "x": 23.5,
+  "y": 0.0,
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "dimensions/une_tige_encore_chaude"
+    ]
+  },
+  "notify": {
+    "unlock": "none"
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:ender_eye",
+      "count": 1,
+      "mode": "detect",
+      "title": "<lang key=cmh.quest.dimensions.un_oeil_vers_ailleurs.objective.0>"
+    }
+  ]
+}
