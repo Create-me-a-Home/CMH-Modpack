@@ -471,7 +471,7 @@
 - `zombie-villagers-from-spawner` [both] Zombie Villagers From Spawner
 - `zoomify` [client] Zoomify (Zoom)
 - `cmh-book-piles-1.1.0` [both] cmh-book-piles-1.1.0
-- `cmh-dishes-1.0.0` [both] cmh-dishes-1.0.0
+- `cmh-dishes-1.1.0` [both] cmh-dishes-1.1.0
 - `cmh-tweaks-1.2.2` [both] cmh-tweaks-1.2.2
 - `emi-chipped-1.1.0` [both] emi-chipped-1.1.0
 
