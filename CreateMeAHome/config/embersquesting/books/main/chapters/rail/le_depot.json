@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.le_depot.description>"
   ],
-  "x": 2,
-  "y": 6,
+  "x": -2,
+  "y": 9,
   "shape": "rsquare",
   "deps": {
     "all": [

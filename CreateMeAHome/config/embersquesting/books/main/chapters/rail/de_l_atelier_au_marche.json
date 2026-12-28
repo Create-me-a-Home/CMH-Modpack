@@ -5,7 +5,7 @@
     "<lang key=cmh.quest.rail.de_l_atelier_au_marche.description>"
   ],
   "x": -11,
-  "y": 4,
+  "y": 3,
   "shape": "rsquare",
   "deps": {
     "all": [

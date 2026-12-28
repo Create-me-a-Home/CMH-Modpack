@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.client_local.description>"
   ],
-  "x": 6,
-  "y": 0,
+  "x": 7,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.mastery.maitre_du_foyer.description>"
   ],
-  "x": -5,
-  "y": 5,
+  "x": -8,
+  "y": 0,
   "size": 1.5,
   "shape": "hexagon",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.des_gens_et_des_caisses.description>"
   ],
-  "x": -4,
-  "y": 10,
+  "x": -7,
+  "y": 11,
   "shape": "rsquare",
   "deps": {
     "all": [

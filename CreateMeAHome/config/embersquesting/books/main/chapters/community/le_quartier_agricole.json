@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.le_quartier_agricole.description>"
   ],
-  "x": -4,
-  "y": -4,
+  "x": -7,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,7 +4,7 @@
   "description": [
     "<lang key=cmh.quest.rail.charger_sans_main_humaine.description>"
   ],
-  "x": -12,
+  "x": -14,
   "y": -3,
   "shape": "rsquare",
   "deps": {

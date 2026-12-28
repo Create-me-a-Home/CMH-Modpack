@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.construire_un_monde_pas_une_base.description>"
   ],
-  "x": -2,
-  "y": 0,
+  "x": -7,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [

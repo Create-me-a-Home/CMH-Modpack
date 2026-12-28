@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.premier_contrat.description>"
   ],
-  "x": 14,
-  "y": -2,
+  "x": 10,
+  "y": -3,
   "size": 1.25,
   "shape": "star",
   "deps": {

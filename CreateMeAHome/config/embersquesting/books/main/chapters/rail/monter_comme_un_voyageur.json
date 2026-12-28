@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.monter_comme_un_voyageur.description>"
   ],
-  "x": -2,
-  "y": 2,
+  "x": -4,
+  "y": 3,
   "shape": "rsquare",
   "deps": {
     "all": [

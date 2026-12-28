@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.le_stockage_n_a_pas_besoin_d_etre_au_salon.description>"
   ],
-  "x": -4,
-  "y": 8,
+  "x": -3,
+  "y": 7,
   "shape": "rsquare",
   "deps": {
     "all": [
@@ -20,5 +20,6 @@
       "type": "checkmark",
       "title": "<lang key=cmh.quest.community.le_stockage_n_a_pas_besoin_d_etre_au_salon.objective.0>"
     }
-  ]
+  ],
+  "size": 1.25
 }

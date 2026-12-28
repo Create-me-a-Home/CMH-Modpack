@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.des_lieux_pas_seulement_des_bases.description>"
   ],
-  "x": -6,
-  "y": -4,
+  "x": -7,
+  "y": -7,
   "shape": "rsquare",
   "deps": {
     "all": [

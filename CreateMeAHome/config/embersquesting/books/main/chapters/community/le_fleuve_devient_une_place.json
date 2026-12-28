@@ -5,7 +5,7 @@
     "<lang key=cmh.quest.community.le_fleuve_devient_une_place.description>"
   ],
   "x": 2,
-  "y": -10,
+  "y": -11,
   "shape": "rsquare",
   "deps": {
     "all": [

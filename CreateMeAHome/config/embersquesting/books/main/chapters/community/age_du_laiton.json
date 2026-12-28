@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.age_du_laiton.description>"
   ],
-  "x": -11,
-  "y": 2,
+  "x": -14,
+  "y": -6,
   "size": 1.25,
   "shape": "star",
   "deps": {

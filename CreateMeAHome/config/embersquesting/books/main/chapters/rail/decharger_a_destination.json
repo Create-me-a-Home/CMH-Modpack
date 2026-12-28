@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.decharger_a_destination.description>"
   ],
-  "x": -14,
-  "y": 1,
+  "x": -16,
+  "y": 2,
   "size": 1.25,
   "shape": "star",
   "deps": {

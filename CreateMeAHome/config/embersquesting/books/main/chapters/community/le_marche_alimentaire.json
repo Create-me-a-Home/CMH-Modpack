@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.le_marche_alimentaire.description>"
   ],
-  "x": 6,
-  "y": -4,
+  "x": 11,
+  "y": 0,
   "shape": "rsquare",
   "deps": {
     "all": [

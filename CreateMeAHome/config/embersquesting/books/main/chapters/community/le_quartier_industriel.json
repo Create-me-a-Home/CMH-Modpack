@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.le_quartier_industriel.description>"
   ],
-  "x": -2,
-  "y": 6,
+  "x": 0,
+  "y": 0,
   "shape": "rsquare",
   "deps": {
     "all": [
@@ -21,5 +21,6 @@
       "type": "checkmark",
       "title": "<lang key=cmh.quest.community.le_quartier_industriel.objective.0>"
     }
-  ]
+  ],
+  "size": 1.25
 }

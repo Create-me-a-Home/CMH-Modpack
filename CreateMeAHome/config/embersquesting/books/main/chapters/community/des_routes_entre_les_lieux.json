@@ -5,7 +5,7 @@
     "<lang key=cmh.quest.community.des_routes_entre_les_lieux.description>"
   ],
   "x": 0,
-  "y": -9,
+  "y": -11,
   "shape": "rsquare",
   "deps": {
     "all": [

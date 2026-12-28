@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.prendre_de_la_hauteur.description>"
   ],
-  "x": 2,
-  "y": 0,
+  "x": 5,
+  "y": 1,
   "size": 0.75,
   "shape": "circle",
   "deps": {

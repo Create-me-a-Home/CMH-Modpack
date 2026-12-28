@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.trois_zones_trois_raisons_d_exister.description>"
   ],
-  "x": 1,
-  "y": 6,
+  "x": -4,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [

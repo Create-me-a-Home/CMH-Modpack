@@ -7,13 +7,13 @@
   "links": [
     {
       "quest": "create/et_pourtant_elle_tourne",
-      "x": -5,
-      "y": 0
+      "x": -10,
+      "y": 5
     },
     {
       "quest": "create/l_age_du_laiton",
-      "x": -13,
-      "y": 3
+      "x": -16,
+      "y": -1
     },
     {
       "quest": "create/le_coin_mecanique",
@@ -22,83 +22,83 @@
     },
     {
       "quest": "dimensions/de_l_autre_cote_des_profondeurs",
-      "x": 0,
-      "y": -6
+      "x": -16,
+      "y": -13
     },
     {
       "quest": "dimensions/le_hub_existe",
-      "x": -10,
-      "y": -5
+      "x": -13,
+      "y": 0
     },
     {
       "quest": "dimensions/tomber_vers_le_haut",
-      "x": 1,
-      "y": -4
+      "x": -18,
+      "y": -11
     },
     {
       "quest": "dimensions/une_chaleur_pour_l_atelier",
-      "x": -13,
-      "y": 1
+      "x": -15,
+      "y": -4
     },
     {
       "quest": "exploration/charger_la_cale",
       "x": 0,
-      "y": -12
+      "y": -13
     },
     {
       "quest": "exploration/un_village_sur_la_route",
-      "x": 4,
-      "y": -10
+      "x": -13,
+      "y": -13
     },
     {
       "quest": "food/cuisine_locale",
-      "x": 6,
-      "y": -6
+      "x": 14,
+      "y": 0
     },
     {
       "quest": "home/maison_habitee",
-      "x": 0,
+      "x": 4,
       "y": 2
     },
     {
       "quest": "home/un_endroit_a_soi",
-      "x": 11,
-      "y": -2
+      "x": 13,
+      "y": -3
     },
     {
       "quest": "industry/automatisation_responsable",
-      "x": -1,
-      "y": 4
-    },
-    {
-      "quest": "industry/industrie_distribuee",
-      "x": 4,
+      "x": -2,
       "y": 3
     },
     {
-      "quest": "life/une_galerie_dans_le_monde",
-      "x": -8,
-      "y": -11
+      "quest": "industry/industrie_distribuee",
+      "x": 5,
+      "y": 6
     },
     {
-      "quest": "life/une_soiree_qui_n_avance_pas_la_tech",
-      "x": -6,
+      "quest": "life/une_galerie_dans_le_monde",
+      "x": -10,
       "y": -13
     },
     {
+      "quest": "life/une_soiree_qui_n_avance_pas_la_tech",
+      "x": -10,
+      "y": -10
+    },
+    {
       "quest": "rail/deux_lieux_deviennent_voisins",
-      "x": -8,
-      "y": 0
+      "x": -13,
+      "y": 4
     },
     {
       "quest": "rail/la_chaine_traverse_le_monde",
-      "x": -12,
-      "y": -2
+      "x": -14,
+      "y": 2
     },
     {
       "quest": "rail/une_vraie_ligne_publique",
       "x": -13,
-      "y": 8
+      "y": 7
     }
   ]
 }

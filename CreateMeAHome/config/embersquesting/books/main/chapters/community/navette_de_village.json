@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.navette_de_village.description>"
   ],
-  "x": 3,
-  "y": -8,
+  "x": -13,
+  "y": -11,
   "size": 1.25,
   "shape": "star",
   "deps": {

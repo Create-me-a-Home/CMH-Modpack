@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.une_region_vivante.description>"
   ],
-  "x": 4,
-  "y": -6,
+  "x": -13,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

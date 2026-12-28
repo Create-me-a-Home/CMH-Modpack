@@ -42,8 +42,8 @@
     },
     {
       "quest": "create/la_premiere_recette_melangee",
-      "x": -2,
-      "y": 5
+      "x": -4,
+      "y": 6
     },
     {
       "quest": "create/laisser_tomber_au_bon_endroit",
@@ -74,6 +74,18 @@
       "quest": "home/un_foyer_pas_une_base",
       "x": 4,
       "y": -8
+    }
+  ],
+  "decorations": [
+    {
+      "width": 2,
+      "height": 2,
+      "content": {
+        "recipe": "minecraft:crafting_table",
+        "type": "recipe"
+      },
+      "x": 1.25,
+      "y": 6.5
     }
   ]
 }

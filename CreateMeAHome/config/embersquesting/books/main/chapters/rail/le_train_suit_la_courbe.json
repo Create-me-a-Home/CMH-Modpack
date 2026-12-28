@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.le_train_suit_la_courbe.description>"
   ],
-  "x": 0,
-  "y": -4,
+  "x": 6,
+  "y": -3,
   "size": 0.75,
   "shape": "circle",
   "deps": {

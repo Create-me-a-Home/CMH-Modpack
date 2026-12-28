@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.mastery.ingenieur_ferroviaire.description>"
   ],
-  "x": -3,
-  "y": -3,
+  "x": -2,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.un_endroit_ou_rester.description>"
   ],
-  "x": -4,
-  "y": -12,
+  "x": -8,
+  "y": -9,
   "shape": "rsquare",
   "deps": {
     "all": [

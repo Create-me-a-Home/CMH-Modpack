@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.vendre_son_travail.description>"
   ],
-  "x": 6,
-  "y": -2,
+  "x": 9,
+  "y": 1,
   "size": 1.25,
   "shape": "star",
   "deps": {

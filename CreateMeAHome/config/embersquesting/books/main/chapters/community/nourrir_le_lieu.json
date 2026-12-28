@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.nourrir_le_lieu.description>"
   ],
-  "x": -4,
-  "y": -6,
+  "x": -5,
+  "y": -7,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

@@ -7,13 +7,13 @@
   "links": [
     {
       "quest": "community/une_economie_qui_circule",
-      "x": -5,
-      "y": 9
+      "x": -8,
+      "y": 6
     },
     {
       "quest": "community/une_region_vivante",
-      "x": 0,
-      "y": 8
+      "x": 3,
+      "y": 7
     },
     {
       "quest": "create/ingenierie_de_precision",
@@ -32,13 +32,13 @@
     },
     {
       "quest": "dimensions/la_fin",
-      "x": 7,
-      "y": 7
+      "x": 9,
+      "y": 5
     },
     {
       "quest": "dimensions/tout_converge_ici",
-      "x": 6,
-      "y": 2
+      "x": 9,
+      "y": 3
     },
     {
       "quest": "exploration/connaitre_l_overworld",
@@ -47,22 +47,22 @@
     },
     {
       "quest": "food/chef_de_maison",
-      "x": -7,
-      "y": -1
+      "x": -5,
+      "y": -5
     },
     {
       "quest": "home/un_foyer_pas_une_base",
-      "x": -7,
-      "y": 7
+      "x": -11,
+      "y": 0
     },
     {
       "quest": "industry/ingenieur_responsable",
-      "x": -6,
-      "y": 2
+      "x": -7,
+      "y": -3
     },
     {
       "quest": "life/le_monde_a_une_histoire",
-      "x": 7,
+      "x": 8,
       "y": 0
     },
     {
@@ -73,12 +73,32 @@
     {
       "quest": "rail/cheminot",
       "x": -5,
-      "y": -5
+      "y": 2
     },
     {
       "quest": "rail/reseau_regional",
-      "x": 0,
-      "y": 6
+      "x": -2,
+      "y": 4
+    }
+  ],
+  "decorations": [
+    {
+      "width": 2,
+      "height": 2,
+      "content": {
+        "cost": {
+          "items": [
+            "minecraft:ender_eye"
+          ]
+        },
+        "cooldown": 5,
+        "kind": "structure",
+        "ref": "minecraft:stronghold",
+        "radius": 32,
+        "type": "locate"
+      },
+      "x": 10.25,
+      "y": 4.75
     }
   ]
 }

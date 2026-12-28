@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.une_plateforme_logistique.description>"
   ],
-  "x": -18,
-  "y": 3,
+  "x": -17,
+  "y": 7,
   "shape": "rsquare",
   "deps": {
     "all": [

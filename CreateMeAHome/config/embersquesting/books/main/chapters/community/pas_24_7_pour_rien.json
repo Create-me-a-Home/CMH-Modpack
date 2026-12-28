@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.pas_24_7_pour_rien.description>"
   ],
-  "x": -2,
-  "y": 2,
+  "x": 0,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [

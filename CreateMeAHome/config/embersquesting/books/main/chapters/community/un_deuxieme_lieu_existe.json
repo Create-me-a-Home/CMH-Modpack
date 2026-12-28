@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.un_deuxieme_lieu_existe.description>"
   ],
-  "x": -2,
-  "y": -6,
+  "x": -1,
+  "y": -7,
   "size": 1.25,
   "shape": "star",
   "deps": {

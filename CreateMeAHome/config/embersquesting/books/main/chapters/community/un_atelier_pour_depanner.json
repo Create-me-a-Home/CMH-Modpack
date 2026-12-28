@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.un_atelier_pour_depanner.description>"
   ],
-  "x": -4,
-  "y": 2,
+  "x": 2,
+  "y": 5,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.du_champ_a_la_ville.description>"
   ],
-  "x": -16,
-  "y": 3,
+  "x": -15,
+  "y": 5,
   "shape": "rsquare",
   "deps": {
     "all": [

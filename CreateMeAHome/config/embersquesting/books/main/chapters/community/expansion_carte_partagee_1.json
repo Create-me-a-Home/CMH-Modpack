@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.expansion_carte_partagee_1.description>"
   ],
-  "x": 11,
-  "y": -10,
+  "x": 6,
+  "y": -12,
   "size": 0.75,
   "shape": "circle",
   "deps": {

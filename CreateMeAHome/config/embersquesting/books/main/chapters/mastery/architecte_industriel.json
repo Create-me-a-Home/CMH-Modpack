@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.mastery.architecte_industriel.description>"
   ],
-  "x": -3,
-  "y": 2,
+  "x": -4,
+  "y": 0,
   "shape": "rsquare",
   "deps": {
     "all": [
