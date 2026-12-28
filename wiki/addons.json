@@ -1,0 +1,48 @@
+{
+	"org": "Create-me-a-Home",
+	"pack": {
+		"repo": "CMH-Modpack",
+		"modrinth": "https://modrinth.com/modpack/create-me-a-home"
+	},
+	"addons": [
+		{
+			"slug": "cmh-tweaks",
+			"name": "CMH Tweaks",
+			"repo": "CMH-Tweaks",
+			"jar": "cmh-tweaks",
+			"modrinth": "https://modrinth.com/mod/cmh-tweaks"
+		},
+		{
+			"slug": "cmh-book-piles",
+			"name": "CMH Enchanted Book Piles",
+			"repo": "CMH-Book-Piles",
+			"jar": "cmh-book-piles",
+			"exclude": ["docs/book-souls-fusion.md"],
+			"ref": "main",
+			"refReason": "main until the next release: the 1.1.0 tag predates docs/adding-a-book.md",
+			"modrinth": "https://modrinth.com/mod/cmh-book-piles"
+		},
+		{
+			"slug": "cmh-served-dishes",
+			"name": "CMH Served Dishes",
+			"repo": "CMH-Dishes",
+			"jar": "cmh-dishes",
+			"ref": "main",
+			"refReason": "main until the next release: the 1.0.0 tag predates docs/adding-a-dish.md",
+			"modrinth": "https://modrinth.com/mod/cmh-served-dishes"
+		},
+		{
+			"slug": "cmh-minimap-icons",
+			"name": "CMH Minimap Icons",
+			"repo": "CMH-Minimap-Icons",
+			"modrinth": "https://modrinth.com/resourcepack/cmh-minimap-icons"
+		},
+		{
+			"slug": "finery",
+			"name": "Finery",
+			"repo": "finery",
+			"jar": "finery",
+			"modrinth": "https://modrinth.com/mod/finery-peyrlac"
+		}
+	]
+}
