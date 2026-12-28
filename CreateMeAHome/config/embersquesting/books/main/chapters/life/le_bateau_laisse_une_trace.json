@@ -19,8 +19,18 @@
   },
   "tasks": [
     {
-      "type": "advancement",
-      "advancement": "cmh:life/boat_wake",
+      "type": "condition",
+      "when": [
+        {
+          "type": "riding",
+          "entity": "#cmh:boats"
+        },
+        {
+          "type": "biome",
+          "biome": "#minecraft:is_ocean"
+        }
+      ],
+      "seconds": 60,
       "title": "<lang key=cmh.quest.life.le_bateau_laisse_une_trace.objective.0>"
     }
   ]

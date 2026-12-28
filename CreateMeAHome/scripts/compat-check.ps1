@@ -231,6 +231,10 @@ function Get-NamespacedIds($Value) {
 
 function Test-ReliableSmallShipsObjective($Objective) {
     if ($Objective.type -in @("item", "craft", "place_block")) {
+        # cmh:cogs (kubejs/data/cmh/tags/items/cogs.json) holds Small Ships cogs only
+        if ($Objective.tag -eq "cmh:cogs") {
+            return $true
+        }
         foreach ($id in (Get-NamespacedIds $Objective)) {
             if ($id -like "smallships:*") {
                 return $true
@@ -705,9 +709,6 @@ if (Test-Path -LiteralPath $CmhAdvancementsDir) {
     }
 
     Test-AdvancementHasStartedRidingEntity (Join-Path $CmhAdvancementsDir "rail\train_500m.json") "minecraft:minecart" "Plus qu'un tour de jardin"
-    Test-AdvancementHasStartedRidingEntity (Join-Path $CmhAdvancementsDir "exploration\expansion\expansion_depart_par_l_eau_1.json") "minecraft:boat" "Depart par l'eau I"
-    Test-AdvancementHasStartedRidingEntity (Join-Path $CmhAdvancementsDir "exploration\expansion\expansion_depart_par_l_eau_2.json") "minecraft:boat" "Depart par l'eau II"
-    Test-AdvancementHasStartedRidingEntity (Join-Path $CmhAdvancementsDir "life\boat_wake.json") "minecraft:boat" "Le bateau laisse une trace"
 }
 
 $SpendCoinQuest = Join-Path $EmberQuestsDir "community\depenser_pas_seulement_accumuler.json"

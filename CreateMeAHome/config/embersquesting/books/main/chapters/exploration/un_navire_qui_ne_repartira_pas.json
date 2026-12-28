@@ -25,7 +25,7 @@
     },
     {
       "type": "craft",
-      "item": "smallships:oak_cog",
+      "tag": "cmh:cogs",
       "count": 1,
       "title": "<lang key=cmh.quest.exploration.un_navire_qui_ne_repartira_pas.objective.1>"
     }

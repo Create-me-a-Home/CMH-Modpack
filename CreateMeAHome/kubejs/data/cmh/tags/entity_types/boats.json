@@ -1,0 +1,131 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:boat",
+    "minecraft:chest_boat",
+    {
+      "id": "#c:boats",
+      "required": false
+    },
+    {
+      "id": "aether:skyroot_boat",
+      "required": false
+    },
+    {
+      "id": "aether:skyroot_chest_boat",
+      "required": false
+    },
+    {
+      "id": "alexscaves:boat",
+      "required": false
+    },
+    {
+      "id": "alexscaves:chest_boat",
+      "required": false
+    },
+    {
+      "id": "beachparty:floaty_boat",
+      "required": false
+    },
+    {
+      "id": "beachparty:floaty_chest_boat",
+      "required": false
+    },
+    {
+      "id": "beachparty:palm_boat",
+      "required": false
+    },
+    {
+      "id": "beachparty:palm_chest_boat",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:boat",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:chest_boat",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:boat",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:chest_boat",
+      "required": false
+    },
+    {
+      "id": "hexalia:mod_boat",
+      "required": false
+    },
+    {
+      "id": "hexalia:mod_chest_boat",
+      "required": false
+    },
+    {
+      "id": "meadow:pine_boat",
+      "required": false
+    },
+    {
+      "id": "meadow:pine_chest_boat",
+      "required": false
+    },
+    {
+      "id": "palegardenbackport:pale_oak_boat",
+      "required": false
+    },
+    {
+      "id": "palegardenbackport:pale_oak_chest_boat",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:boat",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:chest_boat",
+      "required": false
+    },
+    {
+      "id": "smallships:cog",
+      "required": false
+    },
+    {
+      "id": "smallships:rowboat",
+      "required": false
+    },
+    {
+      "id": "terraform:boat",
+      "required": false
+    },
+    {
+      "id": "terraform:chest_boat",
+      "required": false
+    },
+    {
+      "id": "vinery:dark_cherry_boat",
+      "required": false
+    },
+    {
+      "id": "vinery:dark_cherry_chest_boat",
+      "required": false
+    },
+    {
+      "id": "bloomingnature:mod_boat",
+      "required": false
+    },
+    {
+      "id": "bloomingnature:mod_chest_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:custom_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:custom_chest_boat",
+      "required": false
+    }
+  ]
+}

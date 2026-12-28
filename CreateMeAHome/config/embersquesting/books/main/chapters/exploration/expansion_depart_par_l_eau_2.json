@@ -19,8 +19,8 @@
   },
   "tasks": [
     {
-      "type": "advancement",
-      "advancement": "cmh:exploration/expansion/expansion_depart_par_l_eau_2",
+      "type": "location",
+      "biome": "#minecraft:is_river",
       "title": "<lang key=cmh.quest.exploration.expansion_depart_par_l_eau_2.objective.0>"
     }
   ]

@@ -19,7 +19,7 @@
   "tasks": [
     {
       "type": "craft",
-      "item": "minecraft:oak_chest_boat",
+      "tag": "minecraft:chest_boats",
       "count": 1,
       "title": "<lang key=cmh.quest.exploration.charger_la_cale.objective.0>"
     }

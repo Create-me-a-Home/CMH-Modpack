@@ -20,7 +20,7 @@
   "tasks": [
     {
       "type": "break_block",
-      "block": "create:zinc_ore",
+      "block": "#c:zinc_ores",
       "count": 1,
       "title": "<lang key=cmh.quest.create.un_metal_inattendu.objective.0>"
     }

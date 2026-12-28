@@ -23,7 +23,7 @@
     },
     {
       "type": "craft",
-      "item": "niftycarts:oak_supply_cart",
+      "tag": "cmh:supply_carts",
       "count": 1,
       "title": "<lang key=cmh.quest.community.une_route_commerciale.objective.1>"
     }

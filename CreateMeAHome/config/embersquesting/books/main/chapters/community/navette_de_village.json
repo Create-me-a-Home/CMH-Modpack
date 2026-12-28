@@ -24,7 +24,7 @@
     },
     {
       "type": "craft",
-      "item": "niftycarts:oak_supply_cart",
+      "tag": "cmh:supply_carts",
       "count": 1,
       "title": "<lang key=cmh.quest.community.navette_de_village.objective.1>"
     }

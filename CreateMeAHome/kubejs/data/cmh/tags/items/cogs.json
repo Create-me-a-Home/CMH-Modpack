@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#smallships:cogs",
+    "smallships:crimson_cog",
+    "smallships:warped_cog"
+  ]
+}
