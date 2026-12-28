@@ -2,7 +2,7 @@
 
 <!--
 Conventions
-- Alpha and beta: an introduction (the experiments made, the goal of this pre-release, the direction taken next,
+- Alpha and beta: experiments and feature drops. An introduction (the experiments made, the goal of this pre-release, the direction taken next,
   how to update), then "### Added" and "### Removed" in full but briefly, and "### Updated" as a count only
   ("N mods updated (full list in the X.Y.Z release notes)"). Empty sections are left out.
 - Stable release: everything since the previous stable release, merged by theme. It absorbs its alphas and betas
@@ -11,8 +11,8 @@ Conventions
 - Mod and pack names in bold, versions in backticks.
 - "## Unreleased" is the next pre-release: replace "Unreleased" with its version when publishing.
 - "## 1.2.0 (draft)" accumulates the 1.2.0 cycle: add each beta's changes to it, drop "(draft)" at release.
-- Each stable release has a short title that sums up its whole cycle, the alphas and betas before it included:
-  "## <version> — <title>". Alphas and betas have none.
+- Every version has a short title: "## <version> — <title>". A stable release's title sums up its whole cycle,
+  the alphas and betas before it included; an alpha or beta's title names its own feature drop.
 - Publishing reads the "## <version>" section matching pack.toml (with or without its title).
 -->
 
@@ -339,7 +339,7 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - The **Every Compat** mahogany shrub from **Oh The Biomes We've Gone** shows a missing texture.
 - The **Super Duper Grabber** works in single player only: it crashes dedicated servers at startup, so it is not installed on them.
 
-## 1.2.0-beta.4
+## 1.2.0-beta.4 — Maps and Milestones
 
 The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap and World Map, and **Ember's Questing** replaces QuestLog: your waypoints, the map you explored on a server and the quests you completed carry over. **Ember's Teams and Claims** lets you protect your builds. The quest book holds all 533 quests, in ten chapters: when the game cannot check an objective, you tick it yourself. 87 mods, resource packs and shaders move to their latest version for Fabric 1.20.1, and the pack moves to **Fabric Loader** `0.20.1`, which three of them require. **Collective** `9` and the 15 Serilum mods that need it are updated together. **Carry On** catches up on three years of fixes, including desyncs with **ModernFix**. **Aquamirae** moves to `7` (a beta), which rebuilds the Ice Maze with new creatures, armour sets and a new dimension, the Maelstrom: the items it renamed are converted in existing worlds, but elodea, buckets of spinefish, the Oxygelium painting and the pillager patrol spawn egg are gone. The pack translates it into French. **Streams Reflowing** moves to `3.0` (a pre-release): stream planning about three times faster, banks that no longer hang over caves or leave holes at chunk edges, natural banks with pools and gravel bars in new worlds, bank scenery, frozen waterfalls, and currents that carry **Small Ships**. Existing worlds keep their streams and the classic bank style; the fixes apply to land you explore from now on. **Living Wind** now comes from Modrinth and moves to `1.5.1`. **Sign Plates**, **Golem Patrol** and **Soft Imprints** come in. **Deeper and Darker** `2.0` (a beta that removes existing Otherside portals) stays on its current version for now, as does **BadOptimizations** `3` (it crashes the game after joining a server).
 
@@ -446,7 +446,7 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
   - 7 mods that were only installed on clients now also run on servers: **EMI Ores**, which turns itself off without the server, **EMI Loot**, which reads loot tables from the server, **AppleSkin** (exact saturation values), **Jade** and its addons, **Emojiful**, and **EMI**, which the two EMI add-ons need.
   - 18 visual and menu mods are no longer installed on servers, where they did nothing: **Particle Rain**, **Mod Menu**, **Nuit**, **Fadeless**, **Enhanced Block Entities** and others.
 
-## 1.2.0-beta.3
+## 1.2.0-beta.3 — Warm Winds
 
 This beta tries a new artistic direction for the interface: **Immersive Interfaces** replaces the Create-style menus, to see how a warmer, more varied look fits the pack. Resource packs that also restyled menus in the Create style keep their blocks and items, but their menus go back to the original look. **Goose's Leaves** is in testing, to check how denser foliage performs in forests. **C2ME** is also in testing, to see whether faster chunk generation holds up with the pack's world generation mods. **Living Wind** replaces **Immersive Winds**, for wind that follows the weather; **Create** windmills now speed up and slow down with it. Hot biomes from biome mods (deserts, savannas, jungles...) now have the wet and dry seasons, like their vanilla equivalents. Rain, snow and a few other particle effects that two mods drew at once now come from one mod only. The "Visible rule I" quest can now be completed: it asked for an item that does not exist. From now on the pack is published on Modrinth only: CurseForge releases are paused. Back up your world before updating, and update the client and server together.
 
@@ -484,7 +484,7 @@ This beta tries a new artistic direction for the interface: **Immersive Interfac
 
 - 1 mod updated (full list in the 1.2.0 release notes).
 
-## 1.2.0-beta.2
+## 1.2.0-beta.2 — Credit Where Due
 
 A short beta focused on credits and the minimap. It checks that every project included in the pack files is credited with its author and license, and tries minimap icons captured in game for the pack's own creatures instead of a third-party icon pack. The 1.2.0 cycle continues with the look and feel of the pack. Update the client and server together to `1.2.0-beta.2`.
 
@@ -498,7 +498,7 @@ A short beta focused on credits and the minimap. It checks that every project in
 
 - **Even More Xaero's Minimap Mod Support**: replaced by **CMH Minimap Icons**.
 
-## 1.2.0-beta.1
+## 1.2.0-beta.1 — First Courses
 
 First beta of 1.2.0. It experiments with three addons made for the pack, with 3D food and plants made for newer Minecraft versions and brought to 1.20.1 through **Modefite**, and with a CurseForge edition built from the same source as the Modrinth pack. It also removes **CIT Resewn**, which used about 1.7 GB of memory. The goal is smoother first hours and a lighter pack on the way to 1.2.0. Back up the world, then update the client and server together; on the server, use the clean server pack and restore only `world/`.
 
@@ -625,7 +625,7 @@ Server pack: [Download the 1.1.0 server pack](https://link.pierrelac.be/cmh-110-
 - Quest, advancement and datapack behaviour changed: back up existing worlds before updating.
 - Existing 1.0 worlds are supported, but newly generated chunks use the 1.1 world generation.
 
-## 1.1.0-alpha.2
+## 1.1.0-alpha.2 — Branching Paths
 
 Second alpha of 1.1, focused on content: the quest lines grow across every chapter, and the minimap gets icons for modded creatures. Localization is improved and encoding issues are fixed. Next: a server-stability pass before the 1.1.0 release. Back up existing worlds before updating.
 
@@ -638,7 +638,7 @@ Second alpha of 1.1, focused on content: the quest lines grow across every chapt
 
 - 29 mods updated (full list in the 1.1.0 release notes).
 
-## 1.1.0-alpha.1
+## 1.1.0-alpha.1 — In Three Tongues
 
 First alpha of 1.1. It experiments with generated quests and advancements and with translations into English, French and Spanish, and replaces three packs with newer alternatives. The direction for 1.1: a larger progression across every chapter. Back up existing worlds; start a fresh test world if progression data fails to load, and remove stale copies of the replaced packs if you manage the instance by hand.
 
@@ -689,7 +689,7 @@ Server pack: [Download the 1.0.0 server pack](https://link.pierrelac.be/cmh-100-
 - **Creative Dimension** with two players at the same time has not been proven safe.
 - Performance was not benchmarked on every hardware configuration.
 
-## 1.0.0-beta.1
+## 1.0.0-beta.1 — Further Afield
 
 The beta turns the initial playable pack into a fuller exploration and progression experience, and drops the early utility experiments that did not fit. Next: stabilise for 1.0.0, with multiplayer and backup validation. Back up existing worlds before updating.
 
@@ -702,7 +702,7 @@ The beta turns the initial playable pack into a fuller exploration and progressi
 
 - **Loading Protection**, **Starter Kit**, **Healing Campfire** and some auxiliary resource packs: early experiments.
 
-## 1.0.0-alpha.1
+## 1.0.0-alpha.1 — Headwaters
 
 First archived alpha. It sets the pack's direction: a 1.20.1 Fabric pack built around **Create**, exploration, decoration, transport and discovery, with progression following the rivers.
 
