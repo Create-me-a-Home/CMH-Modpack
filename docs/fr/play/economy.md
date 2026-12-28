@@ -10,7 +10,7 @@ La monnaie du pack, ce sont les pièces de Numismatic Overhaul : bronze, argent 
 ## Gagner des pièces
 
 - **Les quêtes.** Beaucoup de quêtes du Livre de quêtes donnent des pièces, et les premières arrivent vite : les premières étapes de **Foyer** rapportent une pièce de bronze chacune, et *Des graines pour demain* dans **Agriculture** et *L'andésite devient utile* dans **Ingénierie** en rapportent deux. **Communauté** et **Exploration** donnent le plus de pièces, et la plupart des pièces d'argent viennent de **Communauté** et de **Dimensions**. Voir [Bien débuter](getting-started.md) pour vos premières quêtes.
-- **Les primes.** Les tableaux de primes proposent des contrats, et certains peuvent rapporter des pièces.
+- **Les primes.** Les tableaux de primes proposent des contrats, et leurs récompenses comprennent des pièces.
 - **Les coffres.** Les coffres de butin contiennent des pièces dans les temples du désert, les donjons, les puits de mine, les vestiges de bastion, les forts, les avant-postes de pillards et les trésors enfouis.
 - **Les monstres.** Les monstres comme les zombies, les squelettes, les creepers et les pillards laissent des pièces, et les plus forts en laissent davantage.
 - **La vente.** Un prêteur sur gages (*Pawn Shop*) achète des objets aux joueurs et paie avec sa propre bourse.
@@ -19,7 +19,7 @@ La monnaie du pack, ce sont les pièces de Numismatic Overhaul : bronze, argent 
 
 - **Les villageois** font leurs échanges en pièces.
 - **Les boutiques des joueurs.** Les joueurs ouvrent leurs propres boutiques avec une boutique Numismatic Overhaul ou une boutique Spud's Shops, toutes deux fabriquées avec des plaques de laiton de Create. Le prêteur sur gages demande deux plaques de laiton, une pièce d'argent, des planches et un coffre.
-- **Vos prix.** Une boutique Spud's Shops n'impose pas de vendre contre des pièces. Si vous en ouvrez une, fixez vos prix en pièces : c'est la monnaie du pack.
+- **Vos prix.** Dans une boutique Spud's Shops, vous choisissez l'objet demandé en paiement. Fixez vos prix en pièces : c'est la monnaie du pack.
 - Les visiteurs peuvent toujours acheter dans les boutiques d'un terrain revendiqué, même s'ils n'ont pas le droit d'y construire.
 
 ## Les chunks
