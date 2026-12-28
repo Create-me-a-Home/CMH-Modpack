@@ -270,7 +270,7 @@ hash = "700e1d71ed899470cc11af31c71b1373c0117cdeb038cfda4c60f463379eef46"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/navette_de_village.json"
-hash = "915c17adbb26e6a883d509c02e37122e8bc0a324719fe11f2eed3881df3c0771"
+hash = "d214d1381ea40c46290fa6091120797ead0de17c58bfce68bfff8855010baf72"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/nourrir_le_lieu.json"
@@ -334,7 +334,7 @@ hash = "afb86de1954720b1261e5b234dae1dbcff1d61ee2c03bf131832ed9cef7663cc"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/une_route_commerciale.json"
-hash = "714ab6aa320bdee8eca796b304bcc4afe60deaec492085aeb51b61cb8e0a3b62"
+hash = "5babf4ad39f43bfd8162c65c0611cbf0ca369853279ffd15aaa9fb85910e265e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/une_tirelire_pour_commencer.json"
@@ -586,7 +586,7 @@ hash = "8cbae0b1cec1ed60a1e691e87ad972e6039c71f7ed72d916211a6e7a686791f0"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/create/un_metal_inattendu.json"
-hash = "e54a4d21b4a06730fb29d460cb86b88892e869dde41a6666a10aae31794e3a01"
+hash = "708c86f956e89f5754db8cd3194f4673b247f541ac1bf223fe2e6445927322b8"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/create/un_simple_axe.json"
@@ -898,7 +898,7 @@ hash = "56647fbea0f7200eb20936032aa87e3c65d47f5efaa065ba40777ee49c7d62a0"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/charger_la_cale.json"
-hash = "66c60be82ebaa6d4af8cdb7333da5e58f8007321c3cca11c1f9808208b20a777"
+hash = "5d2568408179558338112879c08c18f1fa4959d23251b8c7189d6185dabfc30b"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/connaitre_l_overworld.json"
@@ -962,11 +962,11 @@ hash = "e1ceea047f67f0224212db80ff58e124114a4b4b4749af6bb628695a14445603"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_depart_par_l_eau_1.json"
-hash = "1b522e6c66148e272afde2c75331eaa5426a8938fc2c8b581f960a5b58cadc13"
+hash = "920e9c239e2419caa25a0a2b1130d51e40f4fac5bc243d910491b3f36d6b2730"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_depart_par_l_eau_2.json"
-hash = "2db5da5fc770202bc3a428fe363574fa041432a36cac1100e077eb323b8ebbc8"
+hash = "bcedf8e97a6dc0b682c3ed28699792c5c4840e7e27e75c03785e9d492191d3ea"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_nord_partage_1.json"
@@ -1194,7 +1194,7 @@ hash = "4dffe94a1784666249f3e6602faf74b029432b5bef2d2bd438190eea8964ba18"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/un_navire_qui_ne_repartira_pas.json"
-hash = "02b07817e8020363d1886e5932c7076e4a65232289cf4deeb47c145615495296"
+hash = "7467344b6ce6392f5e59f16022269d5645f5bbb6d9328eb76e028f7823b4fbaf"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/un_portail_abandonne.json"
@@ -1798,7 +1798,7 @@ hash = "4f2f6c5b45ce06edb83d5fe5dcbb08385639c24817ab3759bdb879921e852ee8"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/transporter_plutot_que_dupliquer.json"
-hash = "83938d2bcfb896f432e7a3646e2d6ce252ddc57846f580e55a3bb2cb111dcb8d"
+hash = "ddb4abbfa8bb96d2c2fd86a064f1040fe741d333f391f02e61a330f6abc79dc3"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/trois_lieux_trois_metiers.json"
@@ -1922,7 +1922,7 @@ hash = "4dbe69213e85d1a25d06015ce4f026392bce629b5522aa5c5bdf4a9dbe5c3d7c"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/life/le_bateau_laisse_une_trace.json"
-hash = "e73afe654d296f52a036ccdc59e479b0d9aaf9c8fb5ce27641cc0214c3be016b"
+hash = "296b26bbb11fdf9177260727e85b296527c5c45d7bfa94847e5c1f1017afc2a4"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/life/le_chat_a_du_style.json"
@@ -6222,14 +6222,6 @@ file = "kubejs/data/cmh/advancements/exploration/environment_effect.json"
 hash = "8b90e209e480c5f6165cef677b0e8b4d3a92c4e9736f38364f2e547cb84dd1b9"
 
 [[files]]
-file = "kubejs/data/cmh/advancements/exploration/expansion/expansion_depart_par_l_eau_1.json"
-hash = "ac7373992e876be13a7937d3aae0c05ef0cd4c0fc0721bda48c6325b80ac12fb"
-
-[[files]]
-file = "kubejs/data/cmh/advancements/exploration/expansion/expansion_depart_par_l_eau_2.json"
-hash = "f6c15294d671037e828d42de9cda980516f4ffa9262f378b6fb9f3078883a450"
-
-[[files]]
 file = "kubejs/data/cmh/advancements/exploration/expansion/expansion_observer_avant_d_entrer_1.json"
 hash = "7312e18acb98b5c5f6702e29f66d2d7663ec7510b7cd834b1df18585ed83d844"
 
@@ -6950,10 +6942,6 @@ file = "kubejs/data/cmh/advancements/life/autumn.json"
 hash = "3028192906dea30562c23cdce0f860c2849fd30ab7bd5d6ba7424582fa0051f3"
 
 [[files]]
-file = "kubejs/data/cmh/advancements/life/boat_wake.json"
-hash = "7f3b597879df1b78d0f3b590aca418aa1dd828d5a01b1d67044453c007066093"
-
-[[files]]
 file = "kubejs/data/cmh/advancements/life/camerapture_memory.json"
 hash = "3a677b6b9115ca54ca59f76dc94d938fe0e40f6f2d4f9bd6394243a151b99572"
 
@@ -7660,6 +7648,18 @@ hash = "47782cdaa406ea5335d5905b63870d1b409d8665d93260b7139f4401519a9104"
 [[files]]
 file = "kubejs/data/cmh/functions/stellarity_join_message_off.mcfunction"
 hash = "915681f5ecbab0147a7bc0b1d79c37d1e1a6624ed6a09cf1a3dae088da0aff16"
+
+[[files]]
+file = "kubejs/data/cmh/tags/entity_types/boats.json"
+hash = "fd7bf6e7fdd4d96553719f8e3058bc90af74317223cd0c0cd4aebbda4dafd90b"
+
+[[files]]
+file = "kubejs/data/cmh/tags/items/cogs.json"
+hash = "a7a3ae5ed184503428333cf158c2021d8132b115d5a29abde6e04f8796e4d636"
+
+[[files]]
+file = "kubejs/data/cmh/tags/items/supply_carts.json"
+hash = "4fc788dc17c701e5f6d32deb18dc3d33c08a67616fd2c1e63c7ba3c05fd85bd2"
 
 [[files]]
 file = "kubejs/data/cmh_cpu/functions/stellarity/eol/ethereal_lance_type_1.mcfunction"
@@ -14797,15 +14797,15 @@ hash = "d042b21cc8702d67df640ee8a7e6e21febfa9f440d600177fd4889d71e0b2b3c"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/lang/en_us.json"
-hash = "e29644df2938357198681d2f91841a74730ba4755f2381cab95cf2c2747bf09b"
+hash = "555ec18331713bebe988fe9d27e841603a36e0b18326c34d1e5bee9ab7cae828"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/lang/es_es.json"
-hash = "76d6f0d08f202bb00c25be53c131d270b3af252e9a186e3a29073ce0ff6e7218"
+hash = "935644ccc6a00b20f3094f6e9e76e5354aeca15c2a00c5253d402d829911737f"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/lang/fr_fr.json"
-hash = "daa878470be766862b6bf91a95e269faa6c11004f5b995b17503bc72887ea3a9"
+hash = "4294b3be284a4262f7c0037121e06b86b1eef51b8202a910b10bbfb77132fa6e"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/cmh/quest_styles/amethyst.json"
@@ -15929,11 +15929,11 @@ hash = "201c2eed99639a1d8c96a686e64e2d0540d1eb4455c3f7fea2b3ec77992f6012"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/handcrafted/lang/es_es.json"
-hash = "f5965bcb804350c0f514501d4ab5dfed3c553c584540c683df33397125e91c7c"
+hash = "74a72859b750e70c49270fdb66d949f49c8473e37b5c88a29b80c4dc5d4e2ea7"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/handcrafted/lang/fr_fr.json"
-hash = "443acd16959c7be32e3c01b0651d2a0672c65cf21e8a5d1c3e0095b0752366dc"
+hash = "cc2e0972f1f77fee71ff43a96353a96db08770b6efe20cf056d3b2ed515c06b7"
 
 [[files]]
 file = "resourcepacks/Create Me a Home Overrides/assets/herbalbrews/lang/en_us.json"
