@@ -1,6 +1,6 @@
 ![Modpack title](https://cdn.modrinth.com/data/cached_images/331e7fd6149e89e04a42bce3d0723298012f4af7.png)
 
-**Create Me a Home 1.2 is in beta!** Dishes you serve on the table, 3D food and plants, new emotes and a new look for menus. The current stable version is 1.1. You can leave your feedback [here](https://link.pierrelac.be/qpxhun). Thanks!
+**Create Me a Home 1.2 is in beta!** Dishes you serve on the table, 3D food and plants, a new map with Ember's Atlas, team claims, new emotes and a new look for menus. The current stable version is 1.1. You can leave your feedback [here](https://link.pierrelac.be/qpxhun). Thanks!
 
 Create Me a Home is a cozy, long-term multiplayer modpack built around Create, exploration, creativity and community.
 
@@ -25,6 +25,9 @@ Create Me a Home also ships its own content:
 - **CMH Tweaks**: client fixes for faster startup and correct armour rendering with shaders.
 - Enchanted books that show their enchantment, including those added by mods.
 - Emotes and AFK Camera shots made for the pack.
+- **CMH Essentials**: the pack's base resource pack, with a selection of [Vanilla Tweaks](https://vanillatweaks.net/) (3D ladders and iron bars, varied stone, planks, grass and dirt, round log tops, sapling and honey stages...).
+
+Credits: Vanilla Tweaks: https://vanillatweaks.net/
 
 ## Built around Create
 
