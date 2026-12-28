@@ -1,6 +1,74 @@
 {
   "replace": false,
   "values": [
-    "morediscs:music_disc_test"
+    "morediscs:music_disc_test",
+    {
+      "id": "expandeddelight:ground_salt",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:salt_rock",
+      "required": false
+    },
+    {
+      "id": "hybrid_delights:salt",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:cheese_wheel",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:cheese_slice",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:cheese_sandwich",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:sweet_roll",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:apple_juice",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:corn_cob",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:corn_kernels",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:wild_corn",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:corn",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:corn_upper",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:corn_cob_crate",
+      "required": false
+    },
+    {
+      "id": "moredelight:toast",
+      "required": false
+    },
+    {
+      "id": "moredelight:mashed_potatoes",
+      "required": false
+    },
+    {
+      "id": "moredelight:potato_salad",
+      "required": false
+    }
   ]
 }

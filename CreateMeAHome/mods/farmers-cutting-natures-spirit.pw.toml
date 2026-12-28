@@ -1,0 +1,13 @@
+name = "Farmer's Cutting: Nature's Spirit"
+filename = "farmers-cutting-natures-spirit-1.20.1-1.0-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sUhDIDyA/versions/NPMmG4IQ/farmers-cutting-natures-spirit-1.20.1-1.0-fabric.jar"
+hash-format = "sha512"
+hash = "f20074e282386e8bd6f6d623a14c96ce669975f5921bb8ddd934832683ce28d0357bc8ed8a7b3e885967325e9811a1806e8fbba42e739c879bfb596cf328b7be"
+
+[update]
+[update.modrinth]
+mod-id = "sUhDIDyA"
+version = "NPMmG4IQ"

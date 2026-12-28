@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "stage=0": { "model": "expandeddelight:block/cinnamon_sapling" },
+    "stage=1": { "model": "expandeddelight:block/cinnamon_sapling" }
+  }
+}

@@ -44,6 +44,7 @@ https://modrinth.com/mod/attributefix
 # hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/azurelib
 https://modrinth.com/mod/badoptimizations
 https://modrinth.com/mod/balm
+https://modrinth.com/mod/barbeques-delight
 https://modrinth.com/mod/beautify-refabricated
 https://modrinth.com/mod/better-archeology
 https://modrinth.com/mod/better-climbing
@@ -107,6 +108,7 @@ https://modrinth.com/mod/create-steam-n-rails
 https://modrinth.com/mod/creativecore
 https://modrinth.com/mod/crops-love-rain
 https://modrinth.com/mod/cubes-without-borders
+https://modrinth.com/mod/cultural-delights-fabric
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/curios
 https://modrinth.com/mod/cycle-paintings
 https://modrinth.com/mod/debugify
@@ -151,6 +153,7 @@ https://modrinth.com/mod/entityculling
 # hors pack (pas de version Fabric 1.20.1 / slug inconnu) : https://modrinth.com/mod/etched
 https://modrinth.com/mod/euphoria-patches
 https://modrinth.com/mod/evenmoreinstruments
+https://modrinth.com/mod/expanded-delight
 https://modrinth.com/mod/experienced_crops
 https://modrinth.com/mod/extra-mod-integrations
 # hors pack (non installe, verifier avant reactivation) : https://modrinth.com/mod/extra-thicc-packets
@@ -160,6 +163,7 @@ https://modrinth.com/mod/fabric-api
 https://modrinth.com/mod/fabrishot
 https://modrinth.com/mod/fadeless
 https://modrinth.com/mod/fancymenu
+https://modrinth.com/mod/farmers-cutting-natures-spirit
 https://modrinth.com/mod/farmers-cutting-oh-the-biomes-weve-gone
 https://modrinth.com/mod/farmers-cutting-regions-unexplored
 https://modrinth.com/mod/farmers-cutting-the-aether
@@ -281,6 +285,7 @@ https://modrinth.com/mod/modern-world-creation
 https://modrinth.com/mod/modmenu
 # hors pack (1.2.0-beta.3: bibliotheque orpheline, plus aucun mod ne l'utilise) https://modrinth.com/mod/modmenu-badges-lib
 https://modrinth.com/mod/moonlight
+https://modrinth.com/mod/more-delight
 https://modrinth.com/mod/more-music-discs
 https://modrinth.com/mod/morechathistory
 https://modrinth.com/mod/more-chiseled-bookshelf-variants
@@ -392,6 +397,7 @@ https://modrinth.com/mod/spawn-mod
 https://modrinth.com/mod/stackdeobf
 https://modrinth.com/mod/stack-refill
 # hors pack (1.0.0-beta.1: experience utilitaire du debut retiree) https://modrinth.com/mod/starter-kit
+https://modrinth.com/mod/storm-survival-crop-farmland-compat
 https://modrinth.com/mod/stray-spawn
 https://modrinth.com/mod/structure-credits
 https://modrinth.com/mod/structure-layout-optimizer
