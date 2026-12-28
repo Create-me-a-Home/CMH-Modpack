@@ -18,15 +18,17 @@ Conventions
 
 ## 1.2.0 (draft) — On the Menu
 
-Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted book piles, emotes and AFK Camera shots), a new look for menus, smoother first hours, and updates 139 mods and packs.
+Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted book piles, emotes and AFK Camera shots), a new look for menus, a new map and quest book, smoother first hours, and updates 131 mods and packs.
 
 ### Highlights
 
 - New content made for the pack: dishes you can serve on the table and eat portion by portion, enchanted book piles, 10 emotes and 16 AFK Camera shots.
+- A new map and quest book: **Ember's Atlas** replaces Xaero's Minimap and World Map, and **Ember's Questing** replaces QuestLog, with all 533 quests. Your waypoints and completed quests carry over. **Ember's Teams and Claims** lets you protect your builds.
+- Keys laid out by family, so no key is left doing nothing, and a map of your keyboard on F10 (**Keybind Atlas**).
 - Smoother first hours: early quests now complete on their own when you reach the goal.
 - A new look for menus and inventories with **Immersive Interfaces**.
 - 3D food in hand and 3D flowers, mushrooms and plants.
-- 139 mods and packs updated, tested together on a dedicated server.
+- 131 mods, resource packs and shaders updated, tested together on a dedicated server.
 - About 1.7 GB less memory used in game: the pack runs with 6 GB, the Modrinth App default, and 8 GB is recommended with shaders.
 
 ### Upgrading from 1.1.0
@@ -34,6 +36,10 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - Make a complete backup of the world before updating.
 - Update the client and server together.
 - Server: use the clean server pack and restore only the backed-up `world/` directory.
+- Server owners: Ember's mods are not in the server zip, as their licence forbids it. Before the first start, download them with the commands in `DOWNLOAD-EMBER-MODS.txt`, at the root of the zip. Until they are installed, players are disconnected shortly after joining, and that join drops the Ember's Questing data saved in their player file: back up the world before starting it without them.
+- Keep the Xaero's folders until everyone has played once: Ember's Atlas imports your waypoints on first launch and, on a server, the map you explored the first time you enter each dimension. In single player, only your waypoints carry over: the map fills in again as you explore.
+- The first time each player joins, the quests they completed in QuestLog are completed in the quest book, and objectives in progress keep their count. Their rewards can be claimed in the book, even if they were already claimed in QuestLog.
+- To get the new key layout, click Reset Keys in Options > Controls. Your existing controls are kept until then, and Reset Keys also undoes keys you changed yourself.
 - The pack is published on Modrinth only. CurseForge releases are paused.
 
 ### Added
@@ -42,23 +48,34 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 
 - **CMH Served Dishes** (client and server): about 115 finished dishes from **Candlelight**, **Farm & Charm**, **Bakery**, **Meadow**, **Nature's Delight**, **Nether's Delight** and other food mods can be served on a table. Sneak and right-click with the dish to place it as a 3D meal; small pieces (cookies, cupcakes, slices, sandwiches, pastries) stack up to 4 on one plate. Right-click to eat it there, with the same food and effects as eating it in hand; sneak with an empty hand to take it back.
 - **CMH Enchanted Book Piles** (client-side): enchanted books get icons drawn for the pack, one for each level of the 103 enchantments in the pack. The cover, its fittings and a symbol tell the enchantment; the level shows in the thickness of the book, its ribbons and the gem on its clasp, from stone at level I to diamond at level V, and the top level of each enchantment is animated. Placed with **Supplementaries** or stored in a chiseled bookshelf, each book keeps its colours. A book with several enchantments shows the highest one. Books and quills, written books, knowledge books and the books of other mods (**Patchouli** guides, the **Alex's Caves** cave book and codex, the **Aether** book of lore, the **Aquamirae** logbook, **Stellarity** tomes, **Camerapture** albums and others) can be placed and stored the same way, each with its own colours.
-- **CMH Tweaks** (client-side): the game no longer reloads all resources a second time at startup (**The Aether** with **Tips**, about 35 s saved), **Gliders** no longer searches every equipment slot for each block particle, leather armour and **Stellarity**'s Ancient, Hallowed and Shulker armour are no longer stretched with shaders, and screens opened in a world keep the vanilla background instead of **Immersive Panoramas**' blur, which flashed behind them with shaders. Joining a world no longer freezes the game for about 30 seconds and the **EMI** item list is ready about 40 seconds sooner; "Loading terrain" now stays until the terrain around you is built, then fades into the world. Create stations show as markers on **Ember's Atlas**, and loading screen tips show at the top left.
-- **EMI Chipped Integration** (client-side), based on RaneKun's mod: **EMI** shows the recipes of **Chipped**'s workbenches, one per group of variants, on pages of 15.
+- **CMH Tweaks** (client-side): the game no longer reloads all resources a second time at startup (**The Aether** with **Tips**, about 35 s saved), **Gliders** no longer searches every equipment slot for each block particle, leather armour and **Stellarity**'s Ancient, Hallowed and Shulker armour are no longer stretched with shaders, and screens opened in a world keep the vanilla background instead of **Immersive Panoramas**' blur, which flashed behind them with shaders. Joining a world no longer freezes the game for about 30 seconds and the **EMI** item list is ready about 40 seconds sooner; "Loading terrain" now stays until the terrain around you is built, then fades into the world. Create stations show as markers on **Ember's Atlas**, and loading screen tips show at the top left. A second command key on "/" lets the pack put commands on the key that types ":" on AZERTY keyboards, and **Keybind Atlas** shows its key categories in your game language. The **CraftPresence** Discord status is translated, and **Biome Particle Weather** lightning no longer trips **Neruina** in single player.
+- **EMI Chipped Integration** (client-side), based on RaneKun's mod, moves to `1.1.0`: **EMI** shows each **Chipped** group (the variants of a block made on the same workbench) as one recipe, its variants on pages of 15, instead of one recipe per block. EMI uses about 250 MB less memory.
 - 10 emotes (**Emotecraft**): Stretch, Cheers!, Bow, Thinking, Sit down, Celebrate, Hammering, Shrug, Warm hands and Phew. They work with the **Fresh Animations** player model.
 - 16 **AFK Camera** shots: orbits, crane and pull-back reveals, a spiral descent, a drone flyover, a push-in, low hero arcs, a top-down tilt, a sky drop, tracking and over-the-shoulder shots. Close shots stay within a few blocks so they also work indoors.
+- **CMH Essentials**, a resource pack made for the pack, loaded under all the others, with 25 tweaks from [**Vanilla Tweaks**](https://vanillatweaks.net/): 3D ladders and iron bars, varied stone, cobblestone, bricks, planks, grass, gravel, dirt, coarse dirt and mycelium, round log tops, visible sapling growth and honey levels, hoppers that show their direction, flint-tipped arrows, a golden crown and more. **Fresh Animations**, **Create Utility** and **Create Enhanced Display** keep their own textures where they overlap.
 - A `CREDITS.md` file lists every project included directly in the pack files, with its author, license and official page.
 
 #### Mods and resource packs
 
+- **Ember's Atlas** `1.2.1` replaces Xaero's Minimap and World Map: a minimap and a world map in parchment or antique styles, the structures you reach marked on the map, in multiplayer too, and creature faces on the minimap. The map opens in the parchment style, and it also shows the land your team has explored. The minimap takes about a quarter of the screen height with the automatic interface scale, and about half when enlarged. A structure goes on the map once you reach it, within 16 blocks.
+- **Ember's Questing** `1.12.0` replaces QuestLog: the quests open in a quest book (K key, or the book button in the inventory). It holds all 533 quests, in the Home, Engineering, Exploration, Farming, Life, Dimensions, Community, Industry, Transport and Mastery chapters, gathered under Living, Building, Exploring and Together. A first chapter, The Journey, links to the start and the milestones of every chapter. Each chapter reads left to right: the start is a hexagon, milestones are stars and optional quests are small circles. About 300 objectives used to need an operator (sharing a meal, welcoming a neighbour, visiting a friend…): 26 now complete on their own when you do the action, and you tick the others yourself in the book. Task progress no longer shows above the hotbar (it can be turned back on in the book settings, Notifications page).
+- **Ember's Teams and Claims** `2.1.0` and **Ember's Restrictions Lib** `1.0.3`: create a team, claim chunks to protect your builds, and choose who may build there. Each player can claim 16 chunks by default. Chunks are sold and rented for **Numismatic Overhaul** silver coins, the pack's money, instead of emeralds. In a claim, players cannot fight each other unless the team allows it, and teammates never hurt each other. Visitors can still buy from Numismatic Overhaul and Spud's Shops shops and sit on stairs, slabs and seats. `/party home` is turned off, as the pack has no teleportation.
+- **Keybind Fix** `1.0.0` (client-side): a key runs every action bound to it, instead of only one. The pack uses it to share a key between actions you never need at the same time, like the aircraft and soul elytra boosts.
+- **Keybind Atlas** `3.0.0` (client-side), on F10: a map of your keyboard and mouse with the action of every key. On the first launch it draws a French or Belgian AZERTY keyboard when you have one, and QWERTY otherwise. Keys are coloured by family, with names in your game language. Search an action or a mod, and rebind keys from the map.
+- **Default Options** `18.0.6` (client-side): the pack's keys become the default of each key, so Reset Keys in Options > Controls brings them back. They also reach Modrinth App installs, which write the options file before the game starts.
+- **Soft Imprints** `2.8.0` (client-side): players and mobs leave footprints in snow and sand.
+- **Golem Patrol** `1.0.1`: iron golems patrol past the village doors by day, stand watch at night, walk villagers home at dusk and come running when a bell rings.
+- **Immersive Overlays** `1.8.10` (client-side): your coordinates, the time and other useful information show on screen, as long as you carry the right item.
+- **FancyMenu** `3.9.1` (client-side), for a new title screen that is still being made. For now the title screen does not change. FancyMenu stays on `3.9.1`: later versions need **WaterMedia** `3`.
 - **Immersive Interfaces** and **Immersive Interfaces - Mod Support Unofficial**: a new look for menus and inventories.
 - **Fresh Food** and **Weskerson's Nature** (client-side): food is 3D in hand with its own eating animations, and flowers, mushrooms, azaleas, pumpkins, melons and cacti are 3D. Both are made for newer Minecraft versions and work here through **Modefite** and **CMH Tweaks**.
 - **Fresh Animations** add-ons: **F.M.R.P** (**Friends & Foes** mobs, such as the Moobloom, Wildfire and Iceologer) and **Fresh Compats** (**Supplementaries**' Red Merchant). **Vanilla Backport**'s warm and cold cows, pigs and chickens now use **Fresh Animations** models; they previously had no eyes.
-- **Cinematic Respawn**, **Immersive Panoramas** and **Smooth Loading Screen** (client-side).
+- **Cinematic Respawn** and **Immersive Panoramas** (client-side).
 - **Animated Items** `1.4`: animated textures for some items.
 - **Goose's Crops** and **Goose's Leaves** (in testing): fuller crops and leaves.
 - **Living Wind** `1.5.1`: wind that changes with the weather, with gusts and calm days. It blows particles, pushes **Immersive Aircraft** planes, and adds windmills, wind vanes, a wind pointer, an anemometer, flags, pinwheels, balloons, kites and confetti. Its windmill is crafted with **Create** parts. **Create** windmills turn faster or slower with the wind, from 5 % to 250 % of their usual speed.
 - **Windy: Configurable** `1.2.1.1` (client-side): wind particles.
-- **Weather Glass** `0.6.2` (client-side): rain runs down windows, snow piles up at the bottom of the glass, frost covers it and your breath fogs frosted glass. It works on vanilla glass blocks and panes, stained and tinted glass included. Glass from other mods (**Create**, **Chipped**, **Every Compat** and others) is enabled automatically. Rain and dust follow the available wind, and The pack preconfigures the detected glass and wind sources to avoid their setup messages in chat. **Particle Rain**'s rain streaks no longer run down glass, so windows don't get rain from two mods. Settings are in **Mod Menu**.
+- **Weather Glass** `0.6.2` (client-side): rain runs down windows, snow piles up at the bottom of the glass, frost covers it and your breath fogs frosted glass. It works on vanilla glass blocks and panes, stained and tinted glass included. Glass from other mods (**Create**, **Chipped**, **Every Compat** and others) is enabled automatically. Rain and dust follow the available wind, and the pack preconfigures the detected glass and wind sources to avoid their setup messages in chat. **Particle Rain**'s rain streaks no longer run down glass, so windows don't get rain from two mods. Settings are in **Mod Menu**.
 - **Chimes** `2.1.1`: wind chimes in bamboo, iron, copper and amethyst, and a glass wind bell whose sail and base come in 16 colours. They ring in the wind.
 - **Sign Plates: Letters & Symbols** `1.2.1`: iron plates with letters, numbers, arrows and symbols, readable from afar. They go on any side of a block, in any orientation; right-click one to choose its background, frame, symbol, colour and glow. Crafted from iron ingots and deepslate. The pack adds French and Spanish translations.
 - **Rustling Leaves** `2.9.3`: leaves fall from every tree, pile up on the ground, float on water and blow away with **Living Wind**'s gusts. They follow **Serene Seasons**: leaves in autumn, blossom in spring. Sneak with a hoe or a shovel to rake a pile. **Vanilla Backport**'s falling leaves are turned off, so trees don't shed twice.
@@ -67,19 +84,19 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - Performance: **Particle Core** `0.3.3` (client-side, culls off-screen particles), **Memory Leak Fix** `1.1.5`, **Async Locator** `1.3.0` (server-side: explorer maps, dolphins and `/locate` search for structures without freezing the server), and **C2ME** `0.2.0+alpha.11.18` (new chunks are generated and loaded on several CPU cores; in testing).
 - Default **Complementary Reimagined** settings (new installs, or players who never changed them): shadows up to 128 blocks instead of 192, and lighter light shafts and block reflections, for about 15 % more FPS with shaders. Creatures keep their shadows.
 - **More Music Discs** `35.2`: 112 new music discs, each placed where it fits: in structure chests (desert pyramids, ancient cities, Aether dungeons, Nether fortresses, End cities, shipwrecks, villages...), dropped by bosses and some mobs (a creeper killed by a skeleton, the Warden, the Wither, the Ender Dragon...), as rare bounty rewards, and four made with **Create** parts.
-- **Farmer's Delight** add-ons for other mods in the pack: **Hybrid Delights** `1.3.3` (dishes made from **Hybrid Aquatic** fish, cooked in the **Farmer's Delight** cooking pot or the **Farm & Charm** pot; cutting cod, salmon and tropical fish can also give roe), **Alex's Caves Continued Delight** `1.0.0` (every **Alex's Caves** meat can be cut on the cutting board, and new dishes come from the six caves), and **Farmer's Cutting** for **The Aether**, **Oh The Biomes We've Gone** and **Regions Unexplored** (their logs, planks, flowers and plants can be cut on the cutting board, like vanilla ones).
-- New dependencies: **Respackopts** and **LibJF** (for **Connected Rocks**), **Hybrid API** (for **Hybrid Aquatic**), **Modder Name Lib** (for **Rebind Narrator**), **CodxLib** (for **Alex's Caves Continued**) and **Deimos** (for **More Music Discs**).
+- **Farmer's Delight** add-ons for other mods in the pack: **Hybrid Delights** `1.3.3` (dishes made from **Hybrid Aquatic** fish, cooked in the **Farmer's Delight** cooking pot or the **Farm & Charm** pot; cutting cod, salmon and tropical fish can also give roe), **Alex's Caves Continued Delight** `1.0.0` (every **Alex's Caves** meat can be cut on the cutting board, and new dishes come from the six caves), and **Farmer's Cutting** for **The Aether**, **Oh The Biomes We've Gone**, **Regions Unexplored** and **Nature's Spirit** (their logs, planks, flowers and plants can be cut on the cutting board, like vanilla ones).
+- New **Farmer's Delight** recipes and crops: **Expanded Delight** `0.3.2`, **Cultural Delights** `1.0.5`, **More Delight** `26.05.07` and **Barbeque's Delight** `1.1.0`. They bring asparagus, sweet potatoes, chili peppers, peanuts, cucumbers, eggplants, cinnamon and avocado trees, about 100 dishes, jams, berry juices, a juicer and a working grill with skewers. Items they share with other food mods are merged into one, and their wild corn does not generate. **Storm Survival Crop Farmland Compat** `0.2.0` (in testing) lets **Farm & Charm** and **Herbal Brews** crops grow on vanilla and **Regions Unexplored** farmland.
+- New dependencies: **Respackopts** and **LibJF** (for **Connected Rocks**), **Hybrid API** (for **Hybrid Aquatic**), **Modder Name Lib** (for **Rebind Narrator**), **Asphodel API** (for **Immersive Overlays**), **CodxLib** (for **Alex's Caves Continued**) and **Deimos** (for **More Music Discs**).
 
 #### Gameplay
 
-- Early quests complete automatically: first shelter, tilled soil, planted crop, fishing, finding a village (vanilla and modded), using a map, wall decoration, window, and the first full day.
-- Rewrote the welcome text and the four root quest descriptions in English, French and Spanish, and removed two unlock popups that appeared at the same time.
+- Early quests complete automatically: first shelter, tilled soil, planted crop, catching five fish, finding a village (vanilla and modded), using a map, wall decoration, window, and the first full day.
 - "Wood in your hands" asks for 16 crafted planks instead of repeating the 8 logs of the previous quest.
 - The starter kit bauble is now a necklace: worn in the necklace slot, it slowly heals you in the light (1 health every 3 seconds in daylight or a well-lit room, every 6 seconds in dim light, nothing in the dark).
 - New craftable Dreamcatcher charm (string, phantom membrane and feathers): worn in the charm slot, phantoms no longer appear for you and cannot hurt you.
 - New craftable accessories, each in its own slot: Wanderer's Anklet (faster on paths), Ferryman's Ring (faster swimming) and Builder's Gloves (Haste I).
 - **Carry On** can no longer pick up **Sophisticated Storage** blocks, **Lootr** containers, jukeboxes or **Beach Party** radios.
-- The Discord status (**CraftPresence**) shows a button to the Modrinth page.
+- The Discord status (**CraftPresence**) now says what you are doing: riding a horse, a camel, a boat, a minecart, a train, a Create contraption, a ship or an aircraft, reading the quest book, painting, looking through a photo album or taking photos, or else the biome you explore. It also shows the dimension, with its picture, and whether you play solo or how many players are on the server. It follows the game language (French, English or Spanish). Its buttons open the Modrinth page and the pack's Discord server. It no longer shows your name or the server's name, and no longer asks a third-party site for the server icon, which sent it the server address.
 
 ### Updated
 
@@ -96,8 +113,6 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - **AmbientSounds** `6.3.10` → `6.4.1`
 - **Aquamirae** `6.0.0` → `7.1.14` (beta)
 - **Areas** `6.6` → `8.1`
-- **Asphodel API** `1.4.3` → `1.4.5`
-- **AzureLib** `3.1.24` → `3.2.9`
 - **Biome Spawn Point** `3.0` → `4.2`
 - **Bottled Air** `2.6` → `2.7`
 - **Carry On** `2.1.2.7` → `2.1.6`
@@ -137,13 +152,10 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - **GUI Effect Timer** `1.0` → `1.4`
 - **Hexalia** `1.3.2` → `1.3.8.3`
 - **Hoe Tweaks** `3.6` → `3.7`
-- **Hybrid API** `1.2.0` → `1.2.1`
 - **Hybrid Aquatic** `1.6.9` → `1.7.5`
 - **ImmediatelyFast** `1.5.4` → `1.5.6`
 - **Immersive Aircraft** `1.4.0` → `1.5.0`
 - **Immersive Optimization** `0.2.0` → `0.3.0`
-- **Immersive Overlays** `1.8.9` → `1.8.10`
-- **Immersive Panoramas** `1.1` → `1.2`
 - **Improved Sign Editing** `1.5` → `2.0`
 - **Interactive Foliage** `1.3.0` → `2.3.1`
 - **Inventory Totem** `3.4` → `3.7`
@@ -163,7 +175,6 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - **Loot Journal** `6.1.2` → `7.1.0`
 - **Macaw's Paths and Pavings** `1.1.1` → `1.1.2`
 - **Manure** `3.9` → `5.1`
-- **MCPitanLib** `3.6.8` → `4.0.9`
 - **Moonlight** `2.16.33` → `2.16.40`
 - **More Chiseled Bookshelf Variants** `1.7.5` → `1.8.0`
 - **Mythic Upgrades** `4.2.0` → `5.1.1`
@@ -181,7 +192,6 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - **Platform** `1.4` → `1.4.2`
 - **Polymorph** `0.49.10` → `0.49.11`
 - **Puzzles Lib** `v8.1.33` → `v8.1.36`
-- **Questlog** `2.0.6` → `3.6.0`
 - **Rain Be Gone Ritual** `3.5` → `4.1`
 - **Random Village Names** `4.0` → `6.0`
 - **Realistic Bees** `4.2` → `5.0`
@@ -221,7 +231,6 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - **Cube-ish Buckets Compats** `7.0` → `8.0`
 - **Fresh Animations** `1.10.4` → `1.11.3`
 - **Fresh Animations: Extensions** `1.8.1` → `1.10.3`
-- **Fresh Food** `1.3.8` → `1.3.9`
 - **Let's Do Seashells** `1.0` → `1.1`
 - **Os' Colorful Grasses** `S2` → `Short-26.3`
 - **True Doors** `1.1` → `1.4`
@@ -238,13 +247,43 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - **Create Sophisticated Storages** and **Create Immersive Aircrafts** keep their Create-style blocks, items and models, but their menus use the original look.
 - **Serene Seasons**: 44 hot biomes from **Nature's Spirit**, **Regions Unexplored**, **Oh The Biomes We've Gone** and **Hybrid Aquatic** (deserts, badlands, savannas, shrublands, jungles, rainforests, mangroves, coral reefs) now have the wet and dry seasons, like their vanilla equivalents.
 - Particle effects no longer show twice: rain, snow and the ripples rain makes on water now come from **Particle Rain** only. **Biome Particle Weather** keeps its biome particles (souls, weeping tears, sand, updrafts, fog, spores, tumbleweeds), and **Subtle Effects** alone handles slimes, amethyst sparkles and charged creepers, which **Visuality** no longer draws.
+- Fewer chat messages when you start the game or join a world: the **Crash Assistant** greeting, the **Stellarity** credits, the glass count from **Weather Glass**, the **Streams Reflowing** welcome notice and the **Ember's Teams and Claims** key hint no longer show. **Simple Voice Chat**'s "Press V to set up" shows again.
+- After a crash, the **Crash Assistant** help button opens a new issue on the pack's GitHub, instead of the Fabric Discord. Logs go to mclo.gs only: their details, with your Minecraft UUID, are no longer sent to the Crash Assistant author's server, and the message it prepares for the issue has no colour codes, which GitHub cannot show.
+- The **Numismatic Overhaul** pawn shop, new in `0.2.19`, needs Create brass like the shop: two brass sheets, a silver coin, planks and a chest.
+- The new **Joy of Painting** canvas sizes, from 3×2 to 4×4, can also be made in mechanical crafters, with one canvas per block of the painting. The deployer now makes long canvases from a canvas and a wooden slab: with a stick, it only ever made tall canvases.
+- **Aquamirae** `7` no longer replaces the title screen panorama on new installs (option "Themed Main Menu").
+- On new installs, **Interactive Foliage** moves plants in the wind up to about two chunks around you, instead of five at render distance 12: about 6 % more FPS with shaders. Plants farther away stay still, and plants still bend when you walk through them. Existing installs keep their setting: set Distance to Performance in the mod's settings (Mod Menu).
+- **Streams Reflowing** settings now come from a config pack, `config/streamsreflowing/packs/create-me-a-home.properties`, listed under **Config packs** in its settings screen. Your own settings, in `config/reflowing.properties`, always win; your old settings file is imported on first start. The server plans its own streams: helping it would send players the world seed.
+- On new installs, swimming upstream is easier: in the config pack, **Streams Reflowing** currents push players a little less than vanilla water (0.8 instead of 1.2) and mobs like vanilla (1.0 instead of 1.2). Ducks, geese, penguins, otters, beavers, capybaras, hippos and turtles swim against the current instead of drifting with it.
+- The **Farmer's Delight** advancement "Crops of the Wild" is no longer announced in chat: the starter kit gives it to every new player on their first join.
+- **Loading Protection** now keeps you safe for 30 seconds after you join a world, up from 20, so slower computers finish loading before mobs can reach you.
+- Loading screen tips are rewritten in English and Spanish, with mod names left untranslated, and the French tips keep their apostrophes and accents.
+- Keys are laid out by family on new installs. Some keys were shared by up to five actions, and Minecraft only passed a key to one of them, so the others could do nothing: the voice chat menu (V), the accessories screen (H), the claim map (N), the quest book (K) or getting out of an aircraft (R), for example. These keep their key. **Keybind Fix** now lets a key run all its actions, and the pack only shares a key between actions you never need at the same time:
+  - boost on X: the rocket boost of an aircraft you fly, the soul elytra boost while you glide;
+  - vehicle action on R: get out of an aircraft, raise or lower a **Small Ships** sail at the helm, attach or detach a **Nifty Carts** cart; slowing a cart goes on C, next to the boost;
+  - **Zoomify** zoom on Z;
+  - **Simple Voice Chat** push to talk on mouse button 4 (the back side button; without one, pick voice activation in the V menu): it had no key, so in push-to-talk mode you could not speak;
+  - **Ember's Atlas** ping on mouse button 5 (the front side button), and minimap enlarge on 0, next to the minimap zoom keys;
+  - the emote wheel (**Emotecraft**) on O;
+  - chat on Enter, and commands on the key that types ":" on French and Belgian AZERTY keyboards (the chat opens with "/" written); on QWERTY that key types `.`, and "/" still opens commands, as a second key from **CMH Tweaks**;
+  - **Ember's Atlas** new marker on T, freed by the chat;
+  - **Fetzi's Displays** tool mode on `'` (ù on AZERTY), freeing the command key;
+  - technical keys on the F keys: shader packs (**Iris**) on F6 and shaders on and off on F7, **Mod Menu**, with the settings of every mod, on F8, and **Keybind Atlas** on F10; the riding camera shoulder (**Horsing Around**) on F4, next to the camera view on F5;
+  - quiver on Y;
+  - netherite golem summon on `[` and sculk transmitter on `]`;
+  - **Armourer's Workshop** undo on Backspace;
+  - **Ember's Questing** build preview rotation and missing blocks on End and Home;
+  - **Genshin Instruments** transpose down on Right Ctrl, so freelook while riding works with Left Alt.
+
+  Unbound: voice chat group and disable (both are in the V menu), the second backpack upgrade toggle (like the first), petting animals (**Clutter**), the **Immersive Machinery** horn, two **Fetzi's Displays** keys, the **Aether** invisibility toggle, the second **Zoomify** zoom, the **FabricSkyboxes** debug overlay and the keys that opened the settings of **Living Wind**, **Presence Footsteps** and **Jade**, which are in Mod Menu (F8). Keys are named after their place on a QWERTY keyboard: they stay at that place on every keyboard, only the letter shown changes. On AZERTY, `[` and `]` are ^ and $, 0 is à and Z is W; on QWERTZ, Z is Y. **Keybind Atlas** (F10) draws your own keyboard with every action on it. **Default Options** makes this layout the default of each key, so Reset Keys in Options > Controls comes back to it. Existing installs keep their controls until you click Reset Keys.
 
 ### Removed or replaced
 
 - **Create Style Interface** was replaced by **Immersive Interfaces**.
 - Removed **Create Simple Storage Solid GUI**: **Tom's Simple Storage** terminals use their original look.
-- Removed **Even More Xaero's Minimap Mod Support**: Xaero's Minimap leaves the pack.
-- **Seamless Loading Screen** was replaced by **Smooth Loading Screen**.
+- **Xaero's Minimap** and **Xaero's World Map** were replaced by **Ember's Atlas**, with the resource packs made for them: **Even More Xaero's Minimap Mod Support**, **Icon Xaero's**, **Icon Fresh**, **Xaero's Naturalist Icons** and **Purpura Skies: Xaero's Minimap Frame**. The Create train map, which needed Xaero's World Map, goes with them; Create stations show as markers on Ember's Atlas.
+- **QuestLog** was replaced by **Ember's Questing**.
+- Removed **Seamless Loading Screen**: **Immersive Panoramas** sets the title screen panorama, and **CMH Tweaks** keeps "Loading terrain" on it until the terrain around you is built, then fades it into the world.
 - **Enhanced Celestials** was replaced by **Enhanced Celestials 2** (Core, Default Lunar Events, and Shader Support for correct moons with shaders). Its lunar event names and messages are translated into French and Spanish.
 - **Create: Structures** was replaced by **Create: Structures Arise**.
 - Removed **Peaceful Moon** and **Miner's Moon**: their **Enhanced Celestials 2** versions are not available on Modrinth for 1.20.1.
@@ -254,7 +293,7 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - Removed **CIT Resewn** and the two resource packs that only worked through it, **Visual: Armor Trims** and **Even Better Enchants** (enchanted books now have icons drawn for the pack). **CIT Resewn** kept a cache on every item in memory, about 1.7 GB in this pack.
 - Removed **Server Portals**, left over from proxy server tests.
 - **Immersive Winds** was replaced by **Living Wind**.
-- Removed 16 libraries that no mod in the pack uses anymore: **AzureLib**, **Cobweb**, **Configurable**, **Do API**, **Faux Custom Entity Data**, **FrozenLib**, **Library Ferret**, **LibZ**, **MaLiLib**, **MCPitanLib**, **Melody**, **ModMenu Badges Lib**, **Obscure API**, **Omnilib**, **Preloading Tricks** and **TxniLib**.
+- Removed 15 libraries that no mod in the pack uses anymore: **AzureLib**, **Cobweb**, **Configurable**, **Do API**, **Faux Custom Entity Data**, **FrozenLib**, **Library Ferret**, **LibZ**, **MaLiLib**, **MCPitanLib**, **ModMenu Badges Lib**, **Obscure API**, **Omnilib**, **Preloading Tricks** and **TxniLib**.
 - Removed **Reese's Sodium Options**: **Sodium Options API** `2` has its own settings screen.
 
 ### Fixes
@@ -262,9 +301,9 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - Shaders are enabled again on new installs. The default shader setting pointed to a pack name that is never generated, so the game started without shaders.
 - Default options apply on new installs: **YOSBR** was set to server-only, so clients never received them. New installs start at render distance 12 with reduced particles and skip the tutorial and accessibility screens.
 - Shader and **Sodium** settings are no longer reset by pack updates: they are only applied on first launch.
-- Fixed the chat not opening with T: **Simple Voice Distance** and **TrashSlot** used the same key. About twenty conflicting secondary keys (narrator, emote wheel, creative toolbars, inventory slot cycling, voice icons...) are unbound by default and can be set in Controls.
+- About one wolf in five from the **Vanilla Backport** variants no longer looks like a pile of dogs: **Better Dogs** has no plain texture for these variants, so they were drawn with every breed of its model at once. They now always get one of its breeds. A tamed forest wolf can still look like this in rare cases.
 - Fixed the first rotation and steam power quests in the **Create** chapter: placing any block completed them.
-- Fixed the "Visible rule I" quest: it asked for an item that does not exist in 1.20.1, so it could not be completed. Any sign now counts. Four other quests showed a missing icon.
+- Fixed the "Visible rule I" quest: it asked for an item that does not exist in 1.20.1, so it could not be completed. Any sign now counts.
 - Fixed the server entity broadcast range: 1.1.0 used a setting name Minecraft ignores, so servers ran at 100% instead of 75%.
 - Fixed **Connected Rocks** options not being saved.
 - The server pack contains exactly what the Modrinth pack installs on a server, plus the Fabric server launcher.
@@ -275,8 +314,10 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 
 ### Breaking changes
 
-- **Seamless Loading Screen**, **Enhanced Celestials**, **Peaceful Moon**, **Miner's Moon**, **Villager Transportation**, **Create: Structures**, **Death Count**, **CIT Resewn**, **Server Portals** and **Immersive Winds** were removed or replaced. If you manage your mods by hand, delete their old jars before updating.
+- **Seamless Loading Screen**, **Enhanced Celestials**, **Peaceful Moon**, **Miner's Moon**, **Villager Transportation**, **Create: Structures**, **Death Count**, **CIT Resewn**, **Server Portals**, **Immersive Winds**, **QuestLog**, **Xaero's Minimap** and **Xaero's World Map** were removed or replaced. If you manage your mods by hand, delete their old jars before updating.
 - **Peaceful Moon** and **Miner's Moon** nights no longer occur.
+- **Aquamirae** `7` rebuilds the Ice Maze: the items it renamed are converted in existing worlds, but elodea, buckets of spinefish, the Oxygelium painting and the pillager patrol spawn egg are gone.
+- The Distance, Fast Spin and Mirror enchantments are gone with **Obscure API**.
 - In the 44 biomes that switch to wet and dry seasons, crops grow as in summer all year: summer crops always grow there, and crops limited to spring, autumn or winter no longer grow.
 - **Create** windmills now follow the wind (**Living Wind**): machines they power slow down on calm days, and a network close to its stress limit can stop until the wind picks up.
 - Armor item icons no longer show their trim. Axolotl buckets from **Cube-ish Buckets** show a single texture.
@@ -292,13 +333,15 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
   - **Wavify** `1.2.1`: `1.5` disconnects players from the server.
   - **Naturalist** `5.0pre3`: `2.0.9` removes animals and items that exist in current worlds.
   - **Beautify** `2.0.0`: `3.x` duplicates the **Every Compat** wood decorations.
+  - **Deeper and Darker** `1.3.3`: `2.0` (a beta) removes existing Otherside portals.
+  - **BadOptimizations** `2.4.1`: `3` crashes the game after joining a server.
   - **VillagersPlus** `3.1`, **TerraBlender** `3.0.1.10` and **WaterMedia** `2.1.37`.
 - The **Every Compat** mahogany shrub from **Oh The Biomes We've Gone** shows a missing texture.
 - The **Super Duper Grabber** works in single player only: it crashes dedicated servers at startup, so it is not installed on them.
 
 ## 1.2.0-beta.4
 
-The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap and World Map, and **Ember's Questing** replaces QuestLog: your waypoints, the map you explored on a server and the quests you completed carry over. **Ember's Teams and Claims** lets you protect your builds. The quest book holds all 533 quests, in ten chapters: when the game cannot check an objective, you tick it yourself. 89 mods, resource packs and shaders move to their latest version for Fabric 1.20.1, and the pack moves to **Fabric Loader** `0.20.1`, which three of them require. **Collective** `9` and the 15 Serilum mods that need it are updated together. **Carry On** catches up on three years of fixes, including desyncs with **ModernFix**. **Aquamirae** moves to `7` (a beta), which rebuilds the Ice Maze with new creatures, armour sets and a new dimension, the Maelstrom: the items it renamed are converted in existing worlds, but elodea, buckets of spinefish, the Oxygelium painting and the pillager patrol spawn egg are gone. The pack translates it into French. **Streams Reflowing** moves to `3.0` (a pre-release): stream planning about three times faster, banks that no longer hang over caves or leave holes at chunk edges, natural banks with pools and gravel bars in new worlds, bank scenery, frozen waterfalls, and currents that carry **Small Ships**. Existing worlds keep their streams and the classic bank style; the fixes apply to land you explore from now on. **Living Wind** now comes from Modrinth and moves to `1.5.1`. **Sign Plates**, **Golem Patrol** and **Soft Imprints** come in. **Deeper and Darker** `2.0` (a beta that removes existing Otherside portals) stays on its current version for now, as does **BadOptimizations** `3` (it crashes the game after joining a server).
+The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap and World Map, and **Ember's Questing** replaces QuestLog: your waypoints, the map you explored on a server and the quests you completed carry over. **Ember's Teams and Claims** lets you protect your builds. The quest book holds all 533 quests, in ten chapters: when the game cannot check an objective, you tick it yourself. 87 mods, resource packs and shaders move to their latest version for Fabric 1.20.1, and the pack moves to **Fabric Loader** `0.20.1`, which three of them require. **Collective** `9` and the 15 Serilum mods that need it are updated together. **Carry On** catches up on three years of fixes, including desyncs with **ModernFix**. **Aquamirae** moves to `7` (a beta), which rebuilds the Ice Maze with new creatures, armour sets and a new dimension, the Maelstrom: the items it renamed are converted in existing worlds, but elodea, buckets of spinefish, the Oxygelium painting and the pillager patrol spawn egg are gone. The pack translates it into French. **Streams Reflowing** moves to `3.0` (a pre-release): stream planning about three times faster, banks that no longer hang over caves or leave holes at chunk edges, natural banks with pools and gravel bars in new worlds, bank scenery, frozen waterfalls, and currents that carry **Small Ships**. Existing worlds keep their streams and the classic bank style; the fixes apply to land you explore from now on. **Living Wind** now comes from Modrinth and moves to `1.5.1`. **Sign Plates**, **Golem Patrol** and **Soft Imprints** come in. **Deeper and Darker** `2.0` (a beta that removes existing Otherside portals) stays on its current version for now, as does **BadOptimizations** `3` (it crashes the game after joining a server).
 
 ### Upgrading from 1.2.0-beta.3
 
@@ -315,14 +358,29 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 - **Sign Plates: Letters & Symbols** `1.2.1`: iron plates with letters, numbers, arrows and symbols, readable from afar. They go on any side of a block, in any orientation; right-click one to choose its background, frame, symbol, colour and glow. Crafted from iron ingots and deepslate. The pack adds French and Spanish translations.
 - **Soft Imprints** `2.8.0` (client-side): players and mobs leave footprints in snow and sand.
 - **Golem Patrol** `1.0.1`: iron golems patrol past the village doors by day, stand watch at night, walk villagers home at dusk and come running when a bell rings.
+- **Farmer's Delight** add-ons:
+  - **Expanded Delight** `0.3.2`: asparagus, sweet potatoes, chili peppers, peanuts and cinnamon trees, about 35 dishes, jams, berry juices and a juicer.
+  - **Cultural Delights** `1.0.5`: cucumbers, eggplants and avocado trees, tortillas, rolls, curry and calamari.
+  - **More Delight** `26.05.07`: toasts, sandwiches, burgers and other simple meals.
+  - **Barbeque's Delight** `1.1.0`: a working grill, skewers and spices.
+  - **Farmer's Cutting: Nature's Spirit** `1.0`: **Nature's Spirit** logs, planks and plants can be cut on the cutting board.
+  - Items these mods share with mods already in the pack are merged into one, and the duplicates are hidden in EMI:
+    - salt is **Hexalia**'s (and Expanded Delight's salt ore drops it);
+    - cheese is **Meadow**'s, and is no longer made in the **Create** mixer;
+    - corn is **Farm & Charm**'s;
+    - toast is **Bakery**'s, mashed potatoes and potato salad **Brewery**'s, the sweet roll **Create**'s and apple juice **Vinery**'s.
+  - **Hybrid Delights**' salt also becomes Hexalia's.
+  - Cultural Delights' wild corn does not generate, as Farm & Charm already has it.
+  - The new wild crops and trees only grow in newly generated chunks.
+- **Storm Survival Crop Farmland Compat** `0.2.0` (in testing): **Farm & Charm** and **Herbal Brews** crops also grow on vanilla farmland and on **Regions Unexplored** peat and silt farmland.
 - **Default Options** `18.0.6` (client-side): the pack's keys become the default of each key, instead of a file copied on the first start. They now reach installs whose launcher writes the options file before the game starts, which kept them from Modrinth App installs, and Reset Keys in Options > Controls brings them back.
 - **Keybind Fix** `1.0.0` (client-side): a key runs every action bound to it, instead of only one. The pack uses it to share a key between actions you never need at the same time, like the aircraft and soul elytra boosts.
-- **Keybind Atlas** `3.0.0` (client-side), on F10: a map of your keyboard and mouse with the action of every key, F keys included. It shows a QWERTY keyboard: choose your layout (AZERTY, QWERTZ and others) in the Keybind Atlas settings. Search an action or a mod, and rebind keys from the map.
-- **FancyMenu** `3.9.1` and **Melody** `1.0.4` (client-side), for the new title screen of a later beta. For now the title screen does not change, and FancyMenu's editing bar is hidden on new installs. FancyMenu stays on `3.9.1`: later versions need **WaterMedia** `3`.
+- **Keybind Atlas** `3.0.0` (client-side), on F10: a map of your keyboard and mouse with the action of every key, F keys included. On the first launch it draws a French or Belgian AZERTY keyboard when you have one, and QWERTY otherwise: choose another layout (QWERTZ and others) in the Keybind Atlas settings. Keys are coloured by family (movement, vehicles, map and quests, chat and voice, inventory, building, abilities, instruments, technical), with names in your game language. Search an action or a mod, and rebind keys from the map.
+- **FancyMenu** `3.9.1` and **Melody** `1.0.4` (client-side), for a new title screen that is still being made. For now the title screen does not change, and FancyMenu's editing bar is hidden on new installs. FancyMenu stays on `3.9.1`: later versions need **WaterMedia** `3`.
 - **CMH Essentials**, a new resource pack made for the pack, loaded under all the others, with 25 tweaks from [**Vanilla Tweaks**](https://vanillatweaks.net/): 3D ladders and iron bars, varied stone, cobblestone, bricks, planks, grass, gravel, dirt, coarse dirt and mycelium, round log tops, visible sapling growth and honey levels, hoppers that show their direction, flint-tipped arrows, a golden crown and more. **Fresh Animations**, **Create Utility** and **Create Enhanced Display** keep their own textures where they overlap.
-- **Ember's Atlas** `1.2.1` replaces Xaero's Minimap and World Map: a minimap and a world map in parchment or antique styles, the structures you reach marked on the map, in multiplayer too, and creature faces on the minimap. The map opens in the parchment style, and it also shows the land your team has explored. The minimap is smaller than the mod's default: about a quarter of the screen height with the automatic interface scale (instead of half), and about half when enlarged (instead of most of the screen). On first launch it imports your Xaero's waypoints, in single player and on servers. On a server, the map you explored with Xaero's World Map is imported the first time you enter each dimension. A structure goes on the map only once you reach it, within 16 blocks (the mod's default marks it as soon as you see it from 160 blocks away). The keys to place a marker and to ping are unbound on new installs, so they do not clash with the backpack key and with pick block.
-- **Ember's Teams and Claims** `2.1.0` and **Ember's Restrictions Lib** `1.0.3`: create a team, claim chunks to protect your builds, and choose who may build there. Each player can claim 16 chunks by default. Force loading chunks is left to operators, with `/forceload`; they can give a player some with `/claims admin bonus <player> forceloads <n>`. Chunks are sold and rented for **Numismatic Overhaul** silver coins, the pack's money, instead of emeralds: take the coins out of your purse to pay, and sales and refunds come back as silver coins. In a claim, players cannot fight each other unless the team allows it, and teammates never hurt each other. Visitors can still buy from Numismatic Overhaul and Spud's Shops shops and sit on stairs, slabs and seats. `/party home` is turned off, as the pack has no teleportation. Their licence forbids shipping Ember's mods in a server pack: server owners download them with the commands in `DOWNLOAD-EMBER-MODS.txt`, at the root of the server zip, before the first start.
-- **Ember's Questing** `1.12.0` replaces QuestLog: the quests open in a quest book (K key, or the book button in the inventory). It holds all 533 quests, in the Home, Engineering, Exploration, Farming, Life, Dimensions, Community, Industry, Transport and Mastery chapters, gathered under Living, Building, Exploring and Together. A new first chapter, The Journey, links to the start and the milestones of every chapter. Each chapter reads left to right, at most seven quests high: the start is a hexagon, milestones are stars and optional quests are small circles. Quests that follow one from another chapter show it as a link on the left edge, and large fans of lines only show on hover. About 300 objectives used to need an operator (sharing a meal, welcoming a neighbour, visiting a friend…): 26 now complete on their own when you do the action, and you tick the others yourself in the book. Side quests are marked optional, as the book has no main journal chapter. Task progress no longer shows above the hotbar (it can be turned back on in the book settings, Notifications page). Server owners download Ember's Questing with the other Ember's mods, from `DOWNLOAD-EMBER-MODS.txt`.
+- **Ember's Atlas** `1.2.1` replaces Xaero's Minimap and World Map: a minimap and a world map in parchment or antique styles, the structures you reach marked on the map, in multiplayer too, and creature faces on the minimap. The map opens in the parchment style, and it also shows the land your team has explored. The minimap is smaller than the mod's default: about a quarter of the screen height with the automatic interface scale (instead of half), and about half when enlarged (instead of most of the screen). On first launch it imports your Xaero's waypoints, in single player and on servers. On a server, the map you explored with Xaero's World Map is imported the first time you enter each dimension. A structure goes on the map only once you reach it, within 16 blocks (the mod's default marks it as soon as you see it from 160 blocks away). On new installs, placing a marker goes on T and pinging on mouse button 5, so they do not clash with the backpack key and with pick block.
+- **Ember's Teams and Claims** `2.1.0` and **Ember's Restrictions Lib** `1.0.3`: create a team, claim chunks to protect your builds, and choose who may build there. Each player can claim 16 chunks by default. Force loading chunks is left to operators, with `/forceload`; they can give a player some with `/claims admin bonus <player> forceloads <n>`. Chunks are sold and rented for **Numismatic Overhaul** silver coins, the pack's money, instead of emeralds: take the coins out of your purse to pay, and sales and refunds come back as silver coins. In a claim, players cannot fight each other unless the team allows it, and teammates never hurt each other. Visitors can still buy from Numismatic Overhaul and Spud's Shops shops and sit on stairs, slabs and seats. `/party home` is turned off, as the pack has no teleportation.
+- **Ember's Questing** `1.12.0` replaces QuestLog: the quests open in a quest book (K key, or the book button in the inventory). It holds all 533 quests, in the Home, Engineering, Exploration, Farming, Life, Dimensions, Community, Industry, Transport and Mastery chapters, gathered under Living, Building, Exploring and Together. A new first chapter, The Journey, links to the start and the milestones of every chapter. Each chapter reads left to right, at most seven quests high: the start is a hexagon, milestones are stars and optional quests are small circles. Quests that follow one from another chapter show it as a link just before them, lines are arranged to cross as little as possible, and large fans of lines only show on hover. Each quest has its own icon within its chapter. Mastery opens step by step, from Home Master to Create Me a Home: three of its quests now follow another Mastery quest. About 300 objectives used to need an operator (sharing a meal, welcoming a neighbour, visiting a friend…): 26 now complete on their own when you do the action, and you tick the others yourself in the book. Side quests are marked optional, as the book has no main journal chapter. Task progress no longer shows above the hotbar (it can be turned back on in the book settings, Notifications page).
 
 ### Removed
 
@@ -336,8 +394,8 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 
 ### Updated
 
-- 90 mods and packs updated (full list in the 1.2.0 release notes).
-- **CMH Tweaks** (client-side) moves to `1.2.1`. Joining a world no longer freezes the game for about 30 seconds, and the **EMI** item list is ready about 40 seconds sooner. Create stations show as markers on **Ember's Atlas**, in a "Create stations" group, on the map, the minimap and as waypoints; they follow renamed and removed stations. Loading screen tips (**Tips**) now show at the top left instead of the bottom left, with the same width and text; `tipsTopLeft=false` in `config/cmh_tweaks/tweaks.properties` puts them back. **Gliders** updraft particles first check that the block makes updrafts (fire, magma, campfires) before looking for a glider in your equipment slots: while you flew, this search ran for every animated block nearby and took about 4 % of the render thread.
+- 87 mods, resource packs and shaders updated (full list in the 1.2.0 release notes).
+- **CMH Tweaks** (client-side) moves to `1.2.2`. Joining a world no longer freezes the game for about 30 seconds, and the **EMI** item list is ready about 40 seconds sooner. Create stations show as markers on **Ember's Atlas**, in a "Create stations" group, on the map, the minimap and as waypoints; they follow renamed and removed stations. Loading screen tips (**Tips**) now show at the top left instead of the bottom left, with the same width and text; `tipsTopLeft=false` in `config/cmh_tweaks/tweaks.properties` puts them back. A second command key, on "/", lets the pack put the command on ":" for AZERTY keyboards while QWERTY keeps "/". **Keybind Atlas** shows its key categories in your game language, and recognises a French or Belgian AZERTY keyboard on the first launch, without replacing a layout you chose. **Gliders** updraft particles first check that the block makes updrafts (fire, magma, campfires) before looking for a glider in your equipment slots: while you flew, this search ran for every animated block nearby and took about 4 % of the render thread. The **CraftPresence** Discord status shows its text in your language instead of translation keys: its library, **UniLib**, now reads the language files written in compact JSON in full. In single player, lightning from **Biome Particle Weather** no longer makes **Neruina** suspend the lightning bolt, and its particles still show.
 - **EMI Chipped Integration** (client-side) moves to `1.1.0`. In **EMI**, each **Chipped** group (the variants of a block made on the same workbench) now shows as one recipe, its variants on pages of 15, instead of one recipe per block that showed only 9 of the other variants. EMI uses about 250 MB less memory and its item list is ready a few seconds sooner.
 - **CMH Enchanted Book Piles** (client-side) moves to `1.1.0`: enchanted books get icons drawn for the pack, one for each level of the 103 enchantments in the pack. The cover, its fittings and a symbol tell the enchantment; the level shows in the thickness of the book, its ribbons and the gem on its clasp, from stone at level I to diamond at level V, and the top level of each enchantment is animated. Placed with **Supplementaries** or stored in a chiseled bookshelf, each book keeps its colours. A book with several enchantments shows the highest one. Books and quills, written books, knowledge books and the books of other mods (**Patchouli** guides, the **Alex's Caves** cave book and codex, the **Aether** book of lore, the **Aquamirae** logbook, **Stellarity** tomes, **Camerapture** albums and others) can be placed and stored the same way, each with its own colours.
 
@@ -347,6 +405,7 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
 - Fewer chat messages when you start the game or join a world: the **Crash Assistant** greeting, the **Stellarity** credits, the glass count from **Weather Glass**, the **Streams Reflowing** welcome notice and the **Ember's Teams and Claims** key hint no longer show. **Simple Voice Chat**'s "Press V to set up" shows again.
 - **Loading Protection** now keeps you safe for 30 seconds after you join a world, up from 20, so slower computers finish loading before mobs can reach you.
 - After a crash, the **Crash Assistant** help button opens a new issue on the pack's GitHub, instead of the Fabric Discord. Logs go to mclo.gs only: their details, with your Minecraft UUID, are no longer sent to the Crash Assistant author's server, and the message it prepares for the issue has no colour codes, which GitHub cannot show.
+- The Discord status (**CraftPresence**) now says what you are doing: riding a horse, a camel, a boat, a minecart, a train, a Create contraption, a ship or an aircraft, reading the quest book, painting, looking through a photo album or taking photos, or else the biome you explore. It also shows the dimension, with its picture, and whether you play solo or how many players are on the server. It follows the game language (French, English or Spanish). Its buttons open the Modrinth page and the pack's new Discord server. It no longer shows your name or the server's name, and no longer asks a third-party site for the server icon, which sent it the server address.
 - The **Numismatic Overhaul** pawn shop, new in `0.2.19`, needs Create brass like the shop: two brass sheets, a silver coin, planks and a chest.
 - The new **Joy of Painting** canvas sizes, from 3×2 to 4×4, can also be made in mechanical crafters, with one canvas per block of the painting. The deployer now makes long canvases from a canvas and a wooden slab: with a stick, it only ever made tall canvases.
 - **Aquamirae** `7` no longer replaces the title screen panorama on new installs (option "Themed Main Menu").
@@ -361,6 +420,9 @@ The map and the quest book change. **Ember's Atlas** replaces Xaero's Minimap an
   - **Simple Voice Chat** push to talk on mouse button 4 (the back side button; without one, pick voice activation in the V menu): it had no key, so in push-to-talk mode you could not speak;
   - **Ember's Atlas** ping on mouse button 5 (the front side button), and minimap enlarge on 0, next to the minimap zoom keys;
   - the emote wheel (**Emotecraft**) on O;
+  - chat on Enter, and commands on the key that types ":" on French and Belgian AZERTY keyboards (the chat opens with "/" written); on QWERTY that key types `.`, and "/" still opens commands, as a second key from **CMH Tweaks**;
+  - **Ember's Atlas** new marker on T, freed by the chat;
+  - **Fetzi's Displays** tool mode on `'` (ù on AZERTY), freeing the command key;
   - technical keys on the F keys: shader packs (**Iris**) on F6 and shaders on and off on F7, **Mod Menu**, with the settings of every mod, on F8, and **Keybind Atlas** on F10; the riding camera shoulder (**Horsing Around**) on F4, next to the camera view on F5;
   - quiver on Y;
   - netherite golem summon on `[` and sculk transmitter on `]`;
