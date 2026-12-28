@@ -1,6 +1,6 @@
 ![Modpack title](https://cdn.modrinth.com/data/cached_images/331e7fd6149e89e04a42bce3d0723298012f4af7.png)
 
-**Create Me a Home 1.2 is in beta!** Dishes you serve on the table, 3D food and plants, minimap icons for the pack's creatures, new emotes and a new look for menus. The current stable version is 1.1. You can leave your feedback [here](https://link.pierrelac.be/qpxhun). Thanks!
+**Create Me a Home 1.2 is in beta!** Dishes you serve on the table, 3D food and plants, new emotes and a new look for menus. The current stable version is 1.1. You can leave your feedback [here](https://link.pierrelac.be/qpxhun). Thanks!
 
 Create Me a Home is a cozy, long-term multiplayer modpack built around Create, exploration, creativity and community.
 
@@ -22,7 +22,6 @@ Create Me a Home also ships its own content:
 
 - **CMH Served Dishes**: about 115 dishes from the food mods can be served on a table as a 3D meal and eaten there, portion by portion.
 - **CMH Enchanted Book Piles**: enchanted books on shelves and in piles show the colours of their enchantment.
-- **CMH Minimap Icons**: 199 creatures from the pack's mods have their own icon on Xaero's Minimap.
 - **CMH Tweaks**: client fixes for faster startup and correct armour rendering with shaders.
 - Enchanted books that show their enchantment, including those added by mods.
 - Emotes and AFK Camera shots made for the pack.
