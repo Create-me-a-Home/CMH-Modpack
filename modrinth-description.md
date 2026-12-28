@@ -20,12 +20,13 @@ The goal is not to rush to an endgame. The pack is made for a world where player
 
 Create Me a Home also ships its own content:
 
-- **CMH Served Dishes**: about 115 dishes from the food mods can be served on a table as a 3D meal and eaten there, portion by portion.
-- **CMH Enchanted Book Piles**: enchanted books on shelves and in piles show the colours of their enchantment.
-- **CMH Tweaks**: client fixes for faster startup and correct armour rendering with shaders.
+- **CMH Served Dishes** ([Modrinth](https://modrinth.com/mod/cmh-served-dishes), [GitHub](https://github.com/Create-me-a-Home/CMH-Dishes)): about 115 dishes from the food mods can be served on a table as a 3D meal and eaten there, portion by portion.
+- **CMH Enchanted Book Piles** ([Modrinth](https://modrinth.com/mod/cmh-book-piles), [GitHub](https://github.com/Create-me-a-Home/CMH-Book-Piles)): enchanted books on shelves and in piles show the colours of their enchantment.
+- **CMH Tweaks** ([Modrinth](https://modrinth.com/mod/cmh-tweaks), [GitHub](https://github.com/Create-me-a-Home/CMH-Tweaks)): client fixes for faster startup and correct armour rendering with shaders.
+- **CMH Minimap Icons** ([Modrinth](https://modrinth.com/resourcepack/cmh-minimap-icons), [GitHub](https://github.com/Create-me-a-Home/CMH-Minimap-Icons)): 199 creatures from the pack's mods have their own icon on Xaero's Minimap. Made for the pack, it is no longer included since 1.2, where Ember's Atlas replaces Xaero's maps.
 - Enchanted books that show their enchantment, including those added by mods.
 - Emotes and AFK Camera shots made for the pack.
-- **CMH Essentials**: the pack's base resource pack, with a selection of [Vanilla Tweaks](https://vanillatweaks.net/) (3D ladders and iron bars, varied stone, planks, grass and dirt, round log tops, sapling and honey stages...).
+- **CMH Essentials** ([GitHub](https://github.com/Create-me-a-Home/CMH-Modpack/tree/main/CreateMeAHome/resourcepacks/CMH%20Essentials)): the pack's base resource pack, with a selection of [Vanilla Tweaks](https://vanillatweaks.net/) (3D ladders and iron bars, varied stone, planks, grass and dirt, round log tops, sapling and honey stages...).
 
 Credits: Vanilla Tweaks: https://vanillatweaks.net/
 
