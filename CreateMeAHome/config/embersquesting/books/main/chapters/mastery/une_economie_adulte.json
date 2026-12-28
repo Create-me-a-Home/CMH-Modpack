@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.mastery.une_economie_adulte.description>"
   ],
-  "x": 0,
-  "y": 4,
+  "x": -3,
+  "y": 7,
   "shape": "rsquare",
   "deps": {
     "all": [

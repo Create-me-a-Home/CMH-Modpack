@@ -4,7 +4,7 @@
   "description": [
     "<lang key=cmh.quest.community.la_gare_centrale_n_est_pas_une_usine.description>"
   ],
-  "x": -11,
+  "x": -10,
   "y": 11,
   "shape": "rsquare",
   "deps": {

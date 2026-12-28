@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.mastery.maitre_des_cuisines.description>"
   ],
-  "x": 2,
-  "y": 0,
+  "x": -4,
+  "y": -1,
   "shape": "rsquare",
   "deps": {
     "all": [

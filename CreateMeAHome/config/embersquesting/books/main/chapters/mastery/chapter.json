@@ -7,78 +7,78 @@
   "links": [
     {
       "quest": "community/une_economie_qui_circule",
-      "x": -2,
-      "y": 4
+      "x": -5,
+      "y": 9
     },
     {
       "quest": "community/une_region_vivante",
-      "x": 2,
-      "y": 2
+      "x": 0,
+      "y": 8
     },
     {
       "quest": "create/ingenierie_de_precision",
-      "x": 8,
-      "y": 0
+      "x": 2,
+      "y": -6
     },
     {
       "quest": "create/la_mecanique_se_deplace",
-      "x": 6,
-      "y": -4
+      "x": -2,
+      "y": -6
     },
     {
       "quest": "create/transmettre_avec_intention",
-      "x": 8,
-      "y": -4
+      "x": 0,
+      "y": -7
     },
     {
       "quest": "dimensions/la_fin",
-      "x": 6,
-      "y": 4
+      "x": 7,
+      "y": 7
     },
     {
       "quest": "dimensions/tout_converge_ici",
-      "x": 2,
-      "y": 6
-    },
-    {
-      "quest": "exploration/connaitre_l_overworld",
-      "x": 4,
-      "y": -2
-    },
-    {
-      "quest": "food/chef_de_maison",
-      "x": 0,
-      "y": 0
-    },
-    {
-      "quest": "home/un_foyer_pas_une_base",
-      "x": -2,
-      "y": 0
-    },
-    {
-      "quest": "industry/ingenieur_responsable",
-      "x": -2,
-      "y": -2
-    },
-    {
-      "quest": "life/le_monde_a_une_histoire",
-      "x": 8,
-      "y": 6
-    },
-    {
-      "quest": "life/naturaliste",
-      "x": 8,
+      "x": 6,
       "y": 2
     },
     {
-      "quest": "rail/cheminot",
-      "x": 10,
+      "quest": "exploration/connaitre_l_overworld",
+      "x": 5,
+      "y": -5
+    },
+    {
+      "quest": "food/chef_de_maison",
+      "x": -7,
+      "y": -1
+    },
+    {
+      "quest": "home/un_foyer_pas_une_base",
+      "x": -7,
+      "y": 7
+    },
+    {
+      "quest": "industry/ingenieur_responsable",
+      "x": -6,
+      "y": 2
+    },
+    {
+      "quest": "life/le_monde_a_une_histoire",
+      "x": 7,
       "y": 0
     },
     {
+      "quest": "life/naturaliste",
+      "x": 7,
+      "y": -2
+    },
+    {
+      "quest": "rail/cheminot",
+      "x": -5,
+      "y": -5
+    },
+    {
       "quest": "rail/reseau_regional",
-      "x": 4,
-      "y": 4
+      "x": 0,
+      "y": 6
     }
   ]
 }

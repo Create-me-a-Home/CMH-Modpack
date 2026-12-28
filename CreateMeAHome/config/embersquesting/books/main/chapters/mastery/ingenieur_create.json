@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.mastery.ingenieur_create.description>"
   ],
-  "x": 8,
-  "y": -2,
+  "x": 0,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

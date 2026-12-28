@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.mastery.chroniqueur_du_vivant.description>"
   ],
-  "x": 8,
-  "y": 4,
+  "x": 4,
+  "y": -1,
   "shape": "rsquare",
   "deps": {
     "all": [

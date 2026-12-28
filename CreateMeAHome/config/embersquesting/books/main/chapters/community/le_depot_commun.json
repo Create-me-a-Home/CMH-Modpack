@@ -5,7 +5,7 @@
     "<lang key=cmh.quest.community.le_depot_commun.description>"
   ],
   "x": -6,
-  "y": 8,
+  "y": 7,
   "shape": "rsquare",
   "deps": {
     "all": [

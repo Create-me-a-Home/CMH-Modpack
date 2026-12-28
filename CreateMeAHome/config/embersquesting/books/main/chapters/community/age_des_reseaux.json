@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.age_des_reseaux.description>"
   ],
-  "x": 4,
-  "y": 9,
+  "x": 3,
+  "y": 8,
   "size": 1.25,
   "shape": "star",
   "deps": {

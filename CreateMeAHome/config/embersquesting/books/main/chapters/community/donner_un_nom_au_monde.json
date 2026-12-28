@@ -4,7 +4,7 @@
   "description": [
     "<lang key=cmh.quest.community.donner_un_nom_au_monde.description>"
   ],
-  "x": -4,
+  "x": -5,
   "y": -8,
   "shape": "rsquare",
   "deps": {

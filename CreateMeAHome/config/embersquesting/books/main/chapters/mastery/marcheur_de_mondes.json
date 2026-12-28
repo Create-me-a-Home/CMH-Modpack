@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.mastery.marcheur_de_mondes.description>"
   ],
-  "x": 6,
-  "y": 6,
+  "x": 5,
+  "y": 5,
   "shape": "rsquare",
   "deps": {
     "all": [

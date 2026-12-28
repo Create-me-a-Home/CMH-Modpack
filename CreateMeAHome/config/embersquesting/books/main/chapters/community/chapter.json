@@ -7,7 +7,7 @@
   "links": [
     {
       "quest": "create/et_pourtant_elle_tourne",
-      "x": -6,
+      "x": -5,
       "y": 0
     },
     {
@@ -18,7 +18,7 @@
     {
       "quest": "create/le_coin_mecanique",
       "x": -8,
-      "y": 2
+      "y": 3
     },
     {
       "quest": "dimensions/de_l_autre_cote_des_profondeurs",
@@ -28,7 +28,7 @@
     {
       "quest": "dimensions/le_hub_existe",
       "x": -10,
-      "y": -4
+      "y": -5
     },
     {
       "quest": "dimensions/tomber_vers_le_haut",
@@ -43,7 +43,7 @@
     {
       "quest": "exploration/charger_la_cale",
       "x": 0,
-      "y": -11
+      "y": -12
     },
     {
       "quest": "exploration/un_village_sur_la_route",
@@ -62,7 +62,7 @@
     },
     {
       "quest": "home/un_endroit_a_soi",
-      "x": 10,
+      "x": 11,
       "y": -2
     },
     {
@@ -73,17 +73,17 @@
     {
       "quest": "industry/industrie_distribuee",
       "x": 4,
-      "y": 2
+      "y": 3
     },
     {
       "quest": "life/une_galerie_dans_le_monde",
       "x": -8,
-      "y": -10
+      "y": -11
     },
     {
       "quest": "life/une_soiree_qui_n_avance_pas_la_tech",
       "x": -6,
-      "y": -12
+      "y": -13
     },
     {
       "quest": "rail/deux_lieux_deviennent_voisins",
@@ -98,7 +98,7 @@
     {
       "quest": "rail/une_vraie_ligne_publique",
       "x": -13,
-      "y": 9
+      "y": 8
     }
   ]
 }
