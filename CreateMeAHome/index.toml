@@ -5259,7 +5259,7 @@ hash = "3c13690d4e012d5946729179840023411d068dec51d2dba0bd14f38e07009092"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/black_terracotta.json"
-hash = "9ea9ecb3ff61584de5f095d9af0ce61289bc2daf1237eda8aa8630115a5cf373"
+hash = "20bea1791df64ef64da7174501080766d707c66a036fe99cefc68c85168a54dd"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/blackstone.json"
@@ -5275,7 +5275,7 @@ hash = "72e213d2620f5f4bde18d1f9f6da41f6740742348698c31f8d73e829dc99d7e5"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/blue_terracotta.json"
-hash = "4d8e442289eedf06f94f6134f52f1e642306dc82d0e0a9e6059a06fb31887996"
+hash = "3cd117dffbb8281c5b00da88389b60b2b308a6a80625a9bef9f95fb5ae819c48"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/bookshelf.json"
@@ -5295,7 +5295,7 @@ hash = "4fdcc9dc3c1d37c92bde2949a67e163b4a2aa8a7251418108814f56553d2d721"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/brown_terracotta.json"
-hash = "8fbb7b7aaecaf5a38ceaa7e14b4f2d92533b83846ccf10b47fb32bd8887cd397"
+hash = "3d844a3e59519b9deba6019c0ae5fc9fbd7e255d4078e05a329abfa2f1f9b40a"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/calcite.json"
@@ -5371,7 +5371,7 @@ hash = "e4599785d706e505507a25e81c6da277d91f47b761dce8e399d33759039a3a8d"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/cyan_terracotta.json"
-hash = "e9d0a0d5b48d7bb0016d30b56bc1c5154841482214a300d1bf83800e25aba1d8"
+hash = "10eb5be8b0038dbcca6d0d0a41d082078ac0125e241b51afafa51f83426be7ce"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/dark_oak_benches.json"
@@ -5423,7 +5423,7 @@ hash = "d22fb9296acfa08d92a640f106d81e20c560d7dfee75b9fa99e700a5ae09528c"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/gray_terracotta.json"
-hash = "bdba4beac69b7b62d6fe7a8fa36e8e5a13402e6001b27fe9b447d52a52aa41f7"
+hash = "30be8c6d551e4b261bb740aaea4aa8d910806570b7759e8aad1f8f7b26671066"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/green_armchairs.json"
@@ -5435,7 +5435,7 @@ hash = "5a720f1c5e4b52b576ac5e09712a8ffdd2adc471dacbd54f0437a3a0b519f11c"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/green_terracotta.json"
-hash = "c5bb2621601832887eca394dd8c4ab8890e37b69f3e5814bd6266aea5c530a99"
+hash = "011bbb45bfabf6659cfbf2194922bf6d48e6888431ca2dcfebf4a1906ef3963b"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/jungle_benches.json"
@@ -5483,7 +5483,7 @@ hash = "65327b36170c4fb655febb27b156a25377aafa313afd803c58a2112a926360fa"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/light_blue_terracotta.json"
-hash = "3d1b413ea2e1c2bf45ef965e7db8a42a981c254bfbe424149355001277ecdc88"
+hash = "3b793513db46b93181d45eab077d5faea3af743b6370ec8d9380d033d0701a77"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/light_gray_armchairs.json"
@@ -5495,7 +5495,7 @@ hash = "cdaa90fb2b5e3f3914da2d352ae0fcbce28d1e72f446c5f667664d74ae4b9d97"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/light_gray_terracotta.json"
-hash = "17bc8d7317b5f6b696d6453c1a7ab3b2ad21fb34f6dd1b7aa57241408e832615"
+hash = "b44f3a7d2272263a98d6c57683e19aa1753d0561a94901f26d9c68a72b468f04"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/lily_pad.json"
@@ -5511,7 +5511,7 @@ hash = "61c008a760f20db7fcb3cf7cd5827f681abe25b25fc017aea776d4e71ff4bbd8"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/lime_terracotta.json"
-hash = "d2db5cabf3b49fd0ec6f344508d40b077fff4de6ede00ecf0427331f049bcaab"
+hash = "6d3ab3af03809fc08886c91d51482f0d05ef6d3a4688956616e2b9df6fa9a5f3"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/luphie_black_cabinet_set.json"
@@ -5579,7 +5579,7 @@ hash = "acfeba2e73cc5b3ff7090f230e18c679423528bde5bbc01868abe482600c360d"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/magenta_terracotta.json"
-hash = "55bef579f73cdb1965667b6622e0b832e94c3139eff01a5d7cd407b6c9c82403"
+hash = "b3c1e3fdd50c7cdcc2ad5cdaa52253ea63545c1d3408a4e0555516f06033e37a"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/mangrove_benches.json"
@@ -5659,7 +5659,7 @@ hash = "eaaaf1f0556d35ada20f26767f361487765d8ee5bbee439b0f1de59d2ecbd628"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/orange_terracotta.json"
-hash = "3321a94f20e00a1f0b8444e52f2dc5a94990481eeeec573dda80db4094eb6b3e"
+hash = "80b0daecdda2b49bb2d1e189982c94ddd349acce3fb378c8322f5ff8ed54e6df"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/pink_armchairs.json"
@@ -5671,7 +5671,7 @@ hash = "27534350ce29fbf1579836a9553a0d3136b2eafd22fad9cd42368163b1414adc"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/pink_terracotta.json"
-hash = "faaf0bca512901b688dd7442f8199e69eb5a09d6e7e435ec6082a24fab007b72"
+hash = "9c0d68a73a4f46d2802b6b20786d49134a7c8dc6937727c79373d2ddeb2d6b64"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/purple_armchairs.json"
@@ -5683,7 +5683,7 @@ hash = "6cbfb1783b7233708832059e48c9a9427dd3bb747b21e5cda10e395ac1097509"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/purple_terracotta.json"
-hash = "6e76e4124313332080057280cf34ed3c38c2cd6164c04a49caeec2cdf6a47b2e"
+hash = "8199dd932ddaeeb6573cd61d4b5c845d8d983e7376b669512dad47a9b25c1e0b"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/quartz_block.json"
@@ -5703,7 +5703,7 @@ hash = "f9f06222c88a91ba2f10d193db23f4724a51bef35ee386d89d53dc5eafb0acf5"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/red_terracotta.json"
-hash = "db197ac51fbfaf7336b2163b95008b4011918fc54f5f9105de00901ce5d80128"
+hash = "f3b5cd12d43f917d1bfcd56efe7bd6bacdec7fe5aade2208076e7c11cb896524"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/redwood_benches.json"
@@ -5763,7 +5763,7 @@ hash = "ca711a7ecd5b2d6b22e71feee43c42721a1ff9684e787d1347de7cda34a99865"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/terracotta.json"
-hash = "21f6ad69420e8b6594483a26ffa9fc7f6eef9cc56b2acac5e78ba8dbf9d7f200"
+hash = "90f9df7fd78267d540639ece1429a64da9b065206ff0f0f7c6e1ef362e2e2c6b"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/tuff.json"
@@ -5807,7 +5807,7 @@ hash = "a0806908e7a855f5fc6633d1abd1c5b4a35674912dc0d29f8fa943c745fe77f5"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/white_terracotta.json"
-hash = "6e3fb52b017fd1ba09aa23f4bb1203d7b537849ac3e4eed7401a4d5356e49073"
+hash = "1ef0d3e594b577a8c1173dc69dbd46fb57e257866a09adfd56e344bc72444883"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/yellow_armchairs.json"
@@ -5819,7 +5819,7 @@ hash = "30f77cbac3c37f9ef46f7d37071df379047b9294433c76da2e546cd4a5c4d19f"
 
 [[files]]
 file = "kubejs/data/chipped/tags/items/yellow_terracotta.json"
-hash = "ef4ec50c4930eefbab4d46af6d1e79e34fd32f270489a310e7ef14bcc064b3ea"
+hash = "0e22794f1b0647955c7dceec90da1b61b4301e350874fbd915827d65f07379ce"
 
 [[files]]
 file = "kubejs/data/cmh/advancements/community/buy_player_shop.json"
