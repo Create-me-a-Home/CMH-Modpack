@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.autour_du_feu.description>"
   ],
-  "x": 5.0,
-  "y": -3.0,
+  "x": -0.9375,
+  "y": -4.3125,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.melanger_mecaniquement.description>"
   ],
-  "x": 12.5,
-  "y": 2.0,
+  "x": 10,
+  "y": 2,
   "size": 1.25,
   "shape": "star",
   "lines_in": "hover",

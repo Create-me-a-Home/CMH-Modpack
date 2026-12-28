@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.la_premiere_boutique.description>"
   ],
-  "x": 11.0,
-  "y": 2.75,
+  "x": 4,
+  "y": -2,
   "size": 1.25,
   "shape": "star",
   "lines_in": "hover",

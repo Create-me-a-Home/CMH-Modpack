@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.depenser_pas_seulement_accumuler.description>"
   ],
-  "x": 11.0,
-  "y": 5.25,
+  "x": 10,
+  "y": -5,
   "size": 1.25,
   "shape": "star",
   "deps": {

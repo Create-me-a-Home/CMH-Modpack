@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.module_logistique.description>"
   ],
-  "x": 23.5,
-  "y": 5.0,
+  "x": 6,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [

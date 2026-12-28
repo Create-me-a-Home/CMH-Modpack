@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.hanter_la_matiere.description>"
   ],
-  "x": 16.75,
-  "y": -3.0,
+  "x": 6,
+  "y": -9,
   "shape": "rsquare",
   "deps": {
     "all": [

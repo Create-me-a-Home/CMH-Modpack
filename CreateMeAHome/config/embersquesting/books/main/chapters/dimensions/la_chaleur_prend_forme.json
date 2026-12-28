@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.dimensions.la_chaleur_prend_forme.title>",
-  "icon": "minecraft:blaze_rod",
+  "icon": "minecraft:magma_cream",
   "description": [
     "<lang key=cmh.quest.dimensions.la_chaleur_prend_forme.description>"
   ],
-  "x": 14.25,
-  "y": -1.5,
+  "x": 8,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

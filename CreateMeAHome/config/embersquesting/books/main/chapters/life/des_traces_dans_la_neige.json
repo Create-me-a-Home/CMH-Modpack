@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.des_traces_dans_la_neige.description>"
   ],
-  "x": 14.5,
-  "y": 3.75,
+  "x": -3,
+  "y": -6,
   "size": 0.75,
   "shape": "circle",
   "deps": {

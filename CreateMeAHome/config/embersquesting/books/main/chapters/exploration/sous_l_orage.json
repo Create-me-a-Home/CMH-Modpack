@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.sous_l_orage.description>"
   ],
-  "x": 7.75,
-  "y": -3.0,
+  "x": 0,
+  "y": 0,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

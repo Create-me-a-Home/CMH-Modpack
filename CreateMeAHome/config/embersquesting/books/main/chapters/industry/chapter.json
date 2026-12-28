@@ -7,73 +7,73 @@
   "links": [
     {
       "quest": "create/ca_va_ou_il_faut",
-      "x": 0.0,
-      "y": -4.5
+      "x": 4,
+      "y": 0
     },
     {
       "quest": "create/couper_sans_casser",
-      "x": 0.0,
-      "y": -3.0
+      "x": 18,
+      "y": -2
     },
     {
       "quest": "create/ecraser_pour_de_bon",
-      "x": 0.0,
-      "y": -1.5
+      "x": -3,
+      "y": -5
     },
     {
       "quest": "create/l_age_du_laiton",
-      "x": 0.0,
-      "y": 0.0
+      "x": 21,
+      "y": 6
     },
     {
       "quest": "create/la_chaine_avance",
-      "x": 0.0,
-      "y": 1.5
+      "x": 0,
+      "y": 2
     },
     {
       "quest": "create/la_limite_du_reseau",
-      "x": 0.0,
-      "y": 3.0
+      "x": 11,
+      "y": -4
     },
     {
       "quest": "create/la_precision_demande_du_temps",
-      "x": 0.0,
-      "y": 4.5
+      "x": 4,
+      "y": 7
     },
     {
       "quest": "create/la_premiere_recette_melangee",
-      "x": 1.75,
-      "y": -4.5
+      "x": -2,
+      "y": 5
     },
     {
       "quest": "create/laisser_tomber_au_bon_endroit",
-      "x": 1.75,
-      "y": -3.0
+      "x": -2,
+      "y": 1
     },
     {
       "quest": "create/laver_plutot_que_fondre",
-      "x": 1.75,
-      "y": -1.5
+      "x": 2,
+      "y": 2
     },
     {
       "quest": "create/le_premier_traitement",
-      "x": 1.75,
-      "y": 0.0
+      "x": 8,
+      "y": -1
     },
     {
       "quest": "create/sous_pression",
-      "x": 1.75,
-      "y": 1.5
+      "x": 2,
+      "y": -2
     },
     {
       "quest": "create/vite_mais_pas_trop",
-      "x": 1.75,
-      "y": 3.0
+      "x": 9,
+      "y": -4
     },
     {
       "quest": "home/un_foyer_pas_une_base",
-      "x": 1.75,
-      "y": 4.5
+      "x": 4,
+      "y": -8
     }
   ]
 }

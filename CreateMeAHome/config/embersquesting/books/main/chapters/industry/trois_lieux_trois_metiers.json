@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.trois_lieux_trois_metiers.title>",
-  "icon": "minecraft:lodestone",
+  "icon": "create:mechanical_crafter",
   "description": [
     "<lang key=cmh.quest.industry.trois_lieux_trois_metiers.description>"
   ],
-  "x": 28.5,
-  "y": -1.5,
+  "x": 16,
+  "y": -5,
   "shape": "rsquare",
   "deps": {
     "all": [

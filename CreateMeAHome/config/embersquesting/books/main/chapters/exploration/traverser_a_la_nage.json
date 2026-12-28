@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.traverser_a_la_nage.description>"
   ],
-  "x": 17.25,
-  "y": 2.0,
+  "x": 0,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

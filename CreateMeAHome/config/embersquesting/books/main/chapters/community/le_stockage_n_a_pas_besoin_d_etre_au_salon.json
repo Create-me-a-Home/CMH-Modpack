@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.le_stockage_n_a_pas_besoin_d_etre_au_salon.title>",
-  "icon": "minecraft:barrel",
+  "icon": "supplementaries:sack",
   "description": [
     "<lang key=cmh.quest.community.le_stockage_n_a_pas_besoin_d_etre_au_salon.description>"
   ],
-  "x": 22.0,
-  "y": -5.0,
+  "x": -4,
+  "y": 8,
   "shape": "rsquare",
   "deps": {
     "all": [

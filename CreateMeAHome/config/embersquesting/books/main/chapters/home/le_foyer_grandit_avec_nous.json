@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.le_foyer_grandit_avec_nous.description>"
   ],
-  "x": 36.0,
-  "y": 0.0,
+  "x": 14,
+  "y": 5,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.dormir_quelque_part.description>"
   ],
-  "x": 21.0,
-  "y": 0.0,
+  "x": 21.71875,
+  "y": 5.375,
   "shape": "rsquare",
   "deps": {
     "all": [

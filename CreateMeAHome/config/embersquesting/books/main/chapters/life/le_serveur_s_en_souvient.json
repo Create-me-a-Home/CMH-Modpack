@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.life.le_serveur_s_en_souvient.title>",
-  "icon": "minecraft:writable_book",
+  "icon": "camerapture:album",
   "description": [
     "<lang key=cmh.quest.life.le_serveur_s_en_souvient.description>"
   ],
-  "x": 2.5,
-  "y": -1.25,
+  "x": 5,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -115,8 +115,9 @@ if ($linkDock) {
     if (-not (Has-Requirement $linkDock "exploration/charger_la_cale")) {
         Add-Error "relier_le_quai doit suivre charger_la_cale."
     }
-    if (-not (Has-Objective $linkDock "place_block" "block" "via_romana:warp_block" 1)) {
-        Add-Error "relier_le_quai doit demander la pose du warp block Via Romana."
+    # Via Romana 2.x: the warp block has no recipe and a warp point is a linked sign, so the step is ticked by hand.
+    if (-not (Has-Objective $linkDock "checkmark" "title" "<lang key=cmh.quest.community.relier_le_quai.objective.0>")) {
+        Add-Error "relier_le_quai doit demander de cocher le point Via Romana (case a cocher objective.0)."
     }
 }
 
@@ -152,8 +153,9 @@ if ($dockToStation) {
     if (-not (Has-Requirement $dockToStation "rail/un_lieu_ou_s_arreter")) {
         Add-Error "du_quai_a_la_gare doit demander le prerequis rail station."
     }
-    if (-not (Has-Objective $dockToStation "craft" "item" "create:portable_storage_interface" 1)) {
-        Add-Error "du_quai_a_la_gare doit demander le craft de portable_storage_interface."
+    # Another quest already crafts the portable storage interface: this step is ticked by hand so one craft doesn't fire two quests.
+    if (-not (Has-Objective $dockToStation "checkmark" "title" "<lang key=cmh.quest.rail.du_quai_a_la_gare.objective.0>")) {
+        Add-Error "du_quai_a_la_gare doit demander de cocher l'interface de fret (case a cocher objective.0)."
     }
     if (-not (Has-Reward $dockToStation "minecraft:map" 1)) {
         Add-Error "du_quai_a_la_gare doit recompenser 1 map."
@@ -185,8 +187,9 @@ $smallShipsObjs = Read-Json "kubejs\data\bountiful\bounty_pools\cmh\logistique_r
 if ($smallShipsObjs) {
     $contents = @()
     foreach ($entry in $smallShipsObjs.content.PSObject.Properties) { $contents += $entry.Value.content }
-    if ("smallships:sail" -notin $contents) {
-        Add-Error "Objectif Bountiful Small Ships doit rester limite a smallships:sail."
+    # Small Ships 2.x has no sail item any more: the sail upgrade is smallships:cotton_sails.
+    if ("smallships:cotton_sails" -notin $contents) {
+        Add-Error "Objectif Bountiful Small Ships doit rester limite a smallships:cotton_sails."
     }
 }
 

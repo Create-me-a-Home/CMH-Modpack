@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.regler_au_tour_pres.description>"
   ],
-  "x": 34.5,
-  "y": -0.75,
+  "x": 23,
+  "y": 9,
   "shape": "rsquare",
   "deps": {
     "all": [

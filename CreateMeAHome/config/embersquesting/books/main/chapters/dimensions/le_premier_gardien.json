@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.le_premier_gardien.description>"
   ],
-  "x": 33.5,
-  "y": -0.75,
+  "x": 6,
+  "y": -14,
   "shape": "rsquare",
   "deps": {
     "all": [

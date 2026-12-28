@@ -4,8 +4,7 @@
   "description": [
     "<lang key=cmh.quest.life.revenir_chercher_ses_affaires.description>"
   ],
-  "x": 2.5,
-  "y": -2.75,
+  "x": -12,
   "shape": "rsquare",
   "deps": {
     "all": [

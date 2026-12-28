@@ -4,8 +4,7 @@
   "description": [
     "<lang key=cmh.quest.home.ouvrir_sur_le_monde.description>"
   ],
-  "x": 2.5,
-  "y": 1.25,
+  "x": 9,
   "size": 1.25,
   "shape": "star",
   "deps": {

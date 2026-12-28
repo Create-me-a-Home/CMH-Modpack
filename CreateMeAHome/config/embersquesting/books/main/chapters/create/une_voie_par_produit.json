@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.une_voie_par_produit.description>"
   ],
-  "x": 29.5,
-  "y": -0.75,
+  "x": 27,
+  "y": 1,
   "shape": "rsquare",
   "deps": {
     "all": [

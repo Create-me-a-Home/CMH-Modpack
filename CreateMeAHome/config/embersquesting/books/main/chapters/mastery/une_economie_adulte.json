@@ -4,14 +4,13 @@
   "description": [
     "<lang key=cmh.quest.mastery.une_economie_adulte.description>"
   ],
-  "x": 9.5,
-  "y": 0.0,
+  "x": 0,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [
       "community/une_economie_qui_circule",
-      "community/la_premiere_boutique",
-      "community/le_marche_industriel"
+      "mastery/maitre_du_foyer"
     ]
   },
   "notify": {

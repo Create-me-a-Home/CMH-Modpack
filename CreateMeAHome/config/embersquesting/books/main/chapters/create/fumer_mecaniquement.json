@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.fumer_mecaniquement.description>"
   ],
-  "x": 18.5,
-  "y": 1.5,
+  "x": 4,
+  "y": -8,
   "size": 0.75,
   "shape": "circle",
   "deps": {

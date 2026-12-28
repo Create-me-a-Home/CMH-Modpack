@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.un_herbier_improvise.description>"
   ],
-  "x": 17.25,
-  "y": -1.0,
+  "x": 14,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

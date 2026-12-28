@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.un_lieu_ou_s_arreter.description>"
   ],
-  "x": 7.5,
-  "y": -0.75,
+  "x": 3,
+  "y": -5,
   "shape": "rsquare",
   "deps": {
     "all": [

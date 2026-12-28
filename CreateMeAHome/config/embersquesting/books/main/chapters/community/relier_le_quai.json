@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.relier_le_quai.title>",
-  "icon": "via_romana:warp_block",
+  "icon": "minecraft:spruce_hanging_sign",
   "description": [
     "<lang key=cmh.quest.community.relier_le_quai.description>"
   ],
-  "x": 6.0,
-  "y": -3.5,
+  "x": 2,
+  "y": -12,
   "shape": "rsquare",
   "deps": {
     "all": [
@@ -17,9 +17,7 @@
   },
   "tasks": [
     {
-      "type": "place_block",
-      "block": "via_romana:warp_block",
-      "count": 1,
+      "type": "checkmark",
       "title": "<lang key=cmh.quest.community.relier_le_quai.objective.0>"
     }
   ]

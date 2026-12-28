@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.la_gare_centrale_n_est_pas_une_usine.title>",
-  "icon": "create:track_station",
+  "icon": "create:display_board",
   "description": [
     "<lang key=cmh.quest.community.la_gare_centrale_n_est_pas_une_usine.description>"
   ],
-  "x": 30.5,
-  "y": 0.75,
+  "x": -11,
+  "y": 11,
   "shape": "rsquare",
   "deps": {
     "all": [

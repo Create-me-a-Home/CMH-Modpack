@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.sous_les_vagues.description>"
   ],
-  "x": 13.0,
-  "y": -3.0,
+  "x": 14,
+  "y": -6,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

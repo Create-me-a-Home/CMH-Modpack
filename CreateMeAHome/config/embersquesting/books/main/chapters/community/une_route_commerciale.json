@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.une_route_commerciale.description>"
   ],
-  "x": 8.5,
-  "y": -4.5,
+  "x": 4,
+  "y": -12,
   "size": 1.25,
   "shape": "star",
   "deps": {

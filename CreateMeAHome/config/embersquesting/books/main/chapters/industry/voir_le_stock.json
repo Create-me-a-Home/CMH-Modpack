@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.voir_le_stock.title>",
-  "icon": "create:stockpile_switch",
+  "icon": "create:display_board",
   "description": [
     "<lang key=cmh.quest.industry.voir_le_stock.description>"
   ],
-  "x": 4.25,
-  "y": 3.5,
+  "x": 19,
+  "y": 5,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.le_vent_prend_le_relais.description>"
   ],
-  "x": 12.5,
-  "y": 0.0,
+  "x": 14,
+  "y": -1,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

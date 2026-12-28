@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.pas_de_mega_usine_unique.description>"
   ],
-  "x": 23.5,
-  "y": -5.0,
+  "x": 13,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

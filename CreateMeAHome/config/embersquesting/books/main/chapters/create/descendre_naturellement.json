@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.descendre_naturellement.description>"
   ],
-  "x": 24.5,
-  "y": 0.75,
+  "x": 24,
+  "y": -4,
   "size": 0.75,
   "shape": "circle",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.attraper_le_vent.description>"
   ],
-  "x": 16.75,
-  "y": 1.5,
+  "x": 17,
+  "y": -1,
   "shape": "rsquare",
   "deps": {
     "all": [

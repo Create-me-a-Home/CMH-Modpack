@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.life.l_oeuvre_quitte_l_atelier.title>",
-  "icon": "minecraft:painting",
+  "icon": "handcrafted:fancy_painting",
   "description": [
     "<lang key=cmh.quest.life.l_oeuvre_quitte_l_atelier.description>"
   ],
-  "x": 12.0,
-  "y": -2.25,
+  "x": 9.59375,
+  "y": -1,
   "size": 0.75,
   "shape": "circle",
   "deps": {

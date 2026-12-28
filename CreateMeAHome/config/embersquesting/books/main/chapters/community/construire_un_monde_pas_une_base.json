@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.construire_un_monde_pas_une_base.title>",
-  "icon": "minecraft:map",
+  "icon": "minecraft:scaffolding",
   "description": [
     "<lang key=cmh.quest.community.construire_un_monde_pas_une_base.description>"
   ],
-  "x": 30.5,
-  "y": -2.25,
+  "x": -2,
+  "y": 0,
   "shape": "rsquare",
   "deps": {
     "all": [

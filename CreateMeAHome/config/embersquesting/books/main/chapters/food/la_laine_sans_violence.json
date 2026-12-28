@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.la_laine_sans_violence.description>"
   ],
-  "x": 16.75,
-  "y": -3.0,
+  "x": 6.53125,
+  "y": 5.6875,
   "size": 0.75,
   "shape": "circle",
   "deps": {

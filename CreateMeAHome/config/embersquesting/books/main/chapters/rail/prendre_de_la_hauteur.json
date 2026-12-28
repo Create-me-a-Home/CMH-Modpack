@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.prendre_de_la_hauteur.title>",
-  "icon": "create:track",
+  "icon": "create:metal_girder",
   "description": [
     "<lang key=cmh.quest.rail.prendre_de_la_hauteur.description>"
   ],
-  "x": 7.5,
-  "y": 2.25,
+  "x": 2,
+  "y": 0,
   "size": 0.75,
   "shape": "circle",
   "deps": {

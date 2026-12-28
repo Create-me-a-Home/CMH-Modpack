@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.exploration.explorateur_de_ruines.title>",
-  "icon": "minecraft:compass",
+  "icon": "minecraft:mossy_stone_bricks",
   "description": [
     "<lang key=cmh.quest.exploration.explorateur_de_ruines.description>"
   ],
-  "x": 4.25,
-  "y": 3.75,
+  "x": 0,
+  "y": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

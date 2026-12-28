@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.une_courroie_entre_les_postes.description>"
   ],
-  "x": 14.25,
-  "y": -2.25,
+  "x": 17,
+  "y": -6,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

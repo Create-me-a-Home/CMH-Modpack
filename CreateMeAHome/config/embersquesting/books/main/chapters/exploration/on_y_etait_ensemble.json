@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.on_y_etait_ensemble.description>"
   ],
-  "x": 17.25,
-  "y": -5.0,
+  "x": 2,
+  "y": 10,
   "shape": "rsquare",
   "deps": {
     "all": [

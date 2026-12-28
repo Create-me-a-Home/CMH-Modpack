@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.module_de_traitement.title>",
-  "icon": "create:mechanical_press",
+  "icon": "create:depot",
   "description": [
     "<lang key=cmh.quest.industry.module_de_traitement.description>"
   ],
-  "x": 23.5,
-  "y": 3.5,
+  "x": 9,
+  "y": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

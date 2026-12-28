@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.un_quai_qui_ressemble_a_quelque_chose.description>"
   ],
-  "x": 12.5,
-  "y": -0.75,
+  "x": -2,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

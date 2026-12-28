@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.create.vite_mais_pas_trop.title>",
-  "icon": "create:speedometer",
+  "icon": "create:adjustable_chain_gearshift",
   "description": [
     "<lang key=cmh.quest.create.vite_mais_pas_trop.description>"
   ],
-  "x": 27.0,
-  "y": 0.25,
+  "x": 4,
+  "y": 10,
   "shape": "rsquare",
   "deps": {
     "all": [

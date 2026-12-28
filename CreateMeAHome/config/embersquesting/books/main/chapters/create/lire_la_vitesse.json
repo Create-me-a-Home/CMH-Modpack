@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.lire_la_vitesse.description>"
   ],
-  "x": 22.75,
-  "y": 4.5,
+  "x": 4,
+  "y": 8,
   "size": 0.75,
   "shape": "circle",
   "deps": {

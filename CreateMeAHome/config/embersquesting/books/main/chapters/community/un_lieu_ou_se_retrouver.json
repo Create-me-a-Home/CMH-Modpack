@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.un_lieu_ou_se_retrouver.title>",
-  "icon": "minecraft:bell",
+  "icon": "supplementaries:bunting",
   "description": [
     "<lang key=cmh.quest.community.un_lieu_ou_se_retrouver.description>"
   ],
-  "x": 6.0,
-  "y": -1.5,
+  "x": 2,
+  "y": 0,
   "size": 1.5,
   "shape": "hexagon",
   "deps": {

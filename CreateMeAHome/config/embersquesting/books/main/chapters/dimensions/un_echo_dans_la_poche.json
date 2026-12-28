@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.un_echo_dans_la_poche.description>"
   ],
-  "x": 7.5,
-  "y": -2.0,
+  "x": 10,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [

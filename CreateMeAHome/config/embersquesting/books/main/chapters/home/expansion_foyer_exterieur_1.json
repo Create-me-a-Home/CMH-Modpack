@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.expansion_foyer_exterieur_1.description>"
   ],
-  "x": 11.0,
-  "y": -0.75,
+  "x": 2,
+  "y": 8,
   "size": 0.75,
   "shape": "circle",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.la_premiere_ligne_publique.description>"
   ],
-  "x": 26.25,
-  "y": 4.75,
+  "x": -11,
+  "y": 9,
   "size": 1.25,
   "shape": "star",
   "deps": {

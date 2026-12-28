@@ -4,13 +4,12 @@
   "description": [
     "<lang key=cmh.quest.mastery.chroniqueur_du_vivant.description>"
   ],
-  "x": 11.25,
-  "y": 2.5,
+  "x": 8,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [
       "life/naturaliste",
-      "life/une_soiree_qui_n_avance_pas_la_tech",
       "life/le_monde_a_une_histoire"
     ]
   },

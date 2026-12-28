@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.faire_tourner_une_structure.description>"
   ],
-  "x": 12.5,
-  "y": -5.5,
+  "x": 10,
+  "y": -6,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

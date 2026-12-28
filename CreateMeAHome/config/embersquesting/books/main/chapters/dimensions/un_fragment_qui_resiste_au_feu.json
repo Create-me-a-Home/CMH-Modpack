@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.un_fragment_qui_resiste_au_feu.description>"
   ],
-  "x": 14.25,
-  "y": 1.5,
+  "x": 0,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

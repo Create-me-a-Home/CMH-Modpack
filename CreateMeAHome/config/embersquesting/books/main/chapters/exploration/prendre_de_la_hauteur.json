@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.prendre_de_la_hauteur.description>"
   ],
-  "x": 7.75,
-  "y": -4.5,
+  "x": -5,
+  "y": -4,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

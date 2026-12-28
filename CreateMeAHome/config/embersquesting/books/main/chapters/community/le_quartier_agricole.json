@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.le_quartier_agricole.title>",
-  "icon": "minecraft:wheat",
+  "icon": "farmersdelight:basket",
   "description": [
     "<lang key=cmh.quest.community.le_quartier_agricole.description>"
   ],
-  "x": 22.0,
-  "y": -2.0,
+  "x": -4,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

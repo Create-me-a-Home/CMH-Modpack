@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.le_stockage_vient_au_train.description>"
   ],
-  "x": 20.0,
-  "y": -0.25,
+  "x": -8,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,7 @@
   "description": [
     "<lang key=cmh.quest.create.presser_le_monde.description>"
   ],
-  "x": 12.5,
-  "y": 5.5,
+  "x": 13,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

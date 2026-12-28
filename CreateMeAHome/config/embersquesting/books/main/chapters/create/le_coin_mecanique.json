@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.create.le_coin_mecanique.title>",
-  "icon": "create:andesite_casing",
+  "icon": "create:blue_toolbox",
   "description": [
     "<lang key=cmh.quest.create.le_coin_mecanique.description>"
   ],
-  "x": 7.5,
-  "y": -1.5,
+  "x": 1,
+  "y": -5,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.dormir_loin_de_chez_soi.description>"
   ],
-  "x": 6.0,
-  "y": 2.0,
+  "x": -5,
+  "y": -1,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

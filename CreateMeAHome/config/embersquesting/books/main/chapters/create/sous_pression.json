@@ -1,11 +1,10 @@
 {
   "title": "<lang key=cmh.quest.create.sous_pression.title>",
-  "icon": "create:mechanical_press",
+  "icon": "create:iron_sheet",
   "description": [
     "<lang key=cmh.quest.create.sous_pression.description>"
   ],
-  "x": 20.25,
-  "y": 2.25,
+  "x": 17,
   "size": 0.75,
   "shape": "circle",
   "deps": {

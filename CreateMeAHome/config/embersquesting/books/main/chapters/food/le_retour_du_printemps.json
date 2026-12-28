@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.le_retour_du_printemps.description>"
   ],
-  "x": 16.75,
-  "y": 1.5,
+  "x": 14,
+  "y": 3,
   "size": 0.75,
   "shape": "circle",
   "deps": {

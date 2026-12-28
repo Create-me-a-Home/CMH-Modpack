@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.home.chaque_chose_a_sa_place.title>",
-  "icon": "minecraft:barrel",
+  "icon": "supplementaries:item_shelf",
   "description": [
     "<lang key=cmh.quest.home.chaque_chose_a_sa_place.description>"
   ],
-  "x": 13.5,
-  "y": 0.0,
+  "x": 7,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.plus_qu_un_tour_de_jardin.description>"
   ],
-  "x": 22.5,
-  "y": 0.75,
+  "x": -5,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

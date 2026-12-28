@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.sous_nos_pieds_depuis_le_debut.description>"
   ],
-  "x": 41.0,
-  "y": 0.0,
+  "x": 14,
+  "y": -7,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.reseau_regional.description>"
   ],
-  "x": 40.0,
-  "y": 0.0,
+  "x": -2,
+  "y": 7,
   "shape": "rsquare",
   "deps": {
     "all": [

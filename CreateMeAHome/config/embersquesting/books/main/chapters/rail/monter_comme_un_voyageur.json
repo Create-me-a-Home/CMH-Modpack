@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.monter_comme_un_voyageur.title>",
-  "icon": "create:track_station",
+  "icon": "create:train_door",
   "description": [
     "<lang key=cmh.quest.rail.monter_comme_un_voyageur.description>"
   ],
-  "x": 30.0,
-  "y": 1.0,
+  "x": -2,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [

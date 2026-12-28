@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.decharger_a_destination.title>",
-  "icon": "create:portable_storage_interface",
+  "icon": "create:brass_funnel",
   "description": [
     "<lang key=cmh.quest.rail.decharger_a_destination.description>"
   ],
-  "x": 30.0,
-  "y": 3.0,
+  "x": -14,
+  "y": 1,
   "size": 1.25,
   "shape": "star",
   "deps": {

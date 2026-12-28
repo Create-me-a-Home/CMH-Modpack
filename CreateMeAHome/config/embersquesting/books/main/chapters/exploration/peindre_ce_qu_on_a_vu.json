@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.exploration.peindre_ce_qu_on_a_vu.title>",
-  "icon": "minecraft:painting",
+  "icon": "xercapaint:item_canvas",
   "description": [
     "<lang key=cmh.quest.exploration.peindre_ce_qu_on_a_vu.description>"
   ],
-  "x": 21.5,
-  "y": -5.0,
+  "x": 7,
+  "y": 10,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.un_abri_dans_la_neige.description>"
   ],
-  "x": 13.0,
-  "y": 0.0,
+  "x": 7,
+  "y": -8,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

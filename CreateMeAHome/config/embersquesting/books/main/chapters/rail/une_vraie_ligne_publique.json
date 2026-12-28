@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.une_vraie_ligne_publique.description>"
   ],
-  "x": 30.0,
-  "y": -0.5,
+  "x": 4,
+  "y": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

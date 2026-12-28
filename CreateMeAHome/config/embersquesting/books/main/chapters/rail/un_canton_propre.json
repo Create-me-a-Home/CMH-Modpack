@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.un_canton_propre.title>",
-  "icon": "create:track_signal",
+  "icon": "minecraft:redstone_torch",
   "description": [
     "<lang key=cmh.quest.rail.un_canton_propre.description>"
   ],
-  "x": 32.5,
-  "y": 4.5,
+  "x": -9,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [

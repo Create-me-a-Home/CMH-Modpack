@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.une_foret_bleue.description>"
   ],
-  "x": 11.75,
-  "y": 2.25,
+  "x": 0,
+  "y": -6,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

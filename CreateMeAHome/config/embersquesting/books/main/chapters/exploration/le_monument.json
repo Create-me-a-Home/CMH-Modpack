@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.le_monument.description>"
   ],
-  "x": 4.25,
-  "y": 5.25,
+  "x": 0,
+  "y": 10,
   "shape": "rsquare",
   "deps": {
     "all": [

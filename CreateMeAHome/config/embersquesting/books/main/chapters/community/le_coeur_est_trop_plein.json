@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.le_coeur_est_trop_plein.description>"
   ],
-  "x": 15.25,
-  "y": -3.75,
+  "x": -4,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [

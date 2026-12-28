@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.le_fleuve_devient_une_place.title>",
-  "icon": "minecraft:bell",
+  "icon": "minecraft:oak_boat",
   "description": [
     "<lang key=cmh.quest.community.le_fleuve_devient_une_place.description>"
   ],
-  "x": 22.0,
-  "y": -0.5,
+  "x": 2,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.laver_sans_surveiller.description>"
   ],
-  "x": 4.25,
-  "y": 2.0,
+  "x": 2,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [

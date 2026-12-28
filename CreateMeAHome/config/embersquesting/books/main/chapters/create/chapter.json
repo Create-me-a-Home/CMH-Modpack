@@ -7,13 +7,13 @@
   "links": [
     {
       "quest": "dimensions/une_chaleur_pour_l_atelier",
-      "x": 0.0,
-      "y": 0.25
+      "x": 10.0,
+      "y": 5.0
     },
     {
       "quest": "home/sous_la_pierre",
-      "x": 0.0,
-      "y": 1.75
+      "x": 22.0,
+      "y": -4.0
     }
   ]
 }

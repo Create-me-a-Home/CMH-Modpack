@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.food.chef_de_maison.title>",
-  "icon": "farmersdelight:cooking_pot",
+  "icon": "farmersdelight:skillet",
   "description": [
     "<lang key=cmh.quest.food.chef_de_maison.description>"
   ],
-  "x": 31.0,
-  "y": -1.5,
+  "x": 22,
+  "y": 1,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,14 +4,12 @@
   "description": [
     "<lang key=cmh.quest.mastery.ingenieur_ferroviaire.description>"
   ],
-  "x": 9.5,
-  "y": 4.5,
+  "x": 10,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [
-      "rail/cheminot",
-      "rail/reseau_regional",
-      "rail/la_chaine_traverse_le_monde"
+      "rail/cheminot"
     ]
   },
   "notify": {

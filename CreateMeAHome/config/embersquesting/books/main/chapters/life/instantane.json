@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.life.instantane.title>",
-  "icon": "minecraft:spyglass",
+  "icon": "camerapture:camera",
   "description": [
     "<lang key=cmh.quest.life.instantane.description>"
   ],
-  "x": 2.5,
-  "y": -5.75,
+  "x": 11,
+  "y": -7,
   "shape": "rsquare",
   "deps": {
     "all": [

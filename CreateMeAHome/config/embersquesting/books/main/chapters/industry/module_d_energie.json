@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.module_d_energie.description>"
   ],
-  "x": 23.5,
-  "y": -0.5,
+  "x": 11,
+  "y": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.rien_ne_tourne_pour_rien.title>",
-  "icon": "create:clutch",
+  "icon": "create:gearshift",
   "description": [
     "<lang key=cmh.quest.industry.rien_ne_tourne_pour_rien.description>"
   ],
-  "x": 16.0,
-  "y": -0.5,
+  "x": 14,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

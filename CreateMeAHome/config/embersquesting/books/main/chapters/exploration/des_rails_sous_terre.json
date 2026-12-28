@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.des_rails_sous_terre.description>"
   ],
-  "x": 7.75,
-  "y": 3.0,
+  "x": 7,
+  "y": 2,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

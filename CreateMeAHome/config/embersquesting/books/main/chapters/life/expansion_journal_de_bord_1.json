@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.expansion_journal_de_bord_1.description>"
   ],
-  "x": 10.25,
-  "y": -1.0,
+  "x": 11,
+  "y": -4,
   "size": 0.75,
   "shape": "circle",
   "deps": {

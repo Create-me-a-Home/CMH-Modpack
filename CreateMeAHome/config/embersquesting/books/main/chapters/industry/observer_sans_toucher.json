@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.observer_sans_toucher.description>"
   ],
-  "x": 6.0,
-  "y": 2.0,
+  "x": 23,
+  "y": 7,
   "size": 0.75,
   "shape": "circle",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.la_precision_demande_du_temps.description>"
   ],
-  "x": 32.0,
-  "y": 0.0,
+  "x": 22,
+  "y": 5,
   "size": 1.25,
   "shape": "star",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.atelier_de_finition.description>"
   ],
-  "x": 28.5,
-  "y": -3.0,
+  "x": 26,
+  "y": -2,
   "size": 0.75,
   "shape": "circle",
   "deps": {

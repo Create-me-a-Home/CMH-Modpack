@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.correspondance.title>",
-  "icon": "minecraft:compass",
+  "icon": "railways:conductor_whistle",
   "description": [
     "<lang key=cmh.quest.rail.correspondance.description>"
   ],
-  "x": 32.5,
-  "y": -4.5,
+  "x": -4,
+  "y": 5,
   "shape": "rsquare",
   "deps": {
     "all": [

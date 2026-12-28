@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.la_vapeur_attend_son_heure.description>"
   ],
-  "x": 12.5,
-  "y": -1.5,
+  "x": 8,
+  "y": -8,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

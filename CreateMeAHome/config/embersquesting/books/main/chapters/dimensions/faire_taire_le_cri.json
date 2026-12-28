@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.dimensions.faire_taire_le_cri.title>",
-  "icon": "minecraft:ghast_tear",
+  "icon": "minecraft:bow",
   "description": [
     "<lang key=cmh.quest.dimensions.faire_taire_le_cri.description>"
   ],
-  "x": 18.5,
-  "y": 2.25,
+  "x": -2,
+  "y": -11,
   "shape": "rsquare",
   "deps": {
     "all": [

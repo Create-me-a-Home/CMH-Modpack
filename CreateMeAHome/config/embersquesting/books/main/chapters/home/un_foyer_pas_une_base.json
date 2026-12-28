@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.home.un_foyer_pas_une_base.title>",
-  "icon": "minecraft:campfire",
+  "icon": "supplementaries:flower_box",
   "description": [
     "<lang key=cmh.quest.home.un_foyer_pas_une_base.description>"
   ],
-  "x": 38.5,
-  "y": 0.0,
+  "x": 12,
+  "y": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

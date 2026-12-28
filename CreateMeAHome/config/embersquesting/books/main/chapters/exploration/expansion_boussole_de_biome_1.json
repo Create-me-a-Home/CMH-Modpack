@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.expansion_boussole_de_biome_1.description>"
   ],
-  "x": 19.0,
-  "y": 3.0,
+  "x": -8,
+  "y": 4,
   "size": 0.75,
   "shape": "circle",
   "deps": {

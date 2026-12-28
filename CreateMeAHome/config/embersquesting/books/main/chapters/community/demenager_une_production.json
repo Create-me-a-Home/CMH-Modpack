@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.demenager_une_production.description>"
   ],
-  "x": 19.5,
-  "y": -5.5,
+  "x": -4,
+  "y": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

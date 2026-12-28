@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.pas_cette_fois.description>"
   ],
-  "x": 14.25,
-  "y": 3.0,
+  "x": -4,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

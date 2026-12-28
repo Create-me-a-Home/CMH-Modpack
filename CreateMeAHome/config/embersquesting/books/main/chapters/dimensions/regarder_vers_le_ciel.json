@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.regarder_vers_le_ciel.description>"
   ],
-  "x": 26.0,
-  "y": 2.25,
+  "x": 2,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

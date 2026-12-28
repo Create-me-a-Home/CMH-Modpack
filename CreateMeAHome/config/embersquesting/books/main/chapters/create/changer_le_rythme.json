@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.create.changer_le_rythme.title>",
-  "icon": "create:large_cogwheel",
+  "icon": "create:flywheel",
   "description": [
     "<lang key=cmh.quest.create.changer_le_rythme.description>"
   ],
-  "x": 18.5,
-  "y": -4.5,
+  "x": 1,
+  "y": 8,
   "shape": "rsquare",
   "deps": {
     "all": [

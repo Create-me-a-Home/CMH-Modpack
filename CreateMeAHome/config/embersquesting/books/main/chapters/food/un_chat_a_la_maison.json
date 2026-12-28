@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.un_chat_a_la_maison.description>"
   ],
-  "x": 16.75,
-  "y": -1.5,
+  "x": 7.8125,
+  "y": 7.09375,
   "size": 0.75,
   "shape": "circle",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.une_cellule_de_production.description>"
   ],
-  "x": 11.0,
-  "y": -0.5,
+  "x": 4,
+  "y": -4,
   "size": 1.25,
   "shape": "star",
   "deps": {

@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.la_chaine_traverse_le_monde.title>",
-  "icon": "create:track",
+  "icon": "create:red_postbox",
   "description": [
     "<lang key=cmh.quest.rail.la_chaine_traverse_le_monde.description>"
   ],
-  "x": 35.0,
-  "y": 0.0,
+  "x": -11,
+  "y": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.exploration.loin_des_routes_connues.title>",
-  "icon": "minecraft:lodestone",
+  "icon": "minecraft:ender_pearl",
   "description": [
     "<lang key=cmh.quest.exploration.loin_des_routes_connues.description>"
   ],
-  "x": 6.0,
-  "y": -3.5,
+  "x": -3,
+  "y": 9,
   "shape": "rsquare",
   "deps": {
     "all": [

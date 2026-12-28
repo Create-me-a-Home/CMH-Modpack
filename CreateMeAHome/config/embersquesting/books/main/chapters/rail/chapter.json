@@ -7,13 +7,13 @@
   "links": [
     {
       "quest": "community/le_fleuve_devient_une_place",
-      "x": 0.0,
-      "y": -0.75
+      "x": 5,
+      "y": -4
     },
     {
       "quest": "create/la_precision_demande_du_temps",
-      "x": 0.0,
-      "y": 0.75
+      "x": -1,
+      "y": 0
     }
   ]
 }

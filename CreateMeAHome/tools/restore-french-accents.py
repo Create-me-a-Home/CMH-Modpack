@@ -32,7 +32,8 @@ WORD_FIXES = {
     "demarre": "démarre", "demarrage": "démarrage", "deplacer": "déplacer",
     "deplace": "déplacé", "ancien": "ancien", "systemes": "systèmes",
     "pieces": "pièces", "imprevus": "imprévus", "banniere": "bannière",
-    "nommer": "nommer", "donne": "donne", "claire": "claire", "a": "à",
+    "nommer": "nommer", "donne": "donne", "claire": "claire",
+    # No "a" -> "à": "a" is also the verb (il a, n'a pas) and part of "Create Me a Home"; that rule broke both.
 }
 
 

@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.pas_n_importe_quoi.title>",
-  "icon": "create:brass_funnel",
+  "icon": "create:filter",
   "description": [
     "<lang key=cmh.quest.industry.pas_n_importe_quoi.description>"
   ],
-  "x": 8.5,
-  "y": -4.25,
+  "x": 2,
+  "y": 0,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.servir_plutot_que_stocker.description>"
   ],
-  "x": 28.5,
-  "y": 0.75,
+  "x": 25,
+  "y": -11,
   "shape": "rsquare",
   "deps": {
     "all": [

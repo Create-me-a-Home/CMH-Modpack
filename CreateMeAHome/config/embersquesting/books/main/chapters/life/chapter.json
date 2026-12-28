@@ -7,33 +7,33 @@
   "links": [
     {
       "quest": "exploration/premier_cliche",
-      "x": 0.0,
-      "y": -4.75
+      "x": 11.0,
+      "y": -10.0
     },
     {
       "quest": "exploration/suivre_la_riviere",
-      "x": 0.0,
-      "y": -3.25
+      "x": -9.0,
+      "y": 2.0
     },
     {
       "quest": "home/ca_arrive_a_tout_le_monde",
-      "x": 0.0,
-      "y": -1.75
+      "x": -9.0,
+      "y": 0.0
     },
     {
       "quest": "home/faire_vivre_le_quotidien",
-      "x": 0.0,
-      "y": -0.25
+      "x": -3.0,
+      "y": 0.0
     },
     {
       "quest": "home/un_endroit_a_soi",
-      "x": 0.0,
-      "y": 1.25
+      "x": 8.0,
+      "y": -12.0
     },
     {
       "quest": "home/une_image_dans_la_maison",
-      "x": 0.0,
-      "y": 2.75
+      "x": -3.0,
+      "y": 7.0
     }
   ]
 }

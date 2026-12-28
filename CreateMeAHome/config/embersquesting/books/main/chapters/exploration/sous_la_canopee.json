@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.sous_la_canopee.description>"
   ],
-  "x": 11.25,
-  "y": 3.0,
+  "x": 2,
+  "y": 2,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

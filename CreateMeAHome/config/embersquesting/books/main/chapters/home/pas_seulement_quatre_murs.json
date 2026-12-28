@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.pas_seulement_quatre_murs.description>"
   ],
-  "x": 28.5,
-  "y": -4.5,
+  "x": 16,
+  "y": -3,
   "shape": "rsquare",
   "deps": {
     "all": [

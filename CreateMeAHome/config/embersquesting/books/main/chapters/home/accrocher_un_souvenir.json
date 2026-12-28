@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.accrocher_un_souvenir.description>"
   ],
-  "x": 5.0,
-  "y": -4.5,
+  "x": 1.90625,
+  "y": -6.96875,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.de_l_autre_cote.description>"
   ],
-  "x": 7.5,
-  "y": 0.0,
+  "x": 0,
+  "y": -4,
   "size": 1.25,
   "shape": "star",
   "deps": {

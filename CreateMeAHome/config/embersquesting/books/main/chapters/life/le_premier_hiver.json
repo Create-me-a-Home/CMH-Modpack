@@ -4,8 +4,7 @@
   "description": [
     "<lang key=cmh.quest.life.le_premier_hiver.description>"
   ],
-  "x": 10.25,
-  "y": -3.0,
+  "y": -6,
   "size": 1.25,
   "shape": "star",
   "deps": {

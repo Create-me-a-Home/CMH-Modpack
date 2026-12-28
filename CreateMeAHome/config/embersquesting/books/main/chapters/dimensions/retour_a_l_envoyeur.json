@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.dimensions.retour_a_l_envoyeur.title>",
-  "icon": "minecraft:fire_charge",
+  "icon": "minecraft:shield",
   "description": [
     "<lang key=cmh.quest.dimensions.retour_a_l_envoyeur.description>"
   ],
-  "x": 14.25,
-  "y": 4.5,
+  "x": -5,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

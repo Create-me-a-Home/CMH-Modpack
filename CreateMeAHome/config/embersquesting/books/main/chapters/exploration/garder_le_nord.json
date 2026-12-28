@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.garder_le_nord.description>"
   ],
-  "x": 6.0,
-  "y": 3.5,
+  "x": -5,
+  "y": 2,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

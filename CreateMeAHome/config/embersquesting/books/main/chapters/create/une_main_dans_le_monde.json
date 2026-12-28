@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.create.une_main_dans_le_monde.title>",
-  "icon": "create:deployer",
+  "icon": "create:brass_hand",
   "description": [
     "<lang key=cmh.quest.create.une_main_dans_le_monde.description>"
   ],
-  "x": 37.0,
-  "y": 0.75,
+  "x": 21,
+  "y": 9,
   "shape": "rsquare",
   "deps": {
     "all": [

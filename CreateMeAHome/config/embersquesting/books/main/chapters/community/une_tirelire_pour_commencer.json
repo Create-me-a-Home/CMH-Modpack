@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.une_tirelire_pour_commencer.description>"
   ],
-  "x": 12.75,
-  "y": -0.75,
+  "x": 8,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

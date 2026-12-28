@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.un_enclos_digne_de_ce_nom.description>"
   ],
-  "x": 15.0,
-  "y": -2.75,
+  "x": 10,
+  "y": 8,
   "shape": "rsquare",
   "deps": {
     "all": [

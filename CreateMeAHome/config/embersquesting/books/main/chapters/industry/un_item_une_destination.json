@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.un_item_une_destination.description>"
   ],
-  "x": 23.5,
-  "y": -3.5,
+  "x": 10,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [

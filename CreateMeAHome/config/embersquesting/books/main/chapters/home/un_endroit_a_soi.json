@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.un_endroit_a_soi.description>"
   ],
-  "x": 23.5,
-  "y": 0.0,
+  "x": 23,
+  "y": 1,
   "size": 1.25,
   "shape": "star",
   "deps": {

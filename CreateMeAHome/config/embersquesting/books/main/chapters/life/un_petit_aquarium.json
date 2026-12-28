@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.un_petit_aquarium.description>"
   ],
-  "x": 4.25,
-  "y": -5.0,
+  "x": -6,
+  "y": 2,
   "size": 1.25,
   "shape": "star",
   "deps": {

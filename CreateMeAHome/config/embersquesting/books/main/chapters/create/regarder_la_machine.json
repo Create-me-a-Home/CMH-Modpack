@@ -4,8 +4,7 @@
   "description": [
     "<lang key=cmh.quest.create.regarder_la_machine.description>"
   ],
-  "x": 5.0,
-  "y": -1.5,
+  "x": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.la_specialisation_a_du_sens.description>"
   ],
-  "x": 18.5,
-  "y": -1.5,
+  "x": 12,
+  "y": -6,
   "shape": "rsquare",
   "deps": {
     "all": [

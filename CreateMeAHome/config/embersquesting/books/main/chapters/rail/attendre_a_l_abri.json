@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.attendre_a_l_abri.description>"
   ],
-  "x": 27.5,
-  "y": 0.25,
+  "x": -4,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

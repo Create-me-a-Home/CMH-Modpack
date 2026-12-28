@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.du_lait_frais.description>"
   ],
-  "x": 15.0,
-  "y": 4.75,
+  "x": 12,
+  "y": 6,
   "size": 0.75,
   "shape": "circle",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.choisir_ce_qui_passe.description>"
   ],
-  "x": 29.5,
-  "y": -2.25,
+  "x": 26,
+  "y": -1,
   "shape": "rsquare",
   "deps": {
     "all": [

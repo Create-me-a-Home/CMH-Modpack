@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.grandir_sans_tout_casser.description>"
   ],
-  "x": 28.5,
-  "y": 1.5,
+  "x": 11,
+  "y": 9,
   "shape": "rsquare",
   "deps": {
     "all": [

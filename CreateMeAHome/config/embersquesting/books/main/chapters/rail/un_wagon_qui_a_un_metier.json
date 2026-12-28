@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.un_wagon_qui_a_un_metier.description>"
   ],
-  "x": 25.0,
-  "y": 1.0,
+  "x": -10,
+  "y": -6,
   "shape": "rsquare",
   "deps": {
     "all": [

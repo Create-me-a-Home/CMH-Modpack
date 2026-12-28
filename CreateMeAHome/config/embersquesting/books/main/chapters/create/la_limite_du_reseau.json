@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.create.la_limite_du_reseau.title>",
-  "icon": "create:stressometer",
+  "icon": "create:factory_gauge",
   "description": [
     "<lang key=cmh.quest.create.la_limite_du_reseau.description>"
   ],
-  "x": 16.75,
-  "y": 0.0,
+  "x": 6,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

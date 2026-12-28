@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.home.une_piece_qui_raconte_quelque_chose.title>",
-  "icon": "minecraft:painting",
+  "icon": "farmersdelight:canvas_rug",
   "description": [
     "<lang key=cmh.quest.home.une_piece_qui_raconte_quelque_chose.description>"
   ],
-  "x": 13.5,
-  "y": -1.5,
+  "x": 8.84375,
+  "y": -7.21875,
   "shape": "rsquare",
   "deps": {
     "all": [

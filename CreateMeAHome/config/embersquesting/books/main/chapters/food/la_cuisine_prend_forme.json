@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.la_cuisine_prend_forme.description>"
   ],
-  "x": 12.5,
-  "y": -3.0,
+  "x": 9,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

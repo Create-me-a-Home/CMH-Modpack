@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.des_gens_et_des_caisses.title>",
-  "icon": "minecraft:chest_minecart",
+  "icon": "create:package_frogport",
   "description": [
     "<lang key=cmh.quest.rail.des_gens_et_des_caisses.description>"
   ],
-  "x": 37.5,
-  "y": 0.0,
+  "x": -4,
+  "y": 10,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.couper_mecaniquement.description>"
   ],
-  "x": 4.25,
-  "y": -5.0,
+  "x": -2,
+  "y": -3,
   "shape": "rsquare",
   "deps": {
     "all": [

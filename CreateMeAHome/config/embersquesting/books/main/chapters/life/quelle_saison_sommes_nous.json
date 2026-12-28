@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.life.quelle_saison_sommes_nous.title>",
-  "icon": "minecraft:clock",
+  "icon": "sereneseasons:calendar",
   "description": [
     "<lang key=cmh.quest.life.quelle_saison_sommes_nous.description>"
   ],
-  "x": 4.25,
-  "y": 5.0,
+  "x": -3,
+  "y": -3,
   "size": 1.5,
   "shape": "hexagon",
   "deps": {

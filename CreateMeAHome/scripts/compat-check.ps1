@@ -29,6 +29,21 @@ function Add-Warning($Message) {
     $warnings.Add($Message) | Out-Null
 }
 
+# Resource packs expose entries under assets as namespaces. Invalid entries can
+# make a resource reload hang before the sound manager finishes preparing.
+$ResourcePacksDir = Join-Path $PackDir "resourcepacks"
+if (Test-Path -LiteralPath $ResourcePacksDir) {
+    foreach ($pack in Get-ChildItem -LiteralPath $ResourcePacksDir -Directory) {
+        $assets = Join-Path $pack.FullName "assets"
+        if (-not (Test-Path -LiteralPath $assets -PathType Container)) { continue }
+        foreach ($entry in Get-ChildItem -LiteralPath $assets -Force) {
+            if (-not $entry.PSIsContainer -or $entry.Name -cnotmatch '^[a-z0-9_.-]+$') {
+                Add-Issue "Entree de namespace invalide dans $($pack.Name)/assets: $($entry.Name)"
+            }
+        }
+    }
+}
+
 function Get-TomlValue($Path, $Key) {
     $match = Select-String -Path $Path -Pattern ("^\s*" + [regex]::Escape($Key) + "\s*=\s*`"([^`"]+)`"") | Select-Object -First 1
     if ($match) {
@@ -311,6 +326,7 @@ foreach ($file in $activeLocalJars) {
 $modIdToSlug = @{
     "create" = "create-fabric"
     "create_ironworks" = "create-ironworks"
+    "createrailwaysnavigator" = "create-railways-navigator"
     "farmersdelight" = "farmers-delight-refabricated"
     "hybrid_aquatic" = "hybrid-aquatic"
     "immersive_aircraft" = "immersive-aircraft"
@@ -320,11 +336,14 @@ $modIdToSlug = @{
     "shutter" = "shutters"
     "towns_and_towers" = "towns-and-towers"
     "numismatic-overhaul" = "numismatic-overhaul"
+    "railways" = "create-steam-n-rails"
+    "sereneseasons" = "serene-seasons"
     "smallships" = "small-ships"
     "sophisticatedstorage" = "sophisticated-storage-(unofficial-fabric-port)"
     "spudaciousshops" = "spuds-shops"
     "vc_gliders" = "gliders"
     "via_romana" = "via-romana"
+    "xercapaint" = "joy-of-painting"
 }
 
 $knownBad = @(
@@ -520,26 +539,19 @@ if (Test-Path -LiteralPath $ViaRomanaConfig) {
         }
     }
 
-    $routeQuest = $null
-    try { $routeQuest = Get-EmberQuest "community/des_routes_entre_les_lieux" } catch { Add-Issue "JSON quete Via Romana invalide: $($_.Exception.Message)" }
-    if ($routeQuest) {
-        try {
-            $placesWarpBlock = $false
+    # Via Romana 2.x ships via_romana:warp_block with no item model and no recipe, and a warp point is a linked sign:
+    # no quest can detect it, so the Via Romana steps are checkmarks.
+    foreach ($questId in @("community/relier_le_quai", "community/des_routes_entre_les_lieux")) {
+        $routeQuest = $null
+        try { $routeQuest = Get-EmberQuest $questId } catch { Add-Issue "JSON quete Via Romana invalide (${questId}): $($_.Exception.Message)" }
+        if ($routeQuest) {
             foreach ($objective in (ConvertTo-Array $routeQuest.tasks)) {
-                if ($objective.type -eq "place_block" -and $objective.block -eq "via_romana:warp_block") {
-                    $placesWarpBlock = $true
+                if ($objective.block -eq "via_romana:warp_block" -or $objective.item -eq "via_romana:warp_block") {
+                    Add-Issue "La quete $questId demande via_romana:warp_block, qui ne s'obtient pas en survie : le point Via Romana doit etre une case a cocher."
                 }
             }
-            if (-not $placesWarpBlock) {
-                Add-Issue "La quete Via Romana doit demander de poser via_romana:warp_block, pas seulement de le craft/posseder."
-            }
-        }
-        catch {
-            Add-Issue "JSON quete Via Romana invalide: $($_.Exception.Message)"
         }
     }
-
-    Test-AdvancementHasPlacedBlock (Join-Path $PackDir "kubejs\data\cmh\advancements\manual\community\des_routes_entre_les_lieux.json") "via_romana:warp_block" "L'avancement manuel Via Romana" "community/des_routes_entre_les_lieux"
 }
 
 $NumismaticConfig = Join-Path $PackDir "config\numismatic-overhaul.json5"

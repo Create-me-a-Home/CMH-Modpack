@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.create.la_mecanique_se_deplace.title>",
-  "icon": "create:mechanical_bearing",
+  "icon": "create:mechanical_harvester",
   "description": [
     "<lang key=cmh.quest.create.la_mecanique_se_deplace.description>"
   ],
-  "x": 22.75,
-  "y": -4.5,
+  "x": 14,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

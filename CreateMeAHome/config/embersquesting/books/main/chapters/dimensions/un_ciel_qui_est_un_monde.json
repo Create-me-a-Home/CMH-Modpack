@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.un_ciel_qui_est_un_monde.description>"
   ],
-  "x": 31.0,
-  "y": 3.0,
+  "x": 4,
+  "y": -10,
   "size": 0.75,
   "shape": "circle",
   "deps": {

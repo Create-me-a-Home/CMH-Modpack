@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.le_depot_commun.title>",
-  "icon": "minecraft:barrel",
+  "icon": "create:item_vault",
   "description": [
     "<lang key=cmh.quest.community.le_depot_commun.description>"
   ],
-  "x": 30.5,
-  "y": -0.75,
+  "x": -6,
+  "y": 8,
   "shape": "rsquare",
   "deps": {
     "all": [

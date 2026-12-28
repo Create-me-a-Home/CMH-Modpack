@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.un_simple_axe.description>"
   ],
-  "x": 5.0,
-  "y": 3.0,
+  "x": 1,
+  "y": 1,
   "size": 0.75,
   "shape": "circle",
   "deps": {

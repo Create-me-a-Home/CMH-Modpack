@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.un_tampon_pas_un_entrepot.description>"
   ],
-  "x": 16.0,
-  "y": 4.0,
+  "x": 15,
+  "y": 2,
   "size": 0.75,
   "shape": "circle",
   "deps": {

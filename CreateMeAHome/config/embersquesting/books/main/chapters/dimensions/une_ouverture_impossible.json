@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.dimensions.une_ouverture_impossible.title>",
-  "icon": "minecraft:reinforced_deepslate",
+  "icon": "deeperdarker:sculk_stone",
   "description": [
     "<lang key=cmh.quest.dimensions.une_ouverture_impossible.description>"
   ],
-  "x": 21.0,
-  "y": -2.25,
+  "x": 12,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.fondations_du_foyer.description>"
   ],
-  "x": 2.5,
-  "y": 3.75,
+  "x": 2,
+  "y": 3,
   "size": 1.25,
   "shape": "star",
   "deps": {

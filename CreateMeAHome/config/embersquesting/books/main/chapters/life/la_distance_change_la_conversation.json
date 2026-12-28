@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.la_distance_change_la_conversation.description>"
   ],
-  "x": 8.5,
-  "y": 3.5,
+  "x": 14,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

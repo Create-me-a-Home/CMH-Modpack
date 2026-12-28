@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.plus_profond_que_le_diamant.description>"
   ],
-  "x": 10.0,
-  "y": 1.5,
+  "x": -2,
+  "y": -8,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

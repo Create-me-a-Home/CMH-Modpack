@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.courir_vraiment_loin.description>"
   ],
-  "x": 4.25,
-  "y": -3.25,
+  "x": -3,
+  "y": 2,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

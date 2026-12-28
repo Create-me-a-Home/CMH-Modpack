@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.life.un_groupe_pour_discuter.title>",
-  "icon": "minecraft:goat_horn",
+  "icon": "supplementaries:speaker_block",
   "description": [
     "<lang key=cmh.quest.life.un_groupe_pour_discuter.description>"
   ],
-  "x": 8.5,
-  "y": 5.0,
+  "x": 18,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

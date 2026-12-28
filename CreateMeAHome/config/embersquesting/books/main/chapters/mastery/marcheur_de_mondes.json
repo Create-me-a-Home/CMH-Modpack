@@ -4,15 +4,11 @@
   "description": [
     "<lang key=cmh.quest.mastery.marcheur_de_mondes.description>"
   ],
-  "x": 11.25,
-  "y": -2.5,
-  "size": 1.5,
-  "shape": "hexagon",
+  "x": 6,
+  "y": 6,
+  "shape": "rsquare",
   "deps": {
     "all": [
-      "dimensions/le_nether_n_est_plus_inconnu",
-      "dimensions/habitue_au_ciel",
-      "dimensions/habitue_aux_profondeurs",
       "dimensions/la_fin"
     ]
   },

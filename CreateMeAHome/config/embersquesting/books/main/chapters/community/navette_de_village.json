@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.navette_de_village.title>",
-  "icon": "niftycarts:oak_supply_cart",
+  "icon": "niftycarts:oak_wagon",
   "description": [
     "<lang key=cmh.quest.community.navette_de_village.description>"
   ],
-  "x": 23.75,
-  "y": -1.0,
+  "x": 4,
+  "y": -8,
   "size": 1.25,
   "shape": "star",
   "deps": {

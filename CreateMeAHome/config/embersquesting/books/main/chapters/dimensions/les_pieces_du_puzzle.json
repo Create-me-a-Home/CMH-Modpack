@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.dimensions.les_pieces_du_puzzle.title>",
-  "icon": "minecraft:ender_eye",
+  "icon": "minecraft:ender_chest",
   "description": [
     "<lang key=cmh.quest.dimensions.les_pieces_du_puzzle.description>"
   ],
-  "x": 38.5,
-  "y": 0.0,
+  "x": 12,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

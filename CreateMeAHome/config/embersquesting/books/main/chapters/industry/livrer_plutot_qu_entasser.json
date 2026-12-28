@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.livrer_plutot_qu_entasser.description>"
   ],
-  "x": 18.5,
-  "y": 0.0,
+  "x": 10,
+  "y": -11,
   "shape": "rsquare",
   "deps": {
     "all": [

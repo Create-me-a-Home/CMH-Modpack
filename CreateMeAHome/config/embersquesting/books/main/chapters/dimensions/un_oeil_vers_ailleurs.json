@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.un_oeil_vers_ailleurs.description>"
   ],
-  "x": 23.5,
-  "y": 0.0,
+  "x": 12,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

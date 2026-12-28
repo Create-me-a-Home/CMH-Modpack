@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.une_image_dans_la_maison.description>"
   ],
-  "x": 9.25,
-  "y": -4.5,
+  "x": 3.40625,
+  "y": -8.34375,
   "shape": "rsquare",
   "deps": {
     "all": [

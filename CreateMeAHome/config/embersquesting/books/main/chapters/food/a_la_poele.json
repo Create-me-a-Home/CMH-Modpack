@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.a_la_poele.description>"
   ],
-  "x": 19.25,
-  "y": 1.75,
+  "x": 14,
+  "y": -2,
   "size": 0.75,
   "shape": "circle",
   "deps": {

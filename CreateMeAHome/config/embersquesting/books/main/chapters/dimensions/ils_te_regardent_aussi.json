@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.dimensions.ils_te_regardent_aussi.title>",
-  "icon": "minecraft:gold_ingot",
+  "icon": "minecraft:golden_helmet",
   "description": [
     "<lang key=cmh.quest.dimensions.ils_te_regardent_aussi.description>"
   ],
-  "x": 10.0,
-  "y": -1.5,
+  "x": -4,
+  "y": -4,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

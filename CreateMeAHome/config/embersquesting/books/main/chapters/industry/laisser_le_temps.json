@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.laisser_le_temps.description>"
   ],
-  "x": 11.0,
-  "y": 3.0,
+  "x": 23,
+  "y": -2,
   "size": 0.75,
   "shape": "circle",
   "deps": {

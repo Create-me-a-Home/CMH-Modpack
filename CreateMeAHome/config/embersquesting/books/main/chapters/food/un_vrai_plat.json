@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.un_vrai_plat.description>"
   ],
-  "x": 15.0,
-  "y": -4.75,
+  "x": 14,
+  "y": -4,
   "size": 1.25,
   "shape": "star",
   "deps": {

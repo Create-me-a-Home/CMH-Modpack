@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.gouter_le_monde.description>"
   ],
-  "x": 28.5,
-  "y": -0.75,
+  "x": 24,
+  "y": -5,
   "shape": "rsquare",
   "deps": {
     "all": [

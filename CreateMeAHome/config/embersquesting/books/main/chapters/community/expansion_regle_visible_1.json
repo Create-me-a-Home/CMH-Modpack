@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.expansion_regle_visible_1.description>"
   ],
-  "x": 12.75,
-  "y": 0.75,
+  "x": 8,
+  "y": -6,
   "size": 0.75,
   "shape": "circle",
   "deps": {

@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.create.transmettre_avec_intention.title>",
-  "icon": "create:gearbox",
+  "icon": "create:linked_controller",
   "description": [
     "<lang key=cmh.quest.create.transmettre_avec_intention.description>"
   ],
-  "x": 29.5,
-  "y": -3.75,
+  "x": 8,
+  "y": 10,
   "shape": "rsquare",
   "deps": {
     "all": [

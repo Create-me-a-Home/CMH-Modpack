@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.une_chaleur_captive.description>"
   ],
-  "x": 16.75,
-  "y": 3.0,
+  "x": 14,
+  "y": 5,
   "shape": "rsquare",
   "deps": {
     "all": [

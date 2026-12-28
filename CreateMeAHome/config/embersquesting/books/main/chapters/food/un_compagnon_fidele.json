@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.un_compagnon_fidele.description>"
   ],
-  "x": 16.75,
-  "y": 0.0,
+  "x": 6.8125,
+  "y": 4.03125,
   "size": 0.75,
   "shape": "circle",
   "deps": {

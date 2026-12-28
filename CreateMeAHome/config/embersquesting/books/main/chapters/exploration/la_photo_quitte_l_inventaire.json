@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.exploration.la_photo_quitte_l_inventaire.title>",
-  "icon": "minecraft:painting",
+  "icon": "waterframes:frame",
   "description": [
     "<lang key=cmh.quest.exploration.la_photo_quitte_l_inventaire.description>"
   ],
-  "x": 17.25,
-  "y": -3.0,
+  "x": 4,
+  "y": 5,
   "size": 1.25,
   "shape": "star",
   "deps": {

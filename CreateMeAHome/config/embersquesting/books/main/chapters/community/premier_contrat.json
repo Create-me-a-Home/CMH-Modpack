@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.premier_contrat.title>",
-  "icon": "minecraft:paper",
+  "icon": "minecraft:writable_book",
   "description": [
     "<lang key=cmh.quest.community.premier_contrat.description>"
   ],
-  "x": 6.0,
-  "y": 3.5,
+  "x": 14,
+  "y": -2,
   "size": 1.25,
   "shape": "star",
   "deps": {

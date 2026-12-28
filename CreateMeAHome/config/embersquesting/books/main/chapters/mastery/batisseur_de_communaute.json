@@ -4,14 +4,13 @@
   "description": [
     "<lang key=cmh.quest.mastery.batisseur_de_communaute.description>"
   ],
-  "x": 11.25,
-  "y": -0.5,
+  "x": 0,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [
       "community/une_region_vivante",
-      "community/une_economie_qui_circule",
-      "community/la_premiere_ligne_publique"
+      "mastery/une_economie_adulte"
     ]
   },
   "notify": {

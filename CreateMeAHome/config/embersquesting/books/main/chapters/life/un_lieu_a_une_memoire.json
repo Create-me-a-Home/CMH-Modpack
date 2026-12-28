@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.un_lieu_a_une_memoire.description>"
   ],
-  "x": 8.5,
-  "y": -3.5,
+  "x": 5,
+  "y": -7,
   "shape": "rsquare",
   "deps": {
     "all": [

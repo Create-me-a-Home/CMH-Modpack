@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.trois_arrets_un_reseau.title>",
-  "icon": "create:track_station",
+  "icon": "createrailwaysnavigator:advanced_display",
   "description": [
     "<lang key=cmh.quest.rail.trois_arrets_un_reseau.description>"
   ],
-  "x": 30.0,
-  "y": -5.0,
+  "x": -2,
+  "y": 5,
   "shape": "rsquare",
   "deps": {
     "all": [

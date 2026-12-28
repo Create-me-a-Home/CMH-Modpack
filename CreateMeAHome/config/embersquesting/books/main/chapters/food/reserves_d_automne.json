@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.reserves_d_automne.description>"
   ],
-  "x": 15.0,
-  "y": -1.25,
+  "x": 14,
+  "y": -1,
   "shape": "rsquare",
   "deps": {
     "all": [

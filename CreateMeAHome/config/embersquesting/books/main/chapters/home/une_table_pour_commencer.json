@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.une_table_pour_commencer.description>"
   ],
-  "x": 11.0,
-  "y": 0.75,
+  "x": 7,
+  "y": 8,
   "size": 0.75,
   "shape": "circle",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.sous_le_silence.description>"
   ],
-  "x": 2.5,
-  "y": -1.0,
+  "x": 6,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [

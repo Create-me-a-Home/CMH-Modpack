@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.dimensions.voyager_entre_les_iles.title>",
-  "icon": "minecraft:feather",
+  "icon": "aether:golden_parachute",
   "description": [
     "<lang key=cmh.quest.dimensions.voyager_entre_les_iles.description>"
   ],
-  "x": 31.0,
-  "y": 1.5,
+  "x": 8,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

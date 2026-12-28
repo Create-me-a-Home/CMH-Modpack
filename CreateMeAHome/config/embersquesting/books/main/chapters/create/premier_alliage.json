@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.premier_alliage.description>"
   ],
-  "x": 2.5,
-  "y": -1.0,
+  "x": 2.625,
+  "y": -1.65625,
   "size": 1.25,
   "shape": "star",
   "deps": {

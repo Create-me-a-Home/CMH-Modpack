@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.manger_correctement.description>"
   ],
-  "x": 19.25,
-  "y": -4.75,
+  "x": 17,
+  "y": -6,
   "size": 1.25,
   "shape": "star",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.deux_sites_deux_roles.description>"
   ],
-  "x": 16.0,
-  "y": -4.0,
+  "x": 11,
+  "y": -8,
   "size": 1.25,
   "shape": "star",
   "deps": {

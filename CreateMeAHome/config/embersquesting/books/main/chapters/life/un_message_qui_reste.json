@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.un_message_qui_reste.description>"
   ],
-  "x": 8.5,
-  "y": 2.0,
+  "x": -7.78125,
+  "y": -2.21875,
   "shape": "rsquare",
   "deps": {
     "all": [

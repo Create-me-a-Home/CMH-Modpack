@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.expansion_carte_locale_1.description>"
   ],
-  "x": 25.75,
-  "y": 0.75,
+  "x": -5,
+  "y": 11,
   "size": 0.75,
   "shape": "circle",
   "deps": {

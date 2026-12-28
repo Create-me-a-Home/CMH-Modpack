@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.une_chaudiere_vivante.description>"
   ],
-  "x": 16.75,
-  "y": -1.5,
+  "x": 8,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

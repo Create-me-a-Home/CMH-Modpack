@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.expansion_nommer_un_lieu_1.description>"
   ],
-  "x": 23.75,
-  "y": 1.0,
+  "x": 14,
+  "y": -8,
   "size": 0.75,
   "shape": "circle",
   "deps": {

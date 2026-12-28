@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.parler_avec_de_l_or.description>"
   ],
-  "x": 14.25,
-  "y": 0.0,
+  "x": -5,
+  "y": -6,
   "shape": "rsquare",
   "deps": {
     "all": [

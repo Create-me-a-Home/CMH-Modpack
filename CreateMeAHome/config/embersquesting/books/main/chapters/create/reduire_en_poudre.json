@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.reduire_en_poudre.description>"
   ],
-  "x": 14.25,
-  "y": -3.75,
+  "x": 14,
+  "y": -2,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

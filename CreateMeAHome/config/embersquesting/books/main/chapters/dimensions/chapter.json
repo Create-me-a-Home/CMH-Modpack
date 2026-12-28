@@ -7,23 +7,23 @@
   "links": [
     {
       "quest": "create/la_precision_demande_du_temps",
-      "x": 0.0,
-      "y": -2.25
+      "x": 16,
+      "y": -6
     },
     {
       "quest": "create/melanger_mecaniquement",
-      "x": 0.0,
-      "y": -0.75
+      "x": 5,
+      "y": 0
     },
     {
       "quest": "exploration/le_silence_du_sculk",
-      "x": 0.0,
-      "y": 0.75
+      "x": 4,
+      "y": 5
     },
     {
       "quest": "home/un_endroit_a_soi",
-      "x": 0.0,
-      "y": 2.25
+      "x": -2,
+      "y": 1
     }
   ]
 }

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.on_t_entend.description>"
   ],
-  "x": 2.5,
-  "y": 3.25,
+  "x": 16,
+  "y": -12,
   "size": 1.25,
   "shape": "star",
   "deps": {

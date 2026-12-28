@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.charger_sans_main_humaine.title>",
-  "icon": "create:portable_storage_interface",
+  "icon": "create:chute",
   "description": [
     "<lang key=cmh.quest.rail.charger_sans_main_humaine.description>"
   ],
-  "x": 27.5,
-  "y": 1.75,
+  "x": -12,
+  "y": -3,
   "shape": "rsquare",
   "deps": {
     "all": [

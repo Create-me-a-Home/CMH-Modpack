@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.home.rien_n_est_perdu.title>",
-  "icon": "minecraft:chest",
+  "icon": "minecraft:recovery_compass",
   "description": [
     "<lang key=cmh.quest.home.rien_n_est_perdu.description>"
   ],
-  "x": 9.25,
-  "y": -3.0,
+  "x": 8.84375,
+  "y": -5.59375,
   "shape": "rsquare",
   "deps": {
     "all": [

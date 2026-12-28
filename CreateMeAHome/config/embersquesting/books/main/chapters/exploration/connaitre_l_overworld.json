@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.exploration.connaitre_l_overworld.title>",
-  "icon": "minecraft:filled_map",
+  "icon": "supplementaries:globe",
   "description": [
     "<lang key=cmh.quest.exploration.connaitre_l_overworld.description>"
   ],
-  "x": 25.75,
-  "y": -0.75,
+  "x": 0,
+  "y": 4,
   "shape": "rsquare",
   "deps": {
     "all": [

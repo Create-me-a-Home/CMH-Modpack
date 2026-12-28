@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.module_de_controle.title>",
-  "icon": "create:redstone_link",
+  "icon": "minecraft:comparator",
   "description": [
     "<lang key=cmh.quest.industry.module_de_controle.description>"
   ],
-  "x": 23.5,
-  "y": 1.5,
+  "x": 13,
+  "y": 6,
   "size": 1.25,
   "shape": "star",
   "deps": {

@@ -4,8 +4,7 @@
   "description": [
     "<lang key=cmh.quest.home.le_monde_est_grand.description>"
   ],
-  "x": 0.0,
-  "y": 1.0,
+  "x": 2,
   "size": 1.5,
   "shape": "hexagon",
   "notify": {

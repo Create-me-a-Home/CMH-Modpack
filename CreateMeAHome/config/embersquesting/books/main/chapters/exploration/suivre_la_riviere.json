@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.suivre_la_riviere.description>"
   ],
-  "x": 4.25,
-  "y": 0.25,
+  "x": 0,
+  "y": -4,
   "size": 1.25,
   "shape": "star",
   "lines_in": "hover",

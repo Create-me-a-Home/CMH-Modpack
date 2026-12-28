@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.la_faune_des_nuages.description>"
   ],
-  "x": 31.0,
-  "y": -3.0,
+  "x": 6,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

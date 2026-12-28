@@ -4,9 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.des_ingredients_a_portee.description>"
   ],
-  "x": 19.25,
-  "y": 3.25,
-  "size": 0.75,
+  "x": 17,
+  "y": -4,
   "shape": "circle",
   "deps": {
     "all": [

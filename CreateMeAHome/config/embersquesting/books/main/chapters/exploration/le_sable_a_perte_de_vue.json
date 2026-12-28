@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.le_sable_a_perte_de_vue.description>"
   ],
-  "x": 9.5,
-  "y": 1.5,
+  "x": 14,
+  "y": 0,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

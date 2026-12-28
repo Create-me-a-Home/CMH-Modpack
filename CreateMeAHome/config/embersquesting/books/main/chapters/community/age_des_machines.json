@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.age_des_machines.description>"
   ],
-  "x": 15.25,
-  "y": -5.75,
+  "x": -6,
+  "y": 2,
   "size": 1.25,
   "shape": "star",
   "deps": {

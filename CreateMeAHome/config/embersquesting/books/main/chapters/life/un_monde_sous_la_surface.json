@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.un_monde_sous_la_surface.description>"
   ],
-  "x": 0.0,
-  "y": 4.75,
+  "x": -3,
+  "y": 2,
   "size": 1.25,
   "shape": "star",
   "notify": {

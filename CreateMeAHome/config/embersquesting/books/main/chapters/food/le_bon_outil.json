@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.le_bon_outil.description>"
   ],
-  "x": 21.0,
-  "y": 0.0,
+  "x": 15,
+  "y": -8,
   "size": 0.75,
   "shape": "circle",
   "deps": {

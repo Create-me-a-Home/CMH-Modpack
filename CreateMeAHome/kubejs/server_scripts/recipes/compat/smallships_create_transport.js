@@ -7,17 +7,8 @@ ServerEvents.recipes(event => {
   var cmhCreate = cmh.cmhCreate
 
   if (has('create') && has('smallships')) {
-    event.remove({ output: 'smallships:sail' })
+    // Small Ships 2.x has no smallships:sail item any more (the sail upgrade is cotton_sails), so its old compacting recipe is gone.
     event.remove({ output: 'smallships:cannon_ball' })
-
-    cmhCreate.compacting('smallships:sail', [
-      '#minecraft:wool',
-      '#minecraft:wool',
-      '#minecraft:wool',
-      '#minecraft:logs',
-      'minecraft:lead',
-      'minecraft:lead'
-    ]).id('cmh:synergy/transport/smallships_sail_from_compacting')
 
     cmhCreate.compacting('4x smallships:cannon_ball', [
       '4x minecraft:iron_nugget',

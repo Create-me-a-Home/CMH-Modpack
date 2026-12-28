@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.industrie_modulaire.description>"
   ],
-  "x": 33.5,
-  "y": 0.0,
+  "x": 16,
+  "y": 8,
   "shape": "rsquare",
   "deps": {
     "all": [

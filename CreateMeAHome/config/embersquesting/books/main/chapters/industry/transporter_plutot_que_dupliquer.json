@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.transporter_plutot_que_dupliquer.description>"
   ],
-  "x": 21.0,
-  "y": -2.75,
+  "x": 12,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

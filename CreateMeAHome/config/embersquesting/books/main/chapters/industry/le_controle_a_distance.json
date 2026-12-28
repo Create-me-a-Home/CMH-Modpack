@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.le_controle_a_distance.description>"
   ],
-  "x": 8.5,
-  "y": -0.25,
+  "x": 25,
+  "y": 2,
   "size": 0.75,
   "shape": "circle",
   "deps": {

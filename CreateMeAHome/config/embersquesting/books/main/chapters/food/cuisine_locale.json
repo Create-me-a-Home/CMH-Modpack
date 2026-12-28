@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.food.cuisine_locale.title>",
-  "icon": "numismatic-overhaul:bronze_coin",
+  "icon": "farmersdelight:apple_pie",
   "description": [
     "<lang key=cmh.quest.food.cuisine_locale.description>"
   ],
-  "x": 31.0,
-  "y": 0.0,
+  "x": 27,
+  "y": -11,
   "shape": "rsquare",
   "deps": {
     "all": [

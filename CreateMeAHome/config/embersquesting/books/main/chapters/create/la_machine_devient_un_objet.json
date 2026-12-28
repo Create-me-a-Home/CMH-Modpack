@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.create.la_machine_devient_un_objet.title>",
-  "icon": "create:mechanical_bearing",
+  "icon": "create:linear_chassis",
   "description": [
     "<lang key=cmh.quest.create.la_machine_devient_un_objet.description>"
   ],
-  "x": 16.75,
-  "y": -4.5,
+  "x": 10,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

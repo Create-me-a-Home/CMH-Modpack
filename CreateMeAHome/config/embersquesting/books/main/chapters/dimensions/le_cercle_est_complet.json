@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.le_cercle_est_complet.description>"
   ],
-  "x": 43.5,
-  "y": 0.0,
+  "x": 16,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

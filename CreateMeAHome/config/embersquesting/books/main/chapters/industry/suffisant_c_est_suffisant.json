@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.suffisant_c_est_suffisant.title>",
-  "icon": "create:stockpile_switch",
+  "icon": "create:redstone_contact",
   "description": [
     "<lang key=cmh.quest.industry.suffisant_c_est_suffisant.description>"
   ],
-  "x": 11.0,
-  "y": -3.0,
+  "x": 16,
+  "y": 4,
   "size": 1.25,
   "shape": "star",
   "deps": {

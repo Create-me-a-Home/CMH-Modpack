@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.life.a_plusieurs_c_est_mieux.title>",
-  "icon": "minecraft:player_head",
+  "icon": "supplementaries:confetti_popper",
   "description": [
     "<lang key=cmh.quest.life.a_plusieurs_c_est_mieux.description>"
   ],
-  "x": 8.5,
-  "y": 0.5,
+  "x": 11,
+  "y": 8,
   "shape": "rsquare",
   "deps": {
     "all": [

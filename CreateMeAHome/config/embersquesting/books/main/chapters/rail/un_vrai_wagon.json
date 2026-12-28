@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.un_vrai_wagon.description>"
   ],
-  "x": 15.0,
-  "y": 0.0,
+  "x": -2,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

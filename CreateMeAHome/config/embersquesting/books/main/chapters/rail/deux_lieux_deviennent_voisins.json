@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.deux_lieux_deviennent_voisins.title>",
-  "icon": "create:track",
+  "icon": "create:minecart_coupling",
   "description": [
     "<lang key=cmh.quest.rail.deux_lieux_deviennent_voisins.description>"
   ],
-  "x": 27.5,
-  "y": -4.75,
+  "x": -4,
+  "y": 2,
   "size": 1.25,
   "shape": "star",
   "deps": {

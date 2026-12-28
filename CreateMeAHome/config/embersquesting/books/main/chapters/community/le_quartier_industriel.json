@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.le_quartier_industriel.description>"
   ],
-  "x": 22.0,
-  "y": -3.5,
+  "x": -2,
+  "y": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

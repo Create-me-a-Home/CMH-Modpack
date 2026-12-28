@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.rien_a_jeter.description>"
   ],
-  "x": 31.0,
-  "y": -0.75,
+  "x": 16,
+  "y": 0,
   "shape": "rsquare",
   "deps": {
     "all": [

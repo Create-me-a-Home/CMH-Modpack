@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.une_galerie_dans_le_monde.description>"
   ],
-  "x": 2.5,
-  "y": 5.75,
+  "x": -6,
+  "y": 7,
   "size": 1.25,
   "shape": "star",
   "deps": {

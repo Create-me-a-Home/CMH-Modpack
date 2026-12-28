@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.un_site_peut_dormir.title>",
-  "icon": "create:clutch",
+  "icon": "create:analog_lever",
   "description": [
     "<lang key=cmh.quest.industry.un_site_peut_dormir.description>"
   ],
-  "x": 21.0,
-  "y": 2.75,
+  "x": 9,
+  "y": -6,
   "shape": "rsquare",
   "deps": {
     "all": [

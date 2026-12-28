@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.le_trop_plein_n_est_pas_un_systeme.title>",
-  "icon": "minecraft:barrel",
+  "icon": "create:smart_chute",
   "description": [
     "<lang key=cmh.quest.industry.le_trop_plein_n_est_pas_un_systeme.description>"
   ],
-  "x": 13.5,
-  "y": -3.75,
+  "x": 13,
+  "y": 2,
   "size": 1.25,
   "shape": "star",
   "deps": {

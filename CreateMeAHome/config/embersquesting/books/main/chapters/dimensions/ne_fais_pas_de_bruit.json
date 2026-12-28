@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.ne_fais_pas_de_bruit.description>"
   ],
-  "x": 7.5,
-  "y": 2.0,
+  "x": 6,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [

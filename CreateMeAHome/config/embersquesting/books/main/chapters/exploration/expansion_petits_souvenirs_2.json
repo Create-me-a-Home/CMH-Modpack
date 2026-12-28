@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.expansion_petits_souvenirs_2.description>"
   ],
-  "x": 60.75,
-  "y": 0.0,
+  "x": 0,
+  "y": 15,
   "size": 0.75,
   "shape": "circle",
   "deps": {

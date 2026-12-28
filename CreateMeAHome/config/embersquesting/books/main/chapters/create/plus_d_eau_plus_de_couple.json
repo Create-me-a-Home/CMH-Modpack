@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.plus_d_eau_plus_de_couple.description>"
   ],
-  "x": 14.25,
-  "y": 0.75,
+  "x": 17,
+  "y": -4,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

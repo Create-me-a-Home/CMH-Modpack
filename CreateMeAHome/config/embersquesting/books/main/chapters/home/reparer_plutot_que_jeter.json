@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.reparer_plutot_que_jeter.description>"
   ],
-  "x": 28.5,
-  "y": 1.5,
+  "x": 29,
+  "y": 2,
   "size": 0.75,
   "shape": "circle",
   "deps": {

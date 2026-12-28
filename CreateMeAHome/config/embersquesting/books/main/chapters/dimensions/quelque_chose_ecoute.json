@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.quelque_chose_ecoute.description>"
   ],
-  "x": 5.0,
-  "y": 1.5,
+  "x": 4,
+  "y": 2,
   "size": 0.75,
   "shape": "circle",
   "deps": {

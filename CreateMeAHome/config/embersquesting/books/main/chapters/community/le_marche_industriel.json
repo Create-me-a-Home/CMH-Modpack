@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.le_marche_industriel.description>"
   ],
-  "x": 15.25,
-  "y": 5.75,
+  "x": 6,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [

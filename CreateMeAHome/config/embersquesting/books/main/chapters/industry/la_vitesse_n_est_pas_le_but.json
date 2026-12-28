@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.la_vitesse_n_est_pas_le_but.description>"
   ],
-  "x": 16.0,
-  "y": 2.5,
+  "x": 10,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

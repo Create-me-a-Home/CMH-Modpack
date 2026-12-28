@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.regarder_sous_l_eau.description>"
   ],
-  "x": 17.25,
-  "y": 0.5,
+  "x": 2,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.le_garde_manger.description>"
   ],
-  "x": 23.5,
-  "y": -0.75,
+  "x": 26,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

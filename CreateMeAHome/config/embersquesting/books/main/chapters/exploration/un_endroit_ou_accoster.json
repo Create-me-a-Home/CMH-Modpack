@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.un_endroit_ou_accoster.description>"
   ],
-  "x": 17.25,
-  "y": 3.5,
+  "x": 0,
+  "y": -6,
   "shape": "rsquare",
   "deps": {
     "all": [

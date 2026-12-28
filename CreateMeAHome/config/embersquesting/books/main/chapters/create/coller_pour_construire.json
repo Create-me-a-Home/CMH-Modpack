@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.coller_pour_construire.description>"
   ],
-  "x": 22.75,
-  "y": 3.0,
+  "x": 10,
+  "y": -10,
   "size": 0.75,
   "shape": "circle",
   "deps": {

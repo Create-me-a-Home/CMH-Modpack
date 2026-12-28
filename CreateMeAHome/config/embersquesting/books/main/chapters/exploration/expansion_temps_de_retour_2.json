@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.exploration.expansion_temps_de_retour_2.title>",
-  "icon": "minecraft:clock",
+  "icon": "supplementaries:hourglass",
   "description": [
     "<lang key=cmh.quest.exploration.expansion_temps_de_retour_2.description>"
   ],
-  "x": 63.25,
-  "y": 0.0,
+  "x": -3,
+  "y": 14,
   "size": 0.75,
   "shape": "circle",
   "deps": {

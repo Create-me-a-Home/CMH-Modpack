@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.voir_dehors.description>"
   ],
-  "x": 6.75,
-  "y": -2.25,
+  "x": 5.375,
+  "y": -3.03125,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

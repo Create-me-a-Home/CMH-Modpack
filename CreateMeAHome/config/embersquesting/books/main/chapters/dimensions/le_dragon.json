@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.le_dragon.description>"
   ],
-  "x": 48.5,
-  "y": 0.0,
+  "x": 16,
+  "y": -12,
   "size": 1.25,
   "shape": "star",
   "deps": {

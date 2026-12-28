@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.la_premiere_piece.description>"
   ],
-  "x": 8.5,
-  "y": 4.5,
+  "x": 8,
+  "y": -4,
   "size": 1.25,
   "shape": "star",
   "deps": {

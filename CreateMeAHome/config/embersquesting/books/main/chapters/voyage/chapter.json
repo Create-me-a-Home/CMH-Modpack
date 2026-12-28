@@ -6,368 +6,368 @@
   "links": [
     {
       "quest": "home/le_monde_est_grand",
-      "x": 0.0,
-      "y": 0.0
+      "x": 0,
+      "y": 0
     },
     {
       "quest": "home/faire_vivre_le_quotidien",
-      "x": 1.75,
-      "y": 0.0
+      "x": 2,
+      "y": 0
     },
     {
       "quest": "home/habiter_le_foyer",
-      "x": 3.5,
-      "y": 0.0
+      "x": 4,
+      "y": 0
     },
     {
       "quest": "home/maison_habitee",
-      "x": 5.25,
-      "y": 0.0
+      "x": 6,
+      "y": 0
     },
     {
       "quest": "home/ouvrir_sur_le_monde",
-      "x": 7.0,
-      "y": 0.0
+      "x": 8,
+      "y": 0
     },
     {
       "quest": "home/poser_les_fondations",
-      "x": 8.75,
-      "y": 0.0
+      "x": 10,
+      "y": 0
     },
     {
       "quest": "home/un_atelier_qui_vit",
-      "x": 10.5,
-      "y": 0.0
+      "x": 12,
+      "y": 0
     },
     {
       "quest": "home/un_endroit_a_soi",
-      "x": 12.25,
-      "y": 0.0
+      "x": 14,
+      "y": 0
     },
     {
       "quest": "food/des_graines_pour_demain",
-      "x": 0.0,
-      "y": 3.0
+      "x": 0,
+      "y": 3
     },
     {
       "quest": "food/manger_correctement",
-      "x": 1.75,
-      "y": 3.0
+      "x": 2,
+      "y": 3
     },
     {
       "quest": "food/un_vrai_champ",
-      "x": 3.5,
-      "y": 3.0
+      "x": 4,
+      "y": 3
     },
     {
       "quest": "food/un_vrai_plat",
-      "x": 5.25,
-      "y": 3.0
+      "x": 6,
+      "y": 3
     },
     {
       "quest": "food/une_cuisine_qui_fonctionne",
-      "x": 7.0,
-      "y": 3.0
+      "x": 8,
+      "y": 3
     },
     {
       "quest": "life/quelle_saison_sommes_nous",
-      "x": 0.0,
-      "y": 6.0
+      "x": 0,
+      "y": 6
     },
     {
       "quest": "life/le_premier_hiver",
-      "x": 1.75,
-      "y": 6.0
+      "x": 2,
+      "y": 6
     },
     {
       "quest": "life/mettre_quelque_chose_sur_toile",
-      "x": 3.5,
-      "y": 6.0
+      "x": 4,
+      "y": 6
     },
     {
       "quest": "life/naturaliste",
-      "x": 5.25,
-      "y": 6.0
+      "x": 6,
+      "y": 6
     },
     {
       "quest": "life/on_t_entend",
-      "x": 7.0,
-      "y": 6.0
+      "x": 8,
+      "y": 6
     },
     {
       "quest": "life/un_monde_sous_la_surface",
-      "x": 8.75,
-      "y": 6.0
+      "x": 10,
+      "y": 6
     },
     {
       "quest": "life/un_petit_aquarium",
-      "x": 10.5,
-      "y": 6.0
+      "x": 12,
+      "y": 6
     },
     {
       "quest": "life/une_galerie_dans_le_monde",
-      "x": 12.25,
-      "y": 6.0
+      "x": 14,
+      "y": 6
     },
     {
       "quest": "create/l_andesite_devient_utile",
-      "x": 15.25,
-      "y": 0.0
+      "x": 17,
+      "y": 0
     },
     {
       "quest": "create/et_pourtant_elle_tourne",
-      "x": 17.0,
-      "y": 0.0
+      "x": 19,
+      "y": 0
     },
     {
       "quest": "create/l_age_du_laiton",
-      "x": 18.75,
-      "y": 0.0
+      "x": 21,
+      "y": 0
     },
     {
       "quest": "create/l_air_comme_outil",
-      "x": 20.5,
-      "y": 0.0
+      "x": 23,
+      "y": 0
     },
     {
       "quest": "create/la_precision_demande_du_temps",
-      "x": 22.25,
-      "y": 0.0
+      "x": 25,
+      "y": 0
     },
     {
       "quest": "create/melanger_mecaniquement",
-      "x": 24.0,
-      "y": 0.0
+      "x": 27,
+      "y": 0
     },
     {
       "quest": "create/premier_alliage",
-      "x": 25.75,
-      "y": 0.0
+      "x": 29,
+      "y": 0
     },
     {
       "quest": "industry/une_entree_reguliere",
-      "x": 15.25,
-      "y": 3.0
+      "x": 17,
+      "y": 3
     },
     {
       "quest": "industry/automatisation_responsable",
-      "x": 17.0,
-      "y": 3.0
+      "x": 19,
+      "y": 3
     },
     {
       "quest": "industry/deux_sites_deux_roles",
-      "x": 18.75,
-      "y": 3.0
+      "x": 21,
+      "y": 3
     },
     {
       "quest": "industry/envoyer_un_signal_plus_loin",
-      "x": 20.5,
-      "y": 3.0
+      "x": 23,
+      "y": 3
     },
     {
       "quest": "industry/le_trop_plein_n_est_pas_un_systeme",
-      "x": 22.25,
-      "y": 3.0
+      "x": 25,
+      "y": 3
     },
     {
       "quest": "industry/module_de_controle",
-      "x": 24.0,
-      "y": 3.0
+      "x": 27,
+      "y": 3
     },
     {
       "quest": "industry/suffisant_c_est_suffisant",
-      "x": 25.75,
-      "y": 3.0
+      "x": 29,
+      "y": 3
     },
     {
       "quest": "industry/un_atelier_loin_de_l_atelier",
-      "x": 27.5,
-      "y": 3.0
+      "x": 31,
+      "y": 3
     },
     {
       "quest": "industry/un_vrai_interrupteur_mecanique",
-      "x": 29.25,
-      "y": 3.0
+      "x": 33,
+      "y": 3
     },
     {
       "quest": "industry/une_cellule_de_production",
-      "x": 31.0,
-      "y": 3.0
+      "x": 35,
+      "y": 3
     },
     {
       "quest": "rail/poser_la_premiere_traverse",
-      "x": 15.25,
-      "y": 6.0
+      "x": 17,
+      "y": 6
     },
     {
       "quest": "rail/decharger_a_destination",
-      "x": 17.0,
-      "y": 6.0
+      "x": 19,
+      "y": 6
     },
     {
       "quest": "rail/deux_lieux_deviennent_voisins",
-      "x": 18.75,
-      "y": 6.0
+      "x": 21,
+      "y": 6
     },
     {
       "quest": "rail/tous_a_bord",
-      "x": 20.5,
-      "y": 6.0
+      "x": 23,
+      "y": 6
     },
     {
       "quest": "rail/une_destination_de_plus",
-      "x": 22.25,
-      "y": 6.0
+      "x": 25,
+      "y": 6
     },
     {
       "quest": "rail/voyageur",
-      "x": 24.0,
-      "y": 6.0
+      "x": 27,
+      "y": 6
     },
     {
       "quest": "exploration/la_route_se_mesure",
-      "x": 34.0,
-      "y": 0.0
+      "x": 38,
+      "y": 0
     },
     {
       "quest": "exploration/a_cheval",
-      "x": 35.75,
-      "y": 0.0
+      "x": 40,
+      "y": 0
     },
     {
       "quest": "exploration/charger_la_cale",
-      "x": 37.5,
-      "y": 0.0
+      "x": 42,
+      "y": 0
     },
     {
       "quest": "exploration/la_photo_quitte_l_inventaire",
-      "x": 39.25,
-      "y": 0.0
+      "x": 44,
+      "y": 0
     },
     {
       "quest": "exploration/premier_cliche",
-      "x": 41.0,
-      "y": 0.0
+      "x": 46,
+      "y": 0
     },
     {
       "quest": "exploration/suivre_la_riviere",
-      "x": 42.75,
-      "y": 0.0
+      "x": 48,
+      "y": 0
     },
     {
       "quest": "dimensions/une_pierre_qui_ne_brule_pas",
-      "x": 34.0,
-      "y": 3.0
+      "x": 38,
+      "y": 3
     },
     {
       "quest": "dimensions/de_l_autre_cote",
-      "x": 35.75,
-      "y": 3.0
+      "x": 40,
+      "y": 3
     },
     {
       "quest": "dimensions/le_dragon",
-      "x": 37.5,
-      "y": 3.0
+      "x": 42,
+      "y": 3
     },
     {
       "quest": "dimensions/tomber_vers_le_haut",
-      "x": 39.25,
-      "y": 3.0
+      "x": 44,
+      "y": 3
     },
     {
       "quest": "community/un_lieu_ou_se_retrouver",
-      "x": 45.75,
-      "y": 0.0
+      "x": 51,
+      "y": 0
     },
     {
       "quest": "community/age_des_machines",
-      "x": 47.5,
-      "y": 0.0
+      "x": 53,
+      "y": 0
     },
     {
       "quest": "community/age_des_reseaux",
-      "x": 49.25,
-      "y": 0.0
+      "x": 55,
+      "y": 0
     },
     {
       "quest": "community/age_du_foyer",
-      "x": 51.0,
-      "y": 0.0
+      "x": 57,
+      "y": 0
     },
     {
       "quest": "community/age_du_laiton",
-      "x": 52.75,
-      "y": 0.0
+      "x": 59,
+      "y": 0
     },
     {
       "quest": "community/depenser_pas_seulement_accumuler",
-      "x": 54.5,
-      "y": 0.0
+      "x": 61,
+      "y": 0
     },
     {
       "quest": "community/des_raisons_de_voyager",
-      "x": 56.25,
-      "y": 0.0
+      "x": 63,
+      "y": 0
     },
     {
       "quest": "community/la_premiere_boutique",
-      "x": 58.0,
-      "y": 0.0
+      "x": 65,
+      "y": 0
     },
     {
       "quest": "community/la_premiere_ligne_publique",
-      "x": 59.75,
-      "y": 0.0
+      "x": 67,
+      "y": 0
     },
     {
       "quest": "community/la_premiere_piece",
-      "x": 61.5,
-      "y": 0.0
+      "x": 69,
+      "y": 0
     },
     {
       "quest": "community/le_premier_batiment_public",
-      "x": 63.25,
-      "y": 0.0
+      "x": 71,
+      "y": 0
     },
     {
       "quest": "community/navette_de_village",
-      "x": 65.0,
-      "y": 0.0
+      "x": 73,
+      "y": 0
     },
     {
       "quest": "community/premier_contrat",
-      "x": 66.75,
-      "y": 0.0
+      "x": 75,
+      "y": 0
     },
     {
       "quest": "community/relier_plutot_que_rapprocher",
-      "x": 68.5,
-      "y": 0.0
+      "x": 77,
+      "y": 0
     },
     {
       "quest": "community/un_deuxieme_lieu_existe",
-      "x": 70.25,
-      "y": 0.0
+      "x": 79,
+      "y": 0
     },
     {
       "quest": "community/une_economie_qui_circule",
-      "x": 72.0,
-      "y": 0.0
+      "x": 81,
+      "y": 0
     },
     {
       "quest": "community/une_route_commerciale",
-      "x": 73.75,
-      "y": 0.0
+      "x": 83,
+      "y": 0
     },
     {
       "quest": "community/vendre_son_travail",
-      "x": 75.5,
-      "y": 0.0
+      "x": 85,
+      "y": 0
     },
     {
-      "quest": "mastery/marcheur_de_mondes",
-      "x": 45.75,
-      "y": 3.0
+      "quest": "mastery/maitre_du_foyer",
+      "x": 51,
+      "y": 3
     }
   ],
   "decorations": [
@@ -378,7 +378,7 @@
         "scale": 1.5,
         "align": "left"
       },
-      "x": 0.0,
+      "x": 0,
       "y": -2.5,
       "width": 8,
       "height": 1
@@ -389,7 +389,7 @@
         "text": "<lang key=cmh.chapter.home>",
         "align": "left"
       },
-      "x": 0.0,
+      "x": 0,
       "y": -1.25,
       "width": 6,
       "height": 1
@@ -400,7 +400,7 @@
         "text": "<lang key=cmh.chapter.farming>",
         "align": "left"
       },
-      "x": 0.0,
+      "x": 0,
       "y": 1.75,
       "width": 6,
       "height": 1
@@ -411,7 +411,7 @@
         "text": "<lang key=cmh.chapter.life>",
         "align": "left"
       },
-      "x": 0.0,
+      "x": 0,
       "y": 4.75,
       "width": 6,
       "height": 1
@@ -423,7 +423,7 @@
         "scale": 1.5,
         "align": "left"
       },
-      "x": 15.25,
+      "x": 17,
       "y": -2.5,
       "width": 8,
       "height": 1
@@ -434,7 +434,7 @@
         "text": "<lang key=cmh.chapter.engineering>",
         "align": "left"
       },
-      "x": 15.25,
+      "x": 17,
       "y": -1.25,
       "width": 6,
       "height": 1
@@ -445,7 +445,7 @@
         "text": "<lang key=cmh.chapter.industry>",
         "align": "left"
       },
-      "x": 15.25,
+      "x": 17,
       "y": 1.75,
       "width": 6,
       "height": 1
@@ -456,7 +456,7 @@
         "text": "<lang key=cmh.chapter.transport>",
         "align": "left"
       },
-      "x": 15.25,
+      "x": 17,
       "y": 4.75,
       "width": 6,
       "height": 1
@@ -468,7 +468,7 @@
         "scale": 1.5,
         "align": "left"
       },
-      "x": 34.0,
+      "x": 38,
       "y": -2.5,
       "width": 8,
       "height": 1
@@ -479,7 +479,7 @@
         "text": "<lang key=cmh.chapter.exploration>",
         "align": "left"
       },
-      "x": 34.0,
+      "x": 38,
       "y": -1.25,
       "width": 6,
       "height": 1
@@ -490,7 +490,7 @@
         "text": "<lang key=cmh.chapter.dimensions>",
         "align": "left"
       },
-      "x": 34.0,
+      "x": 38,
       "y": 1.75,
       "width": 6,
       "height": 1
@@ -502,7 +502,7 @@
         "scale": 1.5,
         "align": "left"
       },
-      "x": 45.75,
+      "x": 51,
       "y": -2.5,
       "width": 8,
       "height": 1
@@ -513,7 +513,7 @@
         "text": "<lang key=cmh.chapter.community>",
         "align": "left"
       },
-      "x": 45.75,
+      "x": 51,
       "y": -1.25,
       "width": 6,
       "height": 1
@@ -524,7 +524,7 @@
         "text": "<lang key=cmh.chapter.mastery>",
         "align": "left"
       },
-      "x": 45.75,
+      "x": 51,
       "y": 1.75,
       "width": 6,
       "height": 1

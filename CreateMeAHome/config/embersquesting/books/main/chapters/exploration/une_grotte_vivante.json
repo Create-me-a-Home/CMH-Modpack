@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.une_grotte_vivante.description>"
   ],
-  "x": 14.75,
-  "y": -1.5,
+  "x": 2,
+  "y": 0,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

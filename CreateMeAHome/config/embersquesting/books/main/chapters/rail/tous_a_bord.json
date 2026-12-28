@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.tous_a_bord.title>",
-  "icon": "minecraft:minecart",
+  "icon": "create:cart_assembler",
   "description": [
     "<lang key=cmh.quest.rail.tous_a_bord.description>"
   ],
-  "x": 17.5,
-  "y": 0.0,
+  "x": -6,
+  "y": -6,
   "size": 1.25,
   "shape": "star",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.le_monde_bouge.description>"
   ],
-  "x": 21.5,
-  "y": 3.5,
+  "x": 7,
+  "y": 6,
   "size": 0.75,
   "shape": "circle",
   "deps": {

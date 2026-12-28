@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.life.naturaliste.title>",
-  "icon": "minecraft:spyglass",
+  "icon": "naturalist:butterfly",
   "description": [
     "<lang key=cmh.quest.life.naturaliste.description>"
   ],
-  "x": 8.5,
-  "y": -1.5,
+  "x": -6,
+  "y": 5,
   "size": 1.25,
   "shape": "star",
   "deps": {

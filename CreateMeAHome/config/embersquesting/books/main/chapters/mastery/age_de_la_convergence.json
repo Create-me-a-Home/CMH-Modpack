@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.mastery.age_de_la_convergence.description>"
   ],
-  "x": 13.75,
-  "y": 0.0,
+  "x": 4,
+  "y": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

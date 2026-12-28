@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.une_chaleur_pour_l_atelier.description>"
   ],
-  "x": 18.5,
-  "y": 0.75,
+  "x": 6,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

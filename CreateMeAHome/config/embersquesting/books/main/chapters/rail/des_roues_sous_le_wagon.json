@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.des_roues_sous_le_wagon.description>"
   ],
-  "x": 12.5,
-  "y": 0.75,
+  "x": 0,
+  "y": -8,
   "size": 0.75,
   "shape": "circle",
   "deps": {

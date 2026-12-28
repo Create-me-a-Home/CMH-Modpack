@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.sous_verre.description>"
   ],
-  "x": 15.0,
-  "y": 0.25,
+  "x": 14.03125,
+  "y": 1.71875,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.des_souvenirs_communs.description>"
   ],
-  "x": 14.5,
-  "y": 0.75,
+  "x": 16,
+  "y": 1,
   "shape": "rsquare",
   "deps": {
     "all": [

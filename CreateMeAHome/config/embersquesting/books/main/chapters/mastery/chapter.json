@@ -6,164 +6,79 @@
   "group": "ensemble",
   "links": [
     {
-      "quest": "community/construire_un_monde_pas_une_base",
-      "x": 0.0,
-      "y": -4.5
-    },
-    {
-      "quest": "community/la_premiere_boutique",
-      "x": 0.0,
-      "y": -3.0
-    },
-    {
-      "quest": "community/la_premiere_ligne_publique",
-      "x": 0.0,
-      "y": -1.5
-    },
-    {
-      "quest": "community/le_marche_industriel",
-      "x": 0.0,
-      "y": 0.0
-    },
-    {
       "quest": "community/une_economie_qui_circule",
-      "x": 0.0,
-      "y": 1.5
+      "x": -2,
+      "y": 4
     },
     {
       "quest": "community/une_region_vivante",
-      "x": 0.0,
-      "y": 3.0
+      "x": 2,
+      "y": 2
     },
     {
       "quest": "create/ingenierie_de_precision",
-      "x": 0.0,
-      "y": 4.5
+      "x": 8,
+      "y": 0
     },
     {
       "quest": "create/la_mecanique_se_deplace",
-      "x": 1.75,
-      "y": -4.5
+      "x": 6,
+      "y": -4
     },
     {
       "quest": "create/transmettre_avec_intention",
-      "x": 1.75,
-      "y": -3.0
-    },
-    {
-      "quest": "dimensions/habitue_au_ciel",
-      "x": 1.75,
-      "y": -1.5
-    },
-    {
-      "quest": "dimensions/habitue_aux_profondeurs",
-      "x": 1.75,
-      "y": 0.0
+      "x": 8,
+      "y": -4
     },
     {
       "quest": "dimensions/la_fin",
-      "x": 1.75,
-      "y": 1.5
-    },
-    {
-      "quest": "dimensions/le_nether_n_est_plus_inconnu",
-      "x": 1.75,
-      "y": 3.0
+      "x": 6,
+      "y": 4
     },
     {
       "quest": "dimensions/tout_converge_ici",
-      "x": 1.75,
-      "y": 4.5
+      "x": 2,
+      "y": 6
     },
     {
       "quest": "exploration/connaitre_l_overworld",
-      "x": 3.5,
-      "y": -4.5
-    },
-    {
-      "quest": "exploration/partir_et_revenir",
-      "x": 3.5,
-      "y": -3.0
-    },
-    {
-      "quest": "exploration/premier_cliche",
-      "x": 3.5,
-      "y": -1.5
+      "x": 4,
+      "y": -2
     },
     {
       "quest": "food/chef_de_maison",
-      "x": 3.5,
-      "y": 0.0
-    },
-    {
-      "quest": "food/un_repas_partage",
-      "x": 3.5,
-      "y": 1.5
-    },
-    {
-      "quest": "food/une_cuisine_qui_fonctionne",
-      "x": 3.5,
-      "y": 3.0
-    },
-    {
-      "quest": "home/le_retour",
-      "x": 3.5,
-      "y": 4.5
-    },
-    {
-      "quest": "home/maison_habitee",
-      "x": 5.25,
-      "y": -4.5
+      "x": 0,
+      "y": 0
     },
     {
       "quest": "home/un_foyer_pas_une_base",
-      "x": 5.25,
-      "y": -3.0
-    },
-    {
-      "quest": "industry/industrie_distribuee",
-      "x": 5.25,
-      "y": -1.5
-    },
-    {
-      "quest": "industry/industrie_modulaire",
-      "x": 5.25,
-      "y": 0.0
+      "x": -2,
+      "y": 0
     },
     {
       "quest": "industry/ingenieur_responsable",
-      "x": 5.25,
-      "y": 1.5
+      "x": -2,
+      "y": -2
     },
     {
       "quest": "life/le_monde_a_une_histoire",
-      "x": 5.25,
-      "y": 3.0
+      "x": 8,
+      "y": 6
     },
     {
       "quest": "life/naturaliste",
-      "x": 5.25,
-      "y": 4.5
-    },
-    {
-      "quest": "life/une_soiree_qui_n_avance_pas_la_tech",
-      "x": 7.0,
-      "y": -2.25
+      "x": 8,
+      "y": 2
     },
     {
       "quest": "rail/cheminot",
-      "x": 7.0,
-      "y": -0.75
-    },
-    {
-      "quest": "rail/la_chaine_traverse_le_monde",
-      "x": 7.0,
-      "y": 0.75
+      "x": 10,
+      "y": 0
     },
     {
       "quest": "rail/reseau_regional",
-      "x": 7.0,
-      "y": 2.25
+      "x": 4,
+      "y": 4
     }
   ]
 }

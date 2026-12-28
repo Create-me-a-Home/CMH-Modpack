@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.une_larme_du_nether.description>"
   ],
-  "x": 21.0,
-  "y": 2.25,
+  "x": 0,
+  "y": -10,
   "shape": "rsquare",
   "deps": {
     "all": [

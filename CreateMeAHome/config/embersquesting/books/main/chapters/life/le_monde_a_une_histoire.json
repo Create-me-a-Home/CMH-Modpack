@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.life.le_monde_a_une_histoire.title>",
-  "icon": "minecraft:bell",
+  "icon": "minecraft:firework_rocket",
   "description": [
     "<lang key=cmh.quest.life.le_monde_a_une_histoire.description>"
   ],
-  "x": 19.5,
-  "y": 0.0,
+  "x": 5,
+  "y": -1,
   "shape": "rsquare",
   "deps": {
     "all": [

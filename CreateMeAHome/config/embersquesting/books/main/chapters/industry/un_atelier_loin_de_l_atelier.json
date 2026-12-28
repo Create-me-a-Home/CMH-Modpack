@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.un_atelier_loin_de_l_atelier.title>",
-  "icon": "create:andesite_casing",
+  "icon": "create:blue_toolbox",
   "description": [
     "<lang key=cmh.quest.industry.un_atelier_loin_de_l_atelier.description>"
   ],
-  "x": 13.5,
-  "y": 0.25,
+  "x": 6,
+  "y": -8,
   "size": 1.25,
   "shape": "star",
   "deps": {

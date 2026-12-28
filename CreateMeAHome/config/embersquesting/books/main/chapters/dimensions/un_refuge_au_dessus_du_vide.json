@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.un_refuge_au_dessus_du_vide.description>"
   ],
-  "x": 33.5,
-  "y": 0.75,
+  "x": 9,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

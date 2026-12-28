@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.la_premiere_gare.title>",
-  "icon": "create:track_station",
+  "icon": "create:display_board",
   "description": [
     "<lang key=cmh.quest.rail.la_premiere_gare.description>"
   ],
-  "x": 10.0,
-  "y": -0.75,
+  "x": 0,
+  "y": -6,
   "shape": "rsquare",
   "deps": {
     "all": [

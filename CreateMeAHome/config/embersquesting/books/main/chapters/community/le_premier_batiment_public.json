@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.le_premier_batiment_public.description>"
   ],
-  "x": 8.5,
-  "y": -2.0,
+  "x": 2,
+  "y": -2,
   "size": 1.25,
   "shape": "star",
   "deps": {

@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.dimensions.des_yeux_qui_ne_se_ressemblent_pas.title>",
-  "icon": "minecraft:ender_eye",
+  "icon": "endrem:old_eye",
   "description": [
     "<lang key=cmh.quest.dimensions.des_yeux_qui_ne_se_ressemblent_pas.description>"
   ],
-  "x": 26.0,
-  "y": -0.75,
+  "x": 14,
+  "y": -5,
   "shape": "rsquare",
   "deps": {
     "all": [

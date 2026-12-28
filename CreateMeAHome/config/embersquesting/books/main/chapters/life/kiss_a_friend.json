@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.kiss_a_friend.description>"
   ],
-  "x": 10.25,
-  "y": 2.0,
+  "x": 5,
+  "y": 3,
   "size": 0.75,
   "shape": "circle",
   "deps": {

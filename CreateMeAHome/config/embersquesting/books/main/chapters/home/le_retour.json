@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.home.le_retour.title>",
-  "icon": "minecraft:compass",
+  "icon": "minecraft:leather_boots",
   "description": [
     "<lang key=cmh.quest.home.le_retour.description>"
   ],
-  "x": 33.5,
-  "y": -0.75,
+  "x": 18,
+  "y": 5,
   "shape": "rsquare",
   "deps": {
     "all": [

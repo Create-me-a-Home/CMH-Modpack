@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.la_nuit_merite_d_etre_vue.description>"
   ],
-  "x": 4.25,
-  "y": -1.75,
+  "x": -3,
+  "y": -4,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

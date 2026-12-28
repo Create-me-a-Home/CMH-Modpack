@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.une_terre_plus_riche.description>"
   ],
-  "x": 12.5,
-  "y": 0.0,
+  "x": 3,
+  "y": 3,
   "shape": "rsquare",
   "deps": {
     "all": [

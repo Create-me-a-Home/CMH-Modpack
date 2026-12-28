@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.au_dessus_de_la_lave.description>"
   ],
-  "x": 10.0,
-  "y": -4.5,
+  "x": 4,
+  "y": -8,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.monter_et_descendre.description>"
   ],
-  "x": 12.5,
-  "y": 4.0,
+  "x": 11,
+  "y": 1,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

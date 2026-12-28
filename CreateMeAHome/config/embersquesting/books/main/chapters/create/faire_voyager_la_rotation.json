@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.faire_voyager_la_rotation.description>"
   ],
-  "x": 14.25,
-  "y": 3.75,
+  "x": 8,
+  "y": 1,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

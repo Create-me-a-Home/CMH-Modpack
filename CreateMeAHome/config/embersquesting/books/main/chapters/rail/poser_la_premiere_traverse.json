@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.poser_la_premiere_traverse.description>"
   ],
-  "x": 2.5,
-  "y": 0.0,
+  "x": 0,
+  "y": -2,
   "size": 1.5,
   "shape": "hexagon",
   "deps": {

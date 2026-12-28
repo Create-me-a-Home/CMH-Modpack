@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.cheminot.title>",
-  "icon": "create:track_station",
+  "icon": "railways:black_conductor_cap",
   "description": [
     "<lang key=cmh.quest.rail.cheminot.description>"
   ],
-  "x": 42.5,
-  "y": 0.0,
+  "x": -6,
+  "y": 8,
   "shape": "rsquare",
   "deps": {
     "all": [

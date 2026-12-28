@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.tenir_face_au_feu.description>"
   ],
-  "x": 18.5,
-  "y": -0.75,
+  "x": 8,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

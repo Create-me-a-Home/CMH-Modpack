@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.rail.un_coffre_a_l_echelle_industrielle.description>"
   ],
-  "x": 22.5,
-  "y": -0.75,
+  "x": -10,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

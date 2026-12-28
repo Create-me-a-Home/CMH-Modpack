@@ -4,8 +4,7 @@
   "description": [
     "<lang key=cmh.quest.life.combien_de_jours_deja.description>"
   ],
-  "x": 4.25,
-  "y": -1.5,
+  "x": -6,
   "size": 0.75,
   "shape": "circle",
   "deps": {

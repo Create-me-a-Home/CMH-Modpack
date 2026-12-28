@@ -4,8 +4,7 @@
   "description": [
     "<lang key=cmh.quest.home.faire_vivre_le_quotidien.description>"
   ],
-  "x": 2.5,
-  "y": -3.75,
+  "x": -2,
   "size": 1.25,
   "shape": "star",
   "deps": {

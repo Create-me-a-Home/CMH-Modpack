@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.sous_la_limite.description>"
   ],
-  "x": 13.5,
-  "y": 3.75,
+  "x": 6,
+  "y": -6,
   "size": 0.75,
   "shape": "circle",
   "deps": {

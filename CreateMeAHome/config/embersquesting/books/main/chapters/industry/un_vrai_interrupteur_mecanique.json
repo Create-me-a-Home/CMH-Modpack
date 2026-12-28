@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.un_vrai_interrupteur_mecanique.description>"
   ],
-  "x": 8.5,
-  "y": -2.25,
+  "x": 16,
+  "y": -2,
   "size": 1.25,
   "shape": "star",
   "deps": {

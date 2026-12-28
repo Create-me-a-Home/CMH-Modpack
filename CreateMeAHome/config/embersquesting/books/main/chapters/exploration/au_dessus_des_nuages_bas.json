@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.au_dessus_des_nuages_bas.description>"
   ],
-  "x": 7.75,
-  "y": -1.5,
+  "x": 4,
+  "y": 0,
   "size": 0.75,
   "shape": "circle",
   "lines_in": "hover",

@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.un_deuxieme_lieu_existe.title>",
-  "icon": "minecraft:lodestone",
+  "icon": "supplementaries:flag_white",
   "description": [
     "<lang key=cmh.quest.community.un_deuxieme_lieu_existe.description>"
   ],
-  "x": 15.25,
-  "y": -1.75,
+  "x": -2,
+  "y": -6,
   "size": 1.25,
   "shape": "star",
   "deps": {

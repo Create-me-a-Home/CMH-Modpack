@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.community.une_place_pour_se_croiser.title>",
-  "icon": "minecraft:bell",
+  "icon": "supplementaries:statue",
   "description": [
     "<lang key=cmh.quest.community.une_place_pour_se_croiser.description>"
   ],
-  "x": 22.0,
-  "y": 5.0,
+  "x": -4,
+  "y": -10,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

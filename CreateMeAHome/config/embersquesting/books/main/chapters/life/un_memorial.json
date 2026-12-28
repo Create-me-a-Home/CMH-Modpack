@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.un_memorial.description>"
   ],
-  "x": 14.5,
-  "y": -3.75,
+  "x": 5,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

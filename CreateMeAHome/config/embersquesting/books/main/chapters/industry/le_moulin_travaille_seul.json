@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.le_moulin_travaille_seul.description>"
   ],
-  "x": 4.25,
-  "y": 5.0,
+  "x": 6,
+  "y": -1,
   "shape": "rsquare",
   "deps": {
     "all": [

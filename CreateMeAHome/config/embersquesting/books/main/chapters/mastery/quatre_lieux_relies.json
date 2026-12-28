@@ -1,17 +1,16 @@
 {
   "title": "<lang key=cmh.quest.mastery.quatre_lieux_relies.title>",
-  "icon": "minecraft:filled_map",
+  "icon": "create:track",
   "description": [
     "<lang key=cmh.quest.mastery.quatre_lieux_relies.description>"
   ],
-  "x": 9.5,
-  "y": 3.0,
+  "x": 4,
+  "y": 2,
   "shape": "rsquare",
   "deps": {
     "all": [
       "community/une_region_vivante",
-      "rail/reseau_regional",
-      "community/construire_un_monde_pas_une_base"
+      "rail/reseau_regional"
     ]
   },
   "notify": {

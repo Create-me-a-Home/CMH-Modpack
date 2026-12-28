@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.l_eau_comme_moteur.description>"
   ],
-  "x": 5.0,
-  "y": -3.0,
+  "x": 5,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

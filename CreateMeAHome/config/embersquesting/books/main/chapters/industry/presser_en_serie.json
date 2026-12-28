@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.presser_en_serie.description>"
   ],
-  "x": 6.0,
-  "y": -2.0,
+  "x": 4,
+  "y": -2,
   "shape": "rsquare",
   "deps": {
     "all": [

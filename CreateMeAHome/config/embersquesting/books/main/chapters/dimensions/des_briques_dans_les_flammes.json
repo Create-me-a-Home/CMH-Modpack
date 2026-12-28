@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.des_briques_dans_les_flammes.description>"
   ],
-  "x": 10.0,
-  "y": -3.0,
+  "x": 8,
+  "y": 0,
   "shape": "rsquare",
   "lines_in": "hover",
   "deps": {

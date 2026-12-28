@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.rail.deux_chemins_possibles.title>",
-  "icon": "create:track",
+  "icon": "railways:track_switch_andesite",
   "description": [
     "<lang key=cmh.quest.rail.deux_chemins_possibles.description>"
   ],
-  "x": 7.5,
-  "y": -2.25,
+  "x": 4,
+  "y": -1,
   "shape": "rsquare",
   "deps": {
     "all": [

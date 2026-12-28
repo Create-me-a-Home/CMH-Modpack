@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.dimensions.tomber_vers_le_haut.title>",
-  "icon": "minecraft:glowstone",
+  "icon": "aether:blue_aercloud",
   "description": [
     "<lang key=cmh.quest.dimensions.tomber_vers_le_haut.description>"
   ],
-  "x": 28.5,
-  "y": 0.0,
+  "x": 4,
+  "y": -12,
   "size": 1.25,
   "shape": "star",
   "deps": {

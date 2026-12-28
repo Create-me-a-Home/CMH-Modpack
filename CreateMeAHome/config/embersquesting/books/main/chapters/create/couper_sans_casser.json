@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.couper_sans_casser.description>"
   ],
-  "x": 18.5,
-  "y": -3.0,
+  "x": 10,
+  "y": 7,
   "shape": "rsquare",
   "deps": {
     "all": [

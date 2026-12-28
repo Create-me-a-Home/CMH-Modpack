@@ -4,9 +4,8 @@
   "description": [
     "<lang key=cmh.quest.create.pousser_mecaniquement.description>"
   ],
-  "x": 14.25,
-  "y": 2.25,
-  "size": 0.75,
+  "x": 14,
+  "y": -6,
   "shape": "circle",
   "lines_in": "hover",
   "deps": {

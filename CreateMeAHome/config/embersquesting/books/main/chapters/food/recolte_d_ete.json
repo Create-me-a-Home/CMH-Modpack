@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.food.recolte_d_ete.description>"
   ],
-  "x": 16.75,
-  "y": 3.0,
+  "x": 14.03125,
+  "y": 0.40625,
   "size": 0.75,
   "shape": "circle",
   "deps": {

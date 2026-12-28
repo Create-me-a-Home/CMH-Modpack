@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.dimensions.superheated.title>",
-  "icon": "create:blaze_burner",
+  "icon": "create:blaze_cake",
   "description": [
     "<lang key=cmh.quest.dimensions.superheated.description>"
   ],
-  "x": 21.0,
-  "y": 0.75,
+  "x": 6,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

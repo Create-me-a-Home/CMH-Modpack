@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.community.des_raisons_de_voyager.description>"
   ],
-  "x": 19.5,
-  "y": -3.5,
+  "x": -4,
+  "y": -2,
   "size": 1.25,
   "shape": "star",
   "deps": {

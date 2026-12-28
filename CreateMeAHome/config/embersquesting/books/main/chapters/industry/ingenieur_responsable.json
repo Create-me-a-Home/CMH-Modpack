@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.ingenieur_responsable.title>",
-  "icon": "create:stockpile_switch",
+  "icon": "create:goggles",
   "description": [
     "<lang key=cmh.quest.industry.ingenieur_responsable.description>"
   ],
-  "x": 36.0,
-  "y": 0.0,
+  "x": 16,
+  "y": 6,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.une_tige_encore_chaude.description>"
   ],
-  "x": 21.0,
-  "y": -0.75,
+  "x": 10,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.la_meteo_compte.description>"
   ],
-  "x": 10.25,
-  "y": -5.0,
+  "x": -5,
+  "y": -5,
   "shape": "rsquare",
   "deps": {
     "all": [

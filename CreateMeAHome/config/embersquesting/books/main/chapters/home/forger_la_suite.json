@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.home.forger_la_suite.description>"
   ],
-  "x": 28.5,
-  "y": -1.5,
+  "x": 28,
+  "y": -2,
   "size": 0.75,
   "shape": "circle",
   "deps": {

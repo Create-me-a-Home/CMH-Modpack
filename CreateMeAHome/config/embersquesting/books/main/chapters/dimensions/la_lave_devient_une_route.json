@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.dimensions.la_lave_devient_une_route.description>"
   ],
-  "x": 14.25,
-  "y": -4.5,
+  "x": 6,
+  "y": -8,
   "shape": "rsquare",
   "deps": {
     "all": [

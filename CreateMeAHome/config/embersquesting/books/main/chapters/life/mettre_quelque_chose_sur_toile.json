@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.life.mettre_quelque_chose_sur_toile.title>",
-  "icon": "minecraft:painting",
+  "icon": "xercapaint:item_canvas",
   "description": [
     "<lang key=cmh.quest.life.mettre_quelque_chose_sur_toile.description>"
   ],
-  "x": 2.5,
-  "y": 0.75,
+  "x": 8,
+  "y": -3,
   "size": 1.25,
   "shape": "star",
   "deps": {

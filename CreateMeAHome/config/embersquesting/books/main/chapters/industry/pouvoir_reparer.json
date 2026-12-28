@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.pouvoir_reparer.description>"
   ],
-  "x": 13.5,
-  "y": 2.25,
+  "x": 4,
+  "y": -6,
   "size": 0.75,
   "shape": "circle",
   "deps": {

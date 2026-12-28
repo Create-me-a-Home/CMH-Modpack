@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.industry.produire_ici_utiliser_ailleurs.description>"
   ],
-  "x": 16.0,
-  "y": -2.0,
+  "x": 8,
+  "y": -9,
   "shape": "rsquare",
   "deps": {
     "all": [

@@ -7,38 +7,38 @@
   "links": [
     {
       "quest": "create/acier_mecanique",
-      "x": 0.0,
-      "y": -5.0
+      "x": -11,
+      "y": -3
     },
     {
       "quest": "create/la_precision_demande_du_temps",
-      "x": 0.0,
-      "y": -3.5
+      "x": -11,
+      "y": -5
     },
     {
       "quest": "dimensions/ramener_quelque_chose_du_ciel",
-      "x": 0.0,
-      "y": -2.0
+      "x": -11,
+      "y": -8
     },
     {
       "quest": "dimensions/tomber_vers_le_haut",
-      "x": 0.0,
-      "y": -0.5
+      "x": 10,
+      "y": 5
     },
     {
       "quest": "home/ouvrir_sur_le_monde",
-      "x": 0.0,
-      "y": 3.5
+      "x": 7,
+      "y": -2
     },
     {
       "quest": "home/un_endroit_a_soi",
-      "x": 0.0,
-      "y": 5.0
+      "x": 0,
+      "y": 8
     },
     {
       "quest": "home/une_image_dans_la_maison",
-      "x": 1.75,
-      "y": 0.0
+      "x": 4,
+      "y": 2
     }
   ]
 }

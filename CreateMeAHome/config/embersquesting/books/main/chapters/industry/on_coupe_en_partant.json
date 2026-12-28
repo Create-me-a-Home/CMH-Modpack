@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.on_coupe_en_partant.title>",
-  "icon": "create:redstone_link",
+  "icon": "create:powered_latch",
   "description": [
     "<lang key=cmh.quest.industry.on_coupe_en_partant.description>"
   ],
-  "x": 18.5,
-  "y": 1.5,
+  "x": 13,
+  "y": -4,
   "shape": "rsquare",
   "deps": {
     "all": [

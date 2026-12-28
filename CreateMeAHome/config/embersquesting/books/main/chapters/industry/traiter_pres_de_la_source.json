@@ -1,11 +1,11 @@
 {
   "title": "<lang key=cmh.quest.industry.traiter_pres_de_la_source.title>",
-  "icon": "create:crushing_wheel",
+  "icon": "create:mechanical_drill",
   "description": [
     "<lang key=cmh.quest.industry.traiter_pres_de_la_source.description>"
   ],
-  "x": 21.0,
-  "y": -1.25,
+  "x": 14,
+  "y": -6,
   "shape": "rsquare",
   "deps": {
     "all": [

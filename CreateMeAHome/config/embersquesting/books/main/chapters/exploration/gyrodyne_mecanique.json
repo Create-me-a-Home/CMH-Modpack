@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.exploration.gyrodyne_mecanique.description>"
   ],
-  "x": 19.0,
-  "y": 0.0,
+  "x": -9,
+  "y": -7,
   "size": 0.75,
   "shape": "circle",
   "deps": {

@@ -126,11 +126,11 @@ hash = "1ec1ec00fdf468339968dfe9cf9efac02e29a69a591cda7eb5eaef82a9e9e462"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/age_du_laiton.json"
-hash = "0191e4387435ba67c7c91ec1ad14578ab5b9c41966d8433e1de8b848437537b8"
+hash = "9d37f5d946567473474145d10d03c5bb7a8e1989ee30ecac08e450fe471ec364"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/chapter.json"
-hash = "1f8f3b1df4b03892243c96e149135434b21b29739ec7e3bc55a1fec9f5d61abd"
+hash = "f86071b4407aed8d5a96da77179ac222f4add46a009c2502397f3414afb5cbe0"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/client_local.json"
@@ -146,7 +146,7 @@ hash = "071c9ffd56eb6cdd92be6c3b544177feff8331ba3211f439738e13b6cd3bb45a"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/depenser_pas_seulement_accumuler.json"
-hash = "f8cd5ec8d5f693276588a586638070bc87a028948b0300aeca636e785c24e820"
+hash = "6a7b8fb95fa9196b6664be997ca5e853a0936e8ee67ade3096ad8a1d1830de9e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/des_lieux_pas_seulement_des_bases.json"
@@ -166,7 +166,7 @@ hash = "15ff65decf40197054a8313de3ac0157b490256bcf02fee18c82abbbbe12c4d2"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/expansion_carte_partagee_1.json"
-hash = "8fe41aa14565d89a3f0ea07397c525f3fc1da96bff833f03b7e45edf41873379"
+hash = "1acd3abf7df29527dfcf6188068e7fad2aa0ad05991b51a3f029325df581c221"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/expansion_coffre_commun_1.json"
@@ -174,23 +174,23 @@ hash = "85530d01b35c4cc8c40fb1984b87653275b022dfdd5f746edbafc366d8a7c1b3"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/expansion_commande_locale_1.json"
-hash = "45777db6272501509806d99170bb3807b6811b533d51a1d388affd7e7d3cf68c"
+hash = "2a0eec02d4a869ac127cf8ad9fc9267aa42427a17a909925484b9d0a2d39fcec"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/expansion_identite_de_quartier_1.json"
-hash = "cb0823ecb97bf4e7133fe4af3564fc8f5f1d56a9f21165a37e06e3a50bb984eb"
+hash = "f00f12bceaed948d995b6afad71ec4027e7522665edcb5eecf8a378b10722a00"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/expansion_nommer_un_lieu_1.json"
-hash = "dd9af04ebce5330b59631669b9943807c4b944568d08731e620684d3e1e22b8d"
+hash = "4de5ff76158b76214a2a607967b24266f1bf67ed661b21f1aa20d379445d647e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/expansion_petite_caisse_1.json"
-hash = "23c51f567a746f287d1ed746cd3356f36f8871e56bf8f18a46c0aef9cef040e8"
+hash = "b7f98f38f4e7c5d03bd582b4f44bd96f68e3e7e81c873552201c3c8b23d44b53"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/expansion_point_de_rendez_vous_1.json"
-hash = "2fad64491b09c4e92faf59a25879e75c2cf35b113f3bc2bdb7eed37a98abf91a"
+hash = "6f9056a00a4f165d49108931f0a95ca6ca3c8ac5d55b091643bff8f81ca0f482"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/expansion_regle_visible_1.json"
@@ -282,7 +282,7 @@ hash = "4503935f01fd699273b0cbd3648da385f5bab8db674477e72b84b85848cfed17"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/premier_contrat.json"
-hash = "071a6a3eca96cbdf95a27c95c2499b818f0bae3eb6c05fd54d8890d9f5733b39"
+hash = "705247edada2954f11c9b13985f11227be05ddffbd695b54271884f4d9265cc2"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/relier_le_quai.json"
@@ -322,7 +322,7 @@ hash = "78de9e7805589734baadcf50675d3c1d5be6b7ffe681fff8abebc656e0c3683a"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/une_economie_qui_circule.json"
-hash = "442ee9df24bf12d409b53caef6115c90d72532623cf20c5b1b85d6a261c18b97"
+hash = "85902f060ba89c02517bc04211aa1fa5e6066cb8e2b65032636045bb6d93dab6"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/community/une_place_pour_se_croiser.json"
@@ -642,7 +642,7 @@ hash = "56c1427f84307ad9b67ca4c29e980adcec36076579ed15d368ec0264f232820f"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/chapter.json"
-hash = "786a069384b7eb8392950e891c40c5212128c2c58dcda24517392d717886a8e0"
+hash = "b2af182f0a22795affabb69cf2f35f055de4644946a55e754aa1f03ca89a12ba"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/de_l_autre_cote.json"
@@ -658,15 +658,15 @@ hash = "e0cb458825ec321809ab441a6d5e188ba3d73b38e82af42aaea6a1fad2a3fa82"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/des_yeux_qui_ne_se_ressemblent_pas.json"
-hash = "80456c7b337ec57efaa46045e8ec246661d2b32449400ebd0b93ff8e8e092aeb"
+hash = "db2bf6f2ae0ee2b7b0489ec6aadfd8a687dc8c3fd901cce80d39661f945b7581"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/faire_taire_le_cri.json"
-hash = "33cd77a3450815db05f7d648322cfc10cb551d7db16aefb48335f01fd93c7f30"
+hash = "0b04f505118fb2c66eae1ce3b526573b76fe7708367ec3a523c0012020cf00dc"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/habitue_au_ciel.json"
-hash = "da9ea9a4f4ee398bcd40c74e732bf19a09f967969a91fef1c9a7566834cee216"
+hash = "a5845ddfdf5e3b106f5036ccd13eab03c845ebdbdb09cf2047d9c5ad73787c9c"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/habitue_aux_profondeurs.json"
@@ -674,7 +674,7 @@ hash = "bd792c5badecda8b624db924e706af73b9b55c098e73f9d46a045e67be3af5e2"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/il_est_la.json"
-hash = "e6f99e0f816b3cb29a04908929b5d02db7c29466562921e91ef7530aa67c4bce"
+hash = "c89f535c15a61b04f234a0331a8d26b6a6c82e53d6c5a6288d2b20c1420ae050"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/ils_te_regardent_aussi.json"
@@ -690,7 +690,7 @@ hash = "822a9d7838f764e4943afb8534b2ad92a090d3aee59dc0d4b24fb563635ba146"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/la_fin.json"
-hash = "0728351b98abc5e7daf2b895e15ecd7f5c46616343dac4d71f92e3b3e1e4574d"
+hash = "86442eb154a5247c3fd8ab8cd158750b39e1311066545f66b4aca6d6b810eb8c"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/la_lave_devient_une_route.json"
@@ -702,11 +702,11 @@ hash = "ce270185cf944a815dd61651060bbb5ab737d595ea29db7b701029a02bb6b24d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/le_coeur_des_profondeurs.json"
-hash = "e9355f0abedf390c969582e5ca3d318924e93d373cff5e35f66e542388219ae1"
+hash = "068ead1a461690d7c67617cbba6d22fb0451e34c4dbe03ce9689681aa2ed7a2d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/le_dragon.json"
-hash = "4a92ad7931a182f34c64293cb15f7a98ee9d0c21337f8e7cdf491f2f8af43e07"
+hash = "f1684f1af4c127b3627c8319494b7066a52e1e0130082b354d76be254edea15e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/le_garde_du_bastion.json"
@@ -726,11 +726,11 @@ hash = "d78818a7a9216afa87014bbe584703f663a5c11225736c6d20175351f8ed3be8"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/le_premier_gardien.json"
-hash = "5d57e2cdca3158052ce3dfbb12a5d32011b98b26714d185d9fd9290b811c681b"
+hash = "f80b9d49470c251ba071aed07f0153984e17e8200f6e424a5d63d8fddc567d15"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/le_sable_des_ames.json"
-hash = "09a08d01cc592d7540750532b288493bdccb12c5f4a8c62294af14ca7f3db8fc"
+hash = "e439b244116612f262446319923c0adccdaf1817eaad5e80dcf75e45464d3f74"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/les_pieces_du_puzzle.json"
@@ -738,15 +738,15 @@ hash = "146b52faa054ad4de7155ac0105cdba29f27dcf45894243614a46038755e804c"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/ne_fais_pas_de_bruit.json"
-hash = "bc81e27c3bfa564d9bc57cf661f6e7cd76ca21ea76188d0586e03e2f3cafb311"
+hash = "5f50a2c060fc96e3ed51cc1359d235172502bc690e9801cd4e06830e13e044b4"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/parler_avec_de_l_or.json"
-hash = "7fa45e6131ac7adc72f0fbf2e7c3314e3106618cd51c9d2da157759417256a9b"
+hash = "aedb62b2da6684089d3790fa12b937f2c068408ad8641cecf835c3501b07fac7"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/pas_besoin_de_le_tuer.json"
-hash = "17df5705a562fe1e29e12df290a25b7314360fd82d05138d4acd8bc8e8cb97dd"
+hash = "e45fb2019e354a1bdc7ed3bee1da351238d034c1864682e18d8be6fcbdcdc8f2"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/pas_cette_fois.json"
@@ -762,7 +762,7 @@ hash = "1f240cc39c0b08aa3bd0244386e9f659cc2660a95a9db1415bf4ea19bfdb525d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/quelque_chose_ecoute.json"
-hash = "c2989e0d79970c428e081299d52f9dbc67d027057ac2bb5438f07ea486575d6c"
+hash = "22d1f2bf05cd745a93299752e717898185dba79975647682cf14010ff865d2cf"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/ramener_quelque_chose_du_ciel.json"
@@ -774,7 +774,7 @@ hash = "9f9fa687b44c2ffe8f209bee443a922e7d0b45fa0f923d1d5ebf3b324d26e071"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/retour_a_l_envoyeur.json"
-hash = "ccd1ea4bc80f5f428d70e9ce0948c0dd507d14a38b0cc2f60eb2bfa3d6e7a58d"
+hash = "f9a31d37da878778f563c499d082b52d1d177a2c081fd2b23c8009f8ea5e3c2a"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/revenir_entier.json"
@@ -782,11 +782,11 @@ hash = "94f62e1f53237e4ab3b0d3c9229c642d46345fa56424119a45bc45a2f01ab6c7"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/sous_le_silence.json"
-hash = "cc359a1010b161a9de1994ec61115f209032ca742f375217124dcb9e892a7a6d"
+hash = "33c1adc3f29f21567c7e87c4d6d74a7d04f650b8ef95d779d426ac1058d7650d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/sous_nos_pieds_depuis_le_debut.json"
-hash = "9dbc9e3798f24d7bf9748a20ed8a4ef1331822d8a361e0f0c8888408dc908a8e"
+hash = "fcfa2cefbdc0b9ba439f07ebc3884f55f184cc451e73ccd52c26f91be7040281"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/superheated.json"
@@ -802,7 +802,7 @@ hash = "b19762c1e3946d87f5b988e321012301b69de594871d2a2df912472b63fde786"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/tout_converge_ici.json"
-hash = "64b9b8afb7b5b751321d426615b6bb42cad95d9f599f38d486e955f765061f13"
+hash = "d2373e7f94af6d9fea3eeeb582457f2af86c6b6ad6df1ae5949d14b8dc40ffb9"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/tracer_le_cadre.json"
@@ -818,7 +818,7 @@ hash = "bf9be60796408647642148e463c88ed76c81085049942c073037f3c87b2f71d6"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/un_echo_dans_la_poche.json"
-hash = "99d32ce0b4e37037285b439c0467a6e7f52c7cd11512d9767b35fbef047b6dfc"
+hash = "1b4bd998a41967a8609a1910ffa1403f13cb6f3b60a67921c8d105a598838a55"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/un_fragment_qui_resiste_au_feu.json"
@@ -838,7 +838,7 @@ hash = "04dc52c98a8b05a76dadb2e61176daaa6c9f8373ec26b2f6f3fc5204573ad098"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/un_refuge_au_dessus_du_vide.json"
-hash = "ca58bdb4a377c26111f274281f2ff83d060d3eed0e746f0f885cc6fe77230e26"
+hash = "8c40e04b06f4d5f58525bfbd3f5b49dca6d268450be024d7a5fae16f6b3b77f8"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/une_chaleur_pour_l_atelier.json"
@@ -850,11 +850,11 @@ hash = "789e3ac20edf82cbfc457cfe0680b1f88e1ed0c5bdd564be65d62bad08b4bbe9"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/une_foret_rouge.json"
-hash = "0eef937e280fdd8e2a42ce6e789af1427613d5233c0064507fef18b19b488c08"
+hash = "e2c6b6d93fc15dfd331588eb9b124da3295f5e3678497112744291650ccbb821"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/une_forteresse_doree.json"
-hash = "8c68f97a468ea30d2efa6f221c62de6a475138ee70d4d4c720be719efb57a005"
+hash = "4704d72e50ce055cd65aebc66d6c4e5303ebeac9b884f4e493fa0357c4b997f5"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/une_larme_du_nether.json"
@@ -874,7 +874,7 @@ hash = "216c97403d6cb0c2a083baebe5da29b8a4d8e8157c846d8fc31e14db7381a372"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/une_ville_sans_habitants.json"
-hash = "1c0eabb8418617b690fc9d78bb0c98ee81c53e3e11e23d05b39f2a61d835427f"
+hash = "50a25cb5e7d1c4647412d04cf52b08e96dac3dcb6d0d6ccfe1ffefe44766fa97"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/dimensions/voyager_entre_les_iles.json"
@@ -882,11 +882,11 @@ hash = "2c675b33ff9a484f48195807155f04f4a630d09f7250a3aaa52862da4d72bc37"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/a_cheval.json"
-hash = "7cabc0cb46bbd754ab4845b10d5b09985baea935885d136cef7d951c7b107f79"
+hash = "495cf8b141937ed9c1501832f8f9021e937b91027b787c4b4411b271b76dcbb6"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/architecture_remarquable.json"
-hash = "ef31fabcd0173222647b1d2e32bb66599b478a7cf09f1d9d128fce3acba0fe94"
+hash = "d967ba5b816c689261ce88b1ee6caee15d933f9decdfd708861dac8d2a3cb03a"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/au_dessus_des_nuages_bas.json"
@@ -894,7 +894,7 @@ hash = "f8612c60d532fd01ad303f1dd22fcd492d3109cb5e6a2f00274a2b2a869bf931"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/chapter.json"
-hash = "607cc927b3ba14b4c1247f9c7d66641062f251976033d40a4d72d64f50a6591d"
+hash = "56647fbea0f7200eb20936032aa87e3c65d47f5efaa065ba40777ee49c7d62a0"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/charger_la_cale.json"
@@ -906,7 +906,7 @@ hash = "13305b3a910158706929668e6273e171890b0dad56dc92e8f75ce1d3e4604149"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/courir_vraiment_loin.json"
-hash = "aa256a37c175ebe566fe02fde3add03a35312c030880ccdaec03022788e481df"
+hash = "533f77fa0f4763216da393b616abc87990f34bbb66a5dfd089ebdf909ad49bf5"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/des_pierres_dans_la_jungle.json"
@@ -914,11 +914,11 @@ hash = "f2f38d4cd4df989b730d64c20dd92cf20907e6fd88062ed32d4192049db142ca"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/des_pointes_partout.json"
-hash = "75c379ca47e1425defaa1899c78844789b54695353f0b8a3141d6fadf6560179"
+hash = "1021185c0e064847873a19c7355b082f39696636d0063ba84bc24480293570ce"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/des_rails_sous_terre.json"
-hash = "e1ef7225a3fda5ab18c7fb288b1f336ebcafbb46d1a37d4a5783121cb5e90802"
+hash = "9306b918990437e6a258fdb9149897f65a4c15cb0ac825fd168a1be69fca6b9f"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/des_traces_sous_nos_pieds.json"
@@ -930,91 +930,91 @@ hash = "9287d5c12fc3c68060e109701730981c7d8b8ae3e71565c609fb42807063c779"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/dormir_loin_de_chez_soi.json"
-hash = "433eefc645b75e69bd724d1252ba87b541ddc22260b6b1c868ec2c814986c7ad"
+hash = "56b6f026ad5d944268c41f2ae85168e5ea156f1c9f1d43ae74e8b949283223f1"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/entre_les_mangroves.json"
-hash = "c6df67943d2b39cfdc65bdeb336eaddf1903681cb8c7116857e3d468ef55aa48"
+hash = "88536ee41b708e3d001b28a2570f69a3bc66a3757da5a387f3407b991f9db7f1"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_boussole_de_biome_1.json"
-hash = "ee7ec22c53c6b5a1732e7ed6fb33f21e5a8caf7a88ec3433d4ff7e16d38d3293"
+hash = "06439d556502a7269a4268e945ad717b49b226ea1c0bde363d1674691ec27425"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_boussole_de_biome_2.json"
-hash = "3655b86b09398adae17467610f436911b0141a400bc2b3903e1bc0d5b3108686"
+hash = "d6d9e5ed53f914980d385079140f73885ed057b51b8cd7a852819b6ebcf461ba"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_carte_locale_1.json"
-hash = "b9a4ebef0d543c25fedaf709f6f3df3af38a653fd8eb300c5f02f2a9b7b67539"
+hash = "c082b06876c33a4da8c640a089e178f850e3929d972d8f426483d416c36ff4cd"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_carte_locale_2.json"
-hash = "6327fd5c9dd5ceb70d2a3cf9c4b9b3a630b1d3720421bbbc4aa2bdd9e12768c7"
+hash = "e4b71de83dbecc06ea8de13e8c4d48fd07431f2fc28db5f3f1df0da3fe27b9f6"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_compagnon_de_route_1.json"
-hash = "b0ad858d44fa756952884782d60f5a2a9d6c09902dbc447ad59e79d82ccb9345"
+hash = "2bb84c3c81f8fbbb318ad0a9ce8568f3601534227e3f79ab87d550e320dfd584"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_compagnon_de_route_2.json"
-hash = "3fac680e6e435951a1e384df17ab0d8d969c88bf67243ecdbdaad1c65e2573c6"
+hash = "e1ceea047f67f0224212db80ff58e124114a4b4b4749af6bb628695a14445603"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_depart_par_l_eau_1.json"
-hash = "aab609c2c71df551281a3de77186b0a691011a0f9c9d453ac886559dfaf32c92"
+hash = "1b522e6c66148e272afde2c75331eaa5426a8938fc2c8b581f960a5b58cadc13"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_depart_par_l_eau_2.json"
-hash = "5529e6a743e624690ff2624b927e64bd84321203450d24bff459c72a98618e23"
+hash = "2db5da5fc770202bc3a428fe363574fa041432a36cac1100e077eb323b8ebbc8"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_nord_partage_1.json"
-hash = "8eaf82d7468c73d7361753add8ea360f6334c780d9d3598dd7fba6e3877c076f"
+hash = "82e529e697ff2befdc2e57eb0051df5a6445ca0611719976a23e9cf41d5d7d86"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_nord_partage_2.json"
-hash = "d2a062b9602657ca885f884490f850e357b28a0c545acf92ed0f87351d703634"
+hash = "14ab3af8afb00b756e18e103571b160ce6669aabe62e130450d78c31d8129db2"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_observer_avant_d_entrer_1.json"
-hash = "11e95758eb42671c82ff1834510139649a76c126040a23a01c0b476fcb9380ea"
+hash = "681c07307caf6659cb064a960ae5fea57c8965dda12005ca64e8e05b60adf98f"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_observer_avant_d_entrer_2.json"
-hash = "ef93dd5b397b2ade2b747a272c6e93d15adc758ab0ec9d3a70e2d8bd27eec2a8"
+hash = "a88116a07ce79a8479f178bbc311a0a8abdb93f913bc6cc68b00240172afc9ce"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_petits_souvenirs_1.json"
-hash = "1c893427fcbe558161a36b27dcb92e5d7cf34d6ba640e897a5ab7271587dc8cf"
+hash = "b1a2f2b8cccfcb913bef1314962a69e4baae1525e838290eb104acf101da6fa3"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_petits_souvenirs_2.json"
-hash = "0cd05eed47e6da212f86c5efe93498b3e9f7041278be993735f04a51010f1af8"
+hash = "9d6741876cb50b27aa1e05a206bec246872a39ab6772ce94fd15b7638ca37b53"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_point_fixe_1.json"
-hash = "a0834c4352ccb92b1ed9ee80c2e64e0a8eec8b1e7229c20e2ff4e4a0b6bcedac"
+hash = "62730ffaba704482c8b5334333e8baade076ad73b0e82bde4ca9f91ecc412e52"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_point_fixe_2.json"
-hash = "9f6faf1e5c229a64a965c9c50427e8610ce09a670a0c7eaf6d3ef1356466bb61"
+hash = "4829bfd15ccadfe5b1e1057e3d648b61c1a63f8b6ecbd493528ba7943f3f7822"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_ramener_sans_stress_1.json"
-hash = "2943682ed8d2052b8249c85ebbe5c981ca21ca7e7dc4fb9ec65c3c1cc88281ed"
+hash = "9674ca9c191b1cdcb22597175eadac7ad6f3de4d1831fb5a12ddf59f26b65038"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_ramener_sans_stress_2.json"
-hash = "9cec19b05885029d9f9c2929ed08d0fa7a13de39f93a299a6794313c8df2f42a"
+hash = "955dbec61a2828ac2ab4075a9400f85a5df430e964c57bdcbf1bbe37591ac995"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_temps_de_retour_1.json"
-hash = "df3f6fc57ea1f3070c0ee456c3f7dcb2a25fcd3abf455b32ea2ac57fbaa6ea83"
+hash = "86a9c0179c8a50fe85711cdb1be77f8a406efc8c9ee0c694d7c3c8370c4669f1"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/expansion_temps_de_retour_2.json"
-hash = "d8786a19d8fab203dfa49206293406511879f31c67876b7ec5cbd7cb061d7f3d"
+hash = "01ee25b439c11bf0c443093cb716bdb463b53d0675f5cdc5d1e8ef20eff8c9f0"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/explorateur_de_ruines.json"
@@ -1022,7 +1022,7 @@ hash = "705c97809fc09f985eed9b40a401bbd281c12c312a972068f328f9bd79250e25"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/garder_le_nord.json"
-hash = "3aa538f792e069662fbb392426dd8d42e7b88a8ad313fa76b10ee3395418d0e5"
+hash = "77efa0b4a491d89cb121aae504dc714408f8d6644fb7f859dcead5c8fa7e3cd5"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/gyrodyne_mecanique.json"
@@ -1030,7 +1030,7 @@ hash = "e07d1c1d131fdbd56c3c12f265376890de25cbc162a9251f458e24ce58749382"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/herbes_hautes_et_acacias.json"
-hash = "073cf1b21a02dba82af5ee50cce448b7e55f5291cb154c6324afb20efc93828b"
+hash = "5b7bbf40b7087639a5ea5ba794cdbb5ca26857c09cd6dbb8b80e515e229cbe80"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/l_hiver_permanent.json"
@@ -1038,15 +1038,15 @@ hash = "f9bd3b369c4c7040aae4ed875c26f97b1ad698acd969d40ed31b55a759636fb4"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/la_nuit_merite_d_etre_vue.json"
-hash = "c6fae8ad11486d90dc40754ef476de5026a3cf3b902b883c081d35404d0eaf19"
+hash = "f9b0376f80bdbb5a8cb976b750ff6376c39fbf2166b214c3b4519db97295dab3"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/la_photo_quitte_l_inventaire.json"
-hash = "39a5e61940168aa0e3d8e4448bddee47e263b9784bc4c25b78f63d2d64701522"
+hash = "f895647e07e21e9904339d7394d2fbf2c111df67af810ec8572d24d9be210906"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/la_route_se_mesure.json"
-hash = "b3ceee92a501cfd05a6d8815c576d38bf327ee6ed0c63be10bfbdea60f27c034"
+hash = "8b83f39e0750c805bcaae19d03bd405d8b2ed2d0d7a232ec0fcf71247d51ef2e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/le_froid_des_coniferes.json"
@@ -1058,7 +1058,7 @@ hash = "2b5c8b60a23e63579db0b8b15a601349317f14ae4961b139979d7bdf432f9d5e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/le_monde_bouge.json"
-hash = "df25d212c38a26aef0dd80ec626b42f8ec7586a9a95dbcd31de0191e8007effc"
+hash = "b825f248cfd23e147242347feba5b42ba6a605fa50f1acc02d86ca1fef564d79"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/le_monument.json"
@@ -1066,23 +1066,23 @@ hash = "59a6df8765a1c4dd0e3f705a2e19aec61aca3e7dd087247debf05078b5a6b052"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/le_paysage_merite_aussi_une_place.json"
-hash = "416ab4b66a70fe7355cdf65dd88e409f3600d656652d81eb441185fd7fb2e9b7"
+hash = "29b813e4a8e2235d7264edb4f931445cf7034874283a3a8f7620aff1229cd095"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/le_sable_a_perte_de_vue.json"
-hash = "58c96a2fae516f88cda146c4d860e67fcaedab36f109ca37a2cb436f46b613d5"
+hash = "8957a13cf84039dbcefd8821c88de9a5243ce53570414048f841286cc6ca69aa"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/le_silence_du_sculk.json"
-hash = "7ce16e621241782e89271aab8d9a1acd7bb23dfa0efadd62bcf2a192e6dd7a3b"
+hash = "15782605b31fd0b5d04333a26864c4bd2b8f27eb27859527881e865990185634"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/les_petales_dans_le_vent.json"
-hash = "6974e329106259bdae5d721dd26f5ac19c8235c8be4ce79031db91e9349ae07b"
+hash = "6be8de3d12592ef12413a9516cb43619fede7209622a2438a4cd7728fb29400b"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/les_pieds_dans_l_eau.json"
-hash = "e68477b54a58c510ddae83a6242a8929b8132bf914fb342cba93cdefc23f4621"
+hash = "446674737e0bc469bc3dc3eb3a260f211e80fd0cb7a26b79b7e6db9685799f64"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/les_ruines_ont_une_histoire.json"
@@ -1090,11 +1090,11 @@ hash = "d45d2e23ab9cfb6ed39e2d20494e8628a107d74ecde12de01d91928ccf07ee22"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/loin_des_routes_connues.json"
-hash = "42225e2e00d39376decdd83499baa5baf22377ccc259fa7b576d1d2a937a35a8"
+hash = "4b723b6982ffbe958d49b3485b91109bc3d89c79f7a6248e10b55f4f034d5202"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/mettre_le_monde_sur_papier.json"
-hash = "813b0f775abca11e93ea1d4faf90d19d1dac41d6b1aa62bd5669ce6915a00330"
+hash = "b62c8c1d74381b188af4557d9e796afa87e7c9f33e73383e1d9a3247928b0378"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/on_y_etait_ensemble.json"
@@ -1102,11 +1102,11 @@ hash = "cb01f4398b75d79787b85e6c6cb4fb6ea047f175c53ac1d75fb9d6f26597842b"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/partir_et_revenir.json"
-hash = "a929cf2a651842e3b19c0d70f676b1c41709bc9706f81f56e61ac89d31abac82"
+hash = "7c71aa5369cff6c8b67141eb692f1305150b5a05c8ec10612bc76a0ed5abf586"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/peindre_ce_qu_on_a_vu.json"
-hash = "4e65b3bdf999c73d96d94b1d14ada119198768ce9742e4a62fdab3379686e9e8"
+hash = "d62b2cd5fe9d7efdc336982487d31313ecea82792b7c4a2a8fcea79ec7fc2438"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/portrait_sauvage.json"
@@ -1118,7 +1118,7 @@ hash = "e53fa0b1c11d05092ace8e14a6aacb6b0f5a3e7d3136e36f944e0b78a8500864"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/premier_planeur.json"
-hash = "2eade166e863550fc5232f9867ce52809bf35fa670ecbbf5beee48c9369e9513"
+hash = "e8886d75255b26e0e86fb24d45ee6569edd61dad020ac4d045d92954952eb475"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/premier_vol_mecanique.json"
@@ -1126,23 +1126,23 @@ hash = "8376cf95a007921a58143c1ab5a10b74bef45fbf6e54659fe6c01782ee03d8ee"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/prendre_de_la_hauteur.json"
-hash = "ad7446a389b68dd689e89b6280f77529fd8a4222d389ca848b1a0fdc6a055604"
+hash = "18f6afda6ceea5c89ac67f007320b8ae2d69e895ead22d68c8034632cd8f2bd0"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/quelqu_un_surveille_la_region.json"
-hash = "fbc0c7f5690c5535d0036ee19f2b7bbe8b979508e36e9815088ec4641c4ba31f"
+hash = "fea78a64ef1b144e2d0331038d38a39de1fd95ac2ed9acebe0e132c60baab915"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/quelque_chose_sous_la_terre.json"
-hash = "75679f0b4ab2d73af60a10d3bd29929a5b0e0346fbe796bebd6c7dd771e79322"
+hash = "a8bc95f90a2e206ff2470700c3ab9b265b9a1ecb0d3fdc9dc032bc8450d7bb2d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/quitter_la_plaine.json"
-hash = "e2b0d98d8c8257809595a8743566be18a68a6344263fcc55dd37916a0a9b46d6"
+hash = "1190d2abfb7a5dbbb01a72d072d0d04fa52d5fa617c85694e7d90d722e364aa6"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/ramener_un_souvenir.json"
-hash = "db90f307515ba1627a9ff58004272010ef1560651971dbf164dcc643f05c79c0"
+hash = "a2d0b5a24701fb2507650f5a75c92a6a3eaf1b3ac4f7fe1e387cf6854675c241"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/regarder_sous_l_eau.json"
@@ -1158,7 +1158,7 @@ hash = "99503b436573247756134b6333edd3c850229768f9f847188ef0f2aae2712379"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/sous_le_sable.json"
-hash = "b63062f1190db3bba940a4c733a37cbbb4cdc980f8ef2c93022f04963b824227"
+hash = "4d87b33c82627484c78dc1de40e49f846f90f061c36004772bbab8fd0eb61f85"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/sous_les_arbres.json"
@@ -1166,7 +1166,7 @@ hash = "a8d04ef042fa9c0a0a56d259b1ca66a5f0d441117fdaae394fa0f6e6f7ac79e9"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/sous_les_vagues.json"
-hash = "1d323ff63dc6aa52884a37dd6a6e148cbff0f230cab9f70a2d8a8bdb3c1084e1"
+hash = "3b4f787937018af3ae2c0f8efb0abace711fdd224bf3002a99457adf7bb0bd55"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/suivre_la_riviere.json"
@@ -1174,7 +1174,7 @@ hash = "ff87d4bc29145554398129812f0f2dda1ec51b0b535243ddd3f8e9b9f2643991"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/terres_rouges.json"
-hash = "4d2ae07e70d272a5bb77e164708fa6b92e976a2a6456361a59ff80e7d2e6f7a7"
+hash = "59d060e6d248d24c0f36c5435469e27c4e9ec78334e67d8fb96aa05aa877d65f"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/traverser_a_la_nage.json"
@@ -1182,7 +1182,7 @@ hash = "f8627ec4b1bf06f085ca0b8fc913ce318fadebb09d7de424dcdd8e2bc9735c97"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/un_abri_dans_la_neige.json"
-hash = "850b9a063ef0c7dbcbae8b9fbeffa29399f9ad89103217c8d7a30144272361df"
+hash = "dc335af758fdfb473c403a2e5c579729514fc2203cbf27133b7a2aea50d4fb05"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/un_endroit_ou_accoster.json"
@@ -1190,23 +1190,23 @@ hash = "6218c9dbec6725f279b49211e99bc7765883e4f58d3809f3b99885bf2255397f"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/un_herbier_improvise.json"
-hash = "5086dc8f30560040f4a3be9ed364c7ecb0b3ef633b288570c906059d01f78d63"
+hash = "4dffe94a1784666249f3e6602faf74b029432b5bef2d2bd438190eea8964ba18"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/un_navire_qui_ne_repartira_pas.json"
-hash = "bdbf88af2719a5dacb856ff2712abc2fd372c55e496e2c0038fa78e6bc4a8514"
+hash = "02b07817e8020363d1886e5932c7076e4a65232289cf4deeb47c145615495296"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/un_portail_abandonne.json"
-hash = "fb85b72f567d022db8059440529df1e0a57748f06753c2f9d4b49edef70f91ad"
+hash = "96b08ea17382d88feeb2019158d89a100aaa8354999d6ae03445c9234b3df63d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/un_village_sur_la_route.json"
-hash = "f3701566a069ec3cccbeed212b648b5c9c68424d3e1a69e501c96ec94f804348"
+hash = "f5cc1f76864773db6b59fd3cf840f19ffc7b09b36e3bbf6dd5bd99542f66b636"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/une_cabane_dans_le_marais.json"
-hash = "652daebe8aef6d85d5cb854295003f551bd6632932daf5e54ef8e11abb4434f7"
+hash = "78e6205ef5eedf5a4f96067ee0c7a52f030153be1c4e74bfbaccbccb25ce547b"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/une_grotte_vivante.json"
@@ -1218,11 +1218,11 @@ hash = "7f071dfedcef8d16cbe5576fca1c768fd8fbaa44560bd503d3017edb9bdb7aa7"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/une_rencontre_rare.json"
-hash = "6c771bc60178726e8602b17bbec8875591191951d3235c420e3f932fce64fe25"
+hash = "8fe3781cf3eddeed7b47edc9372248866a89f9439791e7869e836221213b7613"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/exploration/une_structure_a_photographier.json"
-hash = "026203712642d7783c9737dae30abf07ba2bec6cefaf4502da9622c1ad02071e"
+hash = "770f3f874e8f15aab6c456d96c071acea833f247ba2669ffda6345887816f2e4"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/food/a_boire_aussi.json"
@@ -1630,11 +1630,11 @@ hash = "f8334855945ad552b2fb01c71940a615026e68b73a56d1fad1a8d29277715821"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/automatisation_responsable.json"
-hash = "c9136ff3df2313b2d96071f01821bc3c926108d9775ddd6d060a1a64eecdd877"
+hash = "ef7cb0d514b6dcec4061850ef86460d8fc8552bc4b8a9df60d98087fceb20a82"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/chapter.json"
-hash = "dad5f0386aaae69766341ed9e0a4820e6573b169139a1300996ac9a16f0846d5"
+hash = "b5fbe6430dc61b6a318b854b68bd23350b9b1fd1231fe8b7e5340149082d9619"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/compact_sans_etre_dense.json"
@@ -1646,39 +1646,39 @@ hash = "f15fe255f5dd4e311d2da0da14d59dfa4631f9613d94f505f338f2642d57be5e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/definir_un_seuil.json"
-hash = "0ce33a919fd64718785e1265d86128ea1bb6aa1a599d111508d02111f3443245"
+hash = "0ac66826d9f2fc8d872e9bf541cc5a8e97d406110432a2f0177b01c855fd4a00"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/deux_sites_deux_roles.json"
-hash = "0b394e325e2bd8f706801c24da453a6dc9fca4821d0cb70089348dd3c7b7b302"
+hash = "15dbc3c90834038de112c5a94e6c24d6baf4c54de0ee9a284d9781449eedd65e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/envoyer_un_signal_plus_loin.json"
-hash = "77cb76addb2a4aa99b7d8fcd7f6e61c0ba19dc6c28b24754c0344e9ef1fa18f8"
+hash = "b21c8d2d4df6c0629ed455ddc2cf83fbd54dc03970744f1fc19e5fec70a270ea"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/grandir_sans_tout_casser.json"
-hash = "bdaddedae5bc1c4debef45f91b06cff3ac167e8368a759152b655cc3d440e118"
+hash = "42e0a3d9efb683ac6e302da985efcfecc049c93c0327a31973b669c47afa4065"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/industrie_distribuee.json"
-hash = "4d0b7c0e99b9beffd24a16f03707595507d79120b4d18504471ff28372098de5"
+hash = "826d0f584fa6bb19ee145af8866bfc849ebbadd60619e3a0dd2aff22c3d144b7"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/industrie_modulaire.json"
-hash = "26764e16872ecc05344d9344383c045575409cdad62c775535832ca4d64137a1"
+hash = "0a9de726f1eefb4415233373cc145794e625b10f64370d5359a6955536d73d30"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/ingenieur_responsable.json"
-hash = "56f1bad8cc84579f00ca3ea74f079c2571e324394ce9700678148021b4a872e1"
+hash = "30fb933170b47815b14f5bd6efaace7b3d7c89ab53c790c40891d259975cbafc"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/la_specialisation_a_du_sens.json"
-hash = "e656613ab86a94435d2fecbe37f50e787c4a548b84d278f296c0a9405cec3b68"
+hash = "6784f6a30e9897343b9340a3f7fc0100c0a604a7979b73ee80fcad7274b6fc6e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/la_vitesse_n_est_pas_le_but.json"
-hash = "bfd6f8cf22590a5435da4ce915860b2b83945af64994932d747a54b6a3ad7b98"
+hash = "f68a3280a04d7c7fa8efa6bb156f28e44d844236d1eff80cc5fa78b6e25f0692"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/laisser_le_temps.json"
@@ -1686,55 +1686,55 @@ hash = "4e44c60a0df97d21cac362644bec5e07deaaafb79d9c5be273ec6dc02e388431"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/laver_sans_surveiller.json"
-hash = "9a58868fead3d97af19d85298ac5dcf02dcee1df052151218ce4afd41d97de60"
+hash = "cc3fb63213b1df9e3ee5bc653df93dd2a3ad20f47544581f1e23bc199f96e649"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/le_controle_a_distance.json"
-hash = "a17ecdf47493101acb1262e3f4cf32839ac7a6cfa0299e5d663e5f8c3bf1b937"
+hash = "ed59177496504c5630308a4ae1d9216bda7df96a2d2b97063ec3e7040034986d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/le_moulin_travaille_seul.json"
-hash = "58588e72d1e8df9d4501073b1044d299e99539db83c7006593bc3624068085b9"
+hash = "9457114be941c78e237f098412345fcaafb7895f68f3a189c21677cf24d007e2"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/le_trop_plein_n_est_pas_un_systeme.json"
-hash = "47f977ed9e961019d1efc9c4dc878725a44ff2a9a587fd404a6a39fa79f95db5"
+hash = "64fbf4eafbbc48b4f06575c65ffd37dc1d2e050704f2b9e36212b858a76ab4a6"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/les_fluides_aussi_ont_besoin_d_ordre.json"
-hash = "4a5024ac17cc1da2f8ec400c4d0a3850a674c2117e06ab83d3be095ac0bbfc5c"
+hash = "427666d8e3eeda435212722aee90c6709f1101b510292d2c39dc9fd7fbeb53fb"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/livrer_plutot_qu_entasser.json"
-hash = "a0276d7df52437d7bd42f7a120bcd55a16a23be09c460ec6a6200e951b3689eb"
+hash = "266a6cafe0d309bded11f916e8125a6c319dfbf521cd234bc289c36eff913e32"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/logistique_de_precision.json"
-hash = "c208287a60e142f4d8932b195abba47d073d518417367238972a1c39f839e55c"
+hash = "82c71ef6c9ba4872caee03f79b4cdbe0fb1f84f58269476f60d0b80b1e97e214"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/melanger_sans_rester_a_cote.json"
-hash = "88d707cae78648db73eb1e47abd3a65b43cd47c108472e9ea21ddb156274f40c"
+hash = "4566298862f0048a66faa434f6231b8f264ae0ab88b7a445f494d501a9dd0207"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/module_d_energie.json"
-hash = "3dfa98641bfc4d8d3dd82ca472c3abf748b37c9a76dda449084423b99ec6ec7d"
+hash = "a439467a40598e74788f0745c1b4a15b044e03d6c17da606bd1a881a6768055b"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/module_de_controle.json"
-hash = "d1ee920615e4a4f9f01207bd835d4e64d8555e0ce5c299f49cf56391b6357cae"
+hash = "c7c299ae683736a12f7977d05146418bac61dcecfcf31152002f1d0139d29b91"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/module_de_traitement.json"
-hash = "e98565f4b79350a564a87c260a5a4edace301b9dc4b9b08744c65fb0ec079856"
+hash = "02519388c90a987cc27779085e741d6892a436d91e75fa61c3f052357dc3911c"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/module_logistique.json"
-hash = "9370e8e3383d5c9a54cddb8a96789d1e315d40e57172267f35e32a0d56884119"
+hash = "9bb40f92730356fe3132c048f18e7a97023d7f9ce30d23dfc5df7d27bac63775"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/observer_sans_toucher.json"
-hash = "fdd13fe13414c20a3d52bc09debbaa47571fa0361edc165d1e7deab642b46cc2"
+hash = "bf924137b65aff6963c6402b7d8ae37a7567872e05cf483538e5dbe1508ff494"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/on_coupe_en_partant.json"
@@ -1746,7 +1746,7 @@ hash = "90b0dc089ade3425b2746d814fa7ea40827668b201bed031b79fcfd0dee4ebe6"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/pas_de_mega_usine_unique.json"
-hash = "0285342fd2e34c026132acda71303672be92ac4b46bd5121f32e34a8bda46334"
+hash = "bab04457c183c1b750d2d8d28a7a5f82f43e9c95ceb324108cd79505a08b447d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/pas_n_importe_quoi.json"
@@ -1762,15 +1762,15 @@ hash = "93f921d93c6f089ba714027f524e70e4e6f4cad0f34a8fd7c73ca09d3f6bc8dc"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/produire_a_la_demande.json"
-hash = "dbc677e4b36a20d305788461efa404178c2b9bc57ad20f9de0d87584aad73f13"
+hash = "ac1ea478ff6f662d3fcde6a0d8b6fd72e076d9e1af56c21ea764a7fd1d0ca824"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/produire_ici_utiliser_ailleurs.json"
-hash = "a1fcb9c7c92026389846fdcfa41f85f99d7a571bf1558ba5f32fe6ea2cff6045"
+hash = "c6531a5a17d2d930b636aaf3b0cccba536a051d8f34c6b9233ae82536890f085"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/reconstruire_moins.json"
-hash = "e6d575294bde2c5f7d6b1e930db25b9e5b8b8db3a67cd738b5ee14550f902ef6"
+hash = "7937b2e7501501ea9cf6cbe58c57beffa8f1140421d32e27b28952b59fdc3c73"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/rien_a_jeter.json"
@@ -1778,7 +1778,7 @@ hash = "7dbaf36a17abce130c3e5f1e3a233a93f480d7c9e48853eba9359319ad4f22aa"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/rien_ne_tourne_pour_rien.json"
-hash = "99b8eb507a6d14628765da0bf37ae479d90f37692dfaac20e95b2dd2d1588387"
+hash = "7fc3e0b36ce5d648cea90cdc200fb71d77b4afc3e3425014f470ce039ee64d49"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/sous_la_limite.json"
@@ -1786,23 +1786,23 @@ hash = "aac426f4b37768c245430de00912a034a8a7cba05d0c192fc81f10afd73b8cf2"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/stock_local_limite.json"
-hash = "e1d5d93e0100dee7b7de36c907154cb29918f5bf4941f4956847c7a3f37d6b8f"
+hash = "90a8b0d1fa9dac9f46615288a8801c8a49385b90c0743829fe6d847bcdf2ae44"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/suffisant_c_est_suffisant.json"
-hash = "a83b57e86534e5f79427d897fa3b23a0d9ca3445d402d0728f8f7d894731b440"
+hash = "7ed6a2fa05fd7693cd19c5cee18a3eed1b75d067ec81930346e24fdab1a9cbce"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/traiter_pres_de_la_source.json"
-hash = "6a959ce8d9e9d70538d525b200c255f85309bf6b278c681c17bac0210a97df87"
+hash = "4f2f6c5b45ce06edb83d5fe5dcbb08385639c24817ab3759bdb879921e852ee8"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/transporter_plutot_que_dupliquer.json"
-hash = "f449e4ca12f5c96709f2b9c83a1b53d5860db653e6bf6b6b55d0861a56a093c3"
+hash = "83938d2bcfb896f432e7a3646e2d6ce252ddc57846f580e55a3bb2cb111dcb8d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/trois_lieux_trois_metiers.json"
-hash = "f0167364374e372bf23b6885c99eb5b9cb31bf310f7f4648c1a0c372bde9661c"
+hash = "d1ddaf4e0644212fc1b7d3810e9f2990703b28933f382e299637e91ebae2778d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/un_atelier_loin_de_l_atelier.json"
@@ -1810,19 +1810,19 @@ hash = "c349334a16bb0e57a7474edb805bc0728b7b54e3c5d47ba0fa3fbf2c11994939"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/un_etat_qui_reste.json"
-hash = "cfb2fc0695f383df689765a13257b6429c0799680ffdea20aaeddb26a49e92f8"
+hash = "92a3410cad20e7e34685ffc163b3c39c9aa9760bcf463f76deccdd9127408baa"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/un_item_une_destination.json"
-hash = "4b8e15255d83d28121e2bed04d5efefa09ff37a018f71a3bb78f8ad1ca0ae72b"
+hash = "c60bcaaeb23bdb2b1a3c62533459af77da13b37a3fdc1293ec29432cc6cce432"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/un_site_peut_dormir.json"
-hash = "55563d4b70885173598f966b9f7e1aa9a2dc857b17bfd9850190da30151eb0f3"
+hash = "516eff0020f57093c7fe634f3052b9b2aab9846012c1af1de0e791c28293e45f"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/un_tampon_pas_un_entrepot.json"
-hash = "60d932d26c252f2175674be6c38da11cb1a553c119704b213f0f31e1312107a5"
+hash = "144e685ca9c301a2061d5c6a40292a7e440e8bdae041a1e2ed22154488a03eb0"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/un_vrai_interrupteur_mecanique.json"
@@ -1838,15 +1838,15 @@ hash = "1d864f946a0d53a4bc2f2cda99425e9f4badc596e21a23665bc0203f213d31bf"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/une_impulsion_suffit.json"
-hash = "1342407b763b60a26394763a99f3a776e6f36fdf738cb1dbf38a8eb93463b39e"
+hash = "6b08625aef52527bb1f29163a3e76f4b4e7db4b193684ea33933eeabb3cae9ce"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/une_ligne_plusieurs_produits.json"
-hash = "ee400ee403647ba424aa67051067f3cab7c2beb7a8a0f443c9e3d95cb1657646"
+hash = "d0348d8e80d68a1adf92558f7ab2b11bcafa317ef5c25f3e7f9b3b12342a73bb"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/une_panne_locale.json"
-hash = "53a09c17f4031926726a65d472a24dc1a3da0e87b7b02764e225a751f3ddaaf7"
+hash = "32324181577187e67e7fd15aecee3cc4e036281777575c2d40d19866bc8061f6"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/une_sortie_reguliere.json"
@@ -1854,7 +1854,7 @@ hash = "ed2c0149cb41c8c033b5a6aa60835e795620cfde73392c2d89091881784fd394"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/industry/voir_le_stock.json"
-hash = "deb677687d5134562a760317c0bdd3743e48216528c27cad4191f3ea9a8a87af"
+hash = "47cd4015d285a4fb79cd9ef1b5404413c16183f0512037ade2a7fe810b19ffe9"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/life/a_plusieurs_c_est_mieux.json"
@@ -2098,15 +2098,15 @@ hash = "e934ac62120588385e70a631738c89c1becd4d233ae3c5e672e2a83d55b8e7f8"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/attendre_a_l_abri.json"
-hash = "25257f563ec094ea810465b02703795e9ae2740a932286fd0e34a2949dee98b6"
+hash = "ee6126a886cfd6bd7d0d92484f3736fc68e54a3eb9b2548b52b1c7357d7aca32"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/chapter.json"
-hash = "74089740d3ac2c0a89da4cda265dc3aa264acdf0e8483a5d15cc1e4de0e904b1"
+hash = "aca9e100b7068d4e1c9063f517039d4a22970c598b1b22e71fe895f50e515dda"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/charger_sans_main_humaine.json"
-hash = "f511fa843a715a5ce7dc680c5afea790c97cdc174cf9916eb9d40f9c9bad257f"
+hash = "39348bea8e2eb891ff0b0f02d6df2e2940128dec26106704122990456abc9ed5"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/cheminot.json"
@@ -2114,43 +2114,43 @@ hash = "0a30042ff072726bcb09f2b4a21fc1b0e244d334dc2ae91f3b053ba46f72a525"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/correspondance.json"
-hash = "1b0bae3bfedd2d250cfdfb5b78f027afd149aecc6fcc9bf36e5b7b9be5ee9fcb"
+hash = "cfff626c44700eb4146c0921ef76367b72a6d3a654da67922db369d8be6d551e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/de_l_atelier_au_marche.json"
-hash = "1a7e13de314a5bf647aa3a428b106ec6ce2044ea12d907d5a20967d86745a5bc"
+hash = "68faedb732bad4578680c694241b8a26f7effa0ba2f4bab1daceebfbbffa763d"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/de_la_mine_a_l_atelier.json"
-hash = "d3cec447134e1a54dc68ca45de4af264b147711dc4d9fa8ea07ab003bf1a17be"
+hash = "d9faa192c7a93ea7382d97079cbe7d3a4075f243852ee15135d7331d7c9913c1"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/decharger_a_destination.json"
-hash = "a6708334a61344a20467c5b46b31dccd5adc3354f6978b749271535651b44ba8"
+hash = "c36ffd8ca93fd4fdf5164a1c8d763b521c28d04d3eda9a60c0341a2172e1b7c6"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/des_gens_et_des_caisses.json"
-hash = "dde5fc8cd8ad44b561cd98f001a84ae7081191a32571638f3bb25405b4132f52"
+hash = "c28a9b75eeafed15c61d92d20dfa6c1627517d302574307899610f782e3fedc5"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/des_roues_sous_le_wagon.json"
-hash = "1fd9c4752c8ef7dfdc377267b236b1f9263bdcd7bd0c15e85dcf857a72969b87"
+hash = "5788bafb3e41dbf83046ca18b94fd1ae0ba474b9373774db90227dd4638ba9f8"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/deux_chemins_possibles.json"
-hash = "d676fb95e14075410db4c21d4129bfe8a5989aad55b9c3c1b14640f9789b5120"
+hash = "11734135ab06e282a8c2a76fbfd8026430acd36e51bbcd23108000b01eb9e494"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/deux_lieux_deviennent_voisins.json"
-hash = "6b39e605ab9da510d1beb9f762d4ed1f8a9defd6d684ba128487fb418126a283"
+hash = "42c2251cdcf88fa62de2de7662acbfc0ee60695b46c4433178e37e1908fc3acd"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/du_champ_a_la_ville.json"
-hash = "9a8ebdc0741b883deb8df2aa513e28cb78d247524ed12ac4cac0bef64e4069ed"
+hash = "6f6ca8a7b55698a111b5ba3a8d062a956f3d01a63fd3f550388cde910581902b"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/du_quai_a_la_gare.json"
-hash = "7b77b6c28587272f8b7de13d67fa06a8d56cbbe1df5b5d5dd17c1ca0c86d233b"
+hash = "fcbeae9d28fd47a4a9a5a1e0e263f390ef13f66c438834acccec11582afdc380"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/ecrire_l_horaire.json"
@@ -2158,23 +2158,23 @@ hash = "15f4f3f5865d0e206cecad25e2bfab2f7b634bdd6a8283f36598b183a78e9f1e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/la_chaine_traverse_le_monde.json"
-hash = "f46d4565da887bd9b7827c542ebc0fbf33ea0e27d9071adabc450a26df5fbe9b"
+hash = "7f596e63fb9de45d24a0723c76052bc506079224aaeb49e9d2b6e575a3f3e987"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/la_premiere_gare.json"
-hash = "894a82aa87bd2b0f929b3fed7b67ae73703166ffcaabd8257c22d9f49785ff4d"
+hash = "20f9cad4a29582c652d479dd2b2950f2b321aa568f9e5fc043372bc6fef66251"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/la_voie_est_protegee.json"
-hash = "12d903619fc308cf66917fa2ff91b1bb2e70b01405307546d9ceff85661abc69"
+hash = "455fad5606dcf60111f3019a3dc4d5aa5f4a67fc6a8ddfcfac7714ab3e79885a"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/le_depot.json"
-hash = "0dcfce961c3684b9f70251d542387106a73a34bf9575d2b4a44b3e36aecf45ed"
+hash = "093662bd90a52b3d10059c26c47a5febea761d68fe4445d1292d6bce4bf9056c"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/le_stockage_vient_au_train.json"
-hash = "c1ca5b93e126d7d60b55e9d5469530f712ec41538334791c4635e24f69e64229"
+hash = "cbe54b9598346b72df710f7bac1af48d3141cec5579fc9c82e636799e1c85dff"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/le_train_sait_ou_aller.json"
@@ -2190,7 +2190,7 @@ hash = "8b270dddbb8b0ca4f2c919317869360585202d3325995a64cae3bcd04d0f1434"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/monter_comme_un_voyageur.json"
-hash = "539c75916ba3c5067742c5bde35474cf90f2de901573a63db521014c82f35b53"
+hash = "70ec201e4e5b7df7166d417e46e42f2330e2c448f19906734b5f4202506ae034"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/observer_la_voie.json"
@@ -2202,31 +2202,31 @@ hash = "25abe66321debec86c9ae90e25c0415f21e85e628fc7d9e1a058bac36b6f9c20"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/poser_la_premiere_traverse.json"
-hash = "566cb84531d32907059e20a127604048f1107b439ae753154f9e5383bcd7d604"
+hash = "d5ea63904e6aa3420fba7d03d65d52d06ace25634b93ee00f25453191bcf3244"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/prendre_de_la_hauteur.json"
-hash = "2f102658ce8940afe4526434e0b4848fb805a2e5a57459351269b1fc4b1e8c6d"
+hash = "ac039bb19e36d6928c31ad0ce01676b7447c2abb2130e51fc23c46d039cbbf25"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/prendre_les_commandes.json"
-hash = "16a1a8c2210450a70876f5a2dfe0ec242ffa5cddebe327e8f0da4c8a4698074c"
+hash = "50119a001c73b5317211480478ccf574095ced9136504150f44cbb5b2d6c0111"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/reseau_regional.json"
-hash = "d03229db303106013239c5dc9c62c59562f425dbeafa833a54b6ff4cf33003c0"
+hash = "734fd46eb19946ecf461565d5f17bede47704ad7c88a0cbe89315fb2855cbe44"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/tous_a_bord.json"
-hash = "701851502ebdcc5bfda5fab7c2cc3eb154e18ef3c3132730e34236154d55e3b3"
+hash = "0f41981b7798a5f507c396334286dc455321f93c9ea0f293eefe9ed350980e9c"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/tracer_une_ligne.json"
-hash = "35aa7cb5c1e8cc245e1763753d5446f5c451a51d7fd7d2424fee107f8438a064"
+hash = "6a3e214813735002e2004b412e1e233f59442a1178201a8eb23154e84a0c8ea6"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/trois_arrets_un_reseau.json"
-hash = "88a886ef433c0b99396bc7e837614198fea5d56dc3bb7cd451f4ced389908f02"
+hash = "8efac2ddaeec5e7c5654070024695a1c1262907d291328d13c8834a4fc5f439c"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/trouver_son_chemin.json"
@@ -2234,19 +2234,19 @@ hash = "bb9051b502326902573304fc16028be9d6c5c8ff1effdad1bec3895d94001f32"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/un_canton_propre.json"
-hash = "ddf607016dad88c81a276f10c0cbe6ffecffa1c39a31a3c039f04e8c40cbe9af"
+hash = "babfa833ecef9167f81e0fa4bfc93e30daa8770a914c7e5cf7a225be3bac2da2"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/un_coffre_a_l_echelle_industrielle.json"
-hash = "f70666567b2adbd966699211f5e0010785a31e4f0d3a2ff910860dd5c8dc7b0f"
+hash = "dd048e652611f62dd051e215ee8e39d4bb23afafcfee274c0a43bee778fa91d9"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/un_lieu_ou_s_arreter.json"
-hash = "f88d314c8a6efffadd4e94777a1ae66571ff60546171a3c7210d3a21c757c83b"
+hash = "a0b4c0c367a1ac0554099fc313e1a99aa7b2a800d13af7d6b335844e6c55376e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/un_quai_qui_ressemble_a_quelque_chose.json"
-hash = "002163f44f056e45d2fe7e054d47b2680f09170096793fa350883fd43f13d3b3"
+hash = "04fce54dea12448576432752a3cba9ba750fe3a137036736d714f72af518b746"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/un_reseau_lisible.json"
@@ -2258,11 +2258,11 @@ hash = "14215377973fbeb667bbdaeb252239fa9e5224759036978a9e36dd7626769de1"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/un_vrai_wagon.json"
-hash = "3c0051ab39b22a1f212e9a036b5d25f29c0e8f463008e802056ac287fdb53df4"
+hash = "5d2410bacd184fa4e33241cf544499e1afca7e382fd1fc56e741d5d7ccf16b45"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/un_wagon_qui_a_un_metier.json"
-hash = "7f04409b9a650c466b09b1e28dee8a6ff1cdd34bfc8f9d40437a57008fb0ae67"
+hash = "18965b733728f0ac71f1340875c514daec8eb9ef7c1e87822da207960f6eab93"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/une_destination_de_plus.json"
@@ -2270,15 +2270,15 @@ hash = "6a3c2fd0978a915c44391b317ddc1cbbbbbbff1f14ac63be07571f9ddf64a158"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/une_plateforme_logistique.json"
-hash = "2d39129470234ba0b1f06219e98dcf722892685f559875a7cd3d0edb15eb51b9"
+hash = "424f9a9107921f76f1b80fa28e4cd599df2866ab3f1d72e142cbc7fc36ec184e"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/une_vraie_ligne_publique.json"
-hash = "86244493020f44947d85f5e77b7f418ff9d68071a452699ea8a9889de5844dd6"
+hash = "572261ed3cc2ba1782e02d4e895feb943012b1021d1e24fcf24d039ca7534259"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/rail/voyageur.json"
-hash = "ca17a56263a9cfd114544a230b332744a2a12f390183fb78f5cc8ad2e61191c7"
+hash = "e20c2ec0ab9989a6a836e4d80a569b51987579628235551b452ac4eb2ba8a751"
 
 [[files]]
 file = "config/embersquesting/books/main/chapters/voyage/chapter.json"

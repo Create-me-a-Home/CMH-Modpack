@@ -4,8 +4,8 @@
   "description": [
     "<lang key=cmh.quest.life.vie_hybride.description>"
   ],
-  "x": 6.0,
-  "y": 1.5,
+  "x": -3,
+  "y": 5,
   "size": 0.75,
   "shape": "circle",
   "deps": {
