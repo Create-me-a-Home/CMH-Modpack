@@ -3,7 +3,7 @@
 <!--
 Conventions
 - Alpha and beta: experiments and feature drops. An introduction (the experiments made, the goal of this pre-release, the direction taken next,
-  how to update), then "### Added" and "### Removed" in full but briefly, and "### Updated" as a count only
+  how to update), "### Highlights" (from 1.2.0-beta.4 on), then "### Added" and "### Removed" in full but briefly, and "### Updated" as a count only
   ("N mods updated (full list in the X.Y.Z release notes)"). Empty sections are left out.
 - Stable release: everything since the previous stable release, merged by theme. It absorbs its alphas and betas
   and reads on its own for a player coming from the previous stable release. Updates list every mod as
@@ -344,7 +344,17 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 
 ## 1.2.0-beta.4 — Maps and Milestones
 
-This beta changes how you find your way and follow your progress. **Ember's Atlas** replaces Xaero's maps, **Ember's Questing** replaces QuestLog with all 533 quests, and **Ember's Teams and Claims** protects your builds: waypoints, maps explored on a server and completed quests carry over. Keys are laid out by family, and a new wiki brings the pack's guides together. It also tries five new **Farmer's Delight** add-ons, with the ingredients they share with other mods merged into one item. 87 mods, resource packs and shaders are updated, among them **Aquamirae** `7` (a beta: a rebuilt Ice Maze and a new dimension, the Maelstrom) and **Streams Reflowing** `3.0` (a pre-release: faster stream planning, natural banks in new terrain and currents that carry **Small Ships**), and the pack moves to **Fabric Loader** `0.20.1`. Read the steps below before updating a server.
+This beta changes how you find your way and follow your progress, and tries five new **Farmer's Delight** add-ons. Read the steps below before updating a server.
+
+### Highlights
+
+- A new map and quest book: **Ember's Atlas** replaces Xaero's Minimap and World Map, and **Ember's Questing** replaces QuestLog, with all 533 quests. Your waypoints, the map you explored on a server and your completed quests carry over. **Ember's Teams and Claims** lets you protect your builds.
+- Keys laid out by family, so no key is left doing nothing, and a map of your keyboard on F10 (**Keybind Atlas**).
+- Five new **Farmer's Delight** add-ons, with the ingredients they share with other mods merged into one item.
+- A model for each of the 114 served dishes, with simmering soups and steam, and enchanted books drawn for every level (**CMH Served Dishes** and **CMH Enchanted Book Piles** `1.1.0`).
+- No more 30-second freeze when joining a world (**CMH Tweaks** `1.2.2`).
+- A new wiki, in English and French, for the pack and its add-ons.
+- 87 mods, resource packs and shaders updated, among them **Aquamirae** `7` (a beta: a rebuilt Ice Maze and a new dimension, the Maelstrom) and **Streams Reflowing** `3.0` (a pre-release: faster stream planning, natural banks in new terrain and currents that carry **Small Ships**). The pack moves to **Fabric Loader** `0.20.1`.
 
 ### Upgrading from 1.2.0-beta.3
 
