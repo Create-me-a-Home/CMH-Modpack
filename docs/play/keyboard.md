@@ -60,8 +60,8 @@ Only the keys the pack sets are listed here. The other keys keep the defaults of
 | --- | --- | --- |
 | New marker (Ember's Atlas) | T | T |
 | Ping (Ember's Atlas) | Mouse button 5 | Mouse button 5 |
-| Rotate preview (Ember's Questing) | End | End |
-| Preview missing (Ember's Questing) | Home | Home |
+| Rotate build preview (Ember's Questing) | End | End |
+| Show missing preview blocks (Ember's Questing) | Home | Home |
 
 ### Chat & voice
 

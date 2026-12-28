@@ -60,8 +60,10 @@ Seules les touches que le pack règle sont listées ici. Les autres gardent les 
 | --- | --- | --- |
 | Nouveau marqueur (Ember's Atlas) | T | T |
 | Signaler un lieu (Ember's Atlas) | Bouton 5 de la souris | Bouton 5 de la souris |
-| Rotate preview (Ember's Questing) | Fin | Fin |
-| Preview missing (Ember's Questing) | Début | Début |
+| Rotate build preview (Ember's Questing) | Fin | Fin |
+| Show missing preview blocks (Ember's Questing) | Début | Début |
+
+Les deux actions d'Ember's Questing s'affichent en anglais, même avec le jeu en français.
 
 ### Tchat et voix
 
