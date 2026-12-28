@@ -88,8 +88,9 @@ if ($loadHold) {
     if (-not (Has-Requirement $loadHold "exploration/un_endroit_ou_accoster")) {
         Add-Error "charger_la_cale doit suivre un_endroit_ou_accoster."
     }
-    if (-not (Has-Objective $loadHold "craft" "item" "minecraft:oak_chest_boat" 1)) {
-        Add-Error "charger_la_cale doit demander le craft d'un oak chest boat."
+    # Any chest boat counts since f41f03b, not only the oak one.
+    if (-not (Has-Objective $loadHold "craft" "tag" "minecraft:chest_boats" 1)) {
+        Add-Error "charger_la_cale doit demander le craft d'un chest boat (#minecraft:chest_boats)."
     }
 }
 
@@ -100,7 +101,8 @@ if ($smallShips) {
     if (-not (Has-Requirement $smallShips "exploration/un_endroit_ou_accoster")) {
         Add-Error "Une coque pour la riviere doit se deverrouiller apres le quai."
     }
-    if (-not (Has-Objective $smallShips "craft" "item" "smallships:oak_cog" 1)) {
+    # Any cog counts since f41f03b (cmh:cogs = #smallships:cogs + crimson and warped).
+    if (-not (Has-Objective $smallShips "craft" "tag" "cmh:cogs" 1)) {
         Add-Error "Une coque pour la riviere doit demander le craft du cog, pas sa possession."
     }
     if (-not (Has-Objective $smallShips "advancement" "advancement" "cmh:exploration/find_shipwreck")) {
@@ -129,7 +131,8 @@ if ($tradeRoute) {
     if (-not (Has-Objective $tradeRoute "checkmark" "title" "<lang key=cmh.quest.community.une_route_commerciale.objective.0>")) {
         Add-Error "une_route_commerciale doit demander la premiere prime (case a cocher objective.0)."
     }
-    if (-not (Has-Objective $tradeRoute "craft" "item" "niftycarts:oak_supply_cart" 1)) {
+    # Any supply cart counts since f41f03b (cmh:supply_carts).
+    if (-not (Has-Objective $tradeRoute "craft" "tag" "cmh:supply_carts" 1)) {
         Add-Error "une_route_commerciale doit demander le craft du supply cart."
     }
 }
