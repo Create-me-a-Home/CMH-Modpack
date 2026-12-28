@@ -1,0 +1,15 @@
+{
+  "name": "cmh-wiki",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gather": "node scripts/gather.mjs",
+    "build": "node scripts/gather.mjs && astro build",
+    "dev": "node scripts/gather.mjs && astro dev",
+    "test": "node --test \"scripts/*.test.mjs\""
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.5.3"
+  }
+}
