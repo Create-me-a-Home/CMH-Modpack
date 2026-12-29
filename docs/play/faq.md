@@ -57,7 +57,7 @@ In the Quest Book: press **K**, or use the book button in your inventory. [Getti
 
 ### Why do I tick some objectives myself?
 
-Most objectives complete on their own when you reach them. When the game cannot check one, you tick it yourself in the book.
+The game completes the objectives it can check, such as crafting an item, placing a block or reaching a place. It cannot check the others, more than half of them, so you tick those yourself in the book.
 
 ### Does my quest progress carry over from 1.1?
 

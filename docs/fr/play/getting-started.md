@@ -28,7 +28,7 @@ Ouvrez le Livre de quêtes avec **K**, ou avec le bouton en forme de livre dans 
 
 Le premier chapitre, **Le voyage**, mène au début et aux étapes de tous les autres chapitres. Chaque chapitre se lit de gauche à droite : le début est un hexagone, les étapes sont des étoiles, et les petits cercles sont des quêtes facultatives.
 
-La plupart des objectifs se valident seuls quand vous les atteignez. Les quelques-uns que le jeu ne peut pas vérifier, vous les cochez vous-même dans le livre.
+Le jeu valide seul les objectifs qu'il peut vérifier, comme fabriquer un objet, poser un bloc ou atteindre un lieu. Il ne peut pas vérifier les autres, plus de la moitié, et vous les cochez donc vous-même dans le livre.
 
 <!-- screenshot: start-02 | quest book, The journey | the links to the other chapters and the three quest shapes | book open, several links visible -->
 

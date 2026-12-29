@@ -9,7 +9,7 @@ The pack's money is Numismatic Overhaul coins: bronze, silver and gold. Villager
 
 ## Earning coins
 
-- **Quests.** Many quests in the Quest Book give coins, and your first ones come early: the first milestones of **Home** give a bronze coin each, and *Seeds for tomorrow* in **Farming** and *Andesite becomes useful* in **Engineering** give two. **Community** and **Exploration** give the most coins, and most silver coins come from **Community** and **Dimensions**. See [Getting started](getting-started.md) for your first quests.
+- **Quests.** 40 quests in the Quest Book give coins, and your first ones come early: the first milestones of **Home** give a bronze coin each, and *Seeds for tomorrow* in **Farming** and *Andesite becomes useful* in **Engineering** give two. **Community** and **Exploration** give the most coins, and most silver coins come from **Community** and **Dimensions**. See [Getting started](getting-started.md) for your first quests.
 - **Bounties.** Bounty boards offer contracts, and their rewards include coins.
 - **Chests.** Loot chests hold coins in desert temples, dungeons, mineshafts, bastions, strongholds, pillager outposts and buried treasure.
 - **Monsters.** Hostile mobs such as zombies, skeletons, creepers and pillagers drop coins, and the stronger ones drop more.

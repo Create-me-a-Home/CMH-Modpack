@@ -9,7 +9,7 @@ La monnaie du pack, ce sont les pièces de Numismatic Overhaul : bronze, argent 
 
 ## Gagner des pièces
 
-- **Les quêtes.** Beaucoup de quêtes du Livre de quêtes donnent des pièces, et les premières arrivent vite : les premières étapes de **Foyer** rapportent une pièce de bronze chacune, et *Des graines pour demain* dans **Agriculture** et *L'andésite devient utile* dans **Ingénierie** en rapportent deux. **Communauté** et **Exploration** donnent le plus de pièces, et la plupart des pièces d'argent viennent de **Communauté** et de **Dimensions**. Voir [Bien débuter](getting-started.md) pour vos premières quêtes.
+- **Les quêtes.** 40 quêtes du Livre de quêtes donnent des pièces, et les premières arrivent vite : les premières étapes de **Foyer** rapportent une pièce de bronze chacune, et *Des graines pour demain* dans **Agriculture** et *L'andésite devient utile* dans **Ingénierie** en rapportent deux. **Communauté** et **Exploration** donnent le plus de pièces, et la plupart des pièces d'argent viennent de **Communauté** et de **Dimensions**. Voir [Bien débuter](getting-started.md) pour vos premières quêtes.
 - **Les primes.** Les tableaux de primes proposent des contrats, et leurs récompenses comprennent des pièces.
 - **Les coffres.** Les coffres de butin contiennent des pièces dans les temples du désert, les donjons, les puits de mine, les vestiges de bastion, les forts, les avant-postes de pillards et les trésors enfouis.
 - **Les monstres.** Les monstres comme les zombies, les squelettes, les creepers et les pillards laissent des pièces, et les plus forts en laissent davantage.

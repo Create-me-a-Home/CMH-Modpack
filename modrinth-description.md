@@ -84,7 +84,7 @@ These are allocated amounts: the computer needs more RAM for the system and othe
 
 ## Downloads and updates
 
-Install the pack from Modrinth. The server pack for each version is linked in its changelog.
+Install the pack from Modrinth. The server pack for each version is on its [GitHub release](https://github.com/Create-me-a-Home/CMH-Modpack/releases).
 
 Always update the client and server together. Before updating an existing world, make a backup and read the changelog for removed or replaced mods. Use a fresh instance when changing major versions.
 

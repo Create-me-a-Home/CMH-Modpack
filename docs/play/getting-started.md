@@ -28,7 +28,7 @@ Open the Quest Book with **K**, or with the book button in your inventory.
 
 The first chapter, **The journey**, links to the start and the milestones of every other chapter. Each chapter reads left to right: the start is a hexagon, milestones are stars, and small circles are optional quests.
 
-Most objectives complete on their own when you reach them. A few, the ones the game cannot check, you tick yourself in the book.
+The game completes the objectives it can check, such as crafting an item, placing a block or reaching a place. It cannot check the others, more than half of them, so you tick those yourself in the book.
 
 <!-- screenshot: start-02 | quest book, The journey | the links to the other chapters and the three quest shapes | book open, several links visible -->
 

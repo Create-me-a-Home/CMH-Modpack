@@ -57,7 +57,7 @@ Dans le Livre de quêtes : appuyez sur **K**, ou utilisez le bouton en forme de 
 
 ### Pourquoi dois-je cocher certains objectifs moi-même ?
 
-La plupart des objectifs se valident seuls quand vous les atteignez. Quand le jeu ne peut pas en vérifier un, vous le cochez vous-même dans le livre.
+Le jeu valide seul les objectifs qu'il peut vérifier, comme fabriquer un objet, poser un bloc ou atteindre un lieu. Il ne peut pas vérifier les autres, plus de la moitié, et vous les cochez donc vous-même dans le livre.
 
 ### Ma progression de la 1.1 est-elle conservée ?
 
