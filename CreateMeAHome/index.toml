@@ -5151,7 +5151,7 @@ hash = "b82bf4fefcdf2d6c2ca679725c1699dc2bbaffd240d003347405f48b0cababfc"
 
 [[files]]
 file = "kubejs/data/c/tags/items/hidden_from_recipe_viewers.json"
-hash = "5e877e14d2a574493b28a286b28f5c73abbbf25237cb4e55e5c8c2ada70141de"
+hash = "808f13c2178039272ddeb7337f1426c3a43dafbc4363ce475e3463f7b8682472"
 
 [[files]]
 file = "kubejs/data/chipped/recipes/modded_furniture_carpenters_table.json"
@@ -8162,6 +8162,10 @@ file = "kubejs/data/livingwind/tags/blocks/grass_emitters.json"
 hash = "3ab08a9d33b94ba596119ded4e558c6c5c0f267e0c3fe56b2303af0325415bcd"
 
 [[files]]
+file = "kubejs/data/meadow/loot_tables/blocks/alpine_salt_ore.json"
+hash = "3b318f4149e59b394a3323f52b985bf664a291de98eae4b7846ce7789153f992"
+
+[[files]]
 file = "kubejs/data/meadow/recipes/limestone_bricks_stairs.json"
 hash = "53f48ebb9bcf6b0a1eb7853aba0a58911f6764350a070e8c7d4c0ccade83eadb"
 
@@ -8431,7 +8435,7 @@ hash = "8831cfdba06ab528fe71ba42924457e105540324bb06c5eb3e0ce61b0f60f4b8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/compat/delight_addons_food_unify.js"
-hash = "82e27d19b4c942a41397b3e19d9ef4da5fdd705817a92850cd8756bf2f5ff495"
+hash = "b9a313c31fa8e26c517293cc7d6b8bfe60e4e609bd5841b6420cb2e1ab2415b7"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/compat/dustydecorations_create_deco.js"

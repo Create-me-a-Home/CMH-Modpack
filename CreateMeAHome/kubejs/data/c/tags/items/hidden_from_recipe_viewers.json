@@ -69,6 +69,10 @@
     {
       "id": "moredelight:potato_salad",
       "required": false
+    },
+    {
+      "id": "meadow:alpine_salt",
+      "required": false
     }
   ]
 }
