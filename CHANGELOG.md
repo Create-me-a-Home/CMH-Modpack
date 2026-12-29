@@ -40,6 +40,7 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
 - Keep the Xaero's folders until everyone has played once: Ember's Atlas imports your waypoints on first launch and, on a server, the map you explored the first time you enter each dimension. In single player, only your waypoints carry over: the map fills in again as you explore.
 - The first time each player joins, the quests they completed in QuestLog are completed in the quest book, and objectives in progress keep their count. Their rewards can be claimed in the book, even if they were already claimed in QuestLog.
 - To get the new key layout, click Reset Keys in Options > Controls. Your existing controls are kept until then, and Reset Keys also undoes keys you changed yourself.
+- Existing worlds keep the Aether portal turned off. To turn it on, set `"Disables Aether Portal creation" = false` in `serverconfig/aether-server.toml` inside the world folder (`world/serverconfig/` on a server), then restart the world or the server.
 - The pack is published on Modrinth only. CurseForge releases are paused.
 
 ### Added
@@ -314,6 +315,7 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
   - 32 mods that only ran on servers now also work in single player, where the server runs inside the game: **RightClickHarvest**, **Universal Graves**, **Polymorph** (choosing between recipes), **Leaf Me Alone**, **Crops Love Rain**, **Experienced Crops**, **Despawning Eggs Hatch**, **Fire Spread Tweaks**, **Hoe Tweaks**, **Flower Tweaks**, **Immersive Snow**, **Accelerated Decay**, **Sensible Sleepiness**, **You Shall Not Spawn!**, **Wiretap** and others, and **Paxi**, which loads the **Trek** structures. Redstone in single player now follows **Alternate Current**, as on servers. **Areas**, which shows the names of **Random Village Names** villages, is now on clients too, as its author requires.
   - 7 mods that were only installed on clients now also run on servers: **EMI Ores**, which turns itself off without the server, **EMI Loot**, which reads loot tables from the server, **AppleSkin** (exact saturation values), **Jade** and its addons, **Emojiful**, and **EMI**, which the two EMI add-ons need.
   - 18 visual and menu mods are no longer installed on servers, where they did nothing: **Particle Rain**, **Mod Menu**, **Nuit**, **Fadeless**, **Enhanced Block Entities** and others.
+- The Aether portal works again in new worlds: build a glowstone frame and fill it with water.
 
 ### Breaking changes
 
@@ -341,6 +343,16 @@ Create Me a Home 1.2.0 adds content made for the pack (served dishes, enchanted 
   - **VillagersPlus** `3.1`, **TerraBlender** `3.0.1.10` and **WaterMedia** `2.1.37`.
 - The **Every Compat** mahogany shrub from **Oh The Biomes We've Gone** shows a missing texture.
 - The **Super Duper Grabber** works in single player only: it crashes dedicated servers at startup, so it is not installed on them.
+
+## Unreleased
+
+### Upgrading from 1.2.0-beta.4
+
+- Worlds created before this version keep the Aether portal turned off. To turn it on, set `"Disables Aether Portal creation" = false` in `serverconfig/aether-server.toml` inside the world folder (`world/serverconfig/` on a server), then restart the world or the server.
+
+### Fixes
+
+- The Aether portal works again in new worlds: build a glowstone frame and fill it with water.
 
 ## 1.2.0-beta.4 — Maps and Milestones
 

@@ -38,7 +38,7 @@ hash = "3e12f2a09e74b7f2c9d0eb708539171ec3484a96b0709ff5e36888a454ba1aad"
 
 [[files]]
 file = "config/bcc.json"
-hash = "d17fb14354b1d5a7edaafda429d7d4144b8c69669f9be1e6808e74b531707a12"
+hash = "053918b2af8f89d2a9b0c28818669d120dc2ad3b91646e0d5ce9250d51ccc4e2"
 
 [[files]]
 file = "config/biomeparticleweather/config.txt"
@@ -2406,7 +2406,7 @@ hash = "164349dd05b37603f097a9594b90e0c76f9502f43114599197e2495b4ff422e0"
 
 [[files]]
 file = "config/nmpvc-common.toml"
-hash = "114b4737c48c31976fc9410d3a5c24f524ee2b1d53fd74b866fd6abc834a0c83"
+hash = "b3bbe94a083fe754748d01ed08c3d04eb8ff69410030f32849ed5ebf034223a4"
 
 [[files]]
 file = "config/numismatic-overhaul.json5"
@@ -2559,7 +2559,7 @@ hash = "f1f1e62ac3c8e1f365b72a7f0be3184ddf149ae10754e3ecb6479169d1b11be5"
 
 [[files]]
 file = "defaultconfigs/aether-server.toml"
-hash = "a0c12bc6d37b3aaa95f5e27773b006d033c838378f3b4df5193d6d67055a90d8"
+hash = "80733f5752f8efc3534eb8ced1480b35e749b5c376ed46a3f2a5c3cc266548d9"
 
 [[files]]
 file = "emotes/cmh_bow.json"
